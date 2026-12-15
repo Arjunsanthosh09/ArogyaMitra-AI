@@ -1,551 +1,321 @@
-<!DOCTYPE html>
-<html lang="en">
+{% extends "patient/base.html" %}
 
-<head>
+{% block title %}
+Patient Dashboard | ArogyaMitra AI
+{% endblock %}
 
-    <meta charset="UTF-8">
+{% block page_title %}
+Patient Dashboard
+{% endblock %}
 
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+{% block content %}
 
-    <title>
-        Patient Dashboard | ArogyaMitra AI
-    </title>
+<!-- Welcome Banner -->
 
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
-          rel="stylesheet">
+<section class="dashboard-welcome">
 
-    <link rel="stylesheet"
-          href="{{ url_for('static', filename='css/style.css') }}">
+    <div>
 
-    <link rel="stylesheet"
-          href="{{ url_for('static', filename='css/dashboard.css') }}">
+        <span class="section-label">
+            YOUR HEALTHCARE WORKSPACE
+        </span>
 
-</head>
+        <h1>
+            Welcome, {{ current_user.full_name }}!
+        </h1>
 
-<body class="dashboard-body">
+        <p>
+            Your personal healthcare journey starts here.
+        </p>
 
-    <div class="sidebar-overlay"
-         id="sidebarOverlay"></div>
+        <small>
+            Academic prototype — use test data only.
+        </small>
 
-    <!-- Sidebar -->
+        <a href="{{ url_for('patient.profile') }}"
+           class="btn btn-primary"
+           style="margin-top: 18px;">
 
-    <aside class="sidebar" id="sidebar">
+            <i data-lucide="user-round"></i>
 
-        <a href="{{ url_for('main.index') }}"
-           class="dashboard-logo">
-
-            <span class="logo-icon">
-
-                <i data-lucide="heart-pulse"></i>
-
-            </span>
-
-            <div>
-
-                <strong>ArogyaMitra AI</strong>
-
-                <small>PATIENT WORKSPACE</small>
-
-            </div>
+            Manage Profile
 
         </a>
 
-        <div class="sidebar-label">
-            MAIN MENU
-        </div>
+    </div>
 
-        <nav class="sidebar-nav">
+    <div class="welcome-icon">
 
-            <a href="{{ url_for('patient.dashboard') }}"
-               class="sidebar-link active">
-
-                <i data-lucide="layout-dashboard"></i>
-
-                Dashboard
-
-            </a>
-
-            {% set menu_items = [
-
-                ("brain-circuit", "AI Symptom Checker"),
-                ("message-circle", "Medical AI Chatbot"),
-                ("history", "Health History"),
-                ("credit-card", "Digital Medical Card"),
-                ("users", "Family Healthcare"),
-                ("scan-text", "Prescriptions"),
-                ("flask-conical", "Lab Reports"),
-                ("activity", "Recovery Monitoring"),
-                ("apple", "Diet & Nutrition"),
-                ("bell-ring", "Health Reminders"),
-                ("map-pin", "Nearby Hospitals"),
-                ("chart-no-axes-combined", "Disease Outbreaks")
-
-            ] %}
-
-            {% for icon, label in menu_items %}
-
-                <button type="button"
-                        class="sidebar-link planned-link"
-                        data-feature="{{ label }}">
-
-                    <i data-lucide="{{ icon }}"></i>
-
-                    {{ label }}
-
-                </button>
-
-            {% endfor %}
-
-            <a href="#account"
-               class="sidebar-link">
-
-                <i data-lucide="user-round"></i>
-
-                My Account
-
-            </a>
-
-        </nav>
-
-        <div class="sidebar-bottom">
-
-            <form method="POST"
-                  action="{{ url_for('auth.logout') }}">
-
-                <input type="hidden"
-                       name="csrf_token"
-                       value="{{ csrf_token() }}">
-
-                <button type="submit"
-                        class="sidebar-link logout-button">
-
-                    <i data-lucide="log-out"></i>
-
-                    Logout
-
-                </button>
-
-            </form>
-
-        </div>
-
-    </aside>
-
-
-    <!-- Main Workspace -->
-
-    <div class="dashboard-main">
-
-        <header class="dashboard-header">
-
-            <div class="dashboard-title">
-
-                <button type="button"
-                        id="sidebarToggle"
-                        class="sidebar-toggle"
-                        aria-label="Open navigation"
-                        aria-controls="sidebar"
-                        aria-expanded="false">
-
-                    <i data-lucide="menu"></i>
-
-                </button>
-
-                <h2>Patient Dashboard</h2>
-
-            </div>
-
-            <div class="dashboard-header-actions">
-
-                <a href="tel:112"
-                   class="emergency-button">
-
-                    <i data-lucide="phone-call"></i>
-
-                    <span>Emergency 112</span>
-
-                </a>
-
-                <a href="#account"
-                   class="user-avatar"
-                   aria-label="My account">
-
-                    {{ current_user.full_name[0] | upper }}
-
-                </a>
-
-            </div>
-
-        </header>
-
-
-        <main class="dashboard-content">
-
-            <!-- Flash Messages -->
-
-            {% with messages = get_flashed_messages(with_categories=true) %}
-
-                {% for category, message in messages %}
-
-                    <div class="dashboard-flash"
-                         role="status">
-
-                        {{ message }}
-
-                    </div>
-
-                {% endfor %}
-
-            {% endwith %}
-
-
-            <!-- Welcome Banner -->
-
-            <section class="dashboard-welcome">
-
-                <div>
-
-                    <span class="section-label">
-                        YOUR HEALTHCARE WORKSPACE
-                    </span>
-
-                    <h1>
-                        Welcome, {{ current_user.full_name }}!
-                    </h1>
-
-                    <p>
-                        Your personal healthcare journey
-                        starts here.
-                    </p>
-
-                    <small>
-                        Academic prototype — use test data only.
-                    </small>
-
-                </div>
-
-                <div class="welcome-icon">
-
-                    <i data-lucide="heart-pulse"></i>
-
-                </div>
-
-            </section>
-
-
-            <!-- Overview Cards -->
-
-            <section class="overview-grid">
-
-                <article class="overview-card">
-
-                    <span class="overview-icon">
-                        <i data-lucide="user-check"></i>
-                    </span>
-
-                    <div>
-
-                        <p>Account status</p>
-
-                        <h3>Active</h3>
-
-                    </div>
-
-                </article>
-
-                <article class="overview-card">
-
-                    <span class="overview-icon">
-                        <i data-lucide="clipboard-list"></i>
-                    </span>
-
-                    <div>
-
-                        <p>Health assessments</p>
-
-                        <h3>Not available</h3>
-
-                    </div>
-
-                </article>
-
-                <article class="overview-card">
-
-                    <span class="overview-icon">
-                        <i data-lucide="bell-ring"></i>
-                    </span>
-
-                    <div>
-
-                        <p>Health reminders</p>
-
-                        <h3>Not available</h3>
-
-                    </div>
-
-                </article>
-
-            </section>
-
-
-            <!-- Healthcare Services -->
-
-            <section class="dashboard-section">
-
-                <div class="dashboard-section-heading">
-
-                    <h2>Healthcare services</h2>
-
-                    <p>
-                        Explore our planned healthcare modules.
-                    </p>
-
-                </div>
-
-                {% set services = [
-
-                    ("brain-circuit",
-                     "AI Symptom Checker",
-                     "Explore possible health conditions."),
-
-                    ("message-circle",
-                     "Medical AI Chatbot",
-                     "Access healthcare information."),
-
-                    ("credit-card",
-                     "Digital Medical Card",
-                     "Organise medical information."),
-
-                    ("users",
-                     "Family Healthcare",
-                     "Coordinate family healthcare."),
-
-                    ("scan-text",
-                     "Prescription Analysis",
-                     "Extract prescription information."),
-
-                    ("flask-conical",
-                     "Lab Report Analysis",
-                     "Organise laboratory results."),
-
-                    ("activity",
-                     "Recovery Monitoring",
-                     "Track your recovery progress."),
-
-                    ("apple",
-                     "Diet & Nutrition",
-                     "Explore dietary information."),
-
-                    ("bell-ring",
-                     "Health Reminders",
-                     "Manage healthcare reminders."),
-
-                    ("map-pin",
-                     "Nearby Hospitals",
-                     "Discover healthcare facilities."),
-
-                    ("history",
-                     "Health History",
-                     "Manage personal health records."),
-
-                    ("chart-no-axes-combined",
-                     "Disease Outbreaks",
-                     "Explore regional disease trends.")
-
-                ] %}
-
-                <div class="dashboard-services">
-
-                    {% for icon, title, description in services %}
-
-                        <button type="button"
-                                class="service-card planned-link"
-                                data-feature="{{ title }}">
-
-                            <span class="service-icon">
-
-                                <i data-lucide="{{ icon }}"></i>
-
-                            </span>
-
-                            <h3>{{ title }}</h3>
-
-                            <p>{{ description }}</p>
-
-                            <small>
-                                Coming soon
-                            </small>
-
-                        </button>
-
-                    {% endfor %}
-
-                </div>
-
-            </section>
-
-
-            <!-- Recent Activity -->
-
-            <section class="activity-grid">
-
-                <article class="dashboard-panel">
-
-                    <h3>Recent health assessments</h3>
-
-                    <div class="empty-state">
-
-                        <i data-lucide="clipboard-list"></i>
-
-                        <p>
-                            The assessment module has not
-                            been implemented yet.
-                        </p>
-
-                    </div>
-
-                </article>
-
-                <article class="dashboard-panel">
-
-                    <h3>Upcoming reminders</h3>
-
-                    <div class="empty-state">
-
-                        <i data-lucide="calendar-clock"></i>
-
-                        <p>
-                            The reminders module is
-                            currently under development.
-                        </p>
-
-                    </div>
-
-                </article>
-
-            </section>
-
-
-            <!-- Account Information -->
-
-            <section class="dashboard-panel account-panel"
-                     id="account">
-
-                <h3>My Account</h3>
-
-                <div class="account-grid">
-
-                    <div>
-
-                        <span>Full name</span>
-
-                        <strong>
-                            {{ patient.full_name }}
-                        </strong>
-
-                    </div>
-
-                    <div>
-
-                        <span>Email address</span>
-
-                        <strong>
-                            {{ patient.email }}
-                        </strong>
-
-                    </div>
-
-                    <div>
-
-                        <span>Mobile number</span>
-
-                        <strong>
-                            {{ patient.phone }}
-                        </strong>
-
-                    </div>
-
-                    <div>
-
-                        <span>Account type</span>
-
-                        <strong>Patient</strong>
-
-                    </div>
-
-                    <div>
-
-                        <span>Date of birth</span>
-
-                        <strong>
-                            {{ patient.date_of_birth or "Not provided" }}
-                        </strong>
-
-                    </div>
-
-                    <div>
-
-                        <span>Blood group</span>
-
-                        <strong>
-                            {{ patient.blood_group or "Not provided" }}
-                        </strong>
-
-                    </div>
-
-                </div>
-
-            </section>
-
-            <footer class="dashboard-footer">
-
-                ArogyaMitra AI — Academic Healthcare Project
-
-            </footer>
-
-        </main>
+        <i data-lucide="heart-pulse"></i>
 
     </div>
 
+</section>
 
-    <!-- Planned Feature Modal -->
 
-    <dialog class="feature-dialog"
-            id="featureDialog">
+<!-- Overview Cards -->
 
-        <div class="dialog-icon">
+<section class="overview-grid">
 
-            <i data-lucide="construction"></i>
+    <article class="overview-card">
+
+        <span class="overview-icon">
+            <i data-lucide="user-check"></i>
+        </span>
+
+        <div>
+
+            <p>Account status</p>
+
+            <h3>Active</h3>
 
         </div>
 
-        <h2 id="dialogTitle">
-            Coming Soon
-        </h2>
+    </article>
+
+    <article class="overview-card">
+
+        <span class="overview-icon">
+            <i data-lucide="clipboard-list"></i>
+        </span>
+
+        <div>
+
+            <p>Health assessments</p>
+
+            <h3>Not available</h3>
+
+        </div>
+
+    </article>
+
+    <article class="overview-card">
+
+        <span class="overview-icon">
+            <i data-lucide="bell-ring"></i>
+        </span>
+
+        <div>
+
+            <p>Health reminders</p>
+
+            <h3>Not available</h3>
+
+        </div>
+
+    </article>
+
+</section>
+
+
+<!-- Healthcare Services -->
+
+<section class="dashboard-section">
+
+    <div class="dashboard-section-heading">
+
+        <h2>Healthcare services</h2>
 
         <p>
-            This healthcare module is currently under
-            development and is not available for use.
+            Explore our planned healthcare modules.
         </p>
 
-        <button type="button"
-                id="closeDialog"
-                class="btn btn-primary">
+    </div>
 
-            Okay
+    {% set services = [
 
-        </button>
+        ("brain-circuit",
+         "AI Symptom Checker",
+         "Explore possible health conditions."),
 
-    </dialog>
+        ("message-circle",
+         "Medical AI Chatbot",
+         "Access healthcare information."),
+
+        ("credit-card",
+         "Digital Medical Card",
+         "Organise medical information."),
+
+        ("users",
+         "Family Healthcare",
+         "Coordinate family healthcare."),
+
+        ("scan-text",
+         "Prescription Analysis",
+         "Extract prescription information."),
+
+        ("flask-conical",
+         "Lab Report Analysis",
+         "Organise laboratory results."),
+
+        ("activity",
+         "Recovery Monitoring",
+         "Track recovery progress."),
+
+        ("apple",
+         "Diet & Nutrition",
+         "Explore dietary information."),
+
+        ("bell-ring",
+         "Health Reminders",
+         "Manage healthcare reminders."),
+
+        ("map-pin",
+         "Nearby Hospitals",
+         "Discover healthcare facilities."),
+
+        ("history",
+         "Health History",
+         "Manage personal health records."),
+
+        ("chart-no-axes-combined",
+         "Disease Outbreaks",
+         "Explore regional disease trends.")
+
+    ] %}
+
+    <div class="dashboard-services">
+
+        {% for icon, title, description in services %}
+
+            <button type="button"
+                    class="service-card planned-link"
+                    data-feature="{{ title }}">
+
+                <span class="service-icon">
+
+                    <i data-lucide="{{ icon }}"></i>
+
+                </span>
+
+                <h3>{{ title }}</h3>
+
+                <p>{{ description }}</p>
+
+                <small>Coming soon</small>
+
+            </button>
+
+        {% endfor %}
+
+    </div>
+
+</section>
 
 
-    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js">
-    </script>
+<!-- Recent Activity -->
 
-    <script src="{{ url_for('static', filename='js/dashboard.js') }}">
-    </script>
+<section class="activity-grid">
 
-</body>
+    <article class="dashboard-panel">
 
-</html>
+        <h3>Recent health assessments</h3>
+
+        <div class="empty-state">
+
+            <i data-lucide="clipboard-list"></i>
+
+            <p>
+                The assessment module is currently
+                under development.
+            </p>
+
+        </div>
+
+    </article>
+
+    <article class="dashboard-panel">
+
+        <h3>Upcoming reminders</h3>
+
+        <div class="empty-state">
+
+            <i data-lucide="calendar-clock"></i>
+
+            <p>
+                The reminders module is currently
+                under development.
+            </p>
+
+        </div>
+
+    </article>
+
+</section>
+
+
+<!-- Account Information -->
+
+<section class="dashboard-panel account-panel">
+
+    <h3>My Account</h3>
+
+    <div class="account-grid">
+
+        <div>
+
+            <span>Full name</span>
+
+            <strong>{{ patient.full_name }}</strong>
+
+        </div>
+
+        <div>
+
+            <span>Email address</span>
+
+            <strong>{{ patient.email }}</strong>
+
+        </div>
+
+        <div>
+
+            <span>Mobile number</span>
+
+            <strong>{{ patient.phone }}</strong>
+
+        </div>
+
+        <div>
+
+            <span>Blood group</span>
+
+            <strong>
+                {{ patient.blood_group or "Not provided" }}
+            </strong>
+
+        </div>
+
+        <div>
+
+            <span>District</span>
+
+            <strong>
+                {{ patient.district or "Not provided" }}
+            </strong>
+
+        </div>
+
+        <div>
+
+            <span>Account type</span>
+
+            <strong>Patient</strong>
+
+        </div>
+
+    </div>
+
+    <a href="{{ url_for('patient.profile') }}"
+       class="btn btn-outline"
+       style="margin-top: 25px;">
+
+        <i data-lucide="pencil"></i>
+
+        Edit Profile
+
+    </a>
+
+</section>
+
+{% endblock %}

@@ -6,8 +6,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
     }
 
-    // Responsive sidebar
-
     const sidebar = document.getElementById("sidebar");
 
     const sidebarToggle = document.getElementById(
@@ -18,7 +16,15 @@ document.addEventListener("DOMContentLoaded", function () {
         "sidebarOverlay"
     );
 
+    // Mobile navigation
+
     function closeSidebar() {
+
+        if (!sidebar || !sidebarToggle || !overlay) {
+
+            return;
+
+        }
 
         sidebar.classList.remove("open");
 
@@ -31,32 +37,51 @@ document.addEventListener("DOMContentLoaded", function () {
 
     }
 
-    sidebarToggle.addEventListener("click", function () {
+    if (sidebar && sidebarToggle && overlay) {
 
-        const isOpen = sidebar.classList.toggle("open");
+        sidebarToggle.addEventListener(
+            "click",
+            function () {
 
-        overlay.classList.toggle("active", isOpen);
+                const isOpen = sidebar.classList.toggle(
+                    "open"
+                );
 
-        sidebarToggle.setAttribute(
-            "aria-expanded",
-            String(isOpen)
+                overlay.classList.toggle(
+                    "active",
+                    isOpen
+                );
+
+                sidebarToggle.setAttribute(
+                    "aria-expanded",
+                    String(isOpen)
+                );
+
+            }
         );
 
-    });
+        overlay.addEventListener(
+            "click",
+            closeSidebar
+        );
 
-    overlay.addEventListener("click", closeSidebar);
+        document.addEventListener(
+            "keydown",
+            function (event) {
 
-    document.addEventListener("keydown", function (event) {
+                if (event.key === "Escape") {
 
-        if (event.key === "Escape") {
+                    closeSidebar();
 
-            closeSidebar();
+                }
 
-        }
+            }
+        );
 
-    });
+    }
 
-    // Planned healthcare feature dialog
+
+    // Planned feature modal
 
     const dialog = document.getElementById(
         "featureDialog"
@@ -70,48 +95,67 @@ document.addEventListener("DOMContentLoaded", function () {
         "closeDialog"
     );
 
-    document.querySelectorAll(
-        ".planned-link"
-    ).forEach(function (button) {
+    if (dialog && dialogTitle && closeDialog) {
 
-        button.addEventListener("click", function () {
+        document.querySelectorAll(
+            ".planned-link"
+        ).forEach(function (button) {
 
-            dialogTitle.textContent =
-                button.dataset.feature;
+            button.addEventListener(
+                "click",
+                function () {
 
-            closeSidebar();
+                    dialogTitle.textContent =
+                        button.dataset.feature ||
+                        "Coming Soon";
 
-            dialog.showModal();
+                    closeSidebar();
+
+                    if (!dialog.open) {
+
+                        dialog.showModal();
+
+                    }
+
+                }
+            );
 
         });
 
-    });
-
-    closeDialog.addEventListener("click", function () {
-
-        dialog.close();
-
-    });
-
-    dialog.addEventListener("click", function (event) {
-
-        if (event.target === dialog) {
-
-            const bounds = dialog.getBoundingClientRect();
-
-            if (
-                event.clientX < bounds.left ||
-                event.clientX > bounds.right ||
-                event.clientY < bounds.top ||
-                event.clientY > bounds.bottom
-            ) {
+        closeDialog.addEventListener(
+            "click",
+            function () {
 
                 dialog.close();
 
             }
+        );
 
-        }
+        dialog.addEventListener(
+            "click",
+            function (event) {
 
-    });
+                if (event.target === dialog) {
+
+                    const bounds =
+                        dialog.getBoundingClientRect();
+
+                    if (
+                        event.clientX < bounds.left ||
+                        event.clientX > bounds.right ||
+                        event.clientY < bounds.top ||
+                        event.clientY > bounds.bottom
+                    ) {
+
+                        dialog.close();
+
+                    }
+
+                }
+
+            }
+        );
+
+    }
 
 });

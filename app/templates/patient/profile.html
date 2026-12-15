@@ -1,0 +1,692 @@
+{% extends "patient/base.html" %}
+
+{% block title %}
+My Profile | ArogyaMitra AI
+{% endblock %}
+
+{% block page_title %}
+My Profile
+{% endblock %}
+
+{% block extra_css %}
+
+<link rel="stylesheet"
+      href="{{ url_for('static', filename='css/profile.css') }}">
+
+{% endblock %}
+
+{% block content %}
+
+
+<!-- Profile Header -->
+
+<section class="profile-banner">
+
+    <div class="profile-identity">
+
+        <div class="profile-avatar">
+
+            {% for name in patient.full_name.split()[:2] %}
+
+                {{ name[0] | upper }}
+
+            {% endfor %}
+
+        </div>
+
+        <div class="profile-identity-info">
+
+            <span class="section-label">
+                PATIENT PROFILE
+            </span>
+
+            <h1>{{ patient.full_name }}</h1>
+
+            <p>{{ patient.email }}</p>
+
+            <span class="profile-badge">
+
+                <i data-lucide="user-check"></i>
+
+                Patient Account
+
+            </span>
+
+        </div>
+
+    </div>
+
+    <div class="profile-banner-icon">
+
+        <i data-lucide="contact-round"></i>
+
+    </div>
+
+</section>
+
+
+<!-- Profile Workspace -->
+
+<div class="profile-layout">
+
+    <section class="profile-card">
+
+        <div class="profile-card-heading">
+
+            <span class="profile-section-icon">
+
+                <i data-lucide="user-round"></i>
+
+            </span>
+
+            <div>
+
+                <h2>Personal information</h2>
+
+                <p>
+                    Manage your personal and healthcare details.
+                </p>
+
+            </div>
+
+        </div>
+
+        {% if errors.get("general") %}
+
+            <div class="profile-error-box"
+                 role="alert">
+
+                {{ errors["general"] }}
+
+            </div>
+
+        {% endif %}
+
+        <form method="POST"
+              action="{{ url_for('patient.profile') }}"
+              id="profileForm">
+
+            <input type="hidden"
+                   name="csrf_token"
+                   value="{{ csrf_token() }}">
+
+
+            <!-- Personal Details -->
+
+            <h3 class="profile-form-heading">
+
+                <i data-lucide="contact"></i>
+
+                Personal Details
+
+            </h3>
+
+            <div class="profile-form-grid">
+
+                <!-- Full Name -->
+
+                <div class="profile-field">
+
+                    <label for="full_name">
+
+                        Full name
+
+                        <span>*</span>
+
+                    </label>
+
+                    <input type="text"
+                           id="full_name"
+                           name="full_name"
+                           value="{{ form_data.full_name or '' }}"
+                           maxlength="100"
+                           autocomplete="name"
+                           required>
+
+                    {% if errors.get("full_name") %}
+
+                        <small class="profile-field-error">
+                            {{ errors.full_name }}
+                        </small>
+
+                    {% endif %}
+
+                </div>
+
+
+                <!-- Email -->
+
+                <div class="profile-field">
+
+                    <label for="email">
+
+                        Email address
+
+                    </label>
+
+                    <input type="email"
+                           id="email"
+                           value="{{ patient.email }}"
+                           readonly>
+
+                    <small class="field-help">
+
+                        Email changes require a separate
+                        verification process.
+
+                    </small>
+
+                </div>
+
+
+                <!-- Mobile Number -->
+
+                <div class="profile-field">
+
+                    <label for="phone">
+
+                        Mobile number
+
+                        <span>*</span>
+
+                    </label>
+
+                    <input type="tel"
+                           id="phone"
+                           name="phone"
+                           value="{{ form_data.phone or '' }}"
+                           maxlength="20"
+                           autocomplete="tel"
+                           required>
+
+                    {% if errors.get("phone") %}
+
+                        <small class="profile-field-error">
+                            {{ errors.phone }}
+                        </small>
+
+                    {% endif %}
+
+                </div>
+
+
+                <!-- Date of Birth -->
+
+                <div class="profile-field">
+
+                    <label for="date_of_birth">
+
+                        Date of birth
+
+                    </label>
+
+                    <input type="date"
+                           id="date_of_birth"
+                           name="date_of_birth"
+                           value="{{ form_data.date_of_birth or '' }}"
+                           max="{{ today }}">
+
+                    {% if errors.get("date_of_birth") %}
+
+                        <small class="profile-field-error">
+                            {{ errors.date_of_birth }}
+                        </small>
+
+                    {% endif %}
+
+                </div>
+
+
+                <!-- Calculated Age -->
+
+                <div class="profile-field">
+
+                    <label for="age">
+
+                        Age
+
+                    </label>
+
+                    <input type="text"
+                           id="age"
+                           value="{{ age if age is not none else '' }}"
+                           placeholder="Calculated automatically"
+                           readonly>
+
+                </div>
+
+
+                <!-- Sex -->
+
+                <div class="profile-field">
+
+                    <label for="sex">
+
+                        Sex
+
+                    </label>
+
+                    <select id="sex" name="sex">
+
+                        <option value="">
+                            Not provided
+                        </option>
+
+                        {% for option in sex_options %}
+
+                            <option value="{{ option }}"
+                                {% if form_data.sex == option %}
+                                selected
+                                {% endif %}>
+
+                                {{ option | capitalize }}
+
+                            </option>
+
+                        {% endfor %}
+
+                    </select>
+
+                    {% if errors.get("sex") %}
+
+                        <small class="profile-field-error">
+                            {{ errors.sex }}
+                        </small>
+
+                    {% endif %}
+
+                </div>
+
+            </div>
+
+
+            <!-- Healthcare Information -->
+
+            <h3 class="profile-form-heading">
+
+                <i data-lucide="heart-pulse"></i>
+
+                Healthcare Information
+
+            </h3>
+
+            <div class="profile-form-grid">
+
+                <!-- Blood Group -->
+
+                <div class="profile-field">
+
+                    <label for="blood_group">
+
+                        Blood group
+
+                    </label>
+
+                    <select id="blood_group"
+                            name="blood_group">
+
+                        <option value="">
+                            Unknown / Not provided
+                        </option>
+
+                        {% for group in blood_groups %}
+
+                            <option value="{{ group }}"
+                                {% if form_data.blood_group == group %}
+                                selected
+                                {% endif %}>
+
+                                {{ group }}
+
+                            </option>
+
+                        {% endfor %}
+
+                    </select>
+
+                    <small class="field-help">
+
+                        Self-reported information.
+                        Not medically verified.
+
+                    </small>
+
+                    {% if errors.get("blood_group") %}
+
+                        <small class="profile-field-error">
+                            {{ errors.blood_group }}
+                        </small>
+
+                    {% endif %}
+
+                </div>
+
+
+                <!-- District -->
+
+                <div class="profile-field">
+
+                    <label for="district">
+
+                        District
+
+                    </label>
+
+                    <select id="district"
+                            name="district">
+
+                        <option value="">
+                            Select your district
+                        </option>
+
+                        {% for district in districts %}
+
+                            <option value="{{ district }}"
+                                {% if form_data.district == district %}
+                                selected
+                                {% endif %}>
+
+                                {{ district }}
+
+                            </option>
+
+                        {% endfor %}
+
+                    </select>
+
+                    {% if errors.get("district") %}
+
+                        <small class="profile-field-error">
+                            {{ errors.district }}
+                        </small>
+
+                    {% endif %}
+
+                </div>
+
+            </div>
+
+
+            <!-- Preferences -->
+
+            <h3 class="profile-form-heading">
+
+                <i data-lucide="languages"></i>
+
+                Preferences
+
+            </h3>
+
+            <div class="profile-form-grid">
+
+                <div class="profile-field">
+
+                    <label for="preferred_language">
+
+                        Preferred language
+
+                    </label>
+
+                    <select id="preferred_language"
+                            name="preferred_language">
+
+                        <option value="en"
+                            {% if form_data.preferred_language == "en" %}
+                            selected
+                            {% endif %}>
+
+                            English
+
+                        </option>
+
+                        <option value="ml"
+                            {% if form_data.preferred_language == "ml" %}
+                            selected
+                            {% endif %}>
+
+                            Malayalam — മലയാളം
+
+                        </option>
+
+                    </select>
+
+                    <small class="field-help">
+
+                        Your preference will be saved.
+                        Translation support is planned.
+
+                    </small>
+
+                    {% if errors.get("preferred_language") %}
+
+                        <small class="profile-field-error">
+                            {{ errors.preferred_language }}
+                        </small>
+
+                    {% endif %}
+
+                </div>
+
+            </div>
+
+
+            <!-- Form Actions -->
+
+            <div class="profile-actions">
+
+                <a href="{{ url_for('patient.dashboard') }}"
+                   class="btn btn-outline">
+
+                    Cancel
+
+                </a>
+
+                <button type="submit"
+                        class="btn btn-primary">
+
+                    <i data-lucide="save"></i>
+
+                    Save Changes
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </section>
+
+
+    <!-- Right Sidebar -->
+
+    <aside class="profile-side">
+
+        <section class="profile-card profile-summary">
+
+            <div class="profile-section-icon">
+
+                <i data-lucide="clipboard-check"></i>
+
+            </div>
+
+            <h3>Profile completion</h3>
+
+            {% set fields = [
+                patient.full_name,
+                patient.email,
+                patient.phone,
+                patient.date_of_birth,
+                patient.sex,
+                patient.blood_group,
+                patient.district
+            ] %}
+
+            {% set completed = fields
+                | select
+                | list
+                | length %}
+
+            {% set percentage =
+                (completed / (fields | length) * 100)
+                | round
+                | int %}
+
+            <div class="completion-value">
+
+                {{ percentage }}%
+
+            </div>
+
+            <progress class="completion-progress"
+                      value="{{ percentage }}"
+                      max="100"
+                      aria-label="Profile completion">
+
+                {{ percentage }}%
+
+            </progress>
+
+            <p>
+
+                {{ completed }} of {{ fields | length }}
+                profile fields completed.
+
+            </p>
+
+            <div class="completion-list">
+
+                {% for label, value in [
+
+                    ("Full name", patient.full_name),
+                    ("Email address", patient.email),
+                    ("Mobile number", patient.phone),
+                    ("Date of birth", patient.date_of_birth),
+                    ("Sex", patient.sex),
+                    ("Blood group", patient.blood_group),
+                    ("District", patient.district)
+
+                ] %}
+
+                    <div class="completion-item">
+
+                        {% if value %}
+
+                            <i data-lucide="check-circle"
+                               class="completed-icon"></i>
+
+                        {% else %}
+
+                            <i data-lucide="circle"
+                               class="pending-icon"></i>
+
+                        {% endif %}
+
+                        {{ label }}
+
+                    </div>
+
+                {% endfor %}
+
+            </div>
+
+            <small class="field-help">
+
+                Optional health fields may remain blank
+                if you prefer not to provide them.
+
+            </small>
+
+        </section>
+
+
+        <!-- Privacy Notice -->
+
+        <section class="profile-card privacy-card">
+
+            <div class="profile-section-icon">
+
+                <i data-lucide="shield-check"></i>
+
+            </div>
+
+            <h3>Health information privacy</h3>
+
+            <p>
+
+                Your profile requires authentication.
+                This academic prototype is not approved
+                for storing real patient health records.
+
+            </p>
+
+            <p>
+
+                Please use fictional information during
+                development and testing.
+
+            </p>
+
+        </section>
+
+
+        <!-- Future Modules -->
+
+        <section class="profile-card">
+
+            <h3>Health records</h3>
+
+            <div class="profile-quick-links">
+
+                <button type="button"
+                        class="planned-link"
+                        data-feature="Medical History">
+
+                    <i data-lucide="history"></i>
+
+                    Medical History
+
+                    <i data-lucide="chevron-right"></i>
+
+                </button>
+
+                <button type="button"
+                        class="planned-link"
+                        data-feature="Digital Medical Card">
+
+                    <i data-lucide="credit-card"></i>
+
+                    Digital Medical Card
+
+                    <i data-lucide="chevron-right"></i>
+
+                </button>
+
+                <button type="button"
+                        class="planned-link"
+                        data-feature="Account Settings">
+
+                    <i data-lucide="settings"></i>
+
+                    Account Settings
+
+                    <i data-lucide="chevron-right"></i>
+
+                </button>
+
+            </div>
+
+        </section>
+
+    </aside>
+
+</div>
+
+{% endblock %}
+
+
+{% block extra_js %}
+
+<script src="{{ url_for('static', filename='js/profile.js') }}">
+</script>
+
+{% endblock %}

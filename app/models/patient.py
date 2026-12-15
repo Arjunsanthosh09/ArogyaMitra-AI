@@ -33,3 +33,72 @@ class Patient:
         finally:
 
             cursor.close()
+
+    @staticmethod
+    def update_profile(user_id, data):
+
+        db = get_db()
+        cursor = db.cursor()
+
+        try:
+
+            # Update account information
+
+            user_query = """
+                UPDATE users
+
+                SET
+                    full_name = %s,
+                    phone = %s,
+                    preferred_language = %s
+
+                WHERE id = %s
+            """
+
+            cursor.execute(
+                user_query,
+                (
+                    data["full_name"],
+                    data["phone"],
+                    data["preferred_language"],
+                    user_id
+                )
+            )
+
+            # Update patient information
+
+            patient_query = """
+                UPDATE patients
+
+                SET
+                    date_of_birth = %s,
+                    sex = %s,
+                    blood_group = %s,
+                    district = %s
+
+                WHERE user_id = %s
+            """
+
+            cursor.execute(
+                patient_query,
+                (
+                    data["date_of_birth"],
+                    data["sex"],
+                    data["blood_group"],
+                    data["district"],
+                    user_id
+                )
+            )
+
+            db.commit()
+
+            return True
+
+        except Exception:
+
+            db.rollback()
+            raise
+
+        finally:
+
+            cursor.close()
