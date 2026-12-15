@@ -1,0 +1,467 @@
+{% extends "patient/base.html" %}
+
+{% block title %}
+{{ "Add" if mode == "add" else "Edit" }}
+Emergency Contact | ArogyaMitra AI
+{% endblock %}
+
+{% block page_title %}
+{{ "Add Emergency Contact"
+   if mode == "add"
+   else "Edit Emergency Contact" }}
+{% endblock %}
+
+{% block extra_css %}
+
+<link rel="stylesheet"
+      href="{{ url_for(
+          'static',
+          filename='css/emergency_contacts.css'
+      ) }}">
+
+{% endblock %}
+
+{% block content %}
+
+<a href="{{ url_for('emergency_contacts.index') }}"
+   class="ec-back-link">
+
+    <i data-lucide="arrow-left"></i>
+
+    Back to Emergency Contacts
+
+</a>
+
+
+<div class="ec-form-layout">
+
+    <section class="ec-panel">
+
+        <div class="ec-panel-heading">
+
+            <div>
+
+                <h2>
+
+                    {{ "Add Emergency Contact"
+                       if mode == "add"
+                       else "Edit Emergency Contact" }}
+
+                </h2>
+
+                <p>
+                    Enter your trusted contact's details.
+                </p>
+
+            </div>
+
+        </div>
+
+        {% if errors.get("general") %}
+
+        <div class="ec-error-box" role="alert">
+
+            {{ errors.general }}
+
+        </div>
+
+        {% endif %}
+
+
+        <form method="POST" id="emergencyContactForm">
+
+            <input type="hidden"
+                   name="csrf_token"
+                   value="{{ csrf_token() }}">
+
+            <div class="ec-form-grid">
+
+                <!-- Full Name -->
+
+                <div class="ec-field">
+
+                    <label for="full_name">
+                        Full Name *
+                    </label>
+
+                    <input type="text"
+                           name="full_name"
+                           id="full_name"
+                           maxlength="150"
+                           placeholder="Enter contact name"
+                           value="{{ form_data.full_name or '' }}"
+                           required>
+
+                    {% if errors.get("full_name") %}
+
+                    <small class="ec-field-error">
+                        {{ errors.full_name }}
+                    </small>
+
+                    {% endif %}
+
+                </div>
+
+
+                <!-- Relationship -->
+
+                <div class="ec-field">
+
+                    <label for="relationship">
+                        Relationship *
+                    </label>
+
+                    <select name="relationship"
+                            id="relationship"
+                            required>
+
+                        <option value="">
+                            Select Relationship
+                        </option>
+
+                        {% for relationship in relationships %}
+
+                        <option value="{{ relationship }}"
+                            {% if form_data.relationship
+                                  == relationship %}
+                            selected
+                            {% endif %}>
+
+                            {{ relationship }}
+
+                        </option>
+
+                        {% endfor %}
+
+                    </select>
+
+                    {% if errors.get("relationship") %}
+
+                    <small class="ec-field-error">
+                        {{ errors.relationship }}
+                    </small>
+
+                    {% endif %}
+
+                </div>
+
+
+                <!-- Primary Mobile -->
+
+                <div class="ec-field">
+
+                    <label for="phone">
+                        Mobile Number *
+                    </label>
+
+                    <input type="tel"
+                           name="phone"
+                           id="phone"
+                           maxlength="20"
+                           placeholder="10-digit mobile number"
+                           value="{{ form_data.phone or '' }}"
+                           required>
+
+                    <small class="ec-help">
+                        Indian mobile number (+91).
+                    </small>
+
+                    {% if errors.get("phone") %}
+
+                    <small class="ec-field-error">
+                        {{ errors.phone }}
+                    </small>
+
+                    {% endif %}
+
+                </div>
+
+
+                <!-- Alternative Mobile -->
+
+                <div class="ec-field">
+
+                    <label for="alternate_phone">
+                        Alternative Mobile Number
+                    </label>
+
+                    <input type="tel"
+                           name="alternate_phone"
+                           id="alternate_phone"
+                           maxlength="20"
+                           placeholder="Optional"
+                           value="{{ form_data.alternate_phone or '' }}">
+
+                    {% if errors.get("alternate_phone") %}
+
+                    <small class="ec-field-error">
+                        {{ errors.alternate_phone }}
+                    </small>
+
+                    {% endif %}
+
+                </div>
+
+
+                <!-- Email -->
+
+                <div class="ec-field ec-full-width">
+
+                    <label for="email">
+                        Email Address
+                    </label>
+
+                    <input type="email"
+                           name="email"
+                           id="email"
+                           maxlength="254"
+                           placeholder="Optional email address"
+                           value="{{ form_data.email or '' }}">
+
+                    {% if errors.get("email") %}
+
+                    <small class="ec-field-error">
+                        {{ errors.email }}
+                    </small>
+
+                    {% endif %}
+
+                </div>
+
+
+                <!-- Address -->
+
+                <div class="ec-field ec-full-width">
+
+                    <label for="address">
+                        Address
+                    </label>
+
+                    <textarea name="address"
+                              id="address"
+                              rows="4"
+                              maxlength="500"
+                              placeholder="Optional contact address">{{ form_data.address or '' }}</textarea>
+
+                    <small class="ec-help"
+                           id="ecAddressCount">
+
+                        0 / 500
+
+                    </small>
+
+                    {% if errors.get("address") %}
+
+                    <small class="ec-field-error">
+                        {{ errors.address }}
+                    </small>
+
+                    {% endif %}
+
+                </div>
+
+
+                <!-- Primary Contact Selection -->
+
+                <div class="ec-full-width">
+
+                    <label class="ec-checkbox-card">
+
+                        <input type="checkbox"
+                               name="is_primary"
+                               value="yes"
+                               {% if form_data.is_primary
+                                     or existing_primary %}
+                               checked
+                               {% endif %}
+                               {% if existing_primary %}
+                               disabled
+                               {% endif %}>
+
+                        <div>
+
+                            <strong>
+                                Set as Primary Emergency Contact
+                            </strong>
+
+                            <small>
+
+                                {% if existing_primary %}
+
+                                This is your current primary
+                                contact. Select another contact
+                                to change it.
+
+                                {% else %}
+
+                                Make this person your preferred
+                                emergency contact.
+
+                                {% endif %}
+
+                            </small>
+
+                        </div>
+
+                    </label>
+
+                </div>
+
+
+                <!-- Consent -->
+
+                <div class="ec-full-width">
+
+                    <label class="ec-checkbox-card">
+
+                        <input type="checkbox"
+                               name="consent_given"
+                               value="yes"
+                               {% if form_data.consent_given %}
+                               checked
+                               {% endif %}
+                               required>
+
+                        <div>
+
+                            <strong>
+                                Permission Acknowledgement *
+                            </strong>
+
+                            <small>
+                                I confirm that I have permission
+                                to store this contact's information,
+                                or that this is fictional test data.
+                            </small>
+
+                        </div>
+
+                    </label>
+
+                    {% if errors.get("consent_given") %}
+
+                    <small class="ec-field-error">
+
+                        {{ errors.consent_given }}
+
+                    </small>
+
+                    {% endif %}
+
+                </div>
+
+            </div>
+
+
+            <!-- Form Actions -->
+
+            <div class="ec-form-actions">
+
+                <a href="{{ url_for(
+                    'emergency_contacts.index'
+                ) }}"
+                   class="btn btn-outline">
+
+                    Cancel
+
+                </a>
+
+                <button type="submit"
+                        class="btn btn-primary">
+
+                    <i data-lucide="save"></i>
+
+                    {{ "Save Contact"
+                       if mode == "add"
+                       else "Update Contact" }}
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </section>
+
+
+    <!-- Information Sidebar -->
+
+    <aside class="ec-form-sidebar">
+
+        <section class="ec-panel">
+
+            <div class="ec-icon">
+
+                <i data-lucide="shield-check"></i>
+
+            </div>
+
+            <h3>Choose someone you trust</h3>
+
+            <p>
+                Select someone who can be contacted
+                during a medical emergency.
+            </p>
+
+            <p>
+                Keep their phone number accurate
+                and up to date.
+            </p>
+
+        </section>
+
+        <section class="ec-panel">
+
+            <div class="ec-icon">
+
+                <i data-lucide="star"></i>
+
+            </div>
+
+            <h3>Primary Emergency Contact</h3>
+
+            <p>
+                Your first contact automatically
+                becomes your primary contact.
+            </p>
+
+            <p>
+                You can change the primary contact
+                at any time.
+            </p>
+
+        </section>
+
+        <section class="ec-panel ec-privacy">
+
+            <div class="ec-icon">
+
+                <i data-lucide="lock-keyhole"></i>
+
+            </div>
+
+            <h3>Privacy and Safety</h3>
+
+            <p>
+                Use fictional contact information
+                while testing this academic prototype.
+                No automatic messages are sent.
+            </p>
+
+        </section>
+
+    </aside>
+
+</div>
+
+{% endblock %}
+
+
+{% block extra_js %}
+
+<script src="{{ url_for(
+    'static',
+    filename='js/emergency_contacts.js'
+) }}"></script>
+
+{% endblock %}

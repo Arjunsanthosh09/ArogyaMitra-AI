@@ -1,8 +1,11 @@
 from datetime import timedelta
 
 from flask import Flask
-
+from app.routes.medical_history import medical_history_bp
 from app.config import Config
+from app.routes.emergency_contacts import (
+    emergency_contacts_bp
+)
 
 from app.extensions import (
     csrf,
@@ -26,9 +29,9 @@ def create_app():
         raise RuntimeError(
             "SECRET_KEY is missing from the .env file"
         )
-
+    app.register_blueprint(emergency_contacts_bp)
     # Session configuration
-
+    app.register_blueprint(medical_history_bp)
     app.config["PERMANENT_SESSION_LIFETIME"] = (
         timedelta(minutes=30)
     )
@@ -139,3 +142,4 @@ def create_app():
             )
 
     return app
+

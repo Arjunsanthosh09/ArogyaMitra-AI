@@ -164,9 +164,6 @@ Patient Dashboard
          "Nearby Hospitals",
          "Discover healthcare facilities."),
 
-        ("history",
-         "Health History",
-         "Manage personal health records."),
 
         ("chart-no-axes-combined",
          "Disease Outbreaks",
@@ -195,7 +192,44 @@ Patient Dashboard
                 <small>Coming soon</small>
 
             </button>
+            <a href="{{ url_for('emergency_contacts.index') }}"
+   class="service-card">
 
+    <span class="service-icon">
+
+        <i data-lucide="contact-round"></i>
+
+    </span>
+
+    <h3>Emergency Contacts</h3>
+
+    <p>
+        Manage trusted contacts for medical
+        emergencies and future SOS assistance.
+    </p>
+
+    <small>Available</small>
+
+</a>
+            <a href="{{ url_for('medical_history.index') }}"
+   class="service-card">
+
+    <span class="service-icon">
+
+        <i data-lucide="history"></i>
+
+    </span>
+
+    <h3>Health History</h3>
+
+    <p>
+        Manage medical conditions, allergies
+        and personal health records.
+    </p>
+
+    <small>Available</small>
+
+</a>
         {% endfor %}
 
     </div>
@@ -242,7 +276,99 @@ Patient Dashboard
     </article>
 
 </section>
+<section class="dashboard-panel">
 
+    <div class="dashboard-section-heading">
+
+        <h2>Emergency Contact Information</h2>
+
+        <p>
+            Your trusted contact for emergency situations.
+        </p>
+
+    </div>
+
+    {% if primary_contact %}
+
+    <div class="account-grid">
+
+        <div>
+
+            <span>Primary Contact</span>
+
+            <strong>
+                {{ primary_contact.full_name }}
+            </strong>
+
+        </div>
+
+        <div>
+
+            <span>Relationship</span>
+
+            <strong>
+                {{ primary_contact.relationship }}
+            </strong>
+
+        </div>
+
+        <div>
+
+            <span>Mobile Number</span>
+
+            <strong>
+                +91 {{ primary_contact.phone }}
+            </strong>
+
+        </div>
+
+        <div>
+
+            <span>Total Contacts</span>
+
+            <strong>
+                {{ emergency_statistics.total }}
+            </strong>
+
+        </div>
+
+    </div>
+
+    <a href="tel:+91{{ primary_contact.phone }}"
+       class="btn btn-primary"
+       style="margin-top: 20px;">
+
+        <i data-lucide="phone-call"></i>
+
+        Call Primary Contact
+
+    </a>
+
+    {% else %}
+
+    <div class="empty-state">
+
+        <i data-lucide="contact-round"></i>
+
+        <p>
+            You have not added an emergency contact yet.
+        </p>
+
+    </div>
+
+    {% endif %}
+
+    <a href="{{ url_for('emergency_contacts.index') }}"
+       class="btn btn-outline"
+       style="margin-top: 20px;">
+
+        <i data-lucide="users"></i>
+
+        Manage Emergency Contacts
+
+    </a>
+
+</section>
 
 <!-- Account Information -->
 

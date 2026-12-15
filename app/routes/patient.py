@@ -1,7 +1,7 @@
 from datetime import date
 
 import mysql.connector
-
+from app.models.emergency_contact import EmergencyContact
 from flask import (
     Blueprint,
     render_template,
@@ -48,14 +48,24 @@ def dashboard():
     )
 
     if patient is None:
-
         abort(404)
+
+    emergency_statistics = (
+        EmergencyContact.get_statistics(
+            patient["id"]
+        )
+    )
+
+    primary_contact = EmergencyContact.get_primary(
+        patient["id"]
+    )
 
     return render_template(
         "patient/dashboard.html",
-        patient=patient
+        patient=patient,
+        emergency_statistics=emergency_statistics,
+        primary_contact=primary_contact
     )
-
 
 # =====================================
 # Patient Profile

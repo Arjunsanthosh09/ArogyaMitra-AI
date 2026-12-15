@@ -637,17 +637,26 @@ My Profile
 
             <div class="profile-quick-links">
 
-                <button type="button"
-                        class="planned-link"
-                        data-feature="Medical History">
+                <a href="{{ url_for('medical_history.index') }}"
+   class="profile-history-link">
 
-                    <i data-lucide="history"></i>
+    <i data-lucide="history"></i>
 
-                    Medical History
+    Medical History
 
-                    <i data-lucide="chevron-right"></i>
+    <i data-lucide="chevron-right"></i>
 
-                </button>
+</a>
+<a href="{{ url_for('emergency_contacts.index') }}"
+   class="profile-history-link">
+
+    <i data-lucide="contact-round"></i>
+
+    Emergency Contacts
+
+    <i data-lucide="chevron-right"></i>
+
+</a>
 
                 <button type="button"
                         class="planned-link"

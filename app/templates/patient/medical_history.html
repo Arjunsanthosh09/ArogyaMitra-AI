@@ -1,0 +1,388 @@
+{% extends "patient/base.html" %}
+
+{% block title %}
+Medical History | ArogyaMitra AI
+{% endblock %}
+
+{% block page_title %}
+Medical History
+{% endblock %}
+
+{% block extra_css %}
+
+<link rel="stylesheet"
+      href="{{ url_for('static', filename='css/medical_history.css') }}">
+
+{% endblock %}
+
+{% block content %}
+
+<section class="mh-banner">
+
+    <div>
+        <span class="section-label">
+            PERSONAL HEALTH RECORDS
+        </span>
+
+        <h1>Your Health Records</h1>
+
+        <p>
+            Organise your medical history in one place.
+        </p>
+    </div>
+
+    <a href="{{ url_for('medical_history.add') }}"
+       class="btn btn-primary">
+
+        <i data-lucide="plus"></i>
+        Add Medical Record
+
+    </a>
+
+</section>
+
+
+<!-- Statistics -->
+
+<div class="mh-statistics">
+
+    {% for icon, label, value in [
+        ("clipboard-list", "Total Records", statistics.total),
+        ("heart-pulse", "Conditions", statistics.conditions),
+        ("shield-alert", "Allergies", statistics.allergies),
+        ("pill", "Medications", statistics.medications)
+    ] %}
+
+    <article class="mh-stat-card">
+
+        <div class="mh-stat-icon">
+            <i data-lucide="{{ icon }}"></i>
+        </div>
+
+        <div>
+            <p>{{ label }}</p>
+            <h2>{{ value }}</h2>
+        </div>
+
+    </article>
+
+    {% endfor %}
+
+</div>
+
+
+<!-- Safety Notice -->
+
+<div class="mh-notice">
+
+    <i data-lucide="info"></i>
+
+    <p>
+        These records are self-reported and not medically
+        verified. Use fictional information while testing
+        this academic prototype.
+    </p>
+
+</div>
+
+
+<!-- Medical Records -->
+
+<section class="mh-panel">
+
+    <div class="mh-panel-heading">
+
+        <div>
+            <h2>Medical Timeline</h2>
+            <p>Manage your personal medical records.</p>
+        </div>
+
+    </div>
+
+
+    <!-- Search and Filter -->
+
+    <form method="GET"
+          action="{{ url_for('medical_history.index') }}"
+          class="mh-filter">
+
+        <div class="mh-search">
+
+            <i data-lucide="search"></i>
+
+            <input type="search"
+                   name="search"
+                   aria-label="Search medical records"
+                   placeholder="Search medical records..."
+                   maxlength="150"
+                   value="{{ search }}">
+
+        </div>
+
+        <select name="category"
+                aria-label="Filter by category">
+
+            <option value="">All Categories</option>
+
+            {% for value, label in categories.items() %}
+
+                <option value="{{ value }}"
+                    {% if selected_category == value %}
+                    selected
+                    {% endif %}>
+
+                    {{ label }}
+
+                </option>
+
+            {% endfor %}
+
+        </select>
+
+        <button type="submit"
+                class="btn btn-primary">
+
+            <i data-lucide="filter"></i>
+            Filter
+
+        </button>
+
+        {% if search or selected_category %}
+
+        <a href="{{ url_for('medical_history.index') }}"
+           class="btn btn-outline">
+
+            Reset
+
+        </a>
+
+        {% endif %}
+
+    </form>
+
+
+    <!-- Timeline -->
+
+    {% if records %}
+
+    <div class="mh-timeline">
+
+        {% set icons = {
+            "condition": "heart-pulse",
+            "allergy": "shield-alert",
+            "medication": "pill",
+            "surgery": "scissors",
+            "illness": "stethoscope",
+            "family_history": "users",
+            "hospitalisation": "hospital",
+            "other": "clipboard-list"
+        } %}
+
+        {% for record in records %}
+
+        <article class="mh-record">
+
+            <div class="mh-record-icon
+                        mh-icon-{{ record.category }}">
+
+                <i data-lucide="{{ icons.get(
+                    record.category, 'clipboard-list'
+                ) }}"></i>
+
+            </div>
+
+            <div class="mh-record-content">
+
+                <div class="mh-record-heading">
+
+                    <h3>{{ record.title }}</h3>
+
+                    <span class="mh-status
+                                 mh-status-{{ record.status }}">
+
+                        {{ statuses.get(
+                            record.status, "Unknown"
+                        ) }}
+
+                    </span>
+
+                </div>
+
+                <div class="mh-record-meta">
+
+                    <span>
+                        {{ categories.get(record.category) }}
+                    </span>
+
+                    {% if record.event_date %}
+
+                    <span>
+                        <i data-lucide="calendar"></i>
+
+                        {{ record.event_date.strftime(
+                            '%d %b %Y'
+                        ) }}
+                    </span>
+
+                    {% else %}
+
+                    <span>Event date not provided</span>
+
+                    {% endif %}
+
+                </div>
+
+                <p class="mh-description">
+                    {{ record.description }}
+                </p>
+
+                {% if record.recorded_at %}
+
+                <small class="mh-recorded">
+
+                    Recorded on
+                    {{ record.recorded_at.strftime(
+                        '%d %b %Y'
+                    ) }}
+
+                </small>
+
+                {% endif %}
+
+            </div>
+
+            <div class="mh-record-actions">
+
+                <a href="{{ url_for(
+                    'medical_history.edit',
+                    record_id=record.id
+                ) }}"
+                   class="mh-action mh-edit"
+                   aria-label="Edit medical record"
+                   title="Edit record">
+
+                    <i data-lucide="pencil"></i>
+
+                </a>
+
+                <form method="POST"
+                      class="mh-delete-form"
+                      action="{{ url_for(
+                          'medical_history.delete',
+                          record_id=record.id
+                      ) }}">
+
+                    <input type="hidden"
+                           name="csrf_token"
+                           value="{{ csrf_token() }}">
+
+                    <button type="submit"
+                            class="mh-action mh-delete"
+                            aria-label="Delete medical record"
+                            title="Delete record">
+
+                        <i data-lucide="trash-2"></i>
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </article>
+
+        {% endfor %}
+
+    </div>
+
+    {% else %}
+
+    <div class="mh-empty">
+
+        <div class="mh-empty-icon">
+            <i data-lucide="folder-open"></i>
+        </div>
+
+        <h3>No medical records found</h3>
+
+        {% if search or selected_category %}
+
+            <p>Try changing your search or filter.</p>
+
+            <a href="{{ url_for('medical_history.index') }}"
+               class="btn btn-outline">
+                Clear Filters
+            </a>
+
+        {% else %}
+
+            <p>
+                Start building your personal health history
+                by adding your first medical record.
+            </p>
+
+            <a href="{{ url_for('medical_history.add') }}"
+               class="btn btn-primary">
+
+                <i data-lucide="plus"></i>
+                Add First Record
+
+            </a>
+
+        {% endif %}
+
+    </div>
+
+    {% endif %}
+
+</section>
+
+
+<!-- Delete Confirmation -->
+
+<dialog id="deleteRecordDialog"
+        class="mh-delete-dialog"
+        aria-labelledby="deleteDialogTitle">
+
+    <div class="mh-delete-icon">
+        <i data-lucide="trash-2"></i>
+    </div>
+
+    <h2 id="deleteDialogTitle">
+        Delete Medical Record?
+    </h2>
+
+    <p>
+        This record will be permanently deleted.
+        This action cannot be undone.
+    </p>
+
+    <div class="mh-dialog-actions">
+
+        <button type="button"
+                id="cancelDelete"
+                class="btn btn-outline">
+            Cancel
+        </button>
+
+        <button type="button"
+                id="confirmDelete"
+                class="btn mh-danger-btn">
+            Delete Record
+        </button>
+
+    </div>
+
+</dialog>
+
+{% endblock %}
+
+
+{% block extra_js %}
+
+<script src="{{ url_for(
+    'static',
+    filename='js/medical_history.js'
+) }}"></script>
+
+{% endblock %}

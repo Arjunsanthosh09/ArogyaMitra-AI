@@ -1,5 +1,7 @@
 import re
 from datetime import date
+from datetime import date
+
 from email_validator import (
     validate_email,
     EmailNotValidError
@@ -265,3 +267,255 @@ def validate_profile(form):
     }
 
     return errors, cleaned_data
+
+
+
+MEDICAL_CATEGORIES = {
+    "condition": "Chronic Condition",
+    "allergy": "Allergy",
+    "surgery": "Surgery",
+    "medication": "Medication",
+    "illness": "Previous Illness",
+    "family_history": "Family History",
+    "hospitalisation": "Hospitalisation",
+    "other": "Other"
+}
+
+
+MEDICAL_STATUSES = {
+    "active": "Active",
+    "resolved": "Resolved",
+    "ongoing": "Ongoing",
+    "unknown": "Unknown"
+}
+
+
+def validate_medical_record(form):
+
+    errors = {}
+
+    title = form.get("title", "").strip()
+
+    category = form.get("category", "").strip()
+
+    description = form.get(
+        "description", ""
+    ).strip()
+
+    status = form.get(
+        "status", "unknown"
+    ).strip()
+
+    raw_date = form.get(
+        "event_date", ""
+    ).strip()
+
+    event_date = None
+
+    if not 2 <= len(title) <= 150:
+        errors["title"] = (
+            "Enter a title between 2 and 150 characters."
+        )
+
+    if category not in MEDICAL_CATEGORIES:
+        errors["category"] = (
+            "Select a valid medical category."
+        )
+
+    if not 3 <= len(description) <= 5000:
+        errors["description"] = (
+            "Description must contain 3 to 5000 characters."
+        )
+
+    if status not in MEDICAL_STATUSES:
+        errors["status"] = (
+            "Select a valid status."
+        )
+
+    if raw_date:
+        try:
+            event_date = date.fromisoformat(raw_date)
+
+            if event_date > date.today():
+                errors["event_date"] = (
+                    "The event date cannot be in the future."
+                )
+
+        except ValueError:
+            errors["event_date"] = (
+                "Enter a valid date."
+            )
+
+    data = {
+        "title": title,
+        "category": category,
+        "description": description,
+        "status": status,
+        "event_date": event_date
+    }
+
+    return errors, data
+
+import re
+
+from email_validator import (
+    validate_email,
+    EmailNotValidError
+)
+
+
+CONTACT_RELATIONSHIPS = [
+    "Father",
+    "Mother",
+    "Spouse",
+    "Brother",
+    "Sister",
+    "Son",
+    "Daughter",
+    "Guardian",
+    "Friend",
+    "Relative",
+    "Caregiver",
+    "Other"
+]
+
+
+def normalize_contact_phone(phone):
+
+    phone = re.sub(r"[\s-]", "", phone)
+
+    if phone.startswith("+91"):
+        phone = phone[3:]
+
+    return phone
+
+
+def validate_emergency_contact(form):
+
+    errors = {}
+
+    full_name = form.get(
+        "full_name", ""
+    ).strip()
+
+    relationship = form.get(
+        "relationship", ""
+    ).strip()
+
+    phone = normalize_contact_phone(
+        form.get("phone", "")
+    )
+
+    alternate_phone = normalize_contact_phone(
+        form.get("alternate_phone", "")
+    )
+
+    email = form.get("email", "").strip()
+
+    address = form.get("address", "").strip()
+
+    is_primary = (
+        form.get("is_primary") == "yes"
+    )
+
+    consent_given = (
+        form.get("consent_given") == "yes"
+    )
+
+    # Full name
+
+    if not 2 <= len(full_name) <= 150:
+
+        errors["full_name"] = (
+            "Enter a valid name between "
+            "2 and 150 characters."
+        )
+
+    # Relationship
+
+    if relationship not in CONTACT_RELATIONSHIPS:
+
+        errors["relationship"] = (
+            "Select a valid relationship."
+        )
+
+    # Primary phone
+
+    if not re.fullmatch(r"[6-9]\d{9}", phone):
+
+        errors["phone"] = (
+            "Enter a valid 10-digit Indian "
+            "mobile number."
+        )
+
+    # Alternative phone
+
+    if alternate_phone:
+
+        if not re.fullmatch(
+            r"[6-9]\d{9}", alternate_phone
+        ):
+
+            errors["alternate_phone"] = (
+                "Enter a valid alternative "
+                "mobile number."
+            )
+
+        elif alternate_phone == phone:
+
+            errors["alternate_phone"] = (
+                "Alternative number must be "
+                "different from the primary number."
+            )
+
+    # Email
+
+    if email:
+
+        try:
+
+            result = validate_email(
+                email,
+                check_deliverability=False
+            )
+
+            email = result.normalized
+
+            if len(email) > 254:
+                errors["email"] = "Email is too long."
+
+        except EmailNotValidError:
+
+            errors["email"] = (
+                "Enter a valid email address."
+            )
+
+    # Address
+
+    if len(address) > 500:
+
+        errors["address"] = (
+            "Address cannot exceed 500 characters."
+        )
+
+    # Permission acknowledgement
+
+    if not consent_given:
+
+        errors["consent_given"] = (
+            "Confirm that you have permission "
+            "to store this contact's information."
+        )
+
+    data = {
+        "full_name": full_name,
+        "relationship": relationship,
+        "phone": phone,
+        "alternate_phone": alternate_phone or None,
+        "email": email or None,
+        "address": address or None,
+        "is_primary": is_primary,
+        "consent_given": int(consent_given)
+    }
+
+    return errors, data

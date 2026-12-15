@@ -1,0 +1,515 @@
+{% extends "patient/base.html" %}
+
+{% block title %}
+Emergency Contacts | ArogyaMitra AI
+{% endblock %}
+
+{% block page_title %}
+Emergency Contacts
+{% endblock %}
+
+{% block extra_css %}
+
+<link rel="stylesheet"
+      href="{{ url_for(
+          'static',
+          filename='css/emergency_contacts.css'
+      ) }}">
+
+{% endblock %}
+
+{% block content %}
+
+<!-- Banner -->
+
+<section class="ec-banner">
+
+    <div>
+
+        <span class="section-label">
+            PATIENT SAFETY
+        </span>
+
+        <h1>Emergency Contacts</h1>
+
+        <p>
+            Manage the people you trust during
+            a medical emergency.
+        </p>
+
+    </div>
+
+    <a href="{{ url_for('emergency_contacts.add') }}"
+       class="btn btn-primary">
+
+        <i data-lucide="user-plus"></i>
+
+        Add Emergency Contact
+
+    </a>
+
+</section>
+
+
+<!-- Statistics -->
+
+<section class="ec-statistics">
+
+    <article class="ec-stat-card">
+
+        <div class="ec-icon">
+
+            <i data-lucide="users"></i>
+
+        </div>
+
+        <div>
+
+            <p>Total Contacts</p>
+
+            <h2>{{ statistics.total }}</h2>
+
+        </div>
+
+    </article>
+
+    <article class="ec-stat-card">
+
+        <div class="ec-icon">
+
+            <i data-lucide="star"></i>
+
+        </div>
+
+        <div>
+
+            <p>Primary Contact</p>
+
+            <h2 class="ec-primary-name">
+
+                {{ primary_contact.full_name
+                   if primary_contact
+                   else "Not selected" }}
+
+            </h2>
+
+        </div>
+
+    </article>
+
+    <article class="ec-stat-card">
+
+        <div class="ec-icon">
+
+            <i data-lucide="shield-check"></i>
+
+        </div>
+
+        <div>
+
+            <p>Contact Setup</p>
+
+            <h2 class="ec-primary-name">
+
+                {{ "Configured"
+                   if primary_contact
+                   else "Pending" }}
+
+            </h2>
+
+        </div>
+
+    </article>
+
+</section>
+
+
+<!-- Emergency Information -->
+
+<section class="ec-notice">
+
+    <i data-lucide="info"></i>
+
+    <div>
+
+        <strong>Emergency assistance</strong>
+
+        <p>
+            Emergency contacts are stored for manual
+            calling. Automatic emergency notifications
+            are not available yet.
+        </p>
+
+        <p>
+            In a real emergency in India,
+            call <a href="tel:112">112</a>.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- Contacts Section -->
+
+<section class="ec-panel">
+
+    <div class="ec-panel-heading">
+
+        <div>
+
+            <h2>Your Trusted Contacts</h2>
+
+            <p>
+                View and manage your emergency contacts.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- Search -->
+
+    <form method="GET"
+          action="{{ url_for('emergency_contacts.index') }}"
+          class="ec-search-form">
+
+        <div class="ec-search">
+
+            <i data-lucide="search"></i>
+
+            <input type="search"
+                   name="search"
+                   value="{{ search }}"
+                   maxlength="150"
+                   aria-label="Search contacts"
+                   placeholder="Search name, relationship or phone">
+
+        </div>
+
+        <button type="submit"
+                class="btn btn-primary">
+
+            Search
+
+        </button>
+
+        {% if search %}
+
+        <a href="{{ url_for('emergency_contacts.index') }}"
+           class="btn btn-outline">
+
+            Reset
+
+        </a>
+
+        {% endif %}
+
+    </form>
+
+
+    {% if contacts %}
+
+    <div class="ec-contact-grid">
+
+        {% for contact in contacts %}
+
+        <article class="ec-contact-card
+            {% if contact.is_primary %}
+                ec-primary-card
+            {% endif %}">
+
+            <div class="ec-contact-header">
+
+                <div class="ec-avatar">
+
+                    {{ contact.full_name[0] | upper }}
+
+                </div>
+
+                <div class="ec-contact-identity">
+
+                    <h3>{{ contact.full_name }}</h3>
+
+                    <p>{{ contact.relationship }}</p>
+
+                </div>
+
+                {% if contact.is_primary %}
+
+                <span class="ec-primary-badge">
+
+                    <i data-lucide="star"></i>
+
+                    Primary
+
+                </span>
+
+                {% endif %}
+
+            </div>
+
+
+            <div class="ec-contact-details">
+
+                <div class="ec-detail">
+
+                    <i data-lucide="phone"></i>
+
+                    <div>
+
+                        <small>Mobile Number</small>
+
+                        <strong>
+                            +91 {{ contact.phone }}
+                        </strong>
+
+                    </div>
+
+                </div>
+
+                {% if contact.alternate_phone %}
+
+                <div class="ec-detail">
+
+                    <i data-lucide="phone-call"></i>
+
+                    <div>
+
+                        <small>Alternative Number</small>
+
+                        <strong>
+                            +91 {{ contact.alternate_phone }}
+                        </strong>
+
+                    </div>
+
+                </div>
+
+                {% endif %}
+
+                {% if contact.email %}
+
+                <div class="ec-detail">
+
+                    <i data-lucide="mail"></i>
+
+                    <div>
+
+                        <small>Email Address</small>
+
+                        <strong>{{ contact.email }}</strong>
+
+                    </div>
+
+                </div>
+
+                {% endif %}
+
+                {% if contact.address %}
+
+                <div class="ec-detail">
+
+                    <i data-lucide="map-pin"></i>
+
+                    <div>
+
+                        <small>Address</small>
+
+                        <strong>{{ contact.address }}</strong>
+
+                    </div>
+
+                </div>
+
+                {% endif %}
+
+            </div>
+
+
+            <!-- Contact Actions -->
+
+            <div class="ec-contact-actions">
+
+                <a href="tel:+91{{ contact.phone }}"
+                   class="btn btn-primary ec-call-btn">
+
+                    <i data-lucide="phone-call"></i>
+
+                    Call
+
+                </a>
+
+                <a href="{{ url_for(
+                    'emergency_contacts.edit',
+                    contact_id=contact.id
+                ) }}"
+                   class="ec-action"
+                   title="Edit contact"
+                   aria-label="Edit contact">
+
+                    <i data-lucide="pencil"></i>
+
+                </a>
+
+                <form method="POST"
+                      class="ec-delete-form"
+                      action="{{ url_for(
+                          'emergency_contacts.delete',
+                          contact_id=contact.id
+                      ) }}">
+
+                    <input type="hidden"
+                           name="csrf_token"
+                           value="{{ csrf_token() }}">
+
+                    <button type="submit"
+                            class="ec-action ec-delete"
+                            title="Delete contact"
+                            aria-label="Delete contact">
+
+                        <i data-lucide="trash-2"></i>
+
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            {% if not contact.is_primary %}
+
+            <form method="POST"
+                  action="{{ url_for(
+                      'emergency_contacts.set_primary',
+                      contact_id=contact.id
+                  ) }}">
+
+                <input type="hidden"
+                       name="csrf_token"
+                       value="{{ csrf_token() }}">
+
+                <button type="submit"
+                        class="ec-set-primary">
+
+                    <i data-lucide="star"></i>
+
+                    Set as Primary Contact
+
+                </button>
+
+            </form>
+
+            {% endif %}
+
+        </article>
+
+        {% endfor %}
+
+    </div>
+
+    {% else %}
+
+    <div class="ec-empty">
+
+        <div class="ec-empty-icon">
+
+            <i data-lucide="contact-round"></i>
+
+        </div>
+
+        <h3>No emergency contacts found</h3>
+
+        {% if search %}
+
+            <p>Try a different search.</p>
+
+            <a href="{{ url_for(
+                'emergency_contacts.index'
+            ) }}"
+               class="btn btn-outline">
+
+                Clear Search
+
+            </a>
+
+        {% else %}
+
+            <p>
+                Add your first trusted emergency contact.
+            </p>
+
+            <a href="{{ url_for(
+                'emergency_contacts.add'
+            ) }}"
+               class="btn btn-primary">
+
+                <i data-lucide="user-plus"></i>
+
+                Add First Contact
+
+            </a>
+
+        {% endif %}
+
+    </div>
+
+    {% endif %}
+
+</section>
+
+
+<!-- Delete Confirmation Dialog -->
+
+<dialog id="ecDeleteDialog"
+        class="ec-delete-dialog"
+        aria-labelledby="ecDeleteTitle">
+
+    <div class="ec-delete-icon">
+
+        <i data-lucide="trash-2"></i>
+
+    </div>
+
+    <h2 id="ecDeleteTitle">
+        Delete Emergency Contact?
+    </h2>
+
+    <p>
+        This contact will be permanently removed
+        from your emergency contact list.
+    </p>
+
+    <div class="ec-dialog-actions">
+
+        <button type="button"
+                id="ecCancelDelete"
+                class="btn btn-outline">
+
+            Cancel
+
+        </button>
+
+        <button type="button"
+                id="ecConfirmDelete"
+                class="btn ec-danger-btn">
+
+            Delete Contact
+
+        </button>
+
+    </div>
+
+</dialog>
+
+{% endblock %}
+
+
+{% block extra_js %}
+
+<script src="{{ url_for(
+    'static',
+    filename='js/emergency_contacts.js'
+) }}"></script>
+
+{% endblock %}

@@ -1,0 +1,647 @@
+/* =====================================
+   AROGYAMITRA AI - MEDICAL HISTORY
+===================================== */
+
+.mh-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 32px;
+    border: 1px solid #c9e6dd;
+    border-radius: 20px;
+    background: linear-gradient(
+        135deg, #d9efea, #edf8f5
+    );
+    margin-bottom: 25px;
+}
+
+.mh-banner h1 {
+    font-size: clamp(24px, 3vw, 32px);
+    color: var(--primary-dark);
+    margin: 8px 0;
+}
+
+.mh-banner p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+
+/* Statistics */
+
+.mh-statistics {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.mh-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 22px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow-sm);
+}
+
+.mh-stat-icon {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    color: var(--primary);
+    background: var(--primary-light);
+}
+
+.mh-stat-icon svg {
+    width: 23px;
+    height: 23px;
+}
+
+.mh-stat-card p {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.mh-stat-card h2 {
+    font-size: 28px;
+    color: var(--primary-dark);
+}
+
+
+/* Information Notice */
+
+.mh-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 15px 18px;
+    background: #eef8f5;
+    border: 1px solid #c9e6dd;
+    border-radius: 10px;
+    color: #38645e;
+    font-size: 12px;
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+.mh-notice svg {
+    width: 19px;
+    height: 19px;
+    flex-shrink: 0;
+}
+
+
+/* Panels */
+
+.mh-panel {
+    padding: 26px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: var(--shadow-sm);
+}
+
+.mh-panel-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.mh-panel-heading h2 {
+    color: var(--primary-dark);
+    font-size: 21px;
+    margin-bottom: 5px;
+}
+
+.mh-panel-heading p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+
+/* Search and Filter */
+
+.mh-filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid var(--border);
+}
+
+.mh-search {
+    position: relative;
+    flex: 1;
+    min-width: 200px;
+}
+
+.mh-search svg {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    width: 18px;
+    height: 18px;
+    color: var(--muted);
+}
+
+.mh-search input {
+    width: 100%;
+    padding: 13px 14px 13px 42px;
+}
+
+.mh-search input,
+.mh-filter select,
+.mh-field input,
+.mh-field select,
+.mh-field textarea {
+    min-height: 46px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: #f9fcfb;
+    font-family: var(--font-body);
+    font-size: 13px;
+    color: var(--text);
+    outline: none;
+}
+
+.mh-filter select {
+    padding: 12px;
+}
+
+.mh-search input:focus,
+.mh-filter select:focus,
+.mh-field input:focus,
+.mh-field select:focus,
+.mh-field textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(22, 135, 121, .1);
+}
+
+
+/* Medical Timeline */
+
+.mh-timeline {
+    display: grid;
+    gap: 18px;
+    margin-top: 24px;
+}
+
+.mh-record {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 22px;
+    background: #f9fcfb;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: var(--transition);
+}
+
+.mh-record:hover {
+    border-color: #a8d6cb;
+}
+
+.mh-record-icon {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: var(--primary-light);
+    color: var(--primary);
+    flex-shrink: 0;
+}
+
+.mh-icon-allergy {
+    background: #fff0f1;
+    color: #b42335;
+}
+
+.mh-icon-medication {
+    background: #eef2ff;
+    color: #4f46e5;
+}
+
+.mh-icon-surgery {
+    background: #fff4e5;
+    color: #b45309;
+}
+
+.mh-record-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.mh-record-heading {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.mh-record-heading h3 {
+    font-size: 17px;
+    color: var(--primary-dark);
+    overflow-wrap: anywhere;
+}
+
+.mh-record-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 8px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.mh-record-meta span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.mh-record-meta svg {
+    width: 14px;
+    height: 14px;
+}
+
+.mh-description {
+    color: var(--text);
+    font-size: 13px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    margin: 14px 0;
+}
+
+.mh-recorded {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+
+/* Record Status */
+
+.mh-status {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.mh-status-active {
+    color: #9a3412;
+    background: #ffedd5;
+}
+
+.mh-status-ongoing {
+    color: #1d4ed8;
+    background: #dbeafe;
+}
+
+.mh-status-resolved {
+    color: #166534;
+    background: #dcfce7;
+}
+
+.mh-status-unknown {
+    color: #475569;
+    background: #e2e8f0;
+}
+
+
+/* Record Actions */
+
+.mh-record-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.mh-action {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: white;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.mh-action svg {
+    width: 16px;
+    height: 16px;
+}
+
+.mh-edit {
+    color: var(--primary);
+}
+
+.mh-edit:hover {
+    background: var(--primary-light);
+}
+
+.mh-delete {
+    color: var(--danger);
+}
+
+.mh-delete:hover {
+    background: #fff0f1;
+}
+
+
+/* Empty State */
+
+.mh-empty {
+    text-align: center;
+    padding: 55px 15px;
+}
+
+.mh-empty-icon {
+    display: grid;
+    place-items: center;
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: var(--primary-light);
+    color: var(--primary);
+}
+
+.mh-empty-icon svg {
+    width: 36px;
+    height: 36px;
+}
+
+.mh-empty h3 {
+    color: var(--primary-dark);
+    margin-bottom: 10px;
+}
+
+.mh-empty p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 24px;
+}
+
+
+/* Add and Edit Form */
+
+.mh-back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 24px;
+}
+
+.mh-back-link svg {
+    width: 18px;
+    height: 18px;
+}
+
+.mh-form-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(240px, 1fr);
+    gap: 24px;
+    align-items: start;
+}
+
+.mh-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.mh-full-width {
+    grid-column: 1 / -1;
+}
+
+.mh-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    min-width: 0;
+}
+
+.mh-field label {
+    color: var(--primary-dark);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.mh-field input,
+.mh-field select,
+.mh-field textarea {
+    width: 100%;
+    padding: 13px;
+}
+
+.mh-field textarea {
+    resize: vertical;
+    min-height: 150px;
+    line-height: 1.7;
+}
+
+.mh-help,
+#characterCount {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.mh-textarea-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+#characterCount {
+    white-space: nowrap;
+}
+
+.mh-field-error {
+    color: #b42335;
+    font-size: 12px;
+}
+
+.mh-error-box {
+    padding: 14px;
+    border-radius: 8px;
+    background: #fff0f1;
+    color: #b42335;
+    margin-bottom: 20px;
+}
+
+.mh-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    padding-top: 25px;
+    margin-top: 30px;
+    border-top: 1px solid var(--border);
+}
+
+.mh-form-sidebar {
+    display: grid;
+    gap: 22px;
+}
+
+.mh-form-sidebar h3 {
+    font-size: 16px;
+    color: var(--primary-dark);
+    margin: 15px 0;
+}
+
+.mh-form-sidebar p {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+.mh-form-sidebar p + p {
+    margin-top: 12px;
+}
+
+.mh-privacy {
+    background: #f7fcfa;
+}
+
+
+/* Delete Confirmation */
+
+.mh-delete-dialog {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: min(420px, 92vw);
+    padding: 30px;
+    border: none;
+    border-radius: 18px;
+    background: white;
+    text-align: center;
+    box-shadow: var(--shadow-lg);
+}
+
+.mh-delete-dialog::backdrop {
+    background: rgba(16, 62, 67, .5);
+}
+
+.mh-delete-icon {
+    display: grid;
+    place-items: center;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    background: #fff0f1;
+    color: var(--danger);
+}
+
+.mh-delete-dialog h2 {
+    font-size: 20px;
+    color: var(--primary-dark);
+    margin-bottom: 12px;
+}
+
+.mh-delete-dialog p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--muted);
+}
+
+.mh-dialog-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.mh-danger-btn {
+    background: #dc3545;
+    color: white;
+}
+
+.mh-danger-btn:hover {
+    background: #b42335;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 1200px) {
+
+    .mh-statistics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .mh-form-layout {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .mh-banner {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 22px;
+    }
+
+    .mh-statistics {
+        gap: 10px;
+    }
+
+    .mh-stat-card {
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .mh-stat-icon {
+        width: 38px;
+        height: 38px;
+    }
+
+    .mh-stat-card h2 {
+        font-size: 22px;
+    }
+
+    .mh-panel {
+        padding: 18px;
+    }
+
+    .mh-record {
+        padding: 15px;
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .mh-record-content {
+        flex-basis: calc(100% - 65px);
+    }
+
+    .mh-record-actions {
+        margin-left: auto;
+    }
+
+    .mh-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mh-filter > * {
+        flex: 1 1 100%;
+    }
+
+}

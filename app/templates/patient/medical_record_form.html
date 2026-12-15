@@ -1,0 +1,328 @@
+{% extends "patient/base.html" %}
+
+{% block title %}
+{{ "Add" if mode == "add" else "Edit" }}
+Medical Record | ArogyaMitra AI
+{% endblock %}
+
+{% block page_title %}
+{{ "Add Medical Record" if mode == "add"
+   else "Edit Medical Record" }}
+{% endblock %}
+
+{% block extra_css %}
+
+<link rel="stylesheet"
+      href="{{ url_for('static', filename='css/medical_history.css') }}">
+
+{% endblock %}
+
+{% block content %}
+
+<a href="{{ url_for('medical_history.index') }}"
+   class="mh-back-link">
+
+    <i data-lucide="arrow-left"></i>
+    Back to Medical History
+
+</a>
+
+<div class="mh-form-layout">
+
+    <section class="mh-panel">
+
+        <div class="mh-panel-heading">
+
+            <div>
+                <h2>
+                    {{ "Add Medical Record" if mode == "add"
+                       else "Edit Medical Record" }}
+                </h2>
+
+                <p>
+                    Enter the details of your health record.
+                </p>
+            </div>
+
+        </div>
+
+        {% if errors.get("general") %}
+
+            <div class="mh-error-box" role="alert">
+                {{ errors.general }}
+            </div>
+
+        {% endif %}
+
+        <form method="POST" id="medicalRecordForm">
+
+            <input type="hidden"
+                   name="csrf_token"
+                   value="{{ csrf_token() }}">
+
+            <div class="mh-form-grid">
+
+                <!-- Title -->
+
+                <div class="mh-field mh-full-width">
+
+                    <label for="title">
+                        Record Title *
+                    </label>
+
+                    <input type="text"
+                           id="title"
+                           name="title"
+                           maxlength="150"
+                           placeholder="Enter medical record title"
+                           value="{{ form_data.title or '' }}"
+                           required>
+
+                    {% if errors.get("title") %}
+
+                    <small class="mh-field-error">
+                        {{ errors.title }}
+                    </small>
+
+                    {% endif %}
+
+                </div>
+
+
+                <!-- Category -->
+
+                <div class="mh-field">
+
+                    <label for="category">
+                        Category *
+                    </label>
+
+                    <select name="category"
+                            id="category"
+                            required>
+
+                        <option value="">
+                            Select category
+                        </option>
+
+                        {% for value, label in categories.items() %}
+
+                        <option value="{{ value }}"
+                            {% if form_data.category == value %}
+                            selected
+                            {% endif %}>
+
+                            {{ label }}
+
+                        </option>
+
+                        {% endfor %}
+
+                    </select>
+
+                    {% if errors.get("category") %}
+
+                    <small class="mh-field-error">
+                        {{ errors.category }}
+                    </small>
+
+                    {% endif %}
+
+                </div>
+
+
+                <!-- Status -->
+
+                <div class="mh-field">
+
+                    <label for="status">
+                        Status *
+                    </label>
+
+                    <select name="status"
+                            id="status"
+                            required>
+
+                        {% for value, label in statuses.items() %}
+
+                        <option value="{{ value }}"
+                            {% if form_data.status == value %}
+                            selected
+                            {% endif %}>
+
+                            {{ label }}
+
+                        </option>
+
+                        {% endfor %}
+
+                    </select>
+
+                    {% if errors.get("status") %}
+
+                    <small class="mh-field-error">
+                        {{ errors.status }}
+                    </small>
+
+                    {% endif %}
+
+                </div>
+
+
+                <!-- Event Date -->
+
+                <div class="mh-field">
+
+                    <label for="event_date">
+                        Diagnosis / Event Date
+                    </label>
+
+                    <input type="date"
+                           name="event_date"
+                           id="event_date"
+                           max="{{ today }}"
+                           value="{{ form_data.event_date or '' }}">
+
+                    <small class="mh-help">
+                        Leave blank if the date is unknown.
+                    </small>
+
+                    {% if errors.get("event_date") %}
+
+                    <small class="mh-field-error">
+                        {{ errors.event_date }}
+                    </small>
+
+                    {% endif %}
+
+                </div>
+
+
+                <!-- Description -->
+
+                <div class="mh-field mh-full-width">
+
+                    <label for="description">
+                        Medical Details *
+                    </label>
+
+                    <textarea name="description"
+                              id="description"
+                              rows="7"
+                              maxlength="5000"
+                              placeholder="Describe the medical record..."
+                              required>{{ form_data.description or '' }}</textarea>
+
+                    <div class="mh-textarea-footer">
+
+                        <small class="mh-help"
+                               id="categoryHelp">
+
+                            Enter relevant medical details.
+
+                        </small>
+
+                        <small id="characterCount">
+                            0 / 5000
+                        </small>
+
+                    </div>
+
+                    {% if errors.get("description") %}
+
+                    <small class="mh-field-error">
+                        {{ errors.description }}
+                    </small>
+
+                    {% endif %}
+
+                </div>
+
+            </div>
+
+            <div class="mh-form-actions">
+
+                <a href="{{ url_for('medical_history.index') }}"
+                   class="btn btn-outline">
+                    Cancel
+                </a>
+
+                <button type="submit"
+                        class="btn btn-primary">
+
+                    <i data-lucide="save"></i>
+
+                    {{ "Save Record" if mode == "add"
+                       else "Update Record" }}
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </section>
+
+
+    <!-- Information Panel -->
+
+    <aside class="mh-form-sidebar">
+
+        <section class="mh-panel">
+
+            <div class="mh-stat-icon">
+                <i data-lucide="clipboard-check"></i>
+            </div>
+
+            <h3>Recording your health history</h3>
+
+            <p>
+                Include relevant details such as the
+                condition name, approximate diagnosis date
+                and information provided by your doctor.
+            </p>
+
+            <p>
+                For allergies, record the substance and
+                any known reactions.
+            </p>
+
+            <p>
+                For medications, record the prescribed
+                name, dosage and frequency if known.
+            </p>
+
+        </section>
+
+        <section class="mh-panel mh-privacy">
+
+            <div class="mh-stat-icon">
+                <i data-lucide="shield-check"></i>
+            </div>
+
+            <h3>Privacy and Safety</h3>
+
+            <p>
+                This is an academic prototype.
+                Use fictional records during testing.
+                Records do not constitute a medical diagnosis
+                or treatment recommendation.
+            </p>
+
+        </section>
+
+    </aside>
+
+</div>
+
+{% endblock %}
+
+
+{% block extra_js %}
+
+<script src="{{ url_for(
+    'static',
+    filename='js/medical_history.js'
+) }}"></script>
+
+{% endblock %}

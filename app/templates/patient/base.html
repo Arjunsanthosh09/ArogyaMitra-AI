@@ -72,12 +72,34 @@
                 Dashboard
 
             </a>
+            
+            <a href="{{ url_for('medical_history.index') }}"
+   class="sidebar-link
+   {% if request.blueprint == 'medical_history' %}
+   active
+   {% endif %}">
+
+    <i data-lucide="history"></i>
+
+    Health History
+
+</a>
+<a href="{{ url_for('emergency_contacts.index') }}"
+   class="sidebar-link
+   {% if request.blueprint == 'emergency_contacts' %}
+   active
+   {% endif %}">
+
+    <i data-lucide="contact-round"></i>
+
+    Emergency Contacts
+
+</a>
 
             {% set menu_items = [
 
                 ("brain-circuit", "AI Symptom Checker"),
                 ("message-circle", "Medical AI Chatbot"),
-                ("history", "Health History"),
                 ("credit-card", "Digital Medical Card"),
                 ("users", "Family Healthcare"),
                 ("scan-text", "Prescriptions"),
