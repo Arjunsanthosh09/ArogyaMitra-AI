@@ -1,0 +1,708 @@
+{% extends "base.html" %}
+
+{% block title %}
+ArogyaMitra AI | Your Intelligent Healthcare Companion
+{% endblock %}
+
+{% block extra_css %}
+
+<link rel="stylesheet"
+      href="{{ url_for('static', filename='css/home.css') }}">
+
+{% endblock %}
+
+{% block content %}
+
+<main>
+
+    <!-- Hero Section -->
+
+    <section class="hero" id="home">
+
+        <div class="container hero-grid">
+
+            <div class="hero-content reveal">
+
+                <div class="eyebrow">
+
+                    <span class="status-dot"></span>
+
+                    THE FUTURE OF INTELLIGENT HEALTHCARE
+
+                </div>
+
+                <h1>
+                    Your Health.<br>
+                    Our <span>Intelligence.</span>
+                </h1>
+
+                <p class="hero-description">
+
+                    ArogyaMitra AI brings artificial intelligence
+                    and healthcare together to help you understand
+                    symptoms, manage health information and make
+                    informed healthcare decisions.
+
+                </p>
+
+                <div class="hero-actions">
+
+                    <a href="{{ url_for('auth.register') }}"
+                       class="btn btn-primary btn-large">
+
+                        Get Started
+                        <i data-lucide="arrow-right"></i>
+
+                    </a>
+
+                    <a href="#how-it-works"
+                       class="btn btn-outline btn-large">
+
+                        <i data-lucide="play-circle"></i>
+                        How It Works
+
+                    </a>
+
+                </div>
+
+                <div class="hero-trust">
+
+                    <span>
+                        <i data-lucide="brain-circuit"></i>
+                        AI-Powered
+                    </span>
+
+                    <span>
+                        <i data-lucide="languages"></i>
+                        English & Malayalam
+                    </span>
+
+                    <span>
+                        <i data-lucide="book-open"></i>
+                        Evidence-Informed
+                    </span>
+
+                </div>
+
+            </div>
+
+            <!-- CSS-based medical illustration -->
+
+            <div class="hero-visual reveal">
+
+                <div class="visual-circle"></div>
+
+                <div class="visual-ring ring-one"></div>
+                <div class="visual-ring ring-two"></div>
+
+                <div class="medical-panel">
+
+                    <div class="panel-header">
+
+                        <span class="panel-icon">
+                            <i data-lucide="heart-pulse"></i>
+                        </span>
+
+                        <div>
+                            <h3>Health Overview</h3>
+                            <p>Illustrative preview</p>
+                        </div>
+
+                    </div>
+
+                    <div class="heartbeat">
+
+                        <svg viewBox="0 0 320 100"
+                             aria-hidden="true">
+
+                            <polyline
+                                points="0,50 45,50 65,35 85,65
+                                105,50 130,50 150,10 170,90
+                                190,50 220,50 240,35 260,65
+                                280,50 320,50"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="3"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"/>
+
+                        </svg>
+
+                    </div>
+
+                    <div class="panel-services">
+
+                        <div>
+                            <i data-lucide="activity"></i>
+                            <span>Health Monitoring</span>
+                        </div>
+
+                        <div>
+                            <i data-lucide="brain-circuit"></i>
+                            <span>AI Assessment</span>
+                        </div>
+
+                        <div>
+                            <i data-lucide="clipboard-plus"></i>
+                            <span>Medical Records</span>
+                        </div>
+
+                    </div>
+
+                    <div class="panel-bottom">
+
+                        <span class="status-dot"></span>
+                        Healthcare platform in development
+
+                    </div>
+
+                </div>
+
+                <div class="floating-card floating-ai">
+
+                    <span class="floating-icon">
+                        <i data-lucide="brain-circuit"></i>
+                    </span>
+
+                    <div>
+                        <strong>Artificial Intelligence</strong>
+                        <small>Intelligent health assistance</small>
+                    </div>
+
+                </div>
+
+                <div class="floating-card floating-health">
+
+                    <span class="floating-icon">
+                        <i data-lucide="heart-handshake"></i>
+                    </span>
+
+                    <div>
+                        <strong>Patient-Centred</strong>
+                        <small>Healthcare awareness</small>
+                    </div>
+
+                </div>
+
+                <div class="floating-card floating-language">
+
+                    <i data-lucide="languages"></i>
+                    English / മലയാളം
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Technology Strip -->
+
+    <section class="technology-strip">
+
+        <div class="container technology-content">
+
+            <span>BUILT WITH MODERN TECHNOLOGIES</span>
+
+            <div class="technology-items">
+
+                <strong>Python</strong>
+                <strong>Flask</strong>
+                <strong>MySQL</strong>
+                <strong>Machine Learning</strong>
+                <strong>Medical RAG</strong>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Features Section -->
+
+    <section class="section features-section" id="features">
+
+        <div class="container">
+
+            <div class="section-heading reveal">
+
+                <span class="section-label">
+                    OUR HEALTHCARE SERVICES
+                </span>
+
+                <h2>
+                    Intelligent care,<br>
+                    <span>all in one place.</span>
+                </h2>
+
+                <p>
+                    Explore the healthcare capabilities planned
+                    for the ArogyaMitra AI platform.
+                </p>
+
+            </div>
+
+            {% set features = [
+
+                (
+                    "brain-circuit",
+                    "AI Symptom Checker",
+                    "Analyse reported symptoms and explore possible
+                    health conditions using machine learning."
+                ),
+
+                (
+                    "message-circle",
+                    "Medical AI Chatbot",
+                    "Access source-backed healthcare information
+                    through an intelligent conversational assistant."
+                ),
+
+                (
+                    "siren",
+                    "Emergency Assistance",
+                    "Identify warning signs and access emergency
+                    contacts and nearby healthcare services."
+                ),
+
+                (
+                    "users",
+                    "Family Healthcare",
+                    "Organise family health information and
+                    coordinate authorised caregiver support."
+                ),
+
+                (
+                    "credit-card",
+                    "Digital Medical Card",
+                    "Manage important medical information,
+                    allergies and emergency contact details."
+                ),
+
+                (
+                    "scan-text",
+                    "Prescription Analysis",
+                    "Extract information from uploaded
+                    prescriptions using OCR technology."
+                ),
+
+                (
+                    "flask-conical",
+                    "Lab Report Analysis",
+                    "Organise laboratory test results and
+                    understand common medical terminology."
+                ),
+
+                (
+                    "activity",
+                    "Recovery Monitoring",
+                    "Track symptoms and recovery progress
+                    through personal health records."
+                ),
+
+                (
+                    "apple",
+                    "Diet & Nutrition",
+                    "Explore nutrition guidance informed
+                    by recognised dietary resources."
+                ),
+
+                (
+                    "bell-ring",
+                    "Health Reminders",
+                    "Manage medicine schedules, appointments
+                    and important healthcare reminders."
+                ),
+
+                (
+                    "map-pin",
+                    "Nearby Hospitals",
+                    "Discover nearby healthcare facilities
+                    using location-based services."
+                ),
+
+                (
+                    "chart-no-axes-combined",
+                    "Disease Outbreak Intelligence",
+                    "Explore regional disease surveillance
+                    and experimental outbreak forecasting."
+                )
+
+            ] %}
+
+            <div class="features-grid">
+
+                {% for icon, title, description in features %}
+
+                <article class="feature-card reveal">
+
+                    <div class="feature-icon">
+
+                        <i data-lucide="{{ icon }}"></i>
+
+                    </div>
+
+                    <h3>{{ title }}</h3>
+
+                    <p>{{ description }}</p>
+
+                    <span class="feature-status">
+                        <i data-lucide="clock"></i>
+                        Planned feature
+                    </span>
+
+                </article>
+
+                {% endfor %}
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- How It Works -->
+
+    <section class="section process-section" id="how-it-works">
+
+        <div class="container">
+
+            <div class="section-heading reveal">
+
+                <span class="section-label">
+                    SIMPLE & INTELLIGENT
+                </span>
+
+                <h2>How ArogyaMitra Works</h2>
+
+                <p>
+                    Our planned symptom assessment workflow
+                    follows three simple steps.
+                </p>
+
+            </div>
+
+            <div class="process-grid">
+
+                <article class="process-card reveal">
+
+                    <div class="step-number">01</div>
+
+                    <div class="process-icon">
+                        <i data-lucide="clipboard-list"></i>
+                    </div>
+
+                    <h3>Enter Your Symptoms</h3>
+
+                    <p>
+                        Provide information about your symptoms
+                        and relevant health details.
+                    </p>
+
+                </article>
+
+                <article class="process-card reveal">
+
+                    <div class="step-number">02</div>
+
+                    <div class="process-icon">
+                        <i data-lucide="brain-circuit"></i>
+                    </div>
+
+                    <h3>AI Health Assessment</h3>
+
+                    <p>
+                        Machine learning analyses the information
+                        to identify possible conditions and uncertainty.
+                    </p>
+
+                </article>
+
+                <article class="process-card reveal">
+
+                    <div class="step-number">03</div>
+
+                    <div class="process-icon">
+                        <i data-lucide="heart-handshake"></i>
+                    </div>
+
+                    <h3>Healthcare Guidance</h3>
+
+                    <p>
+                        Explore relevant healthcare information
+                        and guidance on seeking professional care.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+
+    <section class="section about-section" id="about">
+
+        <div class="container about-grid">
+
+            <div class="about-visual reveal">
+
+                <div class="about-illustration">
+
+                    <i data-lucide="heart-pulse"></i>
+
+                    <h3>Technology with a purpose.</h3>
+
+                    <p>Artificial Intelligence + Healthcare</p>
+
+                    <div class="about-tags">
+
+                        <span>Machine Learning</span>
+                        <span>Explainable AI</span>
+                        <span>Medical RAG</span>
+                        <span>Data Analytics</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="about-content reveal">
+
+                <span class="section-label">
+                    ABOUT AROGYAMITRA
+                </span>
+
+                <h2>
+                    Bridging healthcare<br>
+                    and <span>artificial intelligence.</span>
+                </h2>
+
+                <p>
+                    ArogyaMitra AI is an academic project focused
+                    on developing an intelligent healthcare
+                    assistance and predictive health monitoring
+                    system.
+                </p>
+
+                <p>
+                    Our goal is to combine machine learning,
+                    explainable AI, medical knowledge retrieval
+                    and modern web technologies to make
+                    healthcare information more accessible.
+                </p>
+
+                <div class="about-points">
+
+                    <div>
+                        <i data-lucide="check-circle"></i>
+                        Evidence-informed healthcare resources
+                    </div>
+
+                    <div>
+                        <i data-lucide="check-circle"></i>
+                        Explainable machine learning predictions
+                    </div>
+
+                    <div>
+                        <i data-lucide="check-circle"></i>
+                        Multilingual healthcare assistance
+                    </div>
+
+                    <div>
+                        <i data-lucide="check-circle"></i>
+                        Responsible and patient-centred AI design
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Responsible AI Notice -->
+
+    <section class="safety-section">
+
+        <div class="container">
+
+            <div class="safety-card reveal">
+
+                <div class="safety-icon">
+                    <i data-lucide="shield-alert"></i>
+                </div>
+
+                <div>
+
+                    <h3>Responsible AI. Better healthcare awareness.</h3>
+
+                    <p>
+                        ArogyaMitra AI is an academic system under
+                        development. It is not a clinically validated
+                        diagnostic tool and should not replace
+                        professional medical advice, diagnosis
+                        or treatment.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FAQ Section -->
+
+    <section class="section faq-section" id="faq">
+
+        <div class="container">
+
+            <div class="section-heading reveal">
+
+                <span class="section-label">
+                    FREQUENTLY ASKED QUESTIONS
+                </span>
+
+                <h2>Have a question?</h2>
+
+                <p>
+                    Learn more about the ArogyaMitra AI project.
+                </p>
+
+            </div>
+
+            <div class="faq-container reveal">
+
+                <details class="faq-item">
+
+                    <summary>
+                        What is ArogyaMitra AI?
+                        <i data-lucide="chevron-down"></i>
+                    </summary>
+
+                    <p>
+                        ArogyaMitra AI is an academic healthcare
+                        assistance platform combining artificial
+                        intelligence, machine learning and
+                        web technologies.
+                    </p>
+
+                </details>
+
+                <details class="faq-item">
+
+                    <summary>
+                        Can ArogyaMitra AI diagnose diseases?
+                        <i data-lucide="chevron-down"></i>
+                    </summary>
+
+                    <p>
+                        No. The planned AI model will suggest
+                        possible conditions based on reported
+                        symptoms. It cannot provide a confirmed
+                        medical diagnosis.
+                    </p>
+
+                </details>
+
+                <details class="faq-item">
+
+                    <summary>
+                        Which medical datasets are being used?
+                        <i data-lucide="chevron-down"></i>
+                    </summary>
+
+                    <p>
+                        The project uses DDXPlus synthetic patient
+                        data for planned model development, along
+                        with medical resources from MedlinePlus,
+                        ICMR and WHO.
+                    </p>
+
+                </details>
+
+                <details class="faq-item">
+
+                    <summary>
+                        Will Malayalam language support be available?
+                        <i data-lucide="chevron-down"></i>
+                    </summary>
+
+                    <p>
+                        Yes. English and Malayalam healthcare
+                        assistance are planned features of
+                        the platform.
+                    </p>
+
+                </details>
+
+                <details class="faq-item">
+
+                    <summary>
+                        Is the platform currently available?
+                        <i data-lucide="chevron-down"></i>
+                    </summary>
+
+                    <p>
+                        Patient registration, login and a personal
+    dashboard are available in the academic
+    prototype. AI healthcare modules are
+    currently under development.
+                    </p>
+
+                </details>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Call To Action -->
+
+    <section class="cta-section">
+
+        <div class="container">
+
+            <div class="cta-card reveal">
+
+                <i data-lucide="heart-pulse"></i>
+
+                <h2>Your journey towards smarter healthcare.</h2>
+
+                <p>
+                    Discover the possibilities of intelligent
+                    healthcare assistance with ArogyaMitra AI.
+                </p>
+
+                <a href="{{ url_for('auth.register') }}"
+                   class="btn btn-white btn-large">
+
+                    Create Your Account
+                    <i data-lucide="arrow-right"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+{% endblock %}

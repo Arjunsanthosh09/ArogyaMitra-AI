@@ -1,0 +1,370 @@
+{% extends "base.html" %}
+
+{% block title %}
+Create Account | ArogyaMitra AI
+{% endblock %}
+
+{% block extra_css %}
+
+<link rel="stylesheet"
+      href="{{ url_for('static', filename='css/auth.css') }}">
+
+{% endblock %}
+
+{% block content %}
+
+<main class="auth-section">
+
+    <div class="auth-container">
+
+        <aside class="auth-banner">
+
+            <div class="auth-brand">
+
+                <i data-lucide="heart-pulse"></i>
+
+                ArogyaMitra AI
+
+            </div>
+
+            <div class="auth-banner-content">
+
+                <span class="auth-label">
+                    YOUR HEALTHCARE COMPANION
+                </span>
+
+                <h1>
+                    Your health.<br>
+                    <span>Your journey.</span>
+                </h1>
+
+                <p>
+                    Take the first step towards intelligent
+                    healthcare assistance.
+                </p>
+
+                <div class="auth-benefits">
+
+                    <div>
+                        <i data-lucide="check-circle"></i>
+                        Personal healthcare workspace
+                    </div>
+
+                    <div>
+                        <i data-lucide="check-circle"></i>
+                        Planned AI health assistance
+                    </div>
+
+                    <div>
+                        <i data-lucide="check-circle"></i>
+                        Planned family healthcare management
+                    </div>
+
+                    <div>
+                        <i data-lucide="check-circle"></i>
+                        Personal health information management
+                    </div>
+
+                </div>
+
+            </div>
+
+            <small>
+                An Academic Healthcare AI Project
+            </small>
+
+        </aside>
+
+        <section class="auth-form-panel">
+
+            <div class="auth-heading">
+
+                <span class="auth-page-icon">
+                    <i data-lucide="user-plus"></i>
+                </span>
+
+                <h2>Create your account</h2>
+
+                <p>
+                    Start your healthcare journey today.
+                </p>
+
+            </div>
+
+            {% if errors.get("general") %}
+
+                <div class="form-error-box">
+                    {{ errors["general"] }}
+                </div>
+
+            {% endif %}
+
+            <form method="POST"
+                  action="{{ url_for('auth.register') }}"
+                  class="auth-form">
+
+                <input type="hidden"
+                       name="csrf_token"
+                       value="{{ csrf_token() }}">
+
+                <!-- Full Name -->
+
+                <div class="form-group">
+
+                    <label for="full_name">
+                        Full name
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i data-lucide="user"></i>
+
+                        <input type="text"
+                               id="full_name"
+                               name="full_name"
+                               placeholder="Enter your full name"
+                               value="{{ request.form.get('full_name', '') }}"
+                               autocomplete="name"
+                               maxlength="100"
+                               required>
+
+                    </div>
+
+                    {% if errors.get("full_name") %}
+
+                        <small class="field-error">
+                            {{ errors["full_name"] }}
+                        </small>
+
+                    {% endif %}
+
+                </div>
+
+                <!-- Email -->
+
+                <div class="form-group">
+
+                    <label for="email">
+                        Email address
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i data-lucide="mail"></i>
+
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               placeholder="name@example.com"
+                               value="{{ request.form.get('email', '') }}"
+                               autocomplete="email"
+                               maxlength="254"
+                               required>
+
+                    </div>
+
+                    {% if errors.get("email") %}
+
+                        <small class="field-error">
+                            {{ errors["email"] }}
+                        </small>
+
+                    {% endif %}
+
+                </div>
+
+                <!-- Phone -->
+
+                <div class="form-group">
+
+                    <label for="phone">
+                        Mobile number
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i data-lucide="phone"></i>
+
+                        <input type="tel"
+                               id="phone"
+                               name="phone"
+                               placeholder="Enter mobile number"
+                               value="{{ request.form.get('phone', '') }}"
+                               autocomplete="tel"
+                               maxlength="20"
+                               required>
+
+                    </div>
+
+                    {% if errors.get("phone") %}
+
+                        <small class="field-error">
+                            {{ errors["phone"] }}
+                        </small>
+
+                    {% endif %}
+
+                </div>
+
+                <!-- Password -->
+
+                <div class="form-group">
+
+                    <label for="password">
+                        Password
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i data-lucide="lock-keyhole"></i>
+
+                        <input type="password"
+                               id="password"
+                               name="password"
+                               placeholder="Create a password"
+                               autocomplete="new-password"
+                               minlength="12"
+                               maxlength="128"
+                               required>
+
+                        <button type="button"
+                                class="password-toggle"
+                                data-target="password"
+                                aria-label="Show password">
+
+                            <i data-lucide="eye"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="password-strength">
+
+                        <div id="strengthBar"></div>
+
+                    </div>
+
+                    <small id="strengthText"
+                           aria-live="polite">
+
+                        Use at least 12 characters.
+
+                    </small>
+
+                    {% if errors.get("password") %}
+
+                        <small class="field-error">
+                            {{ errors["password"] }}
+                        </small>
+
+                    {% endif %}
+
+                </div>
+
+                <!-- Confirm Password -->
+
+                <div class="form-group">
+
+                    <label for="confirm_password">
+                        Confirm password
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i data-lucide="shield-check"></i>
+
+                        <input type="password"
+                               id="confirm_password"
+                               name="confirm_password"
+                               placeholder="Re-enter password"
+                               autocomplete="new-password"
+                               maxlength="128"
+                               required>
+
+                        <button type="button"
+                                class="password-toggle"
+                                data-target="confirm_password"
+                                aria-label="Show password">
+
+                            <i data-lucide="eye"></i>
+
+                        </button>
+
+                    </div>
+
+                    <small id="passwordMatch"
+                           aria-live="polite"></small>
+
+                    {% if errors.get("confirm_password") %}
+
+                        <small class="field-error">
+                            {{ errors["confirm_password"] }}
+                        </small>
+
+                    {% endif %}
+
+                </div>
+
+                <!-- Academic Notice -->
+
+                <label class="checkbox-label">
+
+                    <input type="checkbox"
+                           name="consent"
+                           value="yes"
+                           required
+                           {% if request.form.get('consent') == 'yes' %}
+                           checked
+                           {% endif %}>
+
+                    <span>
+                        I understand that this is an academic
+                        prototype and not a clinically validated
+                        healthcare service. I will use test data only.
+                    </span>
+
+                </label>
+
+                {% if errors.get("consent") %}
+
+                    <small class="field-error">
+                        {{ errors["consent"] }}
+                    </small>
+
+                {% endif %}
+
+                <button type="submit"
+                        class="btn btn-primary auth-submit">
+
+                    Create Account
+
+                    <i data-lucide="arrow-right"></i>
+
+                </button>
+
+            </form>
+
+            <div class="auth-switch">
+
+                Already have an account?
+
+                <a href="{{ url_for('auth.login') }}">
+                    Login
+                </a>
+
+            </div>
+
+        </section>
+
+    </div>
+
+</main>
+
+{% endblock %}
+
+{% block extra_js %}
+
+<script src="{{ url_for('static', filename='js/auth.js') }}">
+</script>
+
+{% endblock %}

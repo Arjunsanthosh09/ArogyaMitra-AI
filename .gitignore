@@ -1,0 +1,47 @@
+# Environment variables
+.env
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE settings
+.vscode/
+.idea/
+
+# Medical datasets
+datasets/
+references/
+
+# Trained ML models
+trained_models/*.joblib
+trained_models/*.pkl
+
+# RAG vector database
+rag/vector_store/
+
+# Private patient information
+instance/
+uploads/
+
+# Logs
+logs/
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="ArogyaMitra AI - Intelligent healthcare assistance
+          and predictive health monitoring system.">
+
+    <title>
+        {% block title %}ArogyaMitra AI{% endblock %}
+    </title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Global CSS -->
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+    {% block extra_css %}{% endblock %}
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+
+        <nav class="navbar container">
+
+            <a href="{{ url_for('main.index') }}" class="logo">
+
+                <span class="logo-icon">
+                    <i data-lucide="heart-pulse"></i>
+                </span>
+
+                <span>ArogyaMitra<span class="logo-ai"> AI</span></span>
+
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li>
+                    <a href="{{ url_for('main.index') }}#home">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="{{ url_for('main.index') }}#features">
+                        Features
+                    </a>
+                </li>
+
+                <li>
+                    <a href="{{ url_for('main.index') }}#how-it-works">
+                        How It Works
+                    </a>
+                </li>
+
+                <li>
+                    <a href="{{ url_for('main.index') }}#about">
+                        About
+                    </a>
+                </li>
+
+                <li>
+                    <a href="{{ url_for('main.index') }}#faq">
+                        FAQ
+                    </a>
+                </li>
+
+            </ul>
+
+            <div class="nav-actions">
+
+    {% if current_user.is_authenticated %}
+
+        {% if current_user.role == "patient" %}
+
+            <a href="{{ url_for('patient.dashboard') }}"
+               class="btn btn-primary">
+
+                Dashboard
+
+                <i data-lucide="layout-dashboard"></i>
+
+            </a>
+
+        {% endif %}
+
+        <form method="POST"
+              action="{{ url_for('auth.logout') }}">
+
+            <input type="hidden"
+                   name="csrf_token"
+                   value="{{ csrf_token() }}">
+
+            <button type="submit"
+                    class="btn btn-outline">
+
+                Logout
+
+            </button>
+
+        </form>
+
+    {% else %}
+
+        <a href="{{ url_for('auth.login') }}"
+           class="btn btn-outline">
+
+            Login
+
+        </a>
+
+        <a href="{{ url_for('auth.register') }}"
+           class="btn btn-primary">
+
+            Get Started
+
+            <i data-lucide="arrow-right"></i>
+
+        </a>
+
+    {% endif %}
+
+</div>
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-controls="navLinks"
+                    aria-expanded="false">
+
+                <i data-lucide="menu"></i>
+
+            </button>
+
+        </nav>
+
+    </header>
+
+    <!-- Flash messages -->
+    {% with messages = get_flashed_messages(with_categories=true) %}
+
+        {% if messages %}
+
+            <div class="flash-container container">
+
+                {% for category, message in messages %}
+
+                    <div class="flash-message" role="status">
+
+                        <i data-lucide="info"></i>
+
+                        <span>{{ message }}</span>
+
+                        <button class="flash-close"
+                                aria-label="Dismiss message">
+                            &times;
+                        </button>
+
+                    </div>
+
+                {% endfor %}
+
+            </div>
+
+        {% endif %}
+
+    {% endwith %}
+
+    {% block content %}{% endblock %}
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div class="footer-brand">
+
+                <a href="{{ url_for('main.index') }}" class="logo">
+
+                    <span class="logo-icon">
+                        <i data-lucide="heart-pulse"></i>
+                    </span>
+
+                    <span>ArogyaMitra AI</span>
+
+                </a>
+
+                <p>
+                    Building intelligent, accessible and responsible
+                    healthcare assistance through artificial intelligence.
+                </p>
+
+                <span class="footer-tag">
+                    An Academic Healthcare AI Project
+                </span>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Platform</h3>
+
+                <a href="/#features">Healthcare Features</a>
+                <a href="/#how-it-works">How It Works</a>
+                <a href="/#about">About Us</a>
+                <a href="/#faq">FAQ</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Account</h3>
+
+                <a href="{{ url_for('auth.login') }}">
+                    Patient Login
+                </a>
+
+                <a href="{{ url_for('auth.register') }}">
+                    Create Account
+                </a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Healthcare Notice</h3>
+
+                <p>
+                    ArogyaMitra AI is designed to support healthcare
+                    awareness, not replace qualified medical professionals.
+                </p>
+
+                <p>
+                    For medical emergencies in India, call
+                    <a href="tel:112">112</a>.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+
+            <p>
+                &copy; 2026 ArogyaMitra AI.
+                All rights reserved.
+            </p>
+
+            <p>Designed for intelligent healthcare assistance.</p>
+
+        </div>
+
+    </footer>
+
+    <!-- Back to top -->
+    <button id="backToTop"
+            class="back-to-top"
+            aria-label="Back to top">
+
+        <i data-lucide="arrow-up"></i>
+
+    </button>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js">
+    </script>
+
+    <!-- Global JavaScript -->
+    <script src="{{ url_for('static', filename='js/main.js') }}">
+    </script>
+
+    {% block extra_js %}{% endblock %}
+
+</body>
+
+</html>
