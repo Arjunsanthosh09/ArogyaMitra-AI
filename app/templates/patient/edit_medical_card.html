@@ -1,0 +1,198 @@
+{% extends "patient/base.html" %}
+
+{% block title %}
+Edit Medical Card | ArogyaMitra AI
+{% endblock %}
+
+{% block page_title %}
+Edit Emergency Notes
+{% endblock %}
+
+{% block extra_css %}
+
+<link rel="stylesheet"
+      href="{{ url_for(
+          'static',
+          filename='css/medical_card.css'
+      ) }}">
+
+{% endblock %}
+
+{% block content %}
+
+<a href="{{ url_for('medical_card.index') }}"
+   class="mc-back-link">
+
+    <i data-lucide="arrow-left"></i>
+
+    Back to Digital Medical Card
+
+</a>
+
+
+<div class="mc-edit-layout">
+
+    <section class="mc-panel">
+
+        <div class="mc-panel-icon">
+
+            <i data-lucide="clipboard-pen"></i>
+
+        </div>
+
+        <h2>Edit Emergency Notes</h2>
+
+        <p>
+            Add important information that you want
+            included on your medical card.
+        </p>
+
+        {% if errors.get("general") %}
+
+        <div class="mc-error">
+
+            {{ errors.general }}
+
+        </div>
+
+        {% endif %}
+
+
+        <form method="POST"
+              id="medicalCardForm">
+
+            <input type="hidden"
+                   name="csrf_token"
+                   value="{{ csrf_token() }}">
+
+            <div class="mc-form-field">
+
+                <label for="emergency_notes">
+
+                    Emergency Medical Notes
+
+                </label>
+
+                <textarea name="emergency_notes"
+                          id="emergency_notes"
+                          rows="10"
+                          maxlength="2000"
+                          placeholder="Enter important medical information...">{{ form_data.emergency_notes or '' }}</textarea>
+
+                <div class="mc-field-footer">
+
+                    <small>
+                        Optional information
+                    </small>
+
+                    <small id="mcNotesCount">
+
+                        0 / 2000
+
+                    </small>
+
+                </div>
+
+                {% if errors.get("emergency_notes") %}
+
+                <small class="mc-error-text">
+
+                    {{ errors.emergency_notes }}
+
+                </small>
+
+                {% endif %}
+
+            </div>
+
+            <div class="mc-form-actions">
+
+                <a href="{{ url_for('medical_card.index') }}"
+                   class="btn btn-outline">
+
+                    Cancel
+
+                </a>
+
+                <button type="submit"
+                        class="btn btn-primary">
+
+                    <i data-lucide="save"></i>
+
+                    Save Emergency Notes
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </section>
+
+
+    <aside class="mc-sidebar">
+
+        <section class="mc-panel">
+
+            <div class="mc-panel-icon">
+
+                <i data-lucide="lightbulb"></i>
+
+            </div>
+
+            <h3>What can you include?</h3>
+
+            <ul class="mc-guidance-list">
+
+                <li>Important medical information.</li>
+
+                <li>Previous serious allergic reactions.</li>
+
+                <li>Relevant medical devices or implants.</li>
+
+                <li>Communication or accessibility needs.</li>
+
+                <li>Existing clinician-provided care instructions.</li>
+
+            </ul>
+
+        </section>
+
+
+        <section class="mc-panel mc-privacy-panel">
+
+            <div class="mc-panel-icon">
+
+                <i data-lucide="shield-alert"></i>
+
+            </div>
+
+            <h3>Important Information</h3>
+
+            <p>
+                Emergency notes are self-reported
+                and are not medically verified.
+            </p>
+
+            <p>
+                Do not include passwords, financial
+                information or unrelated personal details.
+            </p>
+
+        </section>
+
+    </aside>
+
+</div>
+
+{% endblock %}
+
+
+{% block extra_js %}
+
+<script src="{{ url_for(
+    'static',
+    filename='js/medical_card.js'
+) }}"></script>
+
+{% endblock %}

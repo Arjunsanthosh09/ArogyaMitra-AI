@@ -1,0 +1,966 @@
+/* ==========================================
+   AROGYAMITRA AI
+   PREMIUM DIGITAL MEDICAL CARD
+========================================== */
+
+.mc-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 28px;
+    margin-bottom: 25px;
+    background: linear-gradient(135deg, #d9efea, #f5fbf9);
+    border: 1px solid #cce5df;
+    border-radius: 18px;
+}
+
+.mc-banner h1 {
+    color: #103e43;
+    font-size: clamp(24px, 3vw, 32px);
+    margin: 8px 0;
+}
+
+.mc-banner p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.mc-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+
+/* Layout */
+
+.mc-layout,
+.mc-edit-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 2.4fr) minmax(240px, 1fr);
+    gap: 24px;
+    align-items: start;
+}
+
+
+/* Main Medical Card */
+
+.mc-card {
+    background: #ffffff;
+    color: #173b40;
+    border: 1px solid #cce1dd;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 12px 35px rgba(16, 62, 67, 0.09);
+    overflow-wrap: anywhere;
+}
+
+
+/* Brand Header */
+
+.mc-card-header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 25px;
+    background: linear-gradient(
+        120deg,
+        #103e43 0%,
+        #11635f 65%,
+        #168779 100%
+    );
+    color: white;
+}
+
+.mc-brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.mc-logo {
+    display: grid;
+    place-items: center;
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
+}
+
+.mc-logo svg {
+    width: 44px;
+    height: 44px;
+    color: white;
+    stroke-width: 1.7;
+}
+
+.mc-brand h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: white;
+    line-height: 1.3;
+}
+
+.mc-brand span {
+    display: block;
+    color: #d9efea;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+.mc-header-label {
+    padding: 7px 13px;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 30px;
+    font-size: 10px;
+    color: white;
+}
+
+.mc-card-body {
+    padding: 25px;
+}
+
+
+/* Patient Identity */
+
+.mc-identity {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #d6e5e2;
+}
+
+.mc-avatar {
+    display: grid;
+    place-items: center;
+    width: 85px;
+    height: 85px;
+    background: #dff1ed;
+    color: #168779;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.mc-avatar svg {
+    width: 48px;
+    height: 48px;
+    stroke-width: 1.5;
+}
+
+.mc-patient-name {
+    flex: 1;
+    min-width: 130px;
+}
+
+.mc-patient-name h2 {
+    font-size: clamp(20px, 3vw, 27px);
+    font-weight: 700;
+    color: #103e43;
+    margin-bottom: 8px;
+}
+
+.mc-id {
+    display: inline-block;
+    padding: 5px 11px;
+    background: #e0f2ed;
+    border: 1px solid #c0e3d9;
+    border-radius: 6px;
+    color: #106e63;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.mc-patient-name p {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 9px;
+}
+
+.mc-patient-name p svg {
+    width: 15px;
+    height: 15px;
+    color: #168779;
+}
+
+.mc-blood-group {
+    padding: 13px 18px;
+    background: #fff7f7;
+    border: 1px solid #f0d2d6;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.mc-blood-group small {
+    color: #64748b;
+    font-size: 11px;
+}
+
+.mc-blood-group div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    margin-top: 5px;
+}
+
+.mc-blood-group strong {
+    color: #b42335;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.mc-blood-group svg {
+    width: 23px;
+    height: 23px;
+    color: #b42335;
+}
+
+
+/* Personal Details */
+
+.mc-information-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    padding: 23px 0;
+}
+
+.mc-detail {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.mc-detail > svg {
+    width: 23px;
+    height: 23px;
+    color: #168779;
+    flex-shrink: 0;
+}
+
+.mc-detail span {
+    display: block;
+    font-size: 11px;
+    color: #64748b;
+    margin-bottom: 4px;
+}
+
+.mc-detail strong {
+    color: #103e43;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* Medical Information */
+
+.mc-medical-sections {
+    display: grid;
+    gap: 12px;
+}
+
+.mc-data-section {
+    display: flex;
+    align-items: stretch;
+    background: #edf8f5;
+    border: 1px solid #c9e5de;
+    border-radius: 11px;
+    overflow: hidden;
+}
+
+.mc-section-icon {
+    display: grid;
+    place-items: center;
+    width: 58px;
+    flex-shrink: 0;
+    background: #d9efea;
+    color: #106e63;
+}
+
+.mc-section-icon svg {
+    width: 27px;
+    height: 27px;
+    stroke-width: 1.7;
+}
+
+.mc-section-content {
+    flex: 1;
+    min-width: 0;
+    padding: 14px 16px;
+}
+
+.mc-section-content h3 {
+    color: #103e43;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.mc-section-content p {
+    color: #475569;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.mc-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.mc-tag {
+    display: inline-block;
+    padding: 6px 10px;
+    background: white;
+    border: 1px solid #c6e0d9;
+    border-radius: 7px;
+    color: #173b40;
+    font-size: 12px;
+    line-height: 1.5;
+    max-width: 100%;
+}
+
+.mc-tag small {
+    font-size: 10px;
+    color: #64748b;
+}
+
+
+/* Allergy Warning */
+
+.mc-allergies {
+    background: #fff1f2;
+    border-color: #e8a9b2;
+}
+
+.mc-allergies .mc-section-icon {
+    background: #fbdde1;
+    color: #b42335;
+}
+
+.mc-allergies h3 {
+    color: #b42335;
+}
+
+.mc-allergies .mc-tag {
+    border-color: #efc2c8;
+    color: #922332;
+}
+
+
+/* Emergency Information */
+
+.mc-emergency-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+    margin-top: 18px;
+    align-items: stretch;
+}
+
+.mc-emergency-box {
+    background: #ffffff;
+    border: 1px solid #c9e5de;
+    border-radius: 11px;
+    overflow: hidden;
+    min-width: 0;
+}
+
+.mc-box-heading {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 13px;
+    background: #e5f3ef;
+}
+
+.mc-box-heading svg {
+    color: #106e63;
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+}
+
+.mc-box-heading h3 {
+    color: #103e43;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.mc-box-body {
+    padding: 14px;
+}
+
+.mc-box-body p {
+    color: #475569;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.mc-contact-details {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 9px 12px;
+    font-size: 12px;
+    margin: 0;
+}
+
+.mc-contact-details dt {
+    color: #64748b;
+}
+
+.mc-contact-details dd {
+    margin: 0;
+    color: #103e43;
+    font-weight: 500;
+}
+
+.mc-contact-details a {
+    color: #106e63;
+    text-decoration: none;
+}
+
+.mc-notes {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    margin: 0;
+}
+
+
+/* Verification Disclaimer */
+
+.mc-verification {
+    border-top: 1px solid #d6e5e2;
+    margin-top: 22px;
+    padding-top: 17px;
+    text-align: center;
+}
+
+.mc-verification > div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.mc-verification svg {
+    width: 20px;
+    height: 20px;
+    color: #168779;
+    flex-shrink: 0;
+}
+
+.mc-verification strong {
+    font-size: 11px;
+    font-weight: 600;
+    color: #103e43;
+}
+
+.mc-verification p {
+    font-size: 10px;
+    color: #64748b;
+    margin-top: 7px;
+    line-height: 1.6;
+}
+
+
+/* Card Footer */
+
+.mc-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    background: #103e43;
+    padding: 15px 22px;
+    color: #d9efea;
+    font-size: 10px;
+}
+
+.mc-card-footer strong {
+    color: white;
+}
+
+
+/* Management Sidebar */
+
+.mc-sidebar {
+    display: grid;
+    gap: 20px;
+}
+
+.mc-panel {
+    padding: 22px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    box-shadow: var(--shadow-sm);
+}
+
+.mc-panel-icon {
+    display: grid;
+    place-items: center;
+    width: 43px;
+    height: 43px;
+    background: #d9efea;
+    color: #168779;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.mc-panel-icon svg {
+    width: 23px;
+    height: 23px;
+}
+
+.mc-panel h2,
+.mc-panel h3 {
+    color: #103e43;
+    margin-bottom: 12px;
+}
+
+.mc-panel h3 {
+    font-size: 16px;
+}
+
+.mc-panel p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #64748b;
+}
+
+.mc-panel p + p {
+    margin-top: 10px;
+}
+
+.mc-management-links {
+    display: grid;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.mc-management-links a {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 12px;
+    background: #f7fcfa;
+    border: 1px solid #dce9e6;
+    border-radius: 8px;
+    color: #103e43;
+    font-size: 12px;
+    transition: 0.2s ease;
+}
+
+.mc-management-links a:hover {
+    background: #d9efea;
+    border-color: #168779;
+}
+
+.mc-management-links svg {
+    width: 17px;
+    height: 17px;
+    color: #168779;
+    flex-shrink: 0;
+}
+
+.mc-management-links svg:last-child {
+    margin-left: auto;
+    width: 14px;
+}
+
+.mc-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: #d9efea;
+    color: #106e63;
+    border-radius: 7px;
+    padding: 8px 10px;
+    font-size: 10px;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+.mc-status svg {
+    width: 15px;
+    height: 15px;
+}
+
+.mc-privacy-panel {
+    background: #f7fcfa;
+}
+
+
+/* Edit Emergency Notes Form */
+
+.mc-back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #168779;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 22px;
+}
+
+.mc-back-link svg {
+    width: 18px;
+    height: 18px;
+}
+
+.mc-form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.mc-form-field label {
+    font-size: 14px;
+    color: #103e43;
+    font-weight: 600;
+}
+
+.mc-form-field textarea {
+    width: 100%;
+    min-height: 200px;
+    padding: 15px;
+    border: 1px solid #dce9e6;
+    border-radius: 10px;
+    background: #f9fcfb;
+    color: #103e43;
+    font-family: inherit;
+    font-size: 14px;
+    line-height: 1.7;
+    resize: vertical;
+}
+
+.mc-form-field textarea:focus {
+    border-color: #168779;
+    outline: 2px solid rgba(22, 135, 121, 0.12);
+}
+
+.mc-field-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.mc-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-top: 20px;
+    margin-top: 20px;
+    border-top: 1px solid #dce9e6;
+}
+
+.mc-error {
+    background: #fff1f2;
+    color: #b42335;
+    padding: 13px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.mc-error-text {
+    color: #b42335;
+    font-size: 12px;
+}
+
+.mc-guidance-list {
+    padding-left: 18px;
+    list-style: disc;
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.mc-guidance-list li {
+    margin-bottom: 8px;
+}
+
+
+/* Responsive Design */
+
+@media screen and (max-width: 1150px) {
+
+    .mc-layout,
+    .mc-edit-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .mc-sidebar {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media screen and (max-width: 650px) {
+
+    .mc-card-header,
+    .mc-card-body {
+        padding: 17px;
+    }
+
+    .mc-brand h2 {
+        font-size: 19px;
+    }
+
+    .mc-brand span {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .mc-avatar {
+        width: 58px;
+        height: 58px;
+    }
+
+    .mc-avatar svg {
+        width: 32px;
+        height: 32px;
+    }
+
+    .mc-identity {
+        gap: 12px;
+    }
+
+    .mc-blood-group {
+        padding: 10px;
+    }
+
+    .mc-blood-group strong {
+        font-size: 23px;
+    }
+
+    .mc-information-grid {
+        gap: 17px 10px;
+    }
+
+    .mc-detail {
+        gap: 8px;
+    }
+
+    .mc-detail strong {
+        font-size: 12px;
+    }
+
+    .mc-detail > svg {
+        width: 19px;
+        height: 19px;
+    }
+
+    .mc-emergency-grid,
+    .mc-sidebar {
+        grid-template-columns: 1fr;
+    }
+
+    .mc-section-icon {
+        width: 43px;
+    }
+
+    .mc-section-content {
+        padding: 12px;
+    }
+
+    .mc-actions {
+        width: 100%;
+    }
+
+    .mc-actions .btn {
+        flex: 1;
+        justify-content: center;
+    }
+
+    .mc-card-footer {
+        justify-content: center;
+        text-align: center;
+    }
+
+}
+
+
+/* ==========================================
+   COMPACT A4 PRINT DESIGN
+========================================== */
+
+@page {
+    size: A4 portrait;
+    margin: 10mm;
+}
+
+@media print {
+
+    html,
+    body,
+    .dashboard-body {
+        width: auto !important;
+        height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: white !important;
+        overflow: visible !important;
+    }
+
+    * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+
+    .sidebar,
+    .sidebar-overlay,
+    .dashboard-header,
+    .dashboard-footer,
+    .dashboard-flash,
+    .mc-no-print,
+    .feature-dialog {
+        display: none !important;
+    }
+
+    .dashboard-main,
+    .dashboard-content {
+        display: block !important;
+        width: 100% !important;
+        max-width: none !important;
+        height: auto !important;
+        min-height: 0 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        overflow: visible !important;
+    }
+
+    .mc-layout {
+        display: block !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .mc-card {
+        width: 100%;
+        max-width: none;
+        border-radius: 10px;
+        box-shadow: none !important;
+        overflow: visible !important;
+    }
+
+    .mc-card-header {
+        padding: 15px 18px;
+        border-radius: 9px 9px 0 0;
+        break-inside: avoid;
+    }
+
+    .mc-brand h2 {
+        font-size: 22px;
+    }
+
+    .mc-card-body {
+        padding: 17px;
+    }
+
+    .mc-identity {
+        padding-bottom: 14px;
+        gap: 15px;
+        break-inside: avoid;
+    }
+
+    .mc-avatar {
+        width: 65px;
+        height: 65px;
+    }
+
+    .mc-avatar svg {
+        width: 37px;
+        height: 37px;
+    }
+
+    .mc-patient-name h2 {
+        font-size: 23px;
+    }
+
+    .mc-information-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 13px;
+        padding: 16px 0;
+        break-inside: avoid;
+    }
+
+    .mc-medical-sections {
+        gap: 9px;
+    }
+
+    .mc-data-section {
+        break-inside: auto;
+    }
+
+    .mc-section-icon {
+        width: 45px;
+    }
+
+    .mc-section-content {
+        padding: 10px 13px;
+    }
+
+    .mc-section-content h3 {
+        font-size: 13px;
+        margin-bottom: 5px;
+    }
+
+    .mc-tag {
+        padding: 4px 8px;
+        font-size: 11px;
+    }
+
+    .mc-emergency-grid {
+        display: block;
+        margin-top: 13px;
+    }
+
+    .mc-emergency-box {
+        margin-bottom: 10px;
+        overflow: visible;
+    }
+
+    .mc-box-heading {
+        padding: 9px 12px;
+        break-after: avoid;
+    }
+
+    .mc-box-body {
+        padding: 10px 12px;
+    }
+
+    .mc-notes {
+        white-space: pre-wrap;
+    }
+
+    .mc-verification {
+        margin-top: 13px;
+        padding-top: 12px;
+        break-inside: avoid;
+    }
+
+    .mc-card-footer {
+        padding: 12px 17px;
+        border-radius: 0 0 9px 9px;
+        font-size: 9px;
+        break-inside: avoid;
+    }
+
+}

@@ -1,3 +1,4 @@
+
 {% extends "patient/base.html" %}
 
 {% block title %}
@@ -64,11 +65,8 @@ Patient Dashboard
         </span>
 
         <div>
-
             <p>Account status</p>
-
             <h3>Active</h3>
-
         </div>
 
     </article>
@@ -80,11 +78,8 @@ Patient Dashboard
         </span>
 
         <div>
-
             <p>Health assessments</p>
-
             <h3>Not available</h3>
-
         </div>
 
     </article>
@@ -96,11 +91,8 @@ Patient Dashboard
         </span>
 
         <div>
-
             <p>Health reminders</p>
-
             <h3>Not available</h3>
-
         </div>
 
     </article>
@@ -114,64 +106,126 @@ Patient Dashboard
 
     <div class="dashboard-section-heading">
 
-        <h2>Healthcare services</h2>
+        <h2>Healthcare Services</h2>
 
         <p>
-            Explore our planned healthcare modules.
+            Access available healthcare services and
+            explore upcoming features.
         </p>
 
     </div>
 
-    {% set services = [
-
-        ("brain-circuit",
-         "AI Symptom Checker",
-         "Explore possible health conditions."),
-
-        ("message-circle",
-         "Medical AI Chatbot",
-         "Access healthcare information."),
-
-        ("credit-card",
-         "Digital Medical Card",
-         "Organise medical information."),
-
-        ("users",
-         "Family Healthcare",
-         "Coordinate family healthcare."),
-
-        ("scan-text",
-         "Prescription Analysis",
-         "Extract prescription information."),
-
-        ("flask-conical",
-         "Lab Report Analysis",
-         "Organise laboratory results."),
-
-        ("activity",
-         "Recovery Monitoring",
-         "Track recovery progress."),
-
-        ("apple",
-         "Diet & Nutrition",
-         "Explore dietary information."),
-
-        ("bell-ring",
-         "Health Reminders",
-         "Manage healthcare reminders."),
-
-        ("map-pin",
-         "Nearby Hospitals",
-         "Discover healthcare facilities."),
-
-
-        ("chart-no-axes-combined",
-         "Disease Outbreaks",
-         "Explore regional disease trends.")
-
-    ] %}
-
     <div class="dashboard-services">
+
+        <!-- Available: Health History -->
+
+        <a href="{{ url_for('medical_history.index') }}"
+           class="service-card">
+
+            <span class="service-icon">
+                <i data-lucide="history"></i>
+            </span>
+
+            <h3>Health History</h3>
+
+            <p>
+                Manage medical conditions, allergies
+                and personal health records.
+            </p>
+
+            <small>Available</small>
+
+        </a>
+
+
+        <!-- Available: Emergency Contacts -->
+
+        <a href="{{ url_for('emergency_contacts.index') }}"
+           class="service-card">
+
+            <span class="service-icon">
+                <i data-lucide="contact-round"></i>
+            </span>
+
+            <h3>Emergency Contacts</h3>
+
+            <p>
+                Manage trusted contacts for medical
+                emergencies and future SOS assistance.
+            </p>
+
+            <small>Available</small>
+
+        </a>
+
+
+        <!-- Available: Digital Medical Card -->
+
+        <a href="{{ url_for('medical_card.index') }}"
+           class="service-card">
+
+            <span class="service-icon">
+                <i data-lucide="credit-card"></i>
+            </span>
+
+            <h3>Digital Medical Card</h3>
+
+            <p>
+                Access essential medical information,
+                emergency contacts and your
+                downloadable healthcare card.
+            </p>
+
+            <small>Available</small>
+
+        </a>
+
+
+        <!-- Planned Healthcare Services -->
+
+        {% set services = [
+
+            ("brain-circuit",
+             "AI Symptom Checker",
+             "Explore possible health conditions."),
+
+            ("message-circle",
+             "Medical AI Chatbot",
+             "Access healthcare information."),
+
+            ("users",
+             "Family Healthcare",
+             "Coordinate family healthcare."),
+
+            ("scan-text",
+             "Prescription Analysis",
+             "Extract prescription information."),
+
+            ("flask-conical",
+             "Lab Report Analysis",
+             "Organise laboratory results."),
+
+            ("activity",
+             "Recovery Monitoring",
+             "Track recovery progress."),
+
+            ("apple",
+             "Diet & Nutrition",
+             "Explore dietary information."),
+
+            ("bell-ring",
+             "Health Reminders",
+             "Manage healthcare reminders."),
+
+            ("map-pin",
+             "Nearby Hospitals",
+             "Discover healthcare facilities."),
+
+            ("chart-no-axes-combined",
+             "Disease Outbreaks",
+             "Explore regional disease trends.")
+
+        ] %}
 
         {% for icon, title, description in services %}
 
@@ -192,44 +246,7 @@ Patient Dashboard
                 <small>Coming soon</small>
 
             </button>
-            <a href="{{ url_for('emergency_contacts.index') }}"
-   class="service-card">
 
-    <span class="service-icon">
-
-        <i data-lucide="contact-round"></i>
-
-    </span>
-
-    <h3>Emergency Contacts</h3>
-
-    <p>
-        Manage trusted contacts for medical
-        emergencies and future SOS assistance.
-    </p>
-
-    <small>Available</small>
-
-</a>
-            <a href="{{ url_for('medical_history.index') }}"
-   class="service-card">
-
-    <span class="service-icon">
-
-        <i data-lucide="history"></i>
-
-    </span>
-
-    <h3>Health History</h3>
-
-    <p>
-        Manage medical conditions, allergies
-        and personal health records.
-    </p>
-
-    <small>Available</small>
-
-</a>
         {% endfor %}
 
     </div>
@@ -276,6 +293,10 @@ Patient Dashboard
     </article>
 
 </section>
+
+
+<!-- Emergency Contact Information -->
+
 <section class="dashboard-panel">
 
     <div class="dashboard-section-heading">
@@ -290,71 +311,72 @@ Patient Dashboard
 
     {% if primary_contact %}
 
-    <div class="account-grid">
+        <div class="account-grid">
 
-        <div>
+            <div>
 
-            <span>Primary Contact</span>
+                <span>Primary Contact</span>
 
-            <strong>
-                {{ primary_contact.full_name }}
-            </strong>
+                <strong>
+                    {{ primary_contact.full_name }}
+                </strong>
+
+            </div>
+
+            <div>
+
+                <span>Relationship</span>
+
+                <strong>
+                    {{ primary_contact.relationship }}
+                </strong>
+
+            </div>
+
+            <div>
+
+                <span>Mobile Number</span>
+
+                <strong>
+                    +91 {{ primary_contact.phone }}
+                </strong>
+
+            </div>
+
+            <div>
+
+                <span>Total Contacts</span>
+
+                <strong>
+                    {{ emergency_statistics.total }}
+                </strong>
+
+            </div>
 
         </div>
 
-        <div>
+        <a href="tel:+91{{ primary_contact.phone }}"
+           class="btn btn-primary"
+           style="margin-top: 20px;">
 
-            <span>Relationship</span>
+            <i data-lucide="phone-call"></i>
 
-            <strong>
-                {{ primary_contact.relationship }}
-            </strong>
+            Call Primary Contact
 
-        </div>
-
-        <div>
-
-            <span>Mobile Number</span>
-
-            <strong>
-                +91 {{ primary_contact.phone }}
-            </strong>
-
-        </div>
-
-        <div>
-
-            <span>Total Contacts</span>
-
-            <strong>
-                {{ emergency_statistics.total }}
-            </strong>
-
-        </div>
-
-    </div>
-
-    <a href="tel:+91{{ primary_contact.phone }}"
-       class="btn btn-primary"
-       style="margin-top: 20px;">
-
-        <i data-lucide="phone-call"></i>
-
-        Call Primary Contact
-
-    </a>
+        </a>
 
     {% else %}
 
-    <div class="empty-state">
+        <div class="empty-state">
 
-        <i data-lucide="contact-round"></i>
+            <i data-lucide="contact-round"></i>
 
-        <p>
-            You have not added an emergency contact yet.
-        </p>
+            <p>
+                You have not configured a primary
+                emergency contact yet.
+            </p>
 
-    </div>
+        </div>
 
     {% endif %}
 
@@ -369,6 +391,63 @@ Patient Dashboard
     </a>
 
 </section>
+
+
+<!-- Digital Medical Card -->
+
+<section class="dashboard-panel">
+
+    <div class="dashboard-section-heading">
+
+        <h2>My Digital Medical Card</h2>
+
+        <p>
+            Keep your essential medical information
+            available in one convenient card.
+        </p>
+
+    </div>
+
+    <div class="empty-state">
+
+        <i data-lucide="credit-card"></i>
+
+        <h3>Your Medical Card</h3>
+
+        <p>
+            Automatically updated using your profile,
+            medical history and emergency contacts.
+        </p>
+
+    </div>
+
+    <div style="display: flex;
+                flex-wrap: wrap;
+                gap: 12px;
+                margin-top: 20px;">
+
+        <a href="{{ url_for('medical_card.index') }}"
+           class="btn btn-primary">
+
+            <i data-lucide="credit-card"></i>
+
+            View Medical Card
+
+        </a>
+
+        <a href="{{ url_for('medical_card.download') }}"
+           class="btn btn-outline">
+
+            <i data-lucide="download"></i>
+
+            Download PDF
+
+        </a>
+
+    </div>
+
+</section>
+
 
 <!-- Account Information -->
 

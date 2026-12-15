@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -32,6 +33,7 @@
     <div class="sidebar-overlay"
          id="sidebarOverlay"></div>
 
+
     <!-- Sidebar -->
 
     <aside class="sidebar" id="sidebar">
@@ -61,10 +63,12 @@
 
         <nav class="sidebar-nav">
 
+            <!-- Dashboard -->
+
             <a href="{{ url_for('patient.dashboard') }}"
                class="sidebar-link
                {% if request.endpoint == 'patient.dashboard' %}
-               active
+                   active
                {% endif %}">
 
                 <i data-lucide="layout-dashboard"></i>
@@ -72,42 +76,79 @@
                 Dashboard
 
             </a>
-            
+
+
+            <!-- Health History -->
+
             <a href="{{ url_for('medical_history.index') }}"
-   class="sidebar-link
-   {% if request.blueprint == 'medical_history' %}
-   active
-   {% endif %}">
+               class="sidebar-link
+               {% if request.blueprint == 'medical_history' %}
+                   active
+               {% endif %}">
 
-    <i data-lucide="history"></i>
+                <i data-lucide="history"></i>
 
-    Health History
+                Health History
 
-</a>
-<a href="{{ url_for('emergency_contacts.index') }}"
-   class="sidebar-link
-   {% if request.blueprint == 'emergency_contacts' %}
-   active
-   {% endif %}">
+            </a>
 
-    <i data-lucide="contact-round"></i>
 
-    Emergency Contacts
+            <!-- Emergency Contacts -->
 
-</a>
+            <a href="{{ url_for('emergency_contacts.index') }}"
+               class="sidebar-link
+               {% if request.blueprint == 'emergency_contacts' %}
+                   active
+               {% endif %}">
+
+                <i data-lucide="contact-round"></i>
+
+                Emergency Contacts
+
+            </a>
+
+
+            <!-- Digital Medical Card -->
+
+            <a href="{{ url_for('medical_card.index') }}"
+               class="sidebar-link
+               {% if request.blueprint == 'medical_card' %}
+                   active
+               {% endif %}">
+
+                <i data-lucide="credit-card"></i>
+
+                Digital Medical Card
+
+            </a>
+
+
+            <!-- Upcoming Modules -->
+
+            <div class="sidebar-label">
+                UPCOMING MODULES
+            </div>
 
             {% set menu_items = [
 
                 ("brain-circuit", "AI Symptom Checker"),
+
                 ("message-circle", "Medical AI Chatbot"),
-                ("credit-card", "Digital Medical Card"),
+
                 ("users", "Family Healthcare"),
+
                 ("scan-text", "Prescriptions"),
+
                 ("flask-conical", "Lab Reports"),
+
                 ("activity", "Recovery Monitoring"),
+
                 ("apple", "Diet & Nutrition"),
+
                 ("bell-ring", "Health Reminders"),
+
                 ("map-pin", "Nearby Hospitals"),
+
                 ("chart-no-axes-combined", "Disease Outbreaks")
 
             ] %}
@@ -126,10 +167,17 @@
 
             {% endfor %}
 
+
+            <!-- Account Section -->
+
+            <div class="sidebar-label">
+                ACCOUNT
+            </div>
+
             <a href="{{ url_for('patient.profile') }}"
                class="sidebar-link
                {% if request.endpoint == 'patient.profile' %}
-               active
+                   active
                {% endif %}">
 
                 <i data-lucide="user-round"></i>
@@ -149,6 +197,9 @@
             </button>
 
         </nav>
+
+
+        <!-- Logout -->
 
         <div class="sidebar-bottom">
 
@@ -253,6 +304,8 @@
             {% block content %}{% endblock %}
 
 
+            <!-- Footer -->
+
             <footer class="dashboard-footer">
 
                 ArogyaMitra AI — Academic Healthcare Project
@@ -296,6 +349,8 @@
 
     </dialog>
 
+
+    <!-- JavaScript -->
 
     <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js">
     </script>

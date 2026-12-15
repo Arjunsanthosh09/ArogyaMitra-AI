@@ -519,3 +519,24 @@ def validate_emergency_contact(form):
     }
 
     return errors, data
+
+def validate_medical_card(form):
+
+    errors = {}
+
+    emergency_notes = form.get(
+        "emergency_notes", ""
+    ).strip()
+
+    if len(emergency_notes) > 2000:
+
+        errors["emergency_notes"] = (
+            "Emergency notes cannot exceed "
+            "2000 characters."
+        )
+
+    data = {
+        "emergency_notes": emergency_notes or None
+    }
+
+    return errors, data

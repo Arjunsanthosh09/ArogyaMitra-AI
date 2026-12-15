@@ -1,0 +1,503 @@
+{% extends "patient/base.html" %}
+
+{% block title %}
+Digital Medical Card | ArogyaMitra AI
+{% endblock %}
+
+{% block page_title %}
+Digital Medical Card
+{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet"
+      href="{{ url_for('static', filename='css/medical_card.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<section class="mc-banner mc-no-print">
+
+    <div>
+        <span class="section-label">
+            PERSONAL HEALTH IDENTITY
+        </span>
+
+        <h1>Digital Medical Card</h1>
+
+        <p>
+            Your essential medical information,
+            securely organised in one place.
+        </p>
+    </div>
+
+    <div class="mc-actions">
+
+        <a href="{{ url_for('medical_card.download') }}"
+           class="btn btn-primary">
+            <i data-lucide="download"></i>
+            Download PDF
+        </a>
+
+        <button type="button"
+                id="printMedicalCard"
+                class="btn btn-outline">
+            <i data-lucide="printer"></i>
+            Print Card
+        </button>
+
+    </div>
+
+</section>
+
+
+<div class="mc-layout">
+
+    <article class="mc-card" id="digitalMedicalCard">
+
+        <!-- Brand Header -->
+
+        <header class="mc-card-header">
+
+            <div class="mc-brand">
+
+                <div class="mc-logo">
+                    <i data-lucide="heart-pulse"></i>
+                </div>
+
+                <div>
+                    <h2>ArogyaMitra AI</h2>
+                    <span>DIGITAL MEDICAL CARD</span>
+                </div>
+
+            </div>
+
+            <span class="mc-header-label">
+                Personal Health Record
+            </span>
+
+        </header>
+
+
+        <div class="mc-card-body">
+
+            <!-- Patient Identity -->
+
+            <section class="mc-identity">
+
+                <div class="mc-avatar">
+                    <i data-lucide="user-round"></i>
+                </div>
+
+                <div class="mc-patient-name">
+
+                    <h2>{{ card.patient.full_name }}</h2>
+
+                    <span class="mc-id">
+                        ID: {{ card.card_id }}
+                    </span>
+
+                    <p>
+                        <i data-lucide="map-pin"></i>
+
+                        {% if card.patient.district %}
+                            {{ card.patient.district }}, Kerala
+                        {% else %}
+                            District not provided
+                        {% endif %}
+                    </p>
+
+                </div>
+
+                <div class="mc-blood-group">
+
+                    <small>Blood Group</small>
+
+                    <div>
+                        <i data-lucide="droplet"></i>
+
+                        <strong>
+                            {{ card.patient.blood_group or "N/A" }}
+                        </strong>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Personal Details -->
+
+            <section class="mc-information-grid">
+
+                <div class="mc-detail">
+
+                    <i data-lucide="calendar-days"></i>
+
+                    <div>
+                        <span>Date of Birth</span>
+
+                        <strong>
+                            {% if card.patient.date_of_birth %}
+                                {{ card.patient.date_of_birth.strftime("%d %B %Y") }}
+                            {% else %}
+                                Not provided
+                            {% endif %}
+                        </strong>
+                    </div>
+
+                </div>
+
+                <div class="mc-detail">
+
+                    <i data-lucide="user-round"></i>
+
+                    <div>
+                        <span>Age</span>
+
+                        <strong>
+                            {% if card.age is not none %}
+                                {{ card.age }} years
+                            {% else %}
+                                Not provided
+                            {% endif %}
+                        </strong>
+                    </div>
+
+                </div>
+
+                <div class="mc-detail">
+
+                    <i data-lucide="users"></i>
+
+                    <div>
+                        <span>Sex</span>
+
+                        <strong>
+                            {{ (card.patient.sex or "Not provided") | title }}
+                        </strong>
+                    </div>
+
+                </div>
+
+                <div class="mc-detail">
+
+                    <i data-lucide="languages"></i>
+
+                    <div>
+                        <span>Preferred Language</span>
+
+                        <strong>
+                            {% if card.patient.preferred_language == "ml" %}
+                                Malayalam
+                            {% elif card.patient.preferred_language == "en" %}
+                                English
+                            {% else %}
+                                Not provided
+                            {% endif %}
+                        </strong>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Medical Information -->
+
+            {% set medical_sections = [
+                (
+                    "stethoscope",
+                    "Reported Medical Conditions",
+                    card.conditions,
+                    "No conditions reported.",
+                    ""
+                ),
+                (
+                    "shield-alert",
+                    "Reported Allergies",
+                    card.allergies,
+                    "No allergies reported.",
+                    "mc-allergies"
+                ),
+                (
+                    "pill",
+                    "Reported Medications",
+                    card.medications,
+                    "No medications reported.",
+                    ""
+                )
+            ] %}
+
+            <div class="mc-medical-sections">
+
+                {% for icon, heading, records, empty_message, css_class in medical_sections %}
+
+                <section class="mc-data-section {{ css_class }}">
+
+                    <div class="mc-section-icon">
+                        <i data-lucide="{{ icon }}"></i>
+                    </div>
+
+                    <div class="mc-section-content">
+
+                        <h3>{{ heading }}</h3>
+
+                        {% if records %}
+
+                            <div class="mc-tags">
+
+                                {% for record in records %}
+
+                                <span class="mc-tag">
+
+                                    {{ record.title }}
+
+                                    <small>
+                                        ({{ record.status | title }})
+                                    </small>
+
+                                </span>
+
+                                {% endfor %}
+
+                            </div>
+
+                        {% else %}
+
+                            <p>{{ empty_message }}</p>
+
+                        {% endif %}
+
+                    </div>
+
+                </section>
+
+                {% endfor %}
+
+            </div>
+
+
+            <!-- Emergency Information -->
+
+            <div class="mc-emergency-grid">
+
+                <section class="mc-emergency-box">
+
+                    <div class="mc-box-heading">
+
+                        <i data-lucide="phone-call"></i>
+
+                        <h3>Primary Emergency Contact</h3>
+
+                    </div>
+
+                    <div class="mc-box-body">
+
+                        {% if card.primary_contact %}
+
+                        <dl class="mc-contact-details">
+
+                            <dt>Name</dt>
+                            <dd>{{ card.primary_contact.full_name }}</dd>
+
+                            <dt>Relationship</dt>
+                            <dd>{{ card.primary_contact.relationship }}</dd>
+
+                            <dt>Mobile</dt>
+                            <dd>
+                                <a href="tel:+91{{ card.primary_contact.phone }}">
+                                    +91 {{ card.primary_contact.phone }}
+                                </a>
+                            </dd>
+
+                            {% if card.primary_contact.alternate_phone %}
+
+                            <dt>Alternative</dt>
+                            <dd>
+                                +91 {{ card.primary_contact.alternate_phone }}
+                            </dd>
+
+                            {% endif %}
+
+                        </dl>
+
+                        {% else %}
+
+                        <p>
+                            No primary emergency contact configured.
+                        </p>
+
+                        {% endif %}
+
+                    </div>
+
+                </section>
+
+
+                <section class="mc-emergency-box">
+
+                    <div class="mc-box-heading">
+
+                        <i data-lucide="file-text"></i>
+
+                        <h3>Emergency Notes</h3>
+
+                    </div>
+
+                    <div class="mc-box-body">
+
+                        <p class="mc-notes">{{ card.emergency_notes or "No emergency notes provided." }}</p>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+
+            <!-- Verification Disclaimer -->
+
+            <section class="mc-verification">
+
+                <div>
+                    <i data-lucide="shield-check"></i>
+
+                    <strong>
+                        Self-reported information.
+                        Not medically verified.
+                    </strong>
+                </div>
+
+                <p>
+                    Missing records do not establish the absence
+                    of a medical condition or allergy.
+                </p>
+
+            </section>
+
+        </div>
+
+
+        <!-- Footer -->
+
+        <footer class="mc-card-footer">
+
+            <span>
+                <strong>ArogyaMitra AI</strong>
+                — Academic Healthcare Project
+            </span>
+
+            <span>
+                Generated:
+                {{ card.generated_at.strftime("%d %B %Y, %I:%M %p") }}
+            </span>
+
+        </footer>
+
+    </article>
+
+
+    <!-- Management Sidebar -->
+
+    <aside class="mc-sidebar mc-no-print">
+
+        <section class="mc-panel">
+
+            <div class="mc-panel-icon">
+                <i data-lucide="settings"></i>
+            </div>
+
+            <h3>Manage Medical Card</h3>
+
+            <p>
+                Keep your personal and medical
+                information up to date.
+            </p>
+
+            <div class="mc-management-links">
+
+                <a href="{{ url_for('patient.profile') }}">
+                    <i data-lucide="user-round"></i>
+                    Update Profile
+                    <i data-lucide="chevron-right"></i>
+                </a>
+
+                <a href="{{ url_for('medical_history.index') }}">
+                    <i data-lucide="history"></i>
+                    Medical History
+                    <i data-lucide="chevron-right"></i>
+                </a>
+
+                <a href="{{ url_for('emergency_contacts.index') }}">
+                    <i data-lucide="contact-round"></i>
+                    Emergency Contacts
+                    <i data-lucide="chevron-right"></i>
+                </a>
+
+                <a href="{{ url_for('medical_card.edit') }}">
+                    <i data-lucide="pencil"></i>
+                    Edit Emergency Notes
+                    <i data-lucide="chevron-right"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <section class="mc-panel">
+
+            <div class="mc-panel-icon">
+                <i data-lucide="refresh-cw"></i>
+            </div>
+
+            <h3>Automatic Updates</h3>
+
+            <p>
+                Your card retrieves the latest saved
+                information whenever it is opened
+                or downloaded.
+            </p>
+
+            <span class="mc-status">
+                <i data-lucide="check-circle"></i>
+                Dynamic Information Enabled
+            </span>
+
+        </section>
+
+
+        <section class="mc-panel mc-privacy-panel">
+
+            <div class="mc-panel-icon">
+                <i data-lucide="lock-keyhole"></i>
+            </div>
+
+            <h3>Privacy & Security</h3>
+
+            <p>
+                Your online medical card is protected
+                by patient authentication.
+            </p>
+
+            <p>
+                Downloaded and printed copies contain
+                private medical information.
+                Store and share them carefully.
+            </p>
+
+        </section>
+
+    </aside>
+
+</div>
+
+{% endblock %}
+
+
+{% block extra_js %}
+
+<script src="{{ url_for('static', filename='js/medical_card.js') }}">
+</script>
+
+{% endblock %}

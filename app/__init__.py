@@ -6,7 +6,7 @@ from app.config import Config
 from app.routes.emergency_contacts import (
     emergency_contacts_bp
 )
-
+from app.routes.medical_card import medical_card_bp
 from app.extensions import (
     csrf,
     login_manager,
@@ -30,6 +30,7 @@ def create_app():
             "SECRET_KEY is missing from the .env file"
         )
     app.register_blueprint(emergency_contacts_bp)
+    app.register_blueprint(medical_card_bp)
     # Session configuration
     app.register_blueprint(medical_history_bp)
     app.config["PERMANENT_SESSION_LIFETIME"] = (
