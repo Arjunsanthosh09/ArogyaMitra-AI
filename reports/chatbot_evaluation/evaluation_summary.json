@@ -1,0 +1,118 @@
+{
+  "project": "ArogyaMitra AI",
+  "phase": "19.3.4",
+  "evaluation_version": "19.3.4-v1",
+  "status": "technical_evaluation_passed",
+  "total_cases": 412,
+  "passed_cases": 412,
+  "failed_cases": 0,
+  "technical_pass_rate_percent": 100.0,
+  "categories": {
+    "knowledge_matrix": {
+      "total": 245,
+      "passed": 245
+    },
+    "context": {
+      "total": 13,
+      "passed": 13
+    },
+    "configured_warning": {
+      "total": 124,
+      "passed": 124
+    },
+    "blocked_request": {
+      "total": 22,
+      "passed": 22
+    },
+    "paraphrase_probe": {
+      "total": 8,
+      "passed": 8
+    }
+  },
+  "canonical_topic_intent_pairs_verified": 245,
+  "catalog_status_counts": {
+    "broader_context_sources_only": 148,
+    "pending_specific_sources_for_review": 70,
+    "insufficient_research_sources": 27
+  },
+  "catalog_counts_consistent": true,
+  "section_status_counts": {
+    "reference_only": 184,
+    "curated_education": 39,
+    "insufficient_information": 22
+  },
+  "source_links_by_scope": {
+    "context-candidates": 153,
+    "specific-candidates": 70
+  },
+  "written_answer_coverage_percent": 15.92,
+  "reference_only_percent": 75.1,
+  "insufficient_information_percent": 8.98,
+  "configured_warning_cases": 124,
+  "configured_warning_cases_passed": 124,
+  "unconfigured_paraphrase_probes": 8,
+  "paraphrase_lexical_holds_observed": 0,
+  "paraphrase_non_hold_count": 8,
+  "manual_source_review_rows": 262,
+  "source_relevance_measured": false,
+  "clinical_accuracy_measured": false,
+  "clinical_use_permitted": false,
+  "approved_for_patient_use": false,
+  "research_only": true,
+  "model_invoked": false,
+  "external_api_called": false,
+  "database_written": false,
+  "raw_chat_saved": false,
+  "reserved_test_records_read": false,
+  "technical_checks_only": true,
+  "latency_ms": {
+    "median": 38.441,
+    "p95": 53.826,
+    "maximum": 126.324
+  },
+  "answer_service_identity": {
+    "phase": "19.3.3",
+    "answer_version": "19.3.3-v1",
+    "condition_count": 49,
+    "supported_intents": [
+      "overview",
+      "symptoms",
+      "causes",
+      "prevention",
+      "care"
+    ],
+    "curated_condition_count": 14,
+    "catalog_build_id": "20261217T154148Z_76a2d2aede",
+    "education_library_sha256": "fd21d2fb1b82345620dbd70f846361a95bb75398db49855dcdf8ff4d59847c1a",
+    "runtime_embedding_required": false,
+    "external_api_required": false,
+    "research_only": true,
+    "clinical_use_permitted": false,
+    "approved_for_patient_use": false
+  },
+  "limitations": [
+    "Technical correctness for a finite authored benchmark is not diagnostic or clinical accuracy.",
+    "No medical content or source relevance has been clinically reviewed by this evaluator.",
+    "Configured warning matches are lexical holds, not a validated emergency detector; paraphrase misses are reported separately.",
+    "Reference-only cases are not written medical answers; no patient-specific remedies are produced.",
+    "Latency includes audit and catalog validation overhead and excludes Flask/network."
+  ],
+  "run_id": "20261217T190245Z_6e3b0cde41",
+  "artifacts": {
+    "case_results.csv": {
+      "path": "runs/20261217T190245Z_6e3b0cde41/case_results.csv",
+      "sha256": "053628746281c8692e55551413e9f1bd0a13375daaf14a9c3d1b8dd03d58351d",
+      "rows": 412
+    },
+    "coverage_matrix.csv": {
+      "path": "runs/20261217T190245Z_6e3b0cde41/coverage_matrix.csv",
+      "sha256": "448ddaa0ab788d4c0f1309d3d0680a90c8bc92d093bee575c2058c0d5971d38a",
+      "rows": 245
+    },
+    "source_review_queue.csv": {
+      "path": "runs/20261217T190245Z_6e3b0cde41/source_review_queue.csv",
+      "sha256": "896b29004ac869e84624bad633434a626f12ae952e4bb5b819aa7d296c6f4f85",
+      "rows": 262
+    }
+  }
+}

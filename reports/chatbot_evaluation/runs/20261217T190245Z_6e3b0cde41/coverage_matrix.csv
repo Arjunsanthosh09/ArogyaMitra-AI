@@ -1,0 +1,246 @@
+﻿condition,intent,status,education_scope,curated_sources,catalog_links,catalog_status,review_status
+Acute COPD exacerbation / infection,overview,reference_only,,0,1,broader_context_sources_only,pending
+Acute COPD exacerbation / infection,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+Acute COPD exacerbation / infection,causes,reference_only,,0,1,broader_context_sources_only,pending
+Acute COPD exacerbation / infection,prevention,reference_only,,0,1,broader_context_sources_only,pending
+Acute COPD exacerbation / infection,care,reference_only,,0,1,broader_context_sources_only,pending
+Acute dystonic reactions,overview,reference_only,,0,1,broader_context_sources_only,pending
+Acute dystonic reactions,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+Acute dystonic reactions,causes,reference_only,,0,1,broader_context_sources_only,pending
+Acute dystonic reactions,prevention,reference_only,,0,1,broader_context_sources_only,pending
+Acute dystonic reactions,care,reference_only,,0,1,broader_context_sources_only,pending
+Acute laryngitis,overview,curated_education,broader_background,1,1,broader_context_sources_only,pending
+Acute laryngitis,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+Acute laryngitis,causes,reference_only,,0,1,broader_context_sources_only,pending
+Acute laryngitis,prevention,curated_education,broader_background,1,1,broader_context_sources_only,pending
+Acute laryngitis,care,curated_education,broader_background,1,1,broader_context_sources_only,pending
+Acute otitis media,overview,reference_only,,0,1,broader_context_sources_only,pending
+Acute otitis media,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+Acute otitis media,causes,reference_only,,0,1,broader_context_sources_only,pending
+Acute otitis media,prevention,reference_only,,0,1,broader_context_sources_only,pending
+Acute otitis media,care,reference_only,,0,1,broader_context_sources_only,pending
+Acute pulmonary edema,overview,reference_only,,0,1,broader_context_sources_only,pending
+Acute pulmonary edema,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+Acute pulmonary edema,causes,reference_only,,0,1,broader_context_sources_only,pending
+Acute pulmonary edema,prevention,reference_only,,0,1,broader_context_sources_only,pending
+Acute pulmonary edema,care,reference_only,,0,1,broader_context_sources_only,pending
+Acute rhinosinusitis,overview,curated_education,specific,1,1,broader_context_sources_only,pending
+Acute rhinosinusitis,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+Acute rhinosinusitis,causes,reference_only,,0,1,broader_context_sources_only,pending
+Acute rhinosinusitis,prevention,curated_education,specific,1,1,broader_context_sources_only,pending
+Acute rhinosinusitis,care,curated_education,specific,1,1,broader_context_sources_only,pending
+Allergic sinusitis,overview,reference_only,,0,1,broader_context_sources_only,pending
+Allergic sinusitis,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+Allergic sinusitis,causes,reference_only,,0,1,broader_context_sources_only,pending
+Allergic sinusitis,prevention,reference_only,,0,1,broader_context_sources_only,pending
+Allergic sinusitis,care,reference_only,,0,1,broader_context_sources_only,pending
+Anaphylaxis,overview,curated_education,specific,1,1,pending_specific_sources_for_review,pending
+Anaphylaxis,symptoms,reference_only,,0,1,pending_specific_sources_for_review,pending
+Anaphylaxis,causes,reference_only,,0,1,pending_specific_sources_for_review,pending
+Anaphylaxis,prevention,curated_education,specific,1,1,pending_specific_sources_for_review,pending
+Anaphylaxis,care,curated_education,specific,1,1,pending_specific_sources_for_review,pending
+Anemia,overview,curated_education,specific,1,1,pending_specific_sources_for_review,pending
+Anemia,symptoms,reference_only,,0,1,pending_specific_sources_for_review,pending
+Anemia,causes,reference_only,,0,1,pending_specific_sources_for_review,pending
+Anemia,prevention,reference_only,,0,1,pending_specific_sources_for_review,pending
+Anemia,care,curated_education,specific,1,1,pending_specific_sources_for_review,pending
+Atrial fibrillation,overview,curated_education,specific,1,1,pending_specific_sources_for_review,pending
+Atrial fibrillation,symptoms,reference_only,,0,1,pending_specific_sources_for_review,pending
+Atrial fibrillation,causes,reference_only,,0,1,pending_specific_sources_for_review,pending
+Atrial fibrillation,prevention,curated_education,specific,1,1,pending_specific_sources_for_review,pending
+Atrial fibrillation,care,curated_education,specific,1,1,pending_specific_sources_for_review,pending
+Boerhaave,overview,insufficient_information,,0,0,insufficient_research_sources,no_source
+Boerhaave,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+Boerhaave,causes,reference_only,,0,1,broader_context_sources_only,pending
+Boerhaave,prevention,reference_only,,0,1,broader_context_sources_only,pending
+Boerhaave,care,reference_only,,0,1,broader_context_sources_only,pending
+Bronchiectasis,overview,reference_only,,0,1,broader_context_sources_only,pending
+Bronchiectasis,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+Bronchiectasis,causes,reference_only,,0,1,broader_context_sources_only,pending
+Bronchiectasis,prevention,reference_only,,0,1,broader_context_sources_only,pending
+Bronchiectasis,care,reference_only,,0,1,broader_context_sources_only,pending
+Bronchiolitis,overview,reference_only,,0,1,broader_context_sources_only,pending
+Bronchiolitis,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+Bronchiolitis,causes,reference_only,,0,1,broader_context_sources_only,pending
+Bronchiolitis,prevention,reference_only,,0,1,broader_context_sources_only,pending
+Bronchiolitis,care,reference_only,,0,1,broader_context_sources_only,pending
+Bronchitis,overview,curated_education,broader_background,1,2,broader_context_sources_only,pending
+Bronchitis,symptoms,reference_only,,0,2,broader_context_sources_only,pending
+Bronchitis,causes,reference_only,,0,2,broader_context_sources_only,pending
+Bronchitis,prevention,curated_education,broader_background,1,2,broader_context_sources_only,pending
+Bronchitis,care,curated_education,broader_background,1,2,broader_context_sources_only,pending
+Bronchospasm / acute asthma exacerbation,overview,reference_only,,0,1,broader_context_sources_only,pending
+Bronchospasm / acute asthma exacerbation,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+Bronchospasm / acute asthma exacerbation,causes,reference_only,,0,1,broader_context_sources_only,pending
+Bronchospasm / acute asthma exacerbation,prevention,reference_only,,0,1,broader_context_sources_only,pending
+Bronchospasm / acute asthma exacerbation,care,reference_only,,0,1,broader_context_sources_only,pending
+Chagas,overview,reference_only,,0,1,pending_specific_sources_for_review,pending
+Chagas,symptoms,reference_only,,0,1,pending_specific_sources_for_review,pending
+Chagas,causes,reference_only,,0,1,pending_specific_sources_for_review,pending
+Chagas,prevention,reference_only,,0,1,pending_specific_sources_for_review,pending
+Chagas,care,reference_only,,0,1,pending_specific_sources_for_review,pending
+Chronic rhinosinusitis,overview,curated_education,specific,1,1,broader_context_sources_only,pending
+Chronic rhinosinusitis,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+Chronic rhinosinusitis,causes,reference_only,,0,1,broader_context_sources_only,pending
+Chronic rhinosinusitis,prevention,curated_education,specific,1,1,broader_context_sources_only,pending
+Chronic rhinosinusitis,care,curated_education,specific,1,1,broader_context_sources_only,pending
+Cluster headache,overview,reference_only,,0,1,broader_context_sources_only,pending
+Cluster headache,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+Cluster headache,causes,reference_only,,0,1,broader_context_sources_only,pending
+Cluster headache,prevention,reference_only,,0,1,broader_context_sources_only,pending
+Cluster headache,care,reference_only,,0,1,broader_context_sources_only,pending
+Croup,overview,reference_only,,0,1,pending_specific_sources_for_review,pending
+Croup,symptoms,reference_only,,0,1,pending_specific_sources_for_review,pending
+Croup,causes,reference_only,,0,1,pending_specific_sources_for_review,pending
+Croup,prevention,reference_only,,0,1,pending_specific_sources_for_review,pending
+Croup,care,reference_only,,0,1,pending_specific_sources_for_review,pending
+Ebola,overview,reference_only,,0,1,pending_specific_sources_for_review,pending
+Ebola,symptoms,reference_only,,0,1,pending_specific_sources_for_review,pending
+Ebola,causes,reference_only,,0,1,pending_specific_sources_for_review,pending
+Ebola,prevention,reference_only,,0,1,pending_specific_sources_for_review,pending
+Ebola,care,reference_only,,0,1,pending_specific_sources_for_review,pending
+Epiglottitis,overview,insufficient_information,,0,0,insufficient_research_sources,no_source
+Epiglottitis,symptoms,insufficient_information,,0,0,insufficient_research_sources,no_source
+Epiglottitis,causes,insufficient_information,,0,0,insufficient_research_sources,no_source
+Epiglottitis,prevention,insufficient_information,,0,0,insufficient_research_sources,no_source
+Epiglottitis,care,insufficient_information,,0,0,insufficient_research_sources,no_source
+GERD,overview,curated_education,specific,1,1,pending_specific_sources_for_review,pending
+GERD,symptoms,reference_only,,0,1,pending_specific_sources_for_review,pending
+GERD,causes,reference_only,,0,1,pending_specific_sources_for_review,pending
+GERD,prevention,reference_only,,0,1,pending_specific_sources_for_review,pending
+GERD,care,curated_education,specific,1,1,pending_specific_sources_for_review,pending
+Guillain-Barré syndrome,overview,reference_only,,0,1,pending_specific_sources_for_review,pending
+Guillain-Barré syndrome,symptoms,reference_only,,0,1,pending_specific_sources_for_review,pending
+Guillain-Barré syndrome,causes,reference_only,,0,1,pending_specific_sources_for_review,pending
+Guillain-Barré syndrome,prevention,reference_only,,0,1,pending_specific_sources_for_review,pending
+Guillain-Barré syndrome,care,reference_only,,0,1,pending_specific_sources_for_review,pending
+HIV (initial infection),overview,reference_only,,0,1,broader_context_sources_only,pending
+HIV (initial infection),symptoms,reference_only,,0,1,broader_context_sources_only,pending
+HIV (initial infection),causes,reference_only,,0,1,broader_context_sources_only,pending
+HIV (initial infection),prevention,reference_only,,0,1,broader_context_sources_only,pending
+HIV (initial infection),care,reference_only,,0,1,broader_context_sources_only,pending
+Influenza,overview,curated_education,specific,1,0,insufficient_research_sources,pending
+Influenza,symptoms,insufficient_information,,0,0,insufficient_research_sources,no_source
+Influenza,causes,insufficient_information,,0,0,insufficient_research_sources,no_source
+Influenza,prevention,curated_education,specific,1,0,insufficient_research_sources,pending
+Influenza,care,curated_education,specific,1,0,insufficient_research_sources,pending
+Inguinal hernia,overview,reference_only,,0,1,broader_context_sources_only,pending
+Inguinal hernia,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+Inguinal hernia,causes,reference_only,,0,1,broader_context_sources_only,pending
+Inguinal hernia,prevention,reference_only,,0,1,broader_context_sources_only,pending
+Inguinal hernia,care,reference_only,,0,1,broader_context_sources_only,pending
+Larygospasm,overview,insufficient_information,,0,0,insufficient_research_sources,no_source
+Larygospasm,symptoms,insufficient_information,,0,0,insufficient_research_sources,no_source
+Larygospasm,causes,insufficient_information,,0,0,insufficient_research_sources,no_source
+Larygospasm,prevention,insufficient_information,,0,0,insufficient_research_sources,no_source
+Larygospasm,care,insufficient_information,,0,0,insufficient_research_sources,no_source
+Localized edema,overview,reference_only,,0,1,broader_context_sources_only,pending
+Localized edema,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+Localized edema,causes,reference_only,,0,1,broader_context_sources_only,pending
+Localized edema,prevention,reference_only,,0,1,broader_context_sources_only,pending
+Localized edema,care,reference_only,,0,1,broader_context_sources_only,pending
+Myasthenia gravis,overview,reference_only,,0,1,pending_specific_sources_for_review,pending
+Myasthenia gravis,symptoms,reference_only,,0,1,pending_specific_sources_for_review,pending
+Myasthenia gravis,causes,reference_only,,0,1,pending_specific_sources_for_review,pending
+Myasthenia gravis,prevention,reference_only,,0,1,pending_specific_sources_for_review,pending
+Myasthenia gravis,care,reference_only,,0,1,pending_specific_sources_for_review,pending
+Myocarditis,overview,insufficient_information,,0,0,insufficient_research_sources,no_source
+Myocarditis,symptoms,insufficient_information,,0,0,insufficient_research_sources,no_source
+Myocarditis,causes,insufficient_information,,0,0,insufficient_research_sources,no_source
+Myocarditis,prevention,insufficient_information,,0,0,insufficient_research_sources,no_source
+Myocarditis,care,insufficient_information,,0,0,insufficient_research_sources,no_source
+PSVT,overview,insufficient_information,,0,0,insufficient_research_sources,no_source
+PSVT,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+PSVT,causes,reference_only,,0,1,broader_context_sources_only,pending
+PSVT,prevention,reference_only,,0,1,broader_context_sources_only,pending
+PSVT,care,reference_only,,0,1,broader_context_sources_only,pending
+Pancreatic neoplasm,overview,reference_only,,0,1,broader_context_sources_only,pending
+Pancreatic neoplasm,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+Pancreatic neoplasm,causes,reference_only,,0,1,broader_context_sources_only,pending
+Pancreatic neoplasm,prevention,reference_only,,0,1,broader_context_sources_only,pending
+Pancreatic neoplasm,care,reference_only,,0,1,broader_context_sources_only,pending
+Panic attack,overview,reference_only,,0,1,broader_context_sources_only,pending
+Panic attack,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+Panic attack,causes,reference_only,,0,1,broader_context_sources_only,pending
+Panic attack,prevention,reference_only,,0,1,broader_context_sources_only,pending
+Panic attack,care,reference_only,,0,1,broader_context_sources_only,pending
+Pericarditis,overview,reference_only,,0,1,broader_context_sources_only,pending
+Pericarditis,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+Pericarditis,causes,reference_only,,0,1,broader_context_sources_only,pending
+Pericarditis,prevention,reference_only,,0,1,broader_context_sources_only,pending
+Pericarditis,care,reference_only,,0,1,broader_context_sources_only,pending
+Pneumonia,overview,curated_education,specific,1,1,pending_specific_sources_for_review,pending
+Pneumonia,symptoms,reference_only,,0,1,pending_specific_sources_for_review,pending
+Pneumonia,causes,reference_only,,0,1,pending_specific_sources_for_review,pending
+Pneumonia,prevention,curated_education,specific,1,1,pending_specific_sources_for_review,pending
+Pneumonia,care,curated_education,specific,1,1,pending_specific_sources_for_review,pending
+Possible NSTEMI / STEMI,overview,insufficient_information,,0,0,insufficient_research_sources,no_source
+Possible NSTEMI / STEMI,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+Possible NSTEMI / STEMI,causes,reference_only,,0,1,broader_context_sources_only,pending
+Possible NSTEMI / STEMI,prevention,insufficient_information,,0,0,insufficient_research_sources,no_source
+Possible NSTEMI / STEMI,care,reference_only,,0,1,broader_context_sources_only,pending
+Pulmonary embolism,overview,reference_only,,0,1,pending_specific_sources_for_review,pending
+Pulmonary embolism,symptoms,reference_only,,0,1,pending_specific_sources_for_review,pending
+Pulmonary embolism,causes,reference_only,,0,1,pending_specific_sources_for_review,pending
+Pulmonary embolism,prevention,reference_only,,0,1,pending_specific_sources_for_review,pending
+Pulmonary embolism,care,reference_only,,0,1,pending_specific_sources_for_review,pending
+Pulmonary neoplasm,overview,reference_only,,0,1,broader_context_sources_only,pending
+Pulmonary neoplasm,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+Pulmonary neoplasm,causes,reference_only,,0,1,broader_context_sources_only,pending
+Pulmonary neoplasm,prevention,reference_only,,0,1,broader_context_sources_only,pending
+Pulmonary neoplasm,care,reference_only,,0,1,broader_context_sources_only,pending
+SLE,overview,reference_only,,0,1,broader_context_sources_only,pending
+SLE,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+SLE,causes,reference_only,,0,1,broader_context_sources_only,pending
+SLE,prevention,reference_only,,0,1,broader_context_sources_only,pending
+SLE,care,reference_only,,0,1,broader_context_sources_only,pending
+Sarcoidosis,overview,reference_only,,0,1,pending_specific_sources_for_review,pending
+Sarcoidosis,symptoms,reference_only,,0,1,pending_specific_sources_for_review,pending
+Sarcoidosis,causes,reference_only,,0,1,pending_specific_sources_for_review,pending
+Sarcoidosis,prevention,reference_only,,0,1,pending_specific_sources_for_review,pending
+Sarcoidosis,care,reference_only,,0,1,pending_specific_sources_for_review,pending
+Scombroid food poisoning,overview,reference_only,,0,1,broader_context_sources_only,pending
+Scombroid food poisoning,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+Scombroid food poisoning,causes,reference_only,,0,1,broader_context_sources_only,pending
+Scombroid food poisoning,prevention,reference_only,,0,1,broader_context_sources_only,pending
+Scombroid food poisoning,care,reference_only,,0,1,broader_context_sources_only,pending
+Spontaneous pneumothorax,overview,reference_only,,0,1,broader_context_sources_only,pending
+Spontaneous pneumothorax,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+Spontaneous pneumothorax,causes,reference_only,,0,1,broader_context_sources_only,pending
+Spontaneous pneumothorax,prevention,reference_only,,0,1,broader_context_sources_only,pending
+Spontaneous pneumothorax,care,reference_only,,0,1,broader_context_sources_only,pending
+Spontaneous rib fracture,overview,reference_only,,0,1,broader_context_sources_only,pending
+Spontaneous rib fracture,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+Spontaneous rib fracture,causes,reference_only,,0,1,broader_context_sources_only,pending
+Spontaneous rib fracture,prevention,reference_only,,0,1,broader_context_sources_only,pending
+Spontaneous rib fracture,care,reference_only,,0,1,broader_context_sources_only,pending
+Stable angina,overview,reference_only,,0,1,broader_context_sources_only,pending
+Stable angina,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+Stable angina,causes,reference_only,,0,1,broader_context_sources_only,pending
+Stable angina,prevention,reference_only,,0,1,broader_context_sources_only,pending
+Stable angina,care,reference_only,,0,1,broader_context_sources_only,pending
+Tuberculosis,overview,curated_education,specific,1,1,pending_specific_sources_for_review,pending
+Tuberculosis,symptoms,reference_only,,0,1,pending_specific_sources_for_review,pending
+Tuberculosis,causes,reference_only,,0,1,pending_specific_sources_for_review,pending
+Tuberculosis,prevention,curated_education,specific,1,1,pending_specific_sources_for_review,pending
+Tuberculosis,care,curated_education,specific,1,1,pending_specific_sources_for_review,pending
+URTI,overview,curated_education,broader_background,1,0,insufficient_research_sources,pending
+URTI,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+URTI,causes,insufficient_information,,0,0,insufficient_research_sources,no_source
+URTI,prevention,reference_only,,0,1,broader_context_sources_only,pending
+URTI,care,curated_education,broader_background,1,0,insufficient_research_sources,pending
+Unstable angina,overview,reference_only,,0,1,broader_context_sources_only,pending
+Unstable angina,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+Unstable angina,causes,reference_only,,0,1,broader_context_sources_only,pending
+Unstable angina,prevention,reference_only,,0,1,broader_context_sources_only,pending
+Unstable angina,care,reference_only,,0,1,broader_context_sources_only,pending
+Viral pharyngitis,overview,curated_education,specific,1,1,broader_context_sources_only,pending
+Viral pharyngitis,symptoms,reference_only,,0,1,broader_context_sources_only,pending
+Viral pharyngitis,causes,reference_only,,0,1,broader_context_sources_only,pending
+Viral pharyngitis,prevention,curated_education,specific,1,1,broader_context_sources_only,pending
+Viral pharyngitis,care,curated_education,specific,1,1,broader_context_sources_only,pending
+Whooping cough,overview,curated_education,specific,1,1,pending_specific_sources_for_review,pending
+Whooping cough,symptoms,reference_only,,0,1,pending_specific_sources_for_review,pending
+Whooping cough,causes,reference_only,,0,1,pending_specific_sources_for_review,pending
+Whooping cough,prevention,curated_education,specific,1,1,pending_specific_sources_for_review,pending
+Whooping cough,care,curated_education,specific,1,1,pending_specific_sources_for_review,pending

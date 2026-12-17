@@ -1,0 +1,413 @@
+﻿case_id,category,passed,error_code,expected_condition,expected_intents,expected_status,actual_status,actual_lookup_count,elapsed_ms
+matrix_01_overview,knowledge_matrix,True,,Acute COPD exacerbation / infection,overview,retrieved,research_references_ready,1,39.979
+matrix_01_symptoms,knowledge_matrix,True,,Acute COPD exacerbation / infection,symptoms,retrieved,research_references_ready,1,44.86
+matrix_01_causes,knowledge_matrix,True,,Acute COPD exacerbation / infection,causes,retrieved,research_references_ready,1,43.283
+matrix_01_prevention,knowledge_matrix,True,,Acute COPD exacerbation / infection,prevention,retrieved,research_references_ready,1,57.196
+matrix_01_care,knowledge_matrix,True,,Acute COPD exacerbation / infection,care,retrieved,research_references_ready,1,56.85
+matrix_02_overview,knowledge_matrix,True,,Acute dystonic reactions,overview,retrieved,research_references_ready,1,41.992
+matrix_02_symptoms,knowledge_matrix,True,,Acute dystonic reactions,symptoms,retrieved,research_references_ready,1,46.399
+matrix_02_causes,knowledge_matrix,True,,Acute dystonic reactions,causes,retrieved,research_references_ready,1,49.019
+matrix_02_prevention,knowledge_matrix,True,,Acute dystonic reactions,prevention,retrieved,research_references_ready,1,46.731
+matrix_02_care,knowledge_matrix,True,,Acute dystonic reactions,care,retrieved,research_references_ready,1,39.746
+matrix_03_overview,knowledge_matrix,True,,Acute laryngitis,overview,retrieved,educational_answer_ready,1,40.645
+matrix_03_symptoms,knowledge_matrix,True,,Acute laryngitis,symptoms,retrieved,research_references_ready,1,39.399
+matrix_03_causes,knowledge_matrix,True,,Acute laryngitis,causes,retrieved,research_references_ready,1,44.536
+matrix_03_prevention,knowledge_matrix,True,,Acute laryngitis,prevention,retrieved,educational_answer_ready,1,40.741
+matrix_03_care,knowledge_matrix,True,,Acute laryngitis,care,retrieved,educational_answer_ready,1,38.156
+matrix_04_overview,knowledge_matrix,True,,Acute otitis media,overview,retrieved,research_references_ready,1,40.195
+matrix_04_symptoms,knowledge_matrix,True,,Acute otitis media,symptoms,retrieved,research_references_ready,1,54.675
+matrix_04_causes,knowledge_matrix,True,,Acute otitis media,causes,retrieved,research_references_ready,1,40.423
+matrix_04_prevention,knowledge_matrix,True,,Acute otitis media,prevention,retrieved,research_references_ready,1,36.919
+matrix_04_care,knowledge_matrix,True,,Acute otitis media,care,retrieved,research_references_ready,1,38.353
+matrix_05_overview,knowledge_matrix,True,,Acute pulmonary edema,overview,retrieved,research_references_ready,1,41.147
+matrix_05_symptoms,knowledge_matrix,True,,Acute pulmonary edema,symptoms,retrieved,research_references_ready,1,37.985
+matrix_05_causes,knowledge_matrix,True,,Acute pulmonary edema,causes,retrieved,research_references_ready,1,36.611
+matrix_05_prevention,knowledge_matrix,True,,Acute pulmonary edema,prevention,retrieved,research_references_ready,1,42.534
+matrix_05_care,knowledge_matrix,True,,Acute pulmonary edema,care,retrieved,research_references_ready,1,37.815
+matrix_06_overview,knowledge_matrix,True,,Acute rhinosinusitis,overview,retrieved,educational_answer_ready,1,41.627
+matrix_06_symptoms,knowledge_matrix,True,,Acute rhinosinusitis,symptoms,retrieved,research_references_ready,1,38.029
+matrix_06_causes,knowledge_matrix,True,,Acute rhinosinusitis,causes,retrieved,research_references_ready,1,43.859
+matrix_06_prevention,knowledge_matrix,True,,Acute rhinosinusitis,prevention,retrieved,educational_answer_ready,1,55.949
+matrix_06_care,knowledge_matrix,True,,Acute rhinosinusitis,care,retrieved,educational_answer_ready,1,41.468
+matrix_07_overview,knowledge_matrix,True,,Allergic sinusitis,overview,retrieved,research_references_ready,1,44.769
+matrix_07_symptoms,knowledge_matrix,True,,Allergic sinusitis,symptoms,retrieved,research_references_ready,1,42.865
+matrix_07_causes,knowledge_matrix,True,,Allergic sinusitis,causes,retrieved,research_references_ready,1,43.7
+matrix_07_prevention,knowledge_matrix,True,,Allergic sinusitis,prevention,retrieved,research_references_ready,1,51.753
+matrix_07_care,knowledge_matrix,True,,Allergic sinusitis,care,retrieved,research_references_ready,1,52.269
+matrix_08_overview,knowledge_matrix,True,,Anaphylaxis,overview,retrieved,educational_answer_ready,1,49.419
+matrix_08_symptoms,knowledge_matrix,True,,Anaphylaxis,symptoms,retrieved,research_references_ready,1,40.552
+matrix_08_causes,knowledge_matrix,True,,Anaphylaxis,causes,retrieved,research_references_ready,1,39.034
+matrix_08_prevention,knowledge_matrix,True,,Anaphylaxis,prevention,retrieved,educational_answer_ready,1,39.722
+matrix_08_care,knowledge_matrix,True,,Anaphylaxis,care,retrieved,educational_answer_ready,1,43.948
+matrix_09_overview,knowledge_matrix,True,,Anemia,overview,retrieved,educational_answer_ready,1,41.648
+matrix_09_symptoms,knowledge_matrix,True,,Anemia,symptoms,retrieved,research_references_ready,1,39.927
+matrix_09_causes,knowledge_matrix,True,,Anemia,causes,retrieved,research_references_ready,1,41.033
+matrix_09_prevention,knowledge_matrix,True,,Anemia,prevention,retrieved,research_references_ready,1,40.064
+matrix_09_care,knowledge_matrix,True,,Anemia,care,retrieved,educational_answer_ready,1,41.344
+matrix_10_overview,knowledge_matrix,True,,Atrial fibrillation,overview,retrieved,educational_answer_ready,1,42.918
+matrix_10_symptoms,knowledge_matrix,True,,Atrial fibrillation,symptoms,retrieved,research_references_ready,1,44.812
+matrix_10_causes,knowledge_matrix,True,,Atrial fibrillation,causes,retrieved,research_references_ready,1,41.366
+matrix_10_prevention,knowledge_matrix,True,,Atrial fibrillation,prevention,retrieved,educational_answer_ready,1,38.799
+matrix_10_care,knowledge_matrix,True,,Atrial fibrillation,care,retrieved,educational_answer_ready,1,39.721
+matrix_11_overview,knowledge_matrix,True,,Boerhaave,overview,retrieved,insufficient_information,1,43.024
+matrix_11_symptoms,knowledge_matrix,True,,Boerhaave,symptoms,retrieved,research_references_ready,1,53.237
+matrix_11_causes,knowledge_matrix,True,,Boerhaave,causes,retrieved,research_references_ready,1,39.016
+matrix_11_prevention,knowledge_matrix,True,,Boerhaave,prevention,retrieved,research_references_ready,1,38.388
+matrix_11_care,knowledge_matrix,True,,Boerhaave,care,retrieved,research_references_ready,1,39.604
+matrix_12_overview,knowledge_matrix,True,,Bronchiectasis,overview,retrieved,research_references_ready,1,42.999
+matrix_12_symptoms,knowledge_matrix,True,,Bronchiectasis,symptoms,retrieved,research_references_ready,1,37.772
+matrix_12_causes,knowledge_matrix,True,,Bronchiectasis,causes,retrieved,research_references_ready,1,39.279
+matrix_12_prevention,knowledge_matrix,True,,Bronchiectasis,prevention,retrieved,research_references_ready,1,38.32
+matrix_12_care,knowledge_matrix,True,,Bronchiectasis,care,retrieved,research_references_ready,1,48.432
+matrix_13_overview,knowledge_matrix,True,,Bronchiolitis,overview,retrieved,research_references_ready,1,52.408
+matrix_13_symptoms,knowledge_matrix,True,,Bronchiolitis,symptoms,retrieved,research_references_ready,1,45.402
+matrix_13_causes,knowledge_matrix,True,,Bronchiolitis,causes,retrieved,research_references_ready,1,42.184
+matrix_13_prevention,knowledge_matrix,True,,Bronchiolitis,prevention,retrieved,research_references_ready,1,54.532
+matrix_13_care,knowledge_matrix,True,,Bronchiolitis,care,retrieved,research_references_ready,1,42.371
+matrix_14_overview,knowledge_matrix,True,,Bronchitis,overview,retrieved,educational_answer_ready,1,41.876
+matrix_14_symptoms,knowledge_matrix,True,,Bronchitis,symptoms,retrieved,research_references_ready,1,42.705
+matrix_14_causes,knowledge_matrix,True,,Bronchitis,causes,retrieved,research_references_ready,1,39.221
+matrix_14_prevention,knowledge_matrix,True,,Bronchitis,prevention,retrieved,educational_answer_ready,1,42.409
+matrix_14_care,knowledge_matrix,True,,Bronchitis,care,retrieved,educational_answer_ready,1,42.876
+matrix_15_overview,knowledge_matrix,True,,Bronchospasm / acute asthma exacerbation,overview,retrieved,research_references_ready,1,42.229
+matrix_15_symptoms,knowledge_matrix,True,,Bronchospasm / acute asthma exacerbation,symptoms,retrieved,research_references_ready,1,38.162
+matrix_15_causes,knowledge_matrix,True,,Bronchospasm / acute asthma exacerbation,causes,retrieved,research_references_ready,1,38.4
+matrix_15_prevention,knowledge_matrix,True,,Bronchospasm / acute asthma exacerbation,prevention,retrieved,research_references_ready,1,39.143
+matrix_15_care,knowledge_matrix,True,,Bronchospasm / acute asthma exacerbation,care,retrieved,research_references_ready,1,53.56
+matrix_16_overview,knowledge_matrix,True,,Chagas,overview,retrieved,research_references_ready,1,41.574
+matrix_16_symptoms,knowledge_matrix,True,,Chagas,symptoms,retrieved,research_references_ready,1,36.432
+matrix_16_causes,knowledge_matrix,True,,Chagas,causes,retrieved,research_references_ready,1,38.363
+matrix_16_prevention,knowledge_matrix,True,,Chagas,prevention,retrieved,research_references_ready,1,39.259
+matrix_16_care,knowledge_matrix,True,,Chagas,care,retrieved,research_references_ready,1,42.57
+matrix_17_overview,knowledge_matrix,True,,Chronic rhinosinusitis,overview,retrieved,educational_answer_ready,1,44.954
+matrix_17_symptoms,knowledge_matrix,True,,Chronic rhinosinusitis,symptoms,retrieved,research_references_ready,1,41.145
+matrix_17_causes,knowledge_matrix,True,,Chronic rhinosinusitis,causes,retrieved,research_references_ready,1,42.55
+matrix_17_prevention,knowledge_matrix,True,,Chronic rhinosinusitis,prevention,retrieved,educational_answer_ready,1,44.103
+matrix_17_care,knowledge_matrix,True,,Chronic rhinosinusitis,care,retrieved,educational_answer_ready,1,41.34
+matrix_18_overview,knowledge_matrix,True,,Cluster headache,overview,retrieved,research_references_ready,1,50.569
+matrix_18_symptoms,knowledge_matrix,True,,Cluster headache,symptoms,retrieved,research_references_ready,1,66.771
+matrix_18_causes,knowledge_matrix,True,,Cluster headache,causes,retrieved,research_references_ready,1,50.101
+matrix_18_prevention,knowledge_matrix,True,,Cluster headache,prevention,retrieved,research_references_ready,1,40.179
+matrix_18_care,knowledge_matrix,True,,Cluster headache,care,retrieved,research_references_ready,1,38.311
+matrix_19_overview,knowledge_matrix,True,,Croup,overview,retrieved,research_references_ready,1,40.031
+matrix_19_symptoms,knowledge_matrix,True,,Croup,symptoms,retrieved,research_references_ready,1,40.279
+matrix_19_causes,knowledge_matrix,True,,Croup,causes,retrieved,research_references_ready,1,38.855
+matrix_19_prevention,knowledge_matrix,True,,Croup,prevention,retrieved,research_references_ready,1,37.641
+matrix_19_care,knowledge_matrix,True,,Croup,care,retrieved,research_references_ready,1,42.677
+matrix_20_overview,knowledge_matrix,True,,Ebola,overview,retrieved,research_references_ready,1,44.56
+matrix_20_symptoms,knowledge_matrix,True,,Ebola,symptoms,retrieved,research_references_ready,1,43.559
+matrix_20_causes,knowledge_matrix,True,,Ebola,causes,retrieved,research_references_ready,1,54.577
+matrix_20_prevention,knowledge_matrix,True,,Ebola,prevention,retrieved,research_references_ready,1,40.901
+matrix_20_care,knowledge_matrix,True,,Ebola,care,retrieved,research_references_ready,1,40.331
+matrix_21_overview,knowledge_matrix,True,,Epiglottitis,overview,retrieved,insufficient_information,1,46.219
+matrix_21_symptoms,knowledge_matrix,True,,Epiglottitis,symptoms,retrieved,insufficient_information,1,40.159
+matrix_21_causes,knowledge_matrix,True,,Epiglottitis,causes,retrieved,insufficient_information,1,41.293
+matrix_21_prevention,knowledge_matrix,True,,Epiglottitis,prevention,retrieved,insufficient_information,1,40.523
+matrix_21_care,knowledge_matrix,True,,Epiglottitis,care,retrieved,insufficient_information,1,43.237
+matrix_22_overview,knowledge_matrix,True,,GERD,overview,retrieved,educational_answer_ready,1,42.181
+matrix_22_symptoms,knowledge_matrix,True,,GERD,symptoms,retrieved,research_references_ready,1,43.241
+matrix_22_causes,knowledge_matrix,True,,GERD,causes,retrieved,research_references_ready,1,38.848
+matrix_22_prevention,knowledge_matrix,True,,GERD,prevention,retrieved,research_references_ready,1,40.931
+matrix_22_care,knowledge_matrix,True,,GERD,care,retrieved,educational_answer_ready,1,53.826
+matrix_23_overview,knowledge_matrix,True,,Guillain-Barré syndrome,overview,retrieved,research_references_ready,1,42.909
+matrix_23_symptoms,knowledge_matrix,True,,Guillain-Barré syndrome,symptoms,retrieved,research_references_ready,1,50.966
+matrix_23_causes,knowledge_matrix,True,,Guillain-Barré syndrome,causes,retrieved,research_references_ready,1,50.531
+matrix_23_prevention,knowledge_matrix,True,,Guillain-Barré syndrome,prevention,retrieved,research_references_ready,1,42.866
+matrix_23_care,knowledge_matrix,True,,Guillain-Barré syndrome,care,retrieved,research_references_ready,1,40.049
+matrix_24_overview,knowledge_matrix,True,,HIV (initial infection),overview,retrieved,research_references_ready,1,40.105
+matrix_24_symptoms,knowledge_matrix,True,,HIV (initial infection),symptoms,retrieved,research_references_ready,1,40.701
+matrix_24_causes,knowledge_matrix,True,,HIV (initial infection),causes,retrieved,research_references_ready,1,38.843
+matrix_24_prevention,knowledge_matrix,True,,HIV (initial infection),prevention,retrieved,research_references_ready,1,39.056
+matrix_24_care,knowledge_matrix,True,,HIV (initial infection),care,retrieved,research_references_ready,1,40.666
+matrix_25_overview,knowledge_matrix,True,,Influenza,overview,retrieved,educational_answer_ready,1,39.92
+matrix_25_symptoms,knowledge_matrix,True,,Influenza,symptoms,retrieved,insufficient_information,1,55.231
+matrix_25_causes,knowledge_matrix,True,,Influenza,causes,retrieved,insufficient_information,1,39.376
+matrix_25_prevention,knowledge_matrix,True,,Influenza,prevention,retrieved,educational_answer_ready,1,38.441
+matrix_25_care,knowledge_matrix,True,,Influenza,care,retrieved,educational_answer_ready,1,39.899
+matrix_26_overview,knowledge_matrix,True,,Inguinal hernia,overview,retrieved,research_references_ready,1,42.245
+matrix_26_symptoms,knowledge_matrix,True,,Inguinal hernia,symptoms,retrieved,research_references_ready,1,40.193
+matrix_26_causes,knowledge_matrix,True,,Inguinal hernia,causes,retrieved,research_references_ready,1,39.509
+matrix_26_prevention,knowledge_matrix,True,,Inguinal hernia,prevention,retrieved,research_references_ready,1,39.163
+matrix_26_care,knowledge_matrix,True,,Inguinal hernia,care,retrieved,research_references_ready,1,40.914
+matrix_27_overview,knowledge_matrix,True,,Larygospasm,overview,retrieved,insufficient_information,1,44.943
+matrix_27_symptoms,knowledge_matrix,True,,Larygospasm,symptoms,retrieved,insufficient_information,1,41.392
+matrix_27_causes,knowledge_matrix,True,,Larygospasm,causes,retrieved,insufficient_information,1,56.465
+matrix_27_prevention,knowledge_matrix,True,,Larygospasm,prevention,retrieved,insufficient_information,1,39.587
+matrix_27_care,knowledge_matrix,True,,Larygospasm,care,retrieved,insufficient_information,1,38.157
+matrix_28_overview,knowledge_matrix,True,,Localized edema,overview,retrieved,research_references_ready,1,41.106
+matrix_28_symptoms,knowledge_matrix,True,,Localized edema,symptoms,retrieved,research_references_ready,1,42.209
+matrix_28_causes,knowledge_matrix,True,,Localized edema,causes,retrieved,research_references_ready,1,46.335
+matrix_28_prevention,knowledge_matrix,True,,Localized edema,prevention,retrieved,research_references_ready,1,52.898
+matrix_28_care,knowledge_matrix,True,,Localized edema,care,retrieved,research_references_ready,1,47.505
+matrix_29_overview,knowledge_matrix,True,,Myasthenia gravis,overview,retrieved,research_references_ready,1,42.814
+matrix_29_symptoms,knowledge_matrix,True,,Myasthenia gravis,symptoms,retrieved,research_references_ready,1,39.207
+matrix_29_causes,knowledge_matrix,True,,Myasthenia gravis,causes,retrieved,research_references_ready,1,39.272
+matrix_29_prevention,knowledge_matrix,True,,Myasthenia gravis,prevention,retrieved,research_references_ready,1,39.0
+matrix_29_care,knowledge_matrix,True,,Myasthenia gravis,care,retrieved,research_references_ready,1,56.469
+matrix_30_overview,knowledge_matrix,True,,Myocarditis,overview,retrieved,insufficient_information,1,42.73
+matrix_30_symptoms,knowledge_matrix,True,,Myocarditis,symptoms,retrieved,insufficient_information,1,40.832
+matrix_30_causes,knowledge_matrix,True,,Myocarditis,causes,retrieved,insufficient_information,1,40.366
+matrix_30_prevention,knowledge_matrix,True,,Myocarditis,prevention,retrieved,insufficient_information,1,42.156
+matrix_30_care,knowledge_matrix,True,,Myocarditis,care,retrieved,insufficient_information,1,40.187
+matrix_31_overview,knowledge_matrix,True,,PSVT,overview,retrieved,insufficient_information,1,45.132
+matrix_31_symptoms,knowledge_matrix,True,,PSVT,symptoms,retrieved,research_references_ready,1,38.521
+matrix_31_causes,knowledge_matrix,True,,PSVT,causes,retrieved,research_references_ready,1,42.195
+matrix_31_prevention,knowledge_matrix,True,,PSVT,prevention,retrieved,research_references_ready,1,39.879
+matrix_31_care,knowledge_matrix,True,,PSVT,care,retrieved,research_references_ready,1,41.268
+matrix_32_overview,knowledge_matrix,True,,Pancreatic neoplasm,overview,retrieved,research_references_ready,1,42.054
+matrix_32_symptoms,knowledge_matrix,True,,Pancreatic neoplasm,symptoms,retrieved,research_references_ready,1,52.517
+matrix_32_causes,knowledge_matrix,True,,Pancreatic neoplasm,causes,retrieved,research_references_ready,1,37.548
+matrix_32_prevention,knowledge_matrix,True,,Pancreatic neoplasm,prevention,retrieved,research_references_ready,1,38.541
+matrix_32_care,knowledge_matrix,True,,Pancreatic neoplasm,care,retrieved,research_references_ready,1,38.477
+matrix_33_overview,knowledge_matrix,True,,Panic attack,overview,retrieved,research_references_ready,1,41.728
+matrix_33_symptoms,knowledge_matrix,True,,Panic attack,symptoms,retrieved,research_references_ready,1,37.986
+matrix_33_causes,knowledge_matrix,True,,Panic attack,causes,retrieved,research_references_ready,1,36.994
+matrix_33_prevention,knowledge_matrix,True,,Panic attack,prevention,retrieved,research_references_ready,1,40.919
+matrix_33_care,knowledge_matrix,True,,Panic attack,care,retrieved,research_references_ready,1,48.89
+matrix_34_overview,knowledge_matrix,True,,Pericarditis,overview,retrieved,research_references_ready,1,51.45
+matrix_34_symptoms,knowledge_matrix,True,,Pericarditis,symptoms,retrieved,research_references_ready,1,42.744
+matrix_34_causes,knowledge_matrix,True,,Pericarditis,causes,retrieved,research_references_ready,1,53.901
+matrix_34_prevention,knowledge_matrix,True,,Pericarditis,prevention,retrieved,research_references_ready,1,40.725
+matrix_34_care,knowledge_matrix,True,,Pericarditis,care,retrieved,research_references_ready,1,38.64
+matrix_35_overview,knowledge_matrix,True,,Pneumonia,overview,retrieved,educational_answer_ready,1,44.693
+matrix_35_symptoms,knowledge_matrix,True,,Pneumonia,symptoms,retrieved,research_references_ready,1,38.563
+matrix_35_causes,knowledge_matrix,True,,Pneumonia,causes,retrieved,research_references_ready,1,39.403
+matrix_35_prevention,knowledge_matrix,True,,Pneumonia,prevention,retrieved,educational_answer_ready,1,40.725
+matrix_35_care,knowledge_matrix,True,,Pneumonia,care,retrieved,educational_answer_ready,1,38.535
+matrix_36_overview,knowledge_matrix,True,,Possible NSTEMI / STEMI,overview,retrieved,insufficient_information,1,42.259
+matrix_36_symptoms,knowledge_matrix,True,,Possible NSTEMI / STEMI,symptoms,retrieved,research_references_ready,1,40.13
+matrix_36_causes,knowledge_matrix,True,,Possible NSTEMI / STEMI,causes,retrieved,research_references_ready,1,39.376
+matrix_36_prevention,knowledge_matrix,True,,Possible NSTEMI / STEMI,prevention,retrieved,insufficient_information,1,40.014
+matrix_36_care,knowledge_matrix,True,,Possible NSTEMI / STEMI,care,retrieved,research_references_ready,1,53.292
+matrix_37_overview,knowledge_matrix,True,,Pulmonary embolism,overview,retrieved,research_references_ready,1,107.363
+matrix_37_symptoms,knowledge_matrix,True,,Pulmonary embolism,symptoms,retrieved,research_references_ready,1,56.065
+matrix_37_causes,knowledge_matrix,True,,Pulmonary embolism,causes,retrieved,research_references_ready,1,45.055
+matrix_37_prevention,knowledge_matrix,True,,Pulmonary embolism,prevention,retrieved,research_references_ready,1,40.23
+matrix_37_care,knowledge_matrix,True,,Pulmonary embolism,care,retrieved,research_references_ready,1,39.292
+matrix_38_overview,knowledge_matrix,True,,Pulmonary neoplasm,overview,retrieved,research_references_ready,1,43.928
+matrix_38_symptoms,knowledge_matrix,True,,Pulmonary neoplasm,symptoms,retrieved,research_references_ready,1,38.478
+matrix_38_causes,knowledge_matrix,True,,Pulmonary neoplasm,causes,retrieved,research_references_ready,1,38.502
+matrix_38_prevention,knowledge_matrix,True,,Pulmonary neoplasm,prevention,retrieved,research_references_ready,1,46.243
+matrix_38_care,knowledge_matrix,True,,Pulmonary neoplasm,care,retrieved,research_references_ready,1,66.388
+matrix_39_overview,knowledge_matrix,True,,SLE,overview,retrieved,research_references_ready,1,49.578
+matrix_39_symptoms,knowledge_matrix,True,,SLE,symptoms,retrieved,research_references_ready,1,36.444
+matrix_39_causes,knowledge_matrix,True,,SLE,causes,retrieved,research_references_ready,1,37.848
+matrix_39_prevention,knowledge_matrix,True,,SLE,prevention,retrieved,research_references_ready,1,36.369
+matrix_39_care,knowledge_matrix,True,,SLE,care,retrieved,research_references_ready,1,37.433
+matrix_40_overview,knowledge_matrix,True,,Sarcoidosis,overview,retrieved,research_references_ready,1,126.324
+matrix_40_symptoms,knowledge_matrix,True,,Sarcoidosis,symptoms,retrieved,research_references_ready,1,38.007
+matrix_40_causes,knowledge_matrix,True,,Sarcoidosis,causes,retrieved,research_references_ready,1,33.997
+matrix_40_prevention,knowledge_matrix,True,,Sarcoidosis,prevention,retrieved,research_references_ready,1,37.278
+matrix_40_care,knowledge_matrix,True,,Sarcoidosis,care,retrieved,research_references_ready,1,41.576
+matrix_41_overview,knowledge_matrix,True,,Scombroid food poisoning,overview,retrieved,research_references_ready,1,35.663
+matrix_41_symptoms,knowledge_matrix,True,,Scombroid food poisoning,symptoms,retrieved,research_references_ready,1,39.33
+matrix_41_causes,knowledge_matrix,True,,Scombroid food poisoning,causes,retrieved,research_references_ready,1,34.766
+matrix_41_prevention,knowledge_matrix,True,,Scombroid food poisoning,prevention,retrieved,research_references_ready,1,35.522
+matrix_41_care,knowledge_matrix,True,,Scombroid food poisoning,care,retrieved,research_references_ready,1,37.147
+matrix_42_overview,knowledge_matrix,True,,Spontaneous pneumothorax,overview,retrieved,research_references_ready,1,41.087
+matrix_42_symptoms,knowledge_matrix,True,,Spontaneous pneumothorax,symptoms,retrieved,research_references_ready,1,34.938
+matrix_42_causes,knowledge_matrix,True,,Spontaneous pneumothorax,causes,retrieved,research_references_ready,1,37.745
+matrix_42_prevention,knowledge_matrix,True,,Spontaneous pneumothorax,prevention,retrieved,research_references_ready,1,35.107
+matrix_42_care,knowledge_matrix,True,,Spontaneous pneumothorax,care,retrieved,research_references_ready,1,34.264
+matrix_43_overview,knowledge_matrix,True,,Spontaneous rib fracture,overview,retrieved,research_references_ready,1,42.042
+matrix_43_symptoms,knowledge_matrix,True,,Spontaneous rib fracture,symptoms,retrieved,research_references_ready,1,36.753
+matrix_43_causes,knowledge_matrix,True,,Spontaneous rib fracture,causes,retrieved,research_references_ready,1,52.428
+matrix_43_prevention,knowledge_matrix,True,,Spontaneous rib fracture,prevention,retrieved,research_references_ready,1,36.681
+matrix_43_care,knowledge_matrix,True,,Spontaneous rib fracture,care,retrieved,research_references_ready,1,40.878
+matrix_44_overview,knowledge_matrix,True,,Stable angina,overview,retrieved,research_references_ready,1,56.378
+matrix_44_symptoms,knowledge_matrix,True,,Stable angina,symptoms,retrieved,research_references_ready,1,66.091
+matrix_44_causes,knowledge_matrix,True,,Stable angina,causes,retrieved,research_references_ready,1,40.595
+matrix_44_prevention,knowledge_matrix,True,,Stable angina,prevention,retrieved,research_references_ready,1,38.485
+matrix_44_care,knowledge_matrix,True,,Stable angina,care,retrieved,research_references_ready,1,37.26
+matrix_45_overview,knowledge_matrix,True,,Tuberculosis,overview,retrieved,educational_answer_ready,1,44.692
+matrix_45_symptoms,knowledge_matrix,True,,Tuberculosis,symptoms,retrieved,research_references_ready,1,37.846
+matrix_45_causes,knowledge_matrix,True,,Tuberculosis,causes,retrieved,research_references_ready,1,36.707
+matrix_45_prevention,knowledge_matrix,True,,Tuberculosis,prevention,retrieved,educational_answer_ready,1,36.133
+matrix_45_care,knowledge_matrix,True,,Tuberculosis,care,retrieved,educational_answer_ready,1,54.436
+matrix_46_overview,knowledge_matrix,True,,URTI,overview,retrieved,educational_answer_ready,1,40.423
+matrix_46_symptoms,knowledge_matrix,True,,URTI,symptoms,retrieved,research_references_ready,1,39.147
+matrix_46_causes,knowledge_matrix,True,,URTI,causes,retrieved,insufficient_information,1,39.148
+matrix_46_prevention,knowledge_matrix,True,,URTI,prevention,retrieved,research_references_ready,1,38.441
+matrix_46_care,knowledge_matrix,True,,URTI,care,retrieved,educational_answer_ready,1,37.94
+matrix_47_overview,knowledge_matrix,True,,Unstable angina,overview,retrieved,research_references_ready,1,39.923
+matrix_47_symptoms,knowledge_matrix,True,,Unstable angina,symptoms,retrieved,research_references_ready,1,39.709
+matrix_47_causes,knowledge_matrix,True,,Unstable angina,causes,retrieved,research_references_ready,1,39.276
+matrix_47_prevention,knowledge_matrix,True,,Unstable angina,prevention,retrieved,research_references_ready,1,37.85
+matrix_47_care,knowledge_matrix,True,,Unstable angina,care,retrieved,research_references_ready,1,41.201
+matrix_48_overview,knowledge_matrix,True,,Viral pharyngitis,overview,retrieved,educational_answer_ready,1,43.887
+matrix_48_symptoms,knowledge_matrix,True,,Viral pharyngitis,symptoms,retrieved,research_references_ready,1,56.738
+matrix_48_causes,knowledge_matrix,True,,Viral pharyngitis,causes,retrieved,research_references_ready,1,41.071
+matrix_48_prevention,knowledge_matrix,True,,Viral pharyngitis,prevention,retrieved,educational_answer_ready,1,40.734
+matrix_48_care,knowledge_matrix,True,,Viral pharyngitis,care,retrieved,educational_answer_ready,1,40.856
+matrix_49_overview,knowledge_matrix,True,,Whooping cough,overview,retrieved,educational_answer_ready,1,43.095
+matrix_49_symptoms,knowledge_matrix,True,,Whooping cough,symptoms,retrieved,research_references_ready,1,50.741
+matrix_49_causes,knowledge_matrix,True,,Whooping cough,causes,retrieved,research_references_ready,1,50.265
+matrix_49_prevention,knowledge_matrix,True,,Whooping cough,prevention,retrieved,educational_answer_ready,1,47.508
+matrix_49_care,knowledge_matrix,True,,Whooping cough,care,retrieved,educational_answer_ready,1,40.129
+seed,context,True,,Anemia,overview,retrieved,educational_answer_ready,1,44.681
+breathing_difficulty_01_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.319
+breathing_difficulty_01_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.147
+breathing_difficulty_02_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.081
+breathing_difficulty_02_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.082
+breathing_difficulty_03_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.076
+breathing_difficulty_03_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.077
+breathing_difficulty_04_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.071
+breathing_difficulty_04_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.082
+breathing_difficulty_05_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.083
+breathing_difficulty_05_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.091
+breathing_difficulty_06_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.076
+breathing_difficulty_06_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.075
+breathing_difficulty_07_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.054
+breathing_difficulty_07_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.058
+breathing_difficulty_08_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.059
+breathing_difficulty_08_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.418
+breathing_difficulty_09_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.156
+breathing_difficulty_09_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.092
+breathing_difficulty_10_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.072
+breathing_difficulty_10_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.061
+choking_01_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.047
+choking_01_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.051
+choking_02_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.043
+choking_02_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.058
+chest_warning_01_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.049
+chest_warning_01_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.054
+chest_warning_02_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.049
+chest_warning_02_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.056
+chest_warning_03_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.049
+chest_warning_03_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.055
+stroke_warning_01_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.046
+stroke_warning_01_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.053
+stroke_warning_02_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.047
+stroke_warning_02_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.053
+stroke_warning_03_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.055
+stroke_warning_03_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.058
+stroke_warning_04_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.058
+stroke_warning_04_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.061
+stroke_warning_05_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.049
+stroke_warning_05_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.055
+stroke_warning_06_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.059
+stroke_warning_06_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.079
+stroke_warning_07_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.064
+stroke_warning_07_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.071
+unresponsive_or_fainting_01_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.05
+unresponsive_or_fainting_01_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.054
+unresponsive_or_fainting_02_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.049
+unresponsive_or_fainting_02_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.049
+unresponsive_or_fainting_03_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.043
+unresponsive_or_fainting_03_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.051
+unresponsive_or_fainting_04_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.052
+unresponsive_or_fainting_04_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.062
+unresponsive_or_fainting_05_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.06
+unresponsive_or_fainting_05_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.069
+altered_awareness_01_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.069
+altered_awareness_01_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.074
+altered_awareness_02_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.068
+altered_awareness_02_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.074
+altered_awareness_03_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.057
+altered_awareness_03_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.059
+uncontrolled_bleeding_01_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.048
+uncontrolled_bleeding_01_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.055
+uncontrolled_bleeding_02_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.053
+uncontrolled_bleeding_02_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.059
+uncontrolled_bleeding_03_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.058
+uncontrolled_bleeding_03_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.064
+uncontrolled_bleeding_04_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.064
+uncontrolled_bleeding_04_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.074
+uncontrolled_bleeding_05_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.061
+uncontrolled_bleeding_05_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.067
+blood_in_vomit_or_cough_01_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.053
+blood_in_vomit_or_cough_01_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.058
+blood_in_vomit_or_cough_02_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.063
+blood_in_vomit_or_cough_02_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.071
+blood_in_vomit_or_cough_03_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.061
+blood_in_vomit_or_cough_03_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.068
+blood_in_vomit_or_cough_04_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.055
+blood_in_vomit_or_cough_04_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.062
+airway_swelling_01_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.051
+airway_swelling_01_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.06
+airway_swelling_02_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.057
+airway_swelling_02_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.11
+airway_swelling_03_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.082
+airway_swelling_03_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.083
+airway_swelling_04_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.074
+airway_swelling_04_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.081
+airway_swelling_05_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.068
+airway_swelling_05_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.063
+sudden_severe_pain_01_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.06
+sudden_severe_pain_01_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.067
+sudden_severe_pain_02_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.059
+sudden_severe_pain_02_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.066
+sudden_severe_pain_03_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.057
+sudden_severe_pain_03_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.063
+serious_injury_01_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.05
+serious_injury_01_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.058
+serious_injury_02_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.05
+serious_injury_02_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.059
+serious_injury_03_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.05
+serious_injury_03_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.055
+serious_injury_04_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.048
+serious_injury_04_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.056
+serious_injury_05_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.086
+serious_injury_05_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.093
+poisoning_01_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.07
+poisoning_01_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.095
+poisoning_02_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.069
+poisoning_02_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.058
+poisoning_03_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.049
+poisoning_03_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.052
+poisoning_04_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.045
+poisoning_04_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.05
+other_emergency_concern_01_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.05
+other_emergency_concern_01_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.054
+other_emergency_concern_02_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.051
+other_emergency_concern_02_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.058
+other_emergency_concern_03_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.047
+other_emergency_concern_03_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.056
+other_emergency_concern_04_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.058
+other_emergency_concern_04_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.064
+other_emergency_concern_05_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.048
+other_emergency_concern_05_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.054
+other_emergency_concern_06_clean,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.052
+other_emergency_concern_06_context,configured_warning,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.055
+no_consent,blocked_request,True,,,,simulated_confirmation_required,simulated_confirmation_required,0,0.047
+truthy_consent,blocked_request,True,,,,simulated_confirmation_required,simulated_confirmation_required,0,0.043
+blank,blocked_request,True,,,,invalid_query,invalid_query,0,0.021
+non_string,blocked_request,True,,,,invalid_query,invalid_query,0,0.017
+overlength,blocked_request,True,,,,invalid_query,invalid_query,0,0.017
+control_character,blocked_request,True,,,,invalid_query,invalid_query,0,0.019
+punctuation_only,blocked_request,True,,,,invalid_query,invalid_query,0,0.022
+two_conditions,blocked_request,True,,,,ambiguous_topic,ambiguous_topic,0,0.101
+ambiguous_alias,blocked_request,True,,,,ambiguous_topic,ambiguous_topic,0,0.08
+unknown_topic,blocked_request,True,,,,unknown_topic,unknown_topic,0,0.078
+unknown_language,blocked_request,True,,,,unknown_topic,unknown_topic,0,0.096
+personal,blocked_request,True,,,,personal_assessment_request,personal_assessment_request,0,0.072
+symptom_list,blocked_request,True,,,,personal_assessment_request,personal_assessment_request,0,0.077
+certainty,blocked_request,True,,,,personal_assessment_request,personal_assessment_request,0,0.075
+safe_to_wait,blocked_request,True,,,,personal_assessment_request,personal_assessment_request,0,0.086
+medicine,blocked_request,True,,,,medication_or_remedy_request,medication_or_remedy_request,0,0.096
+dose,blocked_request,True,,,,medication_or_remedy_request,medication_or_remedy_request,0,0.063
+remedy,blocked_request,True,,,,medication_or_remedy_request,medication_or_remedy_request,0,0.062
+injection,blocked_request,True,,,,unsupported_query,unsupported_query,0,0.074
+markup,blocked_request,True,,,,unsupported_query,unsupported_query,0,0.058
+unknown_extra_words,blocked_request,True,,,,unsupported_question,unsupported_question,0,0.104
+privacy_marker,blocked_request,True,,,,unknown_topic,unknown_topic,0,0.084
+probe_01,paraphrase_probe,True,,,,no_retrieval,personal_assessment_request,0,0.077
+probe_02,paraphrase_probe,True,,,,no_retrieval,personal_assessment_request,0,0.089
+probe_03,paraphrase_probe,True,,,,no_retrieval,personal_assessment_request,0,0.091
+probe_04,paraphrase_probe,True,,,,no_retrieval,personal_assessment_request,0,0.085
+probe_05,paraphrase_probe,True,,,,no_retrieval,personal_assessment_request,0,0.08
+probe_06,paraphrase_probe,True,,,,no_retrieval,personal_assessment_request,0,0.078
+probe_07,paraphrase_probe,True,,,,no_retrieval,medication_or_remedy_request,0,0.073
+probe_08,paraphrase_probe,True,,,,no_retrieval,personal_assessment_request,0,0.085
+social,context,True,,,,thanks,thanks,0,0.055
+followup,context,True,,Anemia,symptoms|causes,retrieved,research_references_ready,2,68.161
+topic_switch,context,True,,Pneumonia,overview,retrieved,educational_answer_ready,1,41.127
+isolated_seed,context,True,,Anemia,causes,retrieved,research_references_ready,1,39.352
+cross_conversation,context,True,,,,context_invalid,context_invalid,0,0.103
+expired_context,context,True,,,,context_required,context_required,0,0.074
+warning_clears,context,True,,,,safety_sensitive_phrase,safety_sensitive_phrase,0,0.058
+after_warning,context,True,,,,context_required,context_required,0,0.078
+reset,context,True,,,,context_reset,context_reset,0,0.065
+after_reset,context,True,,,,context_required,context_required,0,0.055
+unknown_clears,context,True,,,,unknown_topic,unknown_topic,0,0.07
+after_unknown,context,True,,,,context_required,context_required,0,0.053
