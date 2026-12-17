@@ -1,0 +1,9 @@
+{
+    "total_evidence_definitions": 223,
+    "total_condition_definitions": 49,
+    "evidence_types": {
+        "B": 208,
+        "M": 5,
+        "C": 10
+    }
+}

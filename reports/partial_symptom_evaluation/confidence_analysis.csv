@@ -1,0 +1,841 @@
+model,short_name,algorithm,variant,experiment,experiment_label,experiment_type,experiment_value,trial,seed,confidence_threshold,accepted_predictions,abstained_predictions,coverage,abstention_rate,incorrect_accepted,accepted_accuracy,selective_error_rate
+Random Forest Weighted,RF Weighted,random_forest,weighted,full_100,100%,percentage,1.0,1,42,0.5,109991,17986,0.8594591215609054,0.14054087843909452,115,0.9989544599103563,0.001045540089643698
+Random Forest Weighted,RF Weighted,random_forest,weighted,full_100,100%,percentage,1.0,1,42,0.7,73598,54379,0.5750877110730834,0.42491228892691657,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,full_100,100%,percentage,1.0,1,42,0.8,52012,75965,0.40641677801479953,0.5935832219852004,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,full_100,100%,percentage,1.0,1,42,0.9,33693,94284,0.26327386952343,0.73672613047657,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,full_100,100%,percentage,1.0,1,42,0.95,24588,103389,0.1921282730490635,0.8078717269509365,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,full_100,100%,percentage,1.0,1,42,0.5,114973,13004,0.8983879915922393,0.10161200840776077,341,0.9970340862637315,0.002965913736268515
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,full_100,100%,percentage,1.0,1,42,0.7,86299,41678,0.6743321065503958,0.32566789344960423,2,0.9999768247604259,2.3175239574039095e-05
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,full_100,100%,percentage,1.0,1,42,0.8,66373,61604,0.5186322542331825,0.48136774576681746,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,full_100,100%,percentage,1.0,1,42,0.9,41877,86100,0.3272228603577205,0.6727771396422795,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,full_100,100%,percentage,1.0,1,42,0.95,25745,102232,0.20116896004750853,0.7988310399524915,0,1.0,0.0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,full_100,100%,percentage,1.0,1,42,0.5,127971,6,0.9999531165756347,4.6883424365315645e-05,373,0.9970852771331005,0.002914722866899532
+XGBoost Weighted,XGB Weighted,xgboost,weighted,full_100,100%,percentage,1.0,1,42,0.7,127646,331,0.9974135977558467,0.0025864022441532465,271,0.9978769409147172,0.002123059085282735
+XGBoost Weighted,XGB Weighted,xgboost,weighted,full_100,100%,percentage,1.0,1,42,0.8,127174,803,0.9937254350391086,0.0062745649608914105,173,0.9986396590498058,0.0013603409501942222
+XGBoost Weighted,XGB Weighted,xgboost,weighted,full_100,100%,percentage,1.0,1,42,0.9,126405,1572,0.9877165428162873,0.012283457183712699,80,0.9993671136426565,0.0006328863573434595
+XGBoost Weighted,XGB Weighted,xgboost,weighted,full_100,100%,percentage,1.0,1,42,0.95,125899,2078,0.983762707361479,0.016237292638520983,49,0.9996107991326381,0.00038920086736193296
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,full_100,100%,percentage,1.0,1,42,0.5,127973,4,0.9999687443837565,3.125561624354376e-05,376,0.9970618802403632,0.0029381197596367982
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,full_100,100%,percentage,1.0,1,42,0.7,127796,181,0.9985856833649797,0.0014143166350203552,312,0.9975586090331465,0.0024413909668534227
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,full_100,100%,percentage,1.0,1,42,0.8,127479,498,0.9961086757776788,0.003891324222321198,222,0.9982585367001624,0.0017414632998376204
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,full_100,100%,percentage,1.0,1,42,0.9,126659,1318,0.9897012744477524,0.01029872555224767,100,0.9992104785289636,0.0007895214710364048
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,full_100,100%,percentage,1.0,1,42,0.95,125923,2054,0.9839502410589402,0.01604975894105972,50,0.9996029319504777,0.00039706804952232714
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,full_100,100%,percentage,1.0,1,42,0.5,127977,0,1.0,0.0,368,0.997124483305594,0.002875516694406026
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,full_100,100%,percentage,1.0,1,42,0.7,127656,321,0.9974917367964556,0.002508263203544387,265,0.9979241085417059,0.0020758914582941655
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,full_100,100%,percentage,1.0,1,42,0.8,127138,839,0.9934441344929167,0.006555865507083304,161,0.9987336594881153,0.0012663405118847238
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,full_100,100%,percentage,1.0,1,42,0.9,126295,1682,0.9868570133695899,0.013142986630410152,84,0.9993348905340671,0.0006651094659329348
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,full_100,100%,percentage,1.0,1,42,0.95,125788,2189,0.9828953640107206,0.017104635989279325,55,0.9995627563837568,0.00043724361624320287
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,full_100,100%,percentage,1.0,1,42,0.5,127977,0,1.0,0.0,374,0.9970775998812287,0.0029224001187713416
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,full_100,100%,percentage,1.0,1,42,0.7,127816,161,0.9987419614461973,0.0012580385538026365,308,0.997590286036177,0.0024097139638229958
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,full_100,100%,percentage,1.0,1,42,0.8,127553,424,0.9966869046781843,0.0033130953218156386,232,0.9981811482285795,0.0018188517714205076
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,full_100,100%,percentage,1.0,1,42,0.9,126714,1263,0.990131039171101,0.009868960828898942,112,0.9991161197657717,0.0008838802342282621
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,full_100,100%,percentage,1.0,1,42,0.95,125971,2006,0.9843253084538628,0.015674691546137196,62,0.9995078232291559,0.0004921767708440832
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_75,75%,percentage,0.75,1,42,0.5,55318,72659,0.43224954484008843,0.5677504551599115,21,0.9996203767309013,0.00037962326909866587
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_75,75%,percentage,0.75,1,42,0.7,14608,113369,0.11414551052142181,0.8858544894785781,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_75,75%,percentage,0.75,1,42,0.8,4354,123623,0.034021738281097384,0.9659782617189027,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_75,75%,percentage,0.75,1,42,0.9,552,127425,0.004313275041609039,0.995686724958391,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_75,75%,percentage,0.75,1,42,0.95,80,127897,0.0006251123248708753,0.9993748876751292,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_75,75%,percentage,0.75,1,42,0.5,74880,53097,0.5851051360791392,0.4148948639208608,61,0.9991853632478632,0.0008146367521367522
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_75,75%,percentage,0.75,1,42,0.7,25046,102931,0.19570704110894926,0.8042929588910508,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_75,75%,percentage,0.75,1,42,0.8,7813,120164,0.06105003242770185,0.9389499675722981,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_75,75%,percentage,0.75,1,42,0.9,909,127068,0.00710283879134532,0.9928971612086547,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_75,75%,percentage,0.75,1,42,0.95,135,127842,0.001054877048219602,0.9989451229517804,0,1.0,0.0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_75,75%,percentage,0.75,1,42,0.5,124120,3857,0.969861772037163,0.03013822796283707,4948,0.9601353528843055,0.03986464711569449
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_75,75%,percentage,0.75,1,42,0.7,120258,7719,0.9396844745540214,0.060315525445978575,3226,0.9731743418317285,0.026825658168271548
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_75,75%,percentage,0.75,1,42,0.8,117739,10238,0.9200012502246497,0.07999874977535026,2408,0.9795479832510893,0.020452016748910725
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_75,75%,percentage,0.75,1,42,0.9,113372,14605,0.8858779311907609,0.11412206880923915,1468,0.9870514765550576,0.012948523444942314
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_75,75%,percentage,0.75,1,42,0.95,109840,18137,0.8582792220477117,0.1417207779522883,892,0.9918790968681719,0.008120903131828113
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_75,75%,percentage,0.75,1,42,0.5,123981,3996,0.9687756393726998,0.03122436062730022,4487,0.963808970729386,0.036191029270614045
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_75,75%,percentage,0.75,1,42,0.7,120170,7807,0.9389968509966634,0.06100314900333654,2860,0.976200382791046,0.02379961720895398
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_75,75%,percentage,0.75,1,42,0.8,117627,10350,0.9191260929698305,0.08087390703016949,2096,0.9821809618539961,0.017819038146003895
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_75,75%,percentage,0.75,1,42,0.9,114059,13918,0.8912460832805895,0.10875391671941052,1257,0.9889793878606686,0.011020612139331398
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_75,75%,percentage,0.75,1,42,0.95,110648,17329,0.8645928565289075,0.13540714347109245,766,0.9930771455426216,0.006922854457378353
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_75,75%,percentage,0.75,1,42,0.5,127742,235,0.9981637325456918,0.001836267454308196,1372,0.9892596013840397,0.010740398615960295
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_75,75%,percentage,0.75,1,42,0.7,126793,1184,0.990748337591911,0.009251662408088954,1070,0.991561048322857,0.00843895167714306
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_75,75%,percentage,0.75,1,42,0.8,125971,2006,0.9843253084538628,0.015674691546137196,944,0.9925062117471481,0.007493788252851847
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_75,75%,percentage,0.75,1,42,0.9,124035,3942,0.9691975901919876,0.03080240980801238,771,0.9937840125770951,0.006215987422904825
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_75,75%,percentage,0.75,1,42,0.95,121148,6829,0.94663884916821,0.053361150831790084,611,0.9949565820318949,0.005043417968105128
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_75,75%,percentage,0.75,1,42,0.5,127897,80,0.9993748876751292,0.0006251123248708753,1415,0.9889364097672346,0.011063590232765428
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_75,75%,percentage,0.75,1,42,0.7,127240,737,0.9942411527071271,0.005758847292872938,1153,0.9909383841559258,0.009061615844074191
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_75,75%,percentage,0.75,1,42,0.8,126712,1265,0.9901154113629793,0.009884588637020715,1008,0.9920449523328493,0.007955047667150704
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_75,75%,percentage,0.75,1,42,0.9,125604,2373,0.9814576056635177,0.018542394336482335,829,0.9933998917231935,0.006600108276806471
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_75,75%,percentage,0.75,1,42,0.95,124108,3869,0.9697680051884323,0.030231994811567704,644,0.9948109710896961,0.005189028910303929
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_50,50%,percentage,0.5,1,42,0.5,9821,118156,0.07674035178196083,0.9232596482180392,56,0.9942979330007128,0.005702066999287242
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_50,50%,percentage,0.5,1,42,0.7,719,127258,0.005618197019776991,0.994381802980223,3,0.9958275382475661,0.004172461752433936
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_50,50%,percentage,0.5,1,42,0.8,41,127936,0.0003203700664963236,0.9996796299335037,1,0.975609756097561,0.024390243902439025
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_50,50%,percentage,0.5,1,42,0.9,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_50,50%,percentage,0.5,1,42,0.95,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_50,50%,percentage,0.5,1,42,0.5,15507,112470,0.12117021027215828,0.8788297897278418,60,0.996130779647901,0.003869220352099052
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_50,50%,percentage,0.5,1,42,0.7,891,127086,0.006962188518249373,0.9930378114817506,3,0.9966329966329966,0.003367003367003367
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_50,50%,percentage,0.5,1,42,0.8,60,127917,0.0004688342436531564,0.9995311657563468,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_50,50%,percentage,0.5,1,42,0.9,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_50,50%,percentage,0.5,1,42,0.95,0,127977,0.0,1.0,0,,
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_50,50%,percentage,0.5,1,42,0.5,111995,15982,0.8751181852989209,0.1248818147010791,13684,0.8778159739274075,0.12218402607259253
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_50,50%,percentage,0.5,1,42,0.7,101153,26824,0.7903998374707956,0.20960016252920446,8416,0.9167993040245964,0.0832006959754036
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_50,50%,percentage,0.5,1,42,0.8,95097,32880,0.7430788344780703,0.25692116552192973,6249,0.9342881478911007,0.06571185210889934
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_50,50%,percentage,0.5,1,42,0.9,86581,41396,0.6765356274955656,0.3234643725044344,3955,0.9543202319215532,0.04567976807844677
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_50,50%,percentage,0.5,1,42,0.95,79192,48785,0.6187986903896794,0.3812013096103206,2473,0.9687720981917365,0.031227901808263462
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_50,50%,percentage,0.5,1,42,0.5,112419,15558,0.8784312806207365,0.12156871937926346,13517,0.8797623177576744,0.12023768224232559
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_50,50%,percentage,0.5,1,42,0.7,102078,25899,0.797627698727115,0.20237230127288497,8517,0.9165638041497678,0.08343619585023218
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_50,50%,percentage,0.5,1,42,0.8,96306,31671,0.7525258444876813,0.24747415551231863,6301,0.9345731314767511,0.0654268685232488
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_50,50%,percentage,0.5,1,42,0.9,88117,39860,0.6885377841330864,0.3114622158669136,3755,0.9573862024353984,0.04261379756460161
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_50,50%,percentage,0.5,1,42,0.95,80316,47661,0.6275815185541151,0.3724184814458848,2090,0.9739777877384332,0.026022212261566813
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_50,50%,percentage,0.5,1,42,0.5,119085,8892,0.9305187650906022,0.06948123490939778,4912,0.9587521518243272,0.04124784817567284
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_50,50%,percentage,0.5,1,42,0.7,109236,18741,0.8535596239949366,0.1464403760050634,2639,0.9758412977406715,0.024158702259328427
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_50,50%,percentage,0.5,1,42,0.8,102143,25834,0.7981356024910726,0.20186439750892737,1852,0.9818685568271932,0.018131443172806752
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_50,50%,percentage,0.5,1,42,0.9,90125,37852,0.7042281034873454,0.2957718965126546,1063,0.9882052704576977,0.011794729542302358
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_50,50%,percentage,0.5,1,42,0.95,78626,49351,0.614376020691218,0.38562397930878206,615,0.9921781598962175,0.007821840103782464
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_50,50%,percentage,0.5,1,42,0.5,124369,3608,0.9718074341483235,0.02819256585167647,5296,0.9574170412240992,0.042582958775900744
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_50,50%,percentage,0.5,1,42,0.7,118542,9435,0.9262758151855411,0.07372418481445885,3263,0.9724738911103238,0.027526108889676233
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_50,50%,percentage,0.5,1,42,0.8,114501,13476,0.894699828875501,0.10530017112449894,2332,0.9796333656474616,0.020366634352538406
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_50,50%,percentage,0.5,1,42,0.9,107866,20111,0.8428545754315229,0.15714542456847716,1417,0.9868633304284946,0.013136669571505387
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_50,50%,percentage,0.5,1,42,0.95,101170,26807,0.7905326738398306,0.20946732616016941,868,0.9914203815360285,0.008579618463971534
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_25,25%,percentage,0.25,1,42,0.5,900,127077,0.007032513654797346,0.9929674863452026,19,0.9788888888888889,0.021111111111111112
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_25,25%,percentage,0.25,1,42,0.7,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_25,25%,percentage,0.25,1,42,0.8,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_25,25%,percentage,0.25,1,42,0.9,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_25,25%,percentage,0.25,1,42,0.95,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_25,25%,percentage,0.25,1,42,0.5,975,127002,0.007618556459363792,0.9923814435406362,41,0.9579487179487179,0.04205128205128205
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_25,25%,percentage,0.25,1,42,0.7,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_25,25%,percentage,0.25,1,42,0.8,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_25,25%,percentage,0.25,1,42,0.9,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_25,25%,percentage,0.25,1,42,0.95,0,127977,0.0,1.0,0,,
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_25,25%,percentage,0.25,1,42,0.5,85745,42232,0.670003203700665,0.32999679629933504,25037,0.7080062977433087,0.29199370225669136
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_25,25%,percentage,0.25,1,42,0.7,67859,60118,0.530243715667659,0.46975628433234096,14136,0.79168570123344,0.20831429876656007
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_25,25%,percentage,0.25,1,42,0.8,59859,68118,0.46773248318057153,0.5322675168194285,10297,0.8279790841811591,0.17202091581884094
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_25,25%,percentage,0.25,1,42,0.9,48529,79448,0.3792009501707338,0.6207990498292661,5390,0.8889323909414989,0.1110676090585011
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_25,25%,percentage,0.25,1,42,0.95,40859,87118,0.3192683060237386,0.6807316939762613,3566,0.9127242467999707,0.08727575320002937
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_25,25%,percentage,0.25,1,42,0.5,88337,39640,0.6902568430264813,0.3097431569735187,26520,0.6997860466169329,0.3002139533830671
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_25,25%,percentage,0.25,1,42,0.7,71979,55998,0.5624370003985091,0.43756299960149087,16785,0.7668069853707331,0.23319301462926686
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_25,25%,percentage,0.25,1,42,0.8,63099,64878,0.49304953233784193,0.506950467662158,11843,0.8123108131666112,0.1876891868333888
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_25,25%,percentage,0.25,1,42,0.9,52001,75976,0.4063308250701298,0.5936691749298703,6955,0.8662525720659218,0.13374742793407818
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_25,25%,percentage,0.25,1,42,0.95,42567,85410,0.33261445415973184,0.6673855458402682,3730,0.9123734348204008,0.08762656517959921
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_25,25%,percentage,0.25,1,42,0.5,67098,60879,0.5242973346773249,0.4757026653226752,12945,0.8070732361620316,0.19292676383796833
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_25,25%,percentage,0.25,1,42,0.7,45150,82827,0.35279776834900023,0.6472022316509998,5460,0.8790697674418605,0.12093023255813953
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_25,25%,percentage,0.25,1,42,0.8,34138,93839,0.26675105683052425,0.7332489431694758,2878,0.9156951198078388,0.08430488019216123
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_25,25%,percentage,0.25,1,42,0.9,22473,105504,0.17560186596028973,0.8243981340397103,1322,0.9411738530681262,0.0588261469318738
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_25,25%,percentage,0.25,1,42,0.95,14593,113384,0.11402830196050853,0.8859716980394915,727,0.9501815939148907,0.0498184060851093
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_25,25%,percentage,0.25,1,42,0.5,89005,38972,0.6954765309391532,0.3045234690608469,18110,0.796528284927813,0.20347171507218695
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_25,25%,percentage,0.25,1,42,0.7,69314,58663,0.5416129460762481,0.4583870539237519,9719,0.8597830164180397,0.14021698358196036
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_25,25%,percentage,0.25,1,42,0.8,59106,68871,0.4618486134227244,0.5381513865772756,6487,0.8902480289649105,0.1097519710350895
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_25,25%,percentage,0.25,1,42,0.9,45562,82415,0.3560170968220852,0.6439829031779147,3432,0.9246740704973443,0.07532592950265572
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_25,25%,percentage,0.25,1,42,0.95,34952,93025,0.2731115747360854,0.7268884252639146,1720,0.950789654383154,0.04921034561684596
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_10,10%,percentage,0.1,1,42,0.5,3,127974,2.3441712182657823e-05,0.9999765582878174,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_10,10%,percentage,0.1,1,42,0.7,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_10,10%,percentage,0.1,1,42,0.8,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_10,10%,percentage,0.1,1,42,0.9,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_10,10%,percentage,0.1,1,42,0.95,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_10,10%,percentage,0.1,1,42,0.5,28,127949,0.00021878931370480632,0.9997812106862952,28,0.0,1.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_10,10%,percentage,0.1,1,42,0.7,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_10,10%,percentage,0.1,1,42,0.8,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_10,10%,percentage,0.1,1,42,0.9,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_10,10%,percentage,0.1,1,42,0.95,0,127977,0.0,1.0,0,,
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_10,10%,percentage,0.1,1,42,0.5,58967,69010,0.46076248075826126,0.5392375192417388,28590,0.5151525429477505,0.4848474570522496
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_10,10%,percentage,0.1,1,42,0.7,38823,89154,0.3033591973557749,0.6966408026442251,14574,0.6246039718723437,0.37539602812765627
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_10,10%,percentage,0.1,1,42,0.8,33143,94834,0.2589762222899427,0.7410237777100572,11222,0.6614066318679661,0.3385933681320339
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_10,10%,percentage,0.1,1,42,0.9,21610,106367,0.16885846675574517,0.8311415332442549,3863,0.8212401665895419,0.17875983341045812
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_10,10%,percentage,0.1,1,42,0.95,16711,111266,0.13057815076146495,0.869421849238535,2401,0.856322182993238,0.14367781700676202
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_10,10%,percentage,0.1,1,42,0.5,62182,65795,0.48588418231400954,0.5141158176859905,30709,0.5061432568910618,0.4938567431089383
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_10,10%,percentage,0.1,1,42,0.7,47427,80550,0.3705900278956375,0.6294099721043624,21106,0.5549792312395893,0.44502076876041075
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_10,10%,percentage,0.1,1,42,0.8,37215,90762,0.29079443962587026,0.7092055603741297,13204,0.6451968292355234,0.3548031707644767
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_10,10%,percentage,0.1,1,42,0.9,27343,100634,0.21365557873680427,0.7863444212631957,7796,0.7148813224591303,0.28511867754086967
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_10,10%,percentage,0.1,1,42,0.95,18870,109107,0.1474483696289177,0.8525516303710823,3283,0.8260201377848436,0.17397986221515632
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_10,10%,percentage,0.1,1,42,0.5,24232,103745,0.1893465232033881,0.8106534767966119,12206,0.49628590293826347,0.5037140970617365
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_10,10%,percentage,0.1,1,42,0.7,10262,117715,0.08018628347281152,0.9198137165271885,5191,0.4941531865133502,0.5058468134866497
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_10,10%,percentage,0.1,1,42,0.8,4459,123518,0.03484219820749041,0.9651578017925095,1734,0.6111235703072437,0.3888764296927562
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_10,10%,percentage,0.1,1,42,0.9,2573,125404,0.020105175148659525,0.9798948248513405,1014,0.6059075009716285,0.39409249902837157
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_10,10%,percentage,0.1,1,42,0.95,1625,126352,0.012697594098939653,0.9873024059010603,691,0.5747692307692308,0.42523076923076925
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_10,10%,percentage,0.1,1,42,0.5,42884,85093,0.3350914617470327,0.6649085382529674,22165,0.4831405652457793,0.5168594347542207
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_10,10%,percentage,0.1,1,42,0.7,25989,101988,0.20307555263836471,0.7969244473616353,11461,0.5590057331948132,0.44099426680518683
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_10,10%,percentage,0.1,1,42,0.8,19134,108843,0.14951124030099158,0.8504887596990084,8247,0.5689871433051114,0.4310128566948887
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_10,10%,percentage,0.1,1,42,0.9,10676,117301,0.0834212397540183,0.9165787602459817,4719,0.5579805170475833,0.4420194829524166
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_10,10%,percentage,0.1,1,42,0.95,4720,123257,0.036881627167381636,0.9631183728326184,1433,0.6963983050847458,0.30360169491525424
+Random Forest Weighted,RF Weighted,random_forest,weighted,initial_only,1 group,count,1.0,1,42,0.5,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,initial_only,1 group,count,1.0,1,42,0.7,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,initial_only,1 group,count,1.0,1,42,0.8,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,initial_only,1 group,count,1.0,1,42,0.9,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,initial_only,1 group,count,1.0,1,42,0.95,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,initial_only,1 group,count,1.0,1,42,0.5,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,initial_only,1 group,count,1.0,1,42,0.7,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,initial_only,1 group,count,1.0,1,42,0.8,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,initial_only,1 group,count,1.0,1,42,0.9,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,initial_only,1 group,count,1.0,1,42,0.95,0,127977,0.0,1.0,0,,
+XGBoost Weighted,XGB Weighted,xgboost,weighted,initial_only,1 group,count,1.0,1,42,0.5,42524,85453,0.3322784562851137,0.6677215437148862,24054,0.4343429592700593,0.5656570407299407
+XGBoost Weighted,XGB Weighted,xgboost,weighted,initial_only,1 group,count,1.0,1,42,0.7,24918,103059,0.19470686138915586,0.8052931386108442,10871,0.5637290312224095,0.4362709687775905
+XGBoost Weighted,XGB Weighted,xgboost,weighted,initial_only,1 group,count,1.0,1,42,0.8,22594,105383,0.17654734835165695,0.823452651648343,9629,0.5738249092679473,0.42617509073205273
+XGBoost Weighted,XGB Weighted,xgboost,weighted,initial_only,1 group,count,1.0,1,42,0.9,12547,115430,0.09804105425193589,0.9019589457480641,2184,0.825934486331394,0.17406551366860604
+XGBoost Weighted,XGB Weighted,xgboost,weighted,initial_only,1 group,count,1.0,1,42,0.95,9058,118919,0.07077834298350485,0.9292216570164952,1215,0.8658644292338264,0.13413557076617355
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,initial_only,1 group,count,1.0,1,42,0.5,45818,82159,0.35801745626167203,0.641982543738328,25876,0.4352437906499629,0.5647562093500371
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,initial_only,1 group,count,1.0,1,42,0.7,35901,92076,0.2805269696898661,0.7194730303101339,19597,0.4541377677502019,0.545862232249798
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,initial_only,1 group,count,1.0,1,42,0.8,25970,102007,0.20292708846120788,0.7970729115387921,10713,0.5874855602618406,0.41251443973815943
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,initial_only,1 group,count,1.0,1,42,0.9,18679,109298,0.14595591395328847,0.8540440860467116,7085,0.6206970394560737,0.3793029605439263
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,initial_only,1 group,count,1.0,1,42,0.95,10472,117505,0.08182720332559756,0.9181727966744024,1755,0.8324102368220015,0.16758976317799848
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,initial_only,1 group,count,1.0,1,42,0.5,13359,114618,0.10438594434937527,0.8956140556506247,7907,0.40811437981884874,0.5918856201811513
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,initial_only,1 group,count,1.0,1,42,0.7,5679,122298,0.04437516116177125,0.9556248388382288,4278,0.2466983623877443,0.7533016376122557
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,initial_only,1 group,count,1.0,1,42,0.8,999,126978,0.007806090156825055,0.9921939098431749,624,0.37537537537537535,0.6246246246246246
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,initial_only,1 group,count,1.0,1,42,0.9,939,127038,0.007337255913171898,0.9926627440868281,610,0.3503727369542066,0.6496272630457934
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,initial_only,1 group,count,1.0,1,42,0.95,747,127230,0.0058369863334817975,0.9941630136665182,555,0.2570281124497992,0.7429718875502008
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,initial_only,1 group,count,1.0,1,42,0.5,28953,99024,0.22623596427483064,0.7737640357251694,19339,0.3320554001312472,0.6679445998687528
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,initial_only,1 group,count,1.0,1,42,0.7,14761,113216,0.11534103784273737,0.8846589621572626,8174,0.4462434794390624,0.5537565205609376
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,initial_only,1 group,count,1.0,1,42,0.8,11573,116404,0.09043031169663299,0.909569688303367,6987,0.3962671735937095,0.6037328264062906
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,initial_only,1 group,count,1.0,1,42,0.9,6794,121183,0.05308766418965908,0.946912335810341,4996,0.26464527524286136,0.7353547247571387
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,initial_only,1 group,count,1.0,1,42,0.95,3092,124885,0.024160591356259326,0.9758394086437406,2406,0.221862871927555,0.7781371280724451
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_2,2 groups,count,2.0,1,42,0.5,530,127447,0.004141369152269548,0.9958586308477304,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_2,2 groups,count,2.0,1,42,0.7,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_2,2 groups,count,2.0,1,42,0.8,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_2,2 groups,count,2.0,1,42,0.9,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_2,2 groups,count,2.0,1,42,0.95,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_2,2 groups,count,2.0,1,42,0.5,428,127549,0.0033443509380591827,0.9966556490619408,19,0.955607476635514,0.04439252336448598
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_2,2 groups,count,2.0,1,42,0.7,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_2,2 groups,count,2.0,1,42,0.8,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_2,2 groups,count,2.0,1,42,0.9,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_2,2 groups,count,2.0,1,42,0.95,0,127977,0.0,1.0,0,,
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_2,2 groups,count,2.0,1,42,0.5,60743,67234,0.4746399743703947,0.5253600256296053,26902,0.5571176925736299,0.44288230742637014
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_2,2 groups,count,2.0,1,42,0.7,42397,85580,0.33128609046938123,0.6687139095306188,13699,0.6768875156261056,0.3231124843738944
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_2,2 groups,count,2.0,1,42,0.8,36827,91150,0.28776264485024655,0.7122373551497535,10624,0.7115160072772694,0.2884839927227306
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_2,2 groups,count,2.0,1,42,0.9,26167,101810,0.2044664275612024,0.7955335724387976,3523,0.8653647724232812,0.13463522757671878
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_2,2 groups,count,2.0,1,42,0.95,21005,106972,0.1641310547989092,0.8358689452010908,2124,0.8988812187574388,0.1011187812425613
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_2,2 groups,count,2.0,1,42,0.5,63375,64602,0.49520616985864646,0.5047938301413535,28508,0.5501696252465483,0.44983037475345167
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_2,2 groups,count,2.0,1,42,0.7,49846,78131,0.3894918618189206,0.6105081381810794,19369,0.6114231834048871,0.38857681659511295
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_2,2 groups,count,2.0,1,42,0.8,40732,87245,0.31827594020800615,0.6817240597919939,12500,0.6931159776097418,0.30688402239025825
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_2,2 groups,count,2.0,1,42,0.9,31277,96700,0.24439547731232955,0.7556045226876704,7466,0.7612942417751063,0.2387057582248937
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_2,2 groups,count,2.0,1,42,0.95,22748,105229,0.17775068957703338,0.8222493104229667,3003,0.8679883945841392,0.13201160541586074
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_2,2 groups,count,2.0,1,42,0.5,30424,97553,0.23773021714839385,0.7622697828516062,11470,0.6229950039442546,0.37700499605574544
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_2,2 groups,count,2.0,1,42,0.7,17590,110387,0.13744657243098368,0.8625534275690163,4861,0.7236498010233087,0.2763501989766913
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_2,2 groups,count,2.0,1,42,0.8,10804,117173,0.0844214194738117,0.9155785805261883,1524,0.8589411329137356,0.14105886708626433
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_2,2 groups,count,2.0,1,42,0.9,6727,121250,0.05256413261757972,0.9474358673824202,923,0.8627917348000594,0.13720826519994053
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_2,2 groups,count,2.0,1,42,0.95,3919,124058,0.030622690014612,0.969377309985388,656,0.8326103597856596,0.16738964021434038
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_2,2 groups,count,2.0,1,42,0.5,44980,82997,0.3514694046586496,0.6485305953413504,19819,0.5593819475322366,0.4406180524677635
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_2,2 groups,count,2.0,1,42,0.7,30939,97038,0.24175437773975011,0.7582456222602499,10606,0.6571964187594945,0.34280358124050553
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_2,2 groups,count,2.0,1,42,0.8,24846,103131,0.19414426029677206,0.8058557397032279,7591,0.6944779843838043,0.30552201561619574
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_2,2 groups,count,2.0,1,42,0.9,17139,110838,0.13392250169952413,0.8660774983004759,4459,0.7398331291207189,0.2601668708792812
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_2,2 groups,count,2.0,1,42,0.95,10434,117543,0.0815302749712839,0.918469725028716,1293,0.8760782058654399,0.12392179413456009
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_3,3 groups,count,3.0,1,42,0.5,1926,126051,0.015049579221266322,0.9849504207787336,2,0.9989615784008308,0.0010384215991692627
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_3,3 groups,count,3.0,1,42,0.7,62,127915,0.0004844620517749283,0.9995155379482251,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_3,3 groups,count,3.0,1,42,0.8,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_3,3 groups,count,3.0,1,42,0.9,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_3,3 groups,count,3.0,1,42,0.95,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_3,3 groups,count,3.0,1,42,0.5,2128,125849,0.01662798784156528,0.9833720121584347,31,0.9854323308270677,0.01456766917293233
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_3,3 groups,count,3.0,1,42,0.7,4,127973,3.125561624354376e-05,0.9999687443837565,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_3,3 groups,count,3.0,1,42,0.8,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_3,3 groups,count,3.0,1,42,0.9,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_3,3 groups,count,3.0,1,42,0.95,0,127977,0.0,1.0,0,,
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_3,3 groups,count,3.0,1,42,0.5,73024,54953,0.5706025301421349,0.4293974698578651,26220,0.6409399649430324,0.3590600350569676
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_3,3 groups,count,3.0,1,42,0.7,55749,72228,0.43561733749033027,0.5643826625096697,14281,0.7438339701160559,0.2561660298839441
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_3,3 groups,count,3.0,1,42,0.8,48428,79549,0.37841174586058435,0.6215882541394157,10301,0.7872924754274386,0.21270752457256134
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_3,3 groups,count,3.0,1,42,0.9,38133,89844,0.29796760355376356,0.7020323964462364,4328,0.8865025043925209,0.11349749560747908
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_3,3 groups,count,3.0,1,42,0.95,32180,95797,0.2514514326793096,0.7485485673206904,2784,0.9134866376631449,0.08651336233685519
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_3,3 groups,count,3.0,1,42,0.5,75953,52024,0.5934894551364698,0.40651054486353017,27932,0.6322462575540136,0.36775374244598635
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_3,3 groups,count,3.0,1,42,0.7,60907,67070,0.47592145463637997,0.52407854536362,17913,0.705895874037467,0.29410412596253305
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_3,3 groups,count,3.0,1,42,0.8,52299,75678,0.4086593684802738,0.5913406315197262,12346,0.7639343008470525,0.23606569915294748
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_3,3 groups,count,3.0,1,42,0.9,42069,85908,0.32872312993741065,0.6712768700625894,6999,0.8336304642373243,0.1663695357626756
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_3,3 groups,count,3.0,1,42,0.95,33718,94259,0.26346921712495214,0.7365307828750478,3431,0.8982442612254582,0.10175573877454179
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_3,3 groups,count,3.0,1,42,0.5,45521,82456,0.3556967267555889,0.6443032732444111,12404,0.7275103798246962,0.2724896201753037
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_3,3 groups,count,3.0,1,42,0.7,31057,96920,0.24267641841893464,0.7573235815810654,5090,0.8361078017838168,0.16389219821618314
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_3,3 groups,count,3.0,1,42,0.8,23807,104170,0.18602561397751158,0.8139743860224884,2152,0.9096064182803377,0.09039358171966229
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_3,3 groups,count,3.0,1,42,0.9,16808,111169,0.1313360994553709,0.8686639005446292,1054,0.9372917658257972,0.06270823417420276
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_3,3 groups,count,3.0,1,42,0.95,12354,115623,0.09653297076818491,0.9034670292318151,687,0.94439048081593,0.055609519184069936
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_3,3 groups,count,3.0,1,42,0.5,63270,64707,0.49438570993225345,0.5056142900677465,19352,0.6941362415046626,0.3058637584953374
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_3,3 groups,count,3.0,1,42,0.7,47060,80917,0.36772232510529235,0.6322776748947077,10428,0.7784105397365065,0.2215894602634934
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_3,3 groups,count,3.0,1,42,0.8,39735,88242,0.31048547785930286,0.6895145221406972,7210,0.8185478797030326,0.18145212029696742
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_3,3 groups,count,3.0,1,42,0.9,30396,97581,0.23751142783468904,0.762488572165311,3686,0.8787340439531517,0.12126595604684827
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_3,3 groups,count,3.0,1,42,0.95,23177,104800,0.18110285441915344,0.8188971455808466,1464,0.936833930189412,0.06316606981058809
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_5,5 groups,count,5.0,1,42,0.5,10293,117684,0.08042851449869899,0.919571485501301,13,0.9987370057320509,0.0012629942679490917
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_5,5 groups,count,5.0,1,42,0.7,1252,126725,0.009783007884229197,0.9902169921157709,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_5,5 groups,count,5.0,1,42,0.8,123,127854,0.0009611101994889706,0.999038889800511,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_5,5 groups,count,5.0,1,42,0.9,3,127974,2.3441712182657823e-05,0.9999765582878174,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_5,5 groups,count,5.0,1,42,0.95,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_5,5 groups,count,5.0,1,42,0.5,10093,117884,0.07886573368652179,0.9211342663134782,23,0.9977211929059744,0.0022788070940255624
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_5,5 groups,count,5.0,1,42,0.7,1091,126886,0.008524969330426561,0.9914750306695734,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_5,5 groups,count,5.0,1,42,0.8,155,127822,0.0012111551294373207,0.9987888448705626,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_5,5 groups,count,5.0,1,42,0.9,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_5,5 groups,count,5.0,1,42,0.95,0,127977,0.0,1.0,0,,
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_5,5 groups,count,5.0,1,42,0.5,91804,36173,0.7173476484055729,0.28265235159442714,21908,0.761361160733737,0.23863883926626292
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_5,5 groups,count,5.0,1,42,0.7,76000,51977,0.5938567086273314,0.4061432913726685,12345,0.8375657894736842,0.1624342105263158
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_5,5 groups,count,5.0,1,42,0.8,68433,59544,0.5347288965986076,0.46527110340139244,8669,0.8733213508102816,0.1266786491897184
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_5,5 groups,count,5.0,1,42,0.9,59015,68962,0.46113754815318375,0.5388624518468162,4959,0.9159705159705159,0.08402948402948403
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_5,5 groups,count,5.0,1,42,0.95,52275,75702,0.4084718347828125,0.5915281652171874,3386,0.9352271640363462,0.06477283596365375
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_5,5 groups,count,5.0,1,42,0.5,93833,34144,0.7332020597451104,0.26679794025488957,22848,0.7565035755011563,0.24349642449884368
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_5,5 groups,count,5.0,1,42,0.7,79019,48958,0.6174468849871462,0.3825531150128539,13873,0.8244346296460345,0.1755653703539655
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_5,5 groups,count,5.0,1,42,0.8,71578,56399,0.5593036248700939,0.44069637512990617,9934,0.8612143396015536,0.13878566039844645
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_5,5 groups,count,5.0,1,42,0.9,61763,66214,0.48261015651249833,0.5173898434875016,5672,0.9081650826546638,0.0918349173453362
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_5,5 groups,count,5.0,1,42,0.95,53736,74241,0.4198879486157669,0.580112051384233,3262,0.9392958165847849,0.06070418341521513
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_5,5 groups,count,5.0,1,42,0.5,78254,49723,0.6114692483805684,0.3885307516194316,11024,0.8591254121195082,0.14087458788049173
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_5,5 groups,count,5.0,1,42,0.7,60399,67578,0.4719519913734499,0.5280480086265501,4720,0.9218530108114372,0.07814698918856272
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_5,5 groups,count,5.0,1,42,0.8,51773,76204,0.4045492549442478,0.5954507450557522,2683,0.948177621540185,0.05182237845981496
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_5,5 groups,count,5.0,1,42,0.9,41666,86311,0.3255741266008736,0.6744258733991264,1310,0.9685594969519512,0.03144050304804877
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_5,5 groups,count,5.0,1,42,0.95,34398,93579,0.2687826718863546,0.7312173281136454,784,0.9772079772079773,0.022792022792022793
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_5,5 groups,count,5.0,1,42,0.5,96915,31062,0.757284512060761,0.24271548793923908,15493,0.8401382654903782,0.15986173450962182
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_5,5 groups,count,5.0,1,42,0.7,80289,47688,0.6273705431444713,0.37262945685552873,8252,0.8972212880967505,0.10277871190324951
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_5,5 groups,count,5.0,1,42,0.8,71850,56127,0.5614290067746548,0.43857099322534515,5526,0.923089770354906,0.07691022964509395
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_5,5 groups,count,5.0,1,42,0.9,61393,66584,0.4797190120099705,0.5202809879900294,2994,0.9512322251722509,0.04876777482774909
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_5,5 groups,count,5.0,1,42,0.95,53054,74923,0.4145588660462427,0.5854411339537573,1645,0.9689938553172239,0.03100614468277604
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_10,10 groups,count,10.0,1,42,0.5,31600,96377,0.24691936832399572,0.7530806316760043,64,0.9979746835443037,0.0020253164556962027
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_10,10 groups,count,10.0,1,42,0.7,14091,113886,0.11010572212194379,0.8898942778780562,2,0.999858065431836,0.00014193456816407636
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_10,10 groups,count,10.0,1,42,0.8,6709,121268,0.052423482344483775,0.9475765176555162,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_10,10 groups,count,10.0,1,42,0.9,984,126993,0.007688881595911765,0.9923111184040883,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_10,10 groups,count,10.0,1,42,0.95,60,127917,0.0004688342436531564,0.9995311657563468,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_10,10 groups,count,10.0,1,42,0.5,43664,84313,0.34118630691452373,0.6588136930854763,81,0.9981449248809088,0.0018550751190912422
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_10,10 groups,count,10.0,1,42,0.7,16486,111491,0.1288200223477656,0.8711799776522344,2,0.9998786849448017,0.00012131505519835011
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_10,10 groups,count,10.0,1,42,0.8,5770,122207,0.045086226431311875,0.9549137735686881,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_10,10 groups,count,10.0,1,42,0.9,636,127341,0.004969642982723458,0.9950303570172765,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_10,10 groups,count,10.0,1,42,0.95,54,127923,0.0004219508192878408,0.9995780491807121,0,1.0,0.0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_10,10 groups,count,10.0,1,42,0.5,116993,10984,0.9141720777952288,0.08582792220477117,11055,0.9055071670954673,0.09449283290453275
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_10,10 groups,count,10.0,1,42,0.7,109194,18783,0.8532314400243793,0.14676855997562063,7169,0.9343462094986904,0.0656537905013096
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_10,10 groups,count,10.0,1,42,0.8,104933,23044,0.8199363948209444,0.18006360517905562,5525,0.9473473549788913,0.05265264502110871
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_10,10 groups,count,10.0,1,42,0.9,98889,29088,0.7727091586769498,0.22729084132305025,3719,0.9623921770874415,0.03760782291255853
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_10,10 groups,count,10.0,1,42,0.95,93550,34427,0.7309907248958797,0.26900927510412026,2319,0.9752111170497061,0.02478888295029396
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_10,10 groups,count,10.0,1,42,0.5,116731,11246,0.9121248349312767,0.08787516506872328,10439,0.910572170203288,0.0894278297967121
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_10,10 groups,count,10.0,1,42,0.7,109375,18602,0.8546457566593998,0.14535424334060026,6750,0.9382857142857143,0.061714285714285715
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_10,10 groups,count,10.0,1,42,0.8,105492,22485,0.8243043671909797,0.17569563280902037,5241,0.9503185075645546,0.04968149243544534
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_10,10 groups,count,10.0,1,42,0.9,100131,27846,0.7824140275205701,0.2175859724794299,3413,0.965914651806134,0.034085348193866036
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_10,10 groups,count,10.0,1,42,0.95,94766,33211,0.740492432233917,0.25950756776608297,2059,0.9782727982609797,0.021727201739020322
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_10,10 groups,count,10.0,1,42,0.5,122712,5265,0.9588597951194355,0.041140204880564475,4430,0.9638992111610927,0.03610078883890736
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_10,10 groups,count,10.0,1,42,0.7,116483,11494,0.910186986724177,0.089813013275823,2738,0.9764944240790502,0.023505575920949838
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_10,10 groups,count,10.0,1,42,0.8,112262,15715,0.8772044976831774,0.12279550231682256,2059,0.9816589763232438,0.01834102367675616
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_10,10 groups,count,10.0,1,42,0.9,105100,22877,0.8212413167991124,0.17875868320088767,1299,0.9876403425309229,0.01235965746907707
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_10,10 groups,count,10.0,1,42,0.95,98107,29870,0.7665986857013369,0.23340131429866304,815,0.9916927436370493,0.008307256362950656
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_10,10 groups,count,10.0,1,42,0.5,125904,2073,0.9838017768817835,0.016198223118216556,4609,0.9633927436777228,0.03660725632227729
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_10,10 groups,count,10.0,1,42,0.7,122057,5920,0.9537416879595553,0.04625831204044477,3175,0.973987563187691,0.026012436812309005
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_10,10 groups,count,10.0,1,42,0.8,119242,8735,0.9317455480281613,0.06825445197183869,2451,0.9794451619395851,0.020554838060414953
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_10,10 groups,count,10.0,1,42,0.9,114905,13072,0.8978566461160989,0.10214335388390101,1682,0.9853618206344371,0.014638179365562855
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_10,10 groups,count,10.0,1,42,0.95,110503,17474,0.8634598404400791,0.1365401595599209,1113,0.9899278752613051,0.010072124738694878
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_75,75%,percentage,0.75,2,43,0.5,55169,72808,0.43108527313501643,0.5689147268649836,16,0.9997099820551396,0.00029001794486033824
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_75,75%,percentage,0.75,2,43,0.7,14672,113305,0.11464560038131852,0.8853543996186815,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_75,75%,percentage,0.75,2,43,0.8,4026,123951,0.031458777749126796,0.9685412222508732,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_75,75%,percentage,0.75,2,43,0.9,524,127453,0.004094485727904233,0.9959055142720957,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_75,75%,percentage,0.75,2,43,0.95,93,127884,0.0007266930776623925,0.9992733069223376,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_75,75%,percentage,0.75,2,43,0.5,74758,53219,0.5841518397837111,0.41584816021628884,60,0.9991974103106022,0.0008025896893977902
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_75,75%,percentage,0.75,2,43,0.7,24918,103059,0.19470686138915586,0.8052931386108442,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_75,75%,percentage,0.75,2,43,0.8,7721,120256,0.06033115325410034,0.9396688467458997,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_75,75%,percentage,0.75,2,43,0.9,950,127027,0.007423208857841644,0.9925767911421584,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_75,75%,percentage,0.75,2,43,0.95,130,127847,0.0010158075279151722,0.9989841924720848,0,1.0,0.0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_75,75%,percentage,0.75,2,43,0.5,124121,3856,0.9698695859412239,0.030130414058776187,5114,0.9587982694306363,0.04120173056936376
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_75,75%,percentage,0.75,2,43,0.7,120095,7882,0.938410808192097,0.06158919180790298,3317,0.9723801990091178,0.02761980099088222
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_75,75%,percentage,0.75,2,43,0.8,117582,10395,0.9187744672870907,0.08122553271290935,2472,0.978976373934786,0.021023626065214063
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_75,75%,percentage,0.75,2,43,0.9,113190,14787,0.8844558006516796,0.1155441993483204,1477,0.9869511440940012,0.013048855905998764
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_75,75%,percentage,0.75,2,43,0.95,109741,18236,0.857505645545684,0.14249435445431602,858,0.9921815912011007,0.007818408798899227
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_75,75%,percentage,0.75,2,43,0.5,124001,3976,0.9689319174539175,0.0310680825460825,4644,0.9625486891234748,0.03745131087652519
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_75,75%,percentage,0.75,2,43,0.7,120122,7855,0.938621783601741,0.061378216398259064,2968,0.9752917866835384,0.024708213316461596
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_75,75%,percentage,0.75,2,43,0.8,117528,10449,0.9183525164678028,0.0816474835321972,2149,0.9817149955755224,0.01828500442447757
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_75,75%,percentage,0.75,2,43,0.9,113841,14136,0.8895426521953164,0.11045734780468365,1283,0.9887298952047153,0.011270104795284652
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_75,75%,percentage,0.75,2,43,0.95,110441,17536,0.8629753783883042,0.13702462161169585,766,0.9930641700093262,0.006935829990673753
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_75,75%,percentage,0.75,2,43,0.5,127755,222,0.9982653132984833,0.0017346867015166788,1402,0.9890258698289696,0.010974130171030489
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_75,75%,percentage,0.75,2,43,0.7,126786,1191,0.9906936402634848,0.009306359736515155,1095,0.9913633997444513,0.00863660025554872
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_75,75%,percentage,0.75,2,43,0.8,125925,2052,0.983965868867062,0.01603413113293795,950,0.99245582688108,0.007544173118919992
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_75,75%,percentage,0.75,2,43,0.9,123970,4007,0.96868968642803,0.031310313571969964,764,0.9938372186819392,0.006162781318060822
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_75,75%,percentage,0.75,2,43,0.95,121090,6887,0.9461856427326786,0.05381435726732147,581,0.9952019159302998,0.004798084069700223
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_75,75%,percentage,0.75,2,43,0.5,127904,73,0.9994295850035553,0.0005704149964446736,1434,0.9887884663497624,0.011211533650237679
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_75,75%,percentage,0.75,2,43,0.7,127271,706,0.9944833837330145,0.005516616266985474,1178,0.9907441600993157,0.009255839900684366
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_75,75%,percentage,0.75,2,43,0.8,126748,1229,0.9903967119091712,0.009603288090828822,1043,0.9917710733108215,0.008228926689178528
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_75,75%,percentage,0.75,2,43,0.9,125574,2403,0.9812231885416911,0.018776811458308916,832,0.9933744246420437,0.006625575357956265
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_75,75%,percentage,0.75,2,43,0.95,124105,3872,0.9697445634762496,0.030255436523750363,633,0.9948994802787962,0.005100519721203819
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_50,50%,percentage,0.5,2,43,0.5,9780,118197,0.07641998171546449,0.9235800182845355,55,0.9943762781186094,0.005623721881390593
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_50,50%,percentage,0.5,2,43,0.7,689,127288,0.005383779897950413,0.9946162201020496,2,0.9970972423802612,0.002902757619738752
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_50,50%,percentage,0.5,2,43,0.8,41,127936,0.0003203700664963236,0.9996796299335037,2,0.9512195121951219,0.04878048780487805
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_50,50%,percentage,0.5,2,43,0.9,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_50,50%,percentage,0.5,2,43,0.95,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_50,50%,percentage,0.5,2,43,0.5,15478,112499,0.12094360705439258,0.8790563929456074,50,0.9967696084765474,0.0032303915234526423
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_50,50%,percentage,0.5,2,43,0.7,965,127012,0.007540417418754932,0.9924595825812451,2,0.9979274611398964,0.002072538860103627
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_50,50%,percentage,0.5,2,43,0.8,69,127908,0.0005391593802011299,0.9994608406197989,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_50,50%,percentage,0.5,2,43,0.9,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_50,50%,percentage,0.5,2,43,0.95,0,127977,0.0,1.0,0,,
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_50,50%,percentage,0.5,2,43,0.5,111625,16352,0.8722270407963931,0.1277729592036069,13635,0.8778499440089585,0.12215005599104144
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_50,50%,percentage,0.5,2,43,0.7,100887,27090,0.7883213389905999,0.21167866100940014,8418,0.9165601118082607,0.08343988819173927
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_50,50%,percentage,0.5,2,43,0.8,94966,33011,0.7420552130460942,0.25794478695390577,6227,0.9344291641218962,0.06557083587810374
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_50,50%,percentage,0.5,2,43,0.9,86488,41489,0.6758089344179032,0.32419106558209676,3933,0.9545254833040422,0.04547451669595782
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_50,50%,percentage,0.5,2,43,0.95,79166,48811,0.6185955288840964,0.38140447111590364,2508,0.968319733218806,0.03168026678119395
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_50,50%,percentage,0.5,2,43,0.5,112328,15649,0.8777202153511959,0.12227978464880408,13633,0.8786322199273556,0.1213677800726444
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_50,50%,percentage,0.5,2,43,0.7,102066,25911,0.7975339318783844,0.2024660681216156,8575,0.9159857347206709,0.08401426527932906
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_50,50%,percentage,0.5,2,43,0.8,96226,31751,0.7519007321628105,0.2480992678371895,6296,0.9345706981481097,0.06542930185189035
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_50,50%,percentage,0.5,2,43,0.9,88014,39963,0.6877329520148152,0.31226704798518484,3688,0.958097575385734,0.04190242461426591
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_50,50%,percentage,0.5,2,43,0.95,80163,47814,0.6263859912327996,0.37361400876720036,2117,0.9735913077105398,0.026408692289460224
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_50,50%,percentage,0.5,2,43,0.5,119244,8733,0.931761175836283,0.06823882416371692,4968,0.9583375264164234,0.04166247358357653
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_50,50%,percentage,0.5,2,43,0.7,109378,18599,0.8546691983715824,0.1453308016284176,2711,0.9752143941194755,0.02478560588052442
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_50,50%,percentage,0.5,2,43,0.8,102078,25899,0.797627698727115,0.20237230127288497,1834,0.9820333470483356,0.017966652951664414
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_50,50%,percentage,0.5,2,43,0.9,90175,37802,0.7046187986903897,0.2953812013096103,1066,0.9881785417244248,0.011821458275575271
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_50,50%,percentage,0.5,2,43,0.95,78621,49356,0.6143369511709135,0.3856630488290865,644,0.9918088042634919,0.008191195736508058
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_50,50%,percentage,0.5,2,43,0.5,124347,3630,0.971635528258984,0.028364471741015963,5322,0.9572004149677917,0.04279958503220826
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_50,50%,percentage,0.5,2,43,0.7,118521,9456,0.9261117232002626,0.07388827679973746,3300,0.9721568329663097,0.027843167033690233
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_50,50%,percentage,0.5,2,43,0.8,114575,13402,0.8952780577760067,0.10472194222399338,2396,0.9790879336679031,0.02091206633209688
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_50,50%,percentage,0.5,2,43,0.9,107811,20166,0.8424248107081741,0.15757518929182587,1449,0.986559813006094,0.013440186993906002
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_50,50%,percentage,0.5,2,43,0.95,101152,26825,0.7903920235667347,0.20960797643326534,885,0.9912507908889592,0.00874920911104081
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_25,25%,percentage,0.25,2,43,0.5,926,127051,0.00723567516038038,0.9927643248396196,28,0.9697624190064795,0.03023758099352052
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_25,25%,percentage,0.25,2,43,0.7,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_25,25%,percentage,0.25,2,43,0.8,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_25,25%,percentage,0.25,2,43,0.9,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_25,25%,percentage,0.25,2,43,0.95,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_25,25%,percentage,0.25,2,43,0.5,940,127037,0.007345069817232784,0.9926549301827672,45,0.9521276595744681,0.047872340425531915
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_25,25%,percentage,0.25,2,43,0.7,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_25,25%,percentage,0.25,2,43,0.8,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_25,25%,percentage,0.25,2,43,0.9,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_25,25%,percentage,0.25,2,43,0.95,0,127977,0.0,1.0,0,,
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_25,25%,percentage,0.25,2,43,0.5,85615,42362,0.6689873961727498,0.33101260382725023,24930,0.7088127080534953,0.2911872919465047
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_25,25%,percentage,0.25,2,43,0.7,67969,60008,0.5311032451143565,0.46889675488564353,14278,0.7899336462210713,0.21006635377892863
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_25,25%,percentage,0.25,2,43,0.8,59910,68067,0.4681309922876767,0.5318690077123233,10387,0.8266232682356869,0.17337673176431315
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_25,25%,percentage,0.25,2,43,0.9,48546,79431,0.37933378653976885,0.6206662134602311,5410,0.8885593045771021,0.11144069542289788
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_25,25%,percentage,0.25,2,43,0.95,40957,87020,0.32003406862170547,0.6799659313782945,3698,0.9097101838513563,0.0902898161486437
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_25,25%,percentage,0.25,2,43,0.5,88487,39490,0.6914289286356142,0.3085710713643858,26538,0.7000915388701165,0.2999084611298835
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_25,25%,percentage,0.25,2,43,0.7,72027,55950,0.5628120677934316,0.4371879322065684,16638,0.7690032904327544,0.2309967095672456
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_25,25%,percentage,0.25,2,43,0.8,63173,64804,0.4936277612383475,0.5063722387616525,11840,0.8125781583904517,0.1874218416095484
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_25,25%,percentage,0.25,2,43,0.9,51944,76033,0.4058854325386593,0.5941145674613407,6902,0.8671261358385954,0.1328738641614046
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_25,25%,percentage,0.25,2,43,0.95,42478,85499,0.331919016698313,0.668080983301687,3714,0.9125665050143604,0.08743349498563963
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_25,25%,percentage,0.25,2,43,0.5,67089,60888,0.5242270095407768,0.47577299045922317,12965,0.8067492435421604,0.1932507564578396
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_25,25%,percentage,0.25,2,43,0.7,45141,82836,0.35272744321245225,0.6472725567875478,5418,0.8799760749651093,0.12002392503489068
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_25,25%,percentage,0.25,2,43,0.8,34223,93754,0.26741523867569955,0.7325847613243005,2896,0.9153785465914736,0.08462145340852643
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_25,25%,percentage,0.25,2,43,0.9,22611,105366,0.176680184720692,0.823319815279308,1384,0.9387908540091107,0.06120914599088939
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_25,25%,percentage,0.25,2,43,0.95,14727,113250,0.11507536510466725,0.8849246348953328,772,0.947579276159435,0.052420723840564946
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_25,25%,percentage,0.25,2,43,0.5,88921,39056,0.6948201629980387,0.3051798370019613,17877,0.7989563770088056,0.20104362299119444
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_25,25%,percentage,0.25,2,43,0.7,69450,58527,0.5426756370285286,0.45732436297147144,9792,0.8590064794816414,0.14099352051835853
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_25,25%,percentage,0.25,2,43,0.8,59072,68905,0.4615829406846543,0.5384170593153458,6527,0.8895077193932828,0.11049228060671723
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_25,25%,percentage,0.25,2,43,0.9,45539,82438,0.35583737702868484,0.6441626229713152,3418,0.9249434550604976,0.07505654493950241
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_25,25%,percentage,0.25,2,43,0.95,34957,93020,0.2731506442563898,0.7268493557436102,1718,0.9508539062276511,0.04914609377234889
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_10,10%,percentage,0.1,2,43,0.5,3,127974,2.3441712182657823e-05,0.9999765582878174,1,0.6666666666666666,0.3333333333333333
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_10,10%,percentage,0.1,2,43,0.7,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_10,10%,percentage,0.1,2,43,0.8,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_10,10%,percentage,0.1,2,43,0.9,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_10,10%,percentage,0.1,2,43,0.95,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_10,10%,percentage,0.1,2,43,0.5,15,127962,0.0001172085609132891,0.9998827914390868,15,0.0,1.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_10,10%,percentage,0.1,2,43,0.7,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_10,10%,percentage,0.1,2,43,0.8,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_10,10%,percentage,0.1,2,43,0.9,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_10,10%,percentage,0.1,2,43,0.95,0,127977,0.0,1.0,0,,
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_10,10%,percentage,0.1,2,43,0.5,58961,69016,0.46071559733389594,0.5392844026661041,28450,0.5174776547209172,0.4825223452790828
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_10,10%,percentage,0.1,2,43,0.7,38884,89093,0.3038358455034889,0.6961641544965111,14514,0.6267359325172307,0.37326406748276925
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_10,10%,percentage,0.1,2,43,0.8,33219,94758,0.25957007899857004,0.7404299210014299,11235,0.6617899394924591,0.3382100605075409
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_10,10%,percentage,0.1,2,43,0.9,21553,106424,0.16841307422427468,0.8315869257757253,3907,0.8187259314248596,0.18127406857514036
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_10,10%,percentage,0.1,2,43,0.95,16791,111186,0.13120326308633581,0.8687967369136642,2483,0.8521231612173188,0.1478768387826812
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_10,10%,percentage,0.1,2,43,0.5,62084,65893,0.48511841971604275,0.5148815802839573,30506,0.508633464338638,0.491366535661362
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_10,10%,percentage,0.1,2,43,0.7,47369,80608,0.3701368214601061,0.6298631785398939,20954,0.5576431843610801,0.44235681563892
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_10,10%,percentage,0.1,2,43,0.8,37238,90739,0.29097415941927063,0.7090258405807294,13170,0.6463290187442935,0.35367098125570656
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_10,10%,percentage,0.1,2,43,0.9,27408,100569,0.21416348250076186,0.7858365174992381,7873,0.7127481027437245,0.28725189725627553
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_10,10%,percentage,0.1,2,43,0.95,18814,109163,0.14701079100150807,0.852989208998492,3295,0.8248644626342085,0.17513553736579143
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_10,10%,percentage,0.1,2,43,0.5,24184,103793,0.18897145580846558,0.8110285441915344,12287,0.49193681773073106,0.5080631822692689
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_10,10%,percentage,0.1,2,43,0.7,10232,117745,0.07995186635098495,0.920048133649015,5208,0.4910086004691165,0.5089913995308835
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_10,10%,percentage,0.1,2,43,0.8,4465,123512,0.03488908163185572,0.9651109183681442,1759,0.6060470324748041,0.393952967525196
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_10,10%,percentage,0.1,2,43,0.9,2582,125395,0.0201755002852075,0.9798244997147925,1026,0.6026336173508908,0.39736638264910923
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_10,10%,percentage,0.1,2,43,0.95,1637,126340,0.012791360947670284,0.9872086390523297,714,0.5638362858888211,0.436163714111179
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_10,10%,percentage,0.1,2,43,0.5,42832,85145,0.3346851387358666,0.6653148612641334,22089,0.48428744863653345,0.5157125513634666
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_10,10%,percentage,0.1,2,43,0.7,25904,102073,0.2024113707931894,0.7975886292068106,11469,0.5572498455836936,0.4427501544163064
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_10,10%,percentage,0.1,2,43,0.8,19007,108970,0.14851887448525908,0.851481125514741,8190,0.5691061187983375,0.43089388120166255
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_10,10%,percentage,0.1,2,43,0.9,10561,117416,0.08252264078701642,0.9174773592129836,4672,0.5576176498437648,0.4423823501562352
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_10,10%,percentage,0.1,2,43,0.95,4750,123227,0.037116044289208214,0.9628839557107918,1496,0.6850526315789474,0.31494736842105264
+Random Forest Weighted,RF Weighted,random_forest,weighted,initial_only,1 group,count,1.0,2,43,0.5,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,initial_only,1 group,count,1.0,2,43,0.7,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,initial_only,1 group,count,1.0,2,43,0.8,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,initial_only,1 group,count,1.0,2,43,0.9,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,initial_only,1 group,count,1.0,2,43,0.95,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,initial_only,1 group,count,1.0,2,43,0.5,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,initial_only,1 group,count,1.0,2,43,0.7,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,initial_only,1 group,count,1.0,2,43,0.8,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,initial_only,1 group,count,1.0,2,43,0.9,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,initial_only,1 group,count,1.0,2,43,0.95,0,127977,0.0,1.0,0,,
+XGBoost Weighted,XGB Weighted,xgboost,weighted,initial_only,1 group,count,1.0,2,43,0.5,42524,85453,0.3322784562851137,0.6677215437148862,24054,0.4343429592700593,0.5656570407299407
+XGBoost Weighted,XGB Weighted,xgboost,weighted,initial_only,1 group,count,1.0,2,43,0.7,24918,103059,0.19470686138915586,0.8052931386108442,10871,0.5637290312224095,0.4362709687775905
+XGBoost Weighted,XGB Weighted,xgboost,weighted,initial_only,1 group,count,1.0,2,43,0.8,22594,105383,0.17654734835165695,0.823452651648343,9629,0.5738249092679473,0.42617509073205273
+XGBoost Weighted,XGB Weighted,xgboost,weighted,initial_only,1 group,count,1.0,2,43,0.9,12547,115430,0.09804105425193589,0.9019589457480641,2184,0.825934486331394,0.17406551366860604
+XGBoost Weighted,XGB Weighted,xgboost,weighted,initial_only,1 group,count,1.0,2,43,0.95,9058,118919,0.07077834298350485,0.9292216570164952,1215,0.8658644292338264,0.13413557076617355
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,initial_only,1 group,count,1.0,2,43,0.5,45818,82159,0.35801745626167203,0.641982543738328,25876,0.4352437906499629,0.5647562093500371
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,initial_only,1 group,count,1.0,2,43,0.7,35901,92076,0.2805269696898661,0.7194730303101339,19597,0.4541377677502019,0.545862232249798
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,initial_only,1 group,count,1.0,2,43,0.8,25970,102007,0.20292708846120788,0.7970729115387921,10713,0.5874855602618406,0.41251443973815943
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,initial_only,1 group,count,1.0,2,43,0.9,18679,109298,0.14595591395328847,0.8540440860467116,7085,0.6206970394560737,0.3793029605439263
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,initial_only,1 group,count,1.0,2,43,0.95,10472,117505,0.08182720332559756,0.9181727966744024,1755,0.8324102368220015,0.16758976317799848
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,initial_only,1 group,count,1.0,2,43,0.5,13359,114618,0.10438594434937527,0.8956140556506247,7907,0.40811437981884874,0.5918856201811513
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,initial_only,1 group,count,1.0,2,43,0.7,5679,122298,0.04437516116177125,0.9556248388382288,4278,0.2466983623877443,0.7533016376122557
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,initial_only,1 group,count,1.0,2,43,0.8,999,126978,0.007806090156825055,0.9921939098431749,624,0.37537537537537535,0.6246246246246246
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,initial_only,1 group,count,1.0,2,43,0.9,939,127038,0.007337255913171898,0.9926627440868281,610,0.3503727369542066,0.6496272630457934
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,initial_only,1 group,count,1.0,2,43,0.95,747,127230,0.0058369863334817975,0.9941630136665182,555,0.2570281124497992,0.7429718875502008
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,initial_only,1 group,count,1.0,2,43,0.5,28953,99024,0.22623596427483064,0.7737640357251694,19339,0.3320554001312472,0.6679445998687528
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,initial_only,1 group,count,1.0,2,43,0.7,14761,113216,0.11534103784273737,0.8846589621572626,8174,0.4462434794390624,0.5537565205609376
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,initial_only,1 group,count,1.0,2,43,0.8,11573,116404,0.09043031169663299,0.909569688303367,6987,0.3962671735937095,0.6037328264062906
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,initial_only,1 group,count,1.0,2,43,0.9,6794,121183,0.05308766418965908,0.946912335810341,4996,0.26464527524286136,0.7353547247571387
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,initial_only,1 group,count,1.0,2,43,0.95,3092,124885,0.024160591356259326,0.9758394086437406,2406,0.221862871927555,0.7781371280724451
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_2,2 groups,count,2.0,2,43,0.5,542,127435,0.0042351360010001796,0.9957648639989998,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_2,2 groups,count,2.0,2,43,0.7,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_2,2 groups,count,2.0,2,43,0.8,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_2,2 groups,count,2.0,2,43,0.9,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_2,2 groups,count,2.0,2,43,0.95,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_2,2 groups,count,2.0,2,43,0.5,404,127573,0.0031568172405979198,0.9968431827594021,16,0.9603960396039604,0.039603960396039604
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_2,2 groups,count,2.0,2,43,0.7,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_2,2 groups,count,2.0,2,43,0.8,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_2,2 groups,count,2.0,2,43,0.9,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_2,2 groups,count,2.0,2,43,0.95,0,127977,0.0,1.0,0,,
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_2,2 groups,count,2.0,2,43,0.5,60541,67436,0.4730615657500957,0.5269384342499043,26661,0.5596207528782148,0.4403792471217852
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_2,2 groups,count,2.0,2,43,0.7,42237,85740,0.33003586581963945,0.6699641341803605,13633,0.6772261287496745,0.32277387125032553
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_2,2 groups,count,2.0,2,43,0.8,36658,91319,0.2864420950639568,0.7135579049360432,10593,0.7110316984014403,0.2889683015985597
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_2,2 groups,count,2.0,2,43,0.9,26012,101965,0.20325527243176508,0.7967447275682349,3590,0.861986775334461,0.13801322466553897
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_2,2 groups,count,2.0,2,43,0.95,21082,106895,0.1647327254115974,0.8352672745884026,2229,0.8942699933592638,0.10573000664073617
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_2,2 groups,count,2.0,2,43,0.5,63156,64821,0.49349492486931246,0.5065050751306875,28299,0.5519190575717271,0.44808094242827284
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_2,2 groups,count,2.0,2,43,0.7,49682,78295,0.3882103815529353,0.6117896184470647,19248,0.6125759832534922,0.3874240167465078
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_2,2 groups,count,2.0,2,43,0.8,40681,87296,0.31787743110090094,0.6821225688990991,12521,0.6922150389616775,0.30778496103832254
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_2,2 groups,count,2.0,2,43,0.9,31216,96761,0.24391882916461552,0.7560811708353845,7535,0.7586173757047668,0.24138262429523322
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_2,2 groups,count,2.0,2,43,0.95,22618,105359,0.1767348820491182,0.8232651179508818,3047,0.8652842868511805,0.13471571314881953
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_2,2 groups,count,2.0,2,43,0.5,30313,97664,0.23686287379763551,0.7631371262023645,11551,0.6189423679609408,0.3810576320390591
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_2,2 groups,count,2.0,2,43,0.7,17580,110397,0.13736843339037483,0.8626315666096251,4919,0.720193401592719,0.279806598407281
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_2,2 groups,count,2.0,2,43,0.8,10877,117100,0.08499183447025638,0.9150081655297436,1564,0.8562103521191505,0.1437896478808495
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_2,2 groups,count,2.0,2,43,0.9,6789,121188,0.05304859466935465,0.9469514053306454,936,0.862129916040654,0.137870083959346
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_2,2 groups,count,2.0,2,43,0.95,3895,124082,0.030435156317150738,0.9695648436828492,667,0.8287548138639281,0.1712451861360719
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_2,2 groups,count,2.0,2,43,0.5,44858,83119,0.3505161083632215,0.6494838916367784,19759,0.5595211556467073,0.4404788443532926
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_2,2 groups,count,2.0,2,43,0.7,30824,97153,0.24085577877274822,0.7591442212272518,10646,0.6546197767973008,0.3453802232026992
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_2,2 groups,count,2.0,2,43,0.8,24800,103177,0.19378482070997133,0.8062151792900287,7665,0.6909274193548387,0.3090725806451613
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_2,2 groups,count,2.0,2,43,0.9,17096,110881,0.13358650382490603,0.866413496175094,4445,0.7399976602714086,0.2600023397285915
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_2,2 groups,count,2.0,2,43,0.95,10495,117482,0.08200692311899795,0.9179930768810021,1347,0.8716531681753216,0.12834683182467843
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_3,3 groups,count,3.0,2,43,0.5,1895,126082,0.014807348195378857,0.9851926518046211,1,0.9994722955145119,0.0005277044854881266
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_3,3 groups,count,3.0,2,43,0.7,58,127919,0.00045320643553138455,0.9995467935644686,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_3,3 groups,count,3.0,2,43,0.8,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_3,3 groups,count,3.0,2,43,0.9,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_3,3 groups,count,3.0,2,43,0.95,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_3,3 groups,count,3.0,2,43,0.5,2099,125878,0.01640138462379959,0.9835986153762004,16,0.9923773225345403,0.007622677465459742
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_3,3 groups,count,3.0,2,43,0.7,7,127970,5.469732842620158e-05,0.9999453026715738,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_3,3 groups,count,3.0,2,43,0.8,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_3,3 groups,count,3.0,2,43,0.9,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_3,3 groups,count,3.0,2,43,0.95,0,127977,0.0,1.0,0,,
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_3,3 groups,count,3.0,2,43,0.5,73206,54771,0.5720246606812162,0.42797533931878384,26201,0.6420921782367566,0.35790782176324343
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_3,3 groups,count,3.0,2,43,0.7,55831,72146,0.4362580776233229,0.5637419223766771,14309,0.743708692303559,0.25629130769644104
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_3,3 groups,count,3.0,2,43,0.8,48587,79390,0.37965415660626517,0.6203458433937348,10368,0.7866095869265441,0.21339041307345585
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_3,3 groups,count,3.0,2,43,0.9,38057,89920,0.29737374684513623,0.7026262531548637,4413,0.8840423575163571,0.11595764248364296
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_3,3 groups,count,3.0,2,43,0.95,32256,95721,0.2520452893879369,0.7479547106120631,2957,0.9083271329365079,0.09167286706349206
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_3,3 groups,count,3.0,2,43,0.5,76124,51853,0.5948256327308813,0.40517436726911865,27893,0.6335846776312333,0.3664153223687667
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_3,3 groups,count,3.0,2,43,0.7,61154,66823,0.4778514889394188,0.5221485110605812,17967,0.7062007391176375,0.2937992608823626
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_3,3 groups,count,3.0,2,43,0.8,52649,75328,0.4113942349015839,0.5886057650984161,12468,0.7631863853064635,0.23681361469353643
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_3,3 groups,count,3.0,2,43,0.9,42023,85954,0.32836369035060986,0.6716363096493901,6999,0.8334483497132522,0.16655165028674773
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_3,3 groups,count,3.0,2,43,0.95,33687,94290,0.2632269860990647,0.7367730139009353,3471,0.8969632202333244,0.10303677976667557
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_3,3 groups,count,3.0,2,43,0.5,45620,82357,0.3564703032576166,0.6435296967423834,12486,0.7263042525208242,0.2736957474791758
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_3,3 groups,count,3.0,2,43,0.7,30972,97005,0.24201223657375934,0.7579877634262406,5039,0.8373046622756037,0.16269533772439623
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_3,3 groups,count,3.0,2,43,0.8,23872,104105,0.18653351774146917,0.8134664822585308,2191,0.9082188337801609,0.09178116621983914
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_3,3 groups,count,3.0,2,43,0.9,16810,111167,0.13135172726349265,0.8686482727365074,1106,0.9342058298631767,0.06579417013682332
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_3,3 groups,count,3.0,2,43,0.95,12398,115579,0.0968767825468639,0.9031232174531361,719,0.9420067752863365,0.05799322471366349
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_3,3 groups,count,3.0,2,43,0.5,63230,64747,0.49407315376981803,0.505926846230182,19356,0.6938794875850072,0.3061205124149929
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_3,3 groups,count,3.0,2,43,0.7,46865,81112,0.3661986138134196,0.6338013861865804,10427,0.7775098687720047,0.2224901312279953
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_3,3 groups,count,3.0,2,43,0.8,39550,88427,0.30903990560803896,0.690960094391961,7215,0.8175726927939317,0.18242730720606826
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_3,3 groups,count,3.0,2,43,0.9,30437,97540,0.23783179790118536,0.7621682020988146,3683,0.878995958865854,0.12100404113414594
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_3,3 groups,count,3.0,2,43,0.95,23275,104702,0.18186861701712026,0.8181313829828797,1517,0.9348227712137487,0.06517722878625135
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_5,5 groups,count,5.0,2,43,0.5,10091,117886,0.07885010587840002,0.9211498941216,17,0.9983153304925181,0.0016846695074819145
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_5,5 groups,count,5.0,2,43,0.7,1246,126731,0.009736124459863882,0.9902638755401362,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_5,5 groups,count,5.0,2,43,0.8,106,127871,0.0008282738304539097,0.9991717261695461,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_5,5 groups,count,5.0,2,43,0.9,6,127971,4.6883424365315645e-05,0.9999531165756347,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_5,5 groups,count,5.0,2,43,0.95,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_5,5 groups,count,5.0,2,43,0.5,9984,117993,0.07801401814388523,0.9219859818561148,14,0.9985977564102564,0.0014022435897435897
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_5,5 groups,count,5.0,2,43,0.7,1154,126823,0.009017245286262375,0.9909827547137376,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_5,5 groups,count,5.0,2,43,0.8,141,127836,0.0011017604725849176,0.9988982395274151,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_5,5 groups,count,5.0,2,43,0.9,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_5,5 groups,count,5.0,2,43,0.95,0,127977,0.0,1.0,0,,
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_5,5 groups,count,5.0,2,43,0.5,91775,36202,0.7171210451878072,0.28287895481219283,22070,0.7595205666031054,0.2404794333968946
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_5,5 groups,count,5.0,2,43,0.7,76290,51687,0.5961227408049884,0.4038772591950116,12565,0.8352995150085201,0.16470048499147988
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_5,5 groups,count,5.0,2,43,0.8,68829,59148,0.5378232026067183,0.4621767973932816,8832,0.8716819945081289,0.12831800549187117
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_5,5 groups,count,5.0,2,43,0.9,59237,68740,0.46287223485470047,0.5371277651452996,5033,0.9150362104765603,0.08496378952343975
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_5,5 groups,count,5.0,2,43,0.95,52328,75649,0.4088859716980395,0.5911140283019605,3475,0.9335919584161443,0.06640804158385567
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_5,5 groups,count,5.0,2,43,0.5,94082,33895,0.7351477218562711,0.26485227814372897,23005,0.7554792627707745,0.24452073722922557
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_5,5 groups,count,5.0,2,43,0.7,79244,48733,0.6192050134008454,0.38079498659915456,13936,0.8241381050931301,0.17586189490686993
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_5,5 groups,count,5.0,2,43,0.8,71828,56149,0.5612571008853153,0.43874289911468467,10027,0.86040262850142,0.13959737149857995
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_5,5 groups,count,5.0,2,43,0.9,61961,66016,0.4841573095165538,0.5158426904834462,5721,0.907667726473104,0.09233227352689595
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_5,5 groups,count,5.0,2,43,0.95,53637,74340,0.4191143721137392,0.5808856278862609,3248,0.9394447862482987,0.06055521375170125
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_5,5 groups,count,5.0,2,43,0.5,78334,49643,0.6120943607054392,0.38790563929456073,11088,0.8584522684913319,0.141547731508668
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_5,5 groups,count,5.0,2,43,0.7,60423,67554,0.47213952507091117,0.5278604749290888,4813,0.9203449017758139,0.07965509822418615
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_5,5 groups,count,5.0,2,43,0.8,51646,76331,0.4035568891285153,0.5964431108714847,2662,0.948456802075669,0.05154319792433102
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_5,5 groups,count,5.0,2,43,0.9,41450,86527,0.32388632332372225,0.6761136766762778,1299,0.9686610373944512,0.03133896260554885
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_5,5 groups,count,5.0,2,43,0.95,34360,93617,0.2684857435320409,0.7315142564679591,783,0.9772118742724097,0.02278812572759022
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_5,5 groups,count,5.0,2,43,0.5,96874,31103,0.7569641419942646,0.2430358580057354,15464,0.8403699651093173,0.15963003489068275
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_5,5 groups,count,5.0,2,43,0.7,80430,47547,0.6284723036170562,0.3715276963829438,8314,0.8966306104687306,0.10336938953126942
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_5,5 groups,count,5.0,2,43,0.8,72006,55971,0.5626479758081531,0.437352024191847,5518,0.923367497153015,0.07663250284698497
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_5,5 groups,count,5.0,2,43,0.9,61325,66652,0.47918766653383027,0.5208123334661697,2996,0.9511455360782715,0.04885446392172849
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_5,5 groups,count,5.0,2,43,0.95,52857,75120,0.41301952694624816,0.5869804730537519,1630,0.9691620788164292,0.030837921183570767
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_10,10 groups,count,10.0,2,43,0.5,31608,96369,0.2469818795564828,0.7530181204435172,60,0.9981017463933182,0.0018982536066818527
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_10,10 groups,count,10.0,2,43,0.7,14118,113859,0.11031669753158771,0.8896833024684123,1,0.9999291684374557,7.083156254426973e-05
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_10,10 groups,count,10.0,2,43,0.8,6723,121254,0.05253287700133618,0.9474671229986639,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_10,10 groups,count,10.0,2,43,0.9,1010,126967,0.0078920431014948,0.9921079568985052,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_10,10 groups,count,10.0,2,43,0.95,50,127927,0.000390695203044297,0.9996093047969558,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_10,10 groups,count,10.0,2,43,0.5,43715,84262,0.3415848160216289,0.6584151839783711,64,0.9985359716344504,0.0014640283655495826
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_10,10 groups,count,10.0,2,43,0.7,16547,111430,0.12929667049547966,0.8707033295045203,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_10,10 groups,count,10.0,2,43,0.8,5781,122196,0.04517217937598162,0.9548278206240184,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_10,10 groups,count,10.0,2,43,0.9,622,127355,0.004860248325871055,0.9951397516741289,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_10,10 groups,count,10.0,2,43,0.95,51,127926,0.000398509107105183,0.9996014908928949,0,1.0,0.0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_10,10 groups,count,10.0,2,43,0.5,116855,11122,0.9130937590348266,0.08690624096517342,11093,0.9050703863762783,0.09492961362372171
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_10,10 groups,count,10.0,2,43,0.7,109054,18923,0.8521374934558553,0.14786250654414465,7101,0.9348854695838759,0.06511453041612413
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_10,10 groups,count,10.0,2,43,0.8,104818,23159,0.8190377958539425,0.1809622041460575,5431,0.9481863802018737,0.05181361979812628
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_10,10 groups,count,10.0,2,43,0.9,98883,29094,0.7726622752525845,0.22733772474741556,3676,0.9628247524852603,0.03717524751473964
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_10,10 groups,count,10.0,2,43,0.95,93675,34302,0.7319674629034905,0.26803253709650954,2333,0.9750947424606352,0.024905257539364824
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_10,10 groups,count,10.0,2,43,0.5,116708,11269,0.9119451151378763,0.08805488486212366,10453,0.910434588888508,0.08956541111149192
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_10,10 groups,count,10.0,2,43,0.7,109318,18659,0.8542003641279292,0.14579963587207076,6690,0.9388023930185331,0.061197606981466916
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_10,10 groups,count,10.0,2,43,0.8,105319,22658,0.8229525617884463,0.17704743821155364,5094,0.9516326588744671,0.048367341125532905
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_10,10 groups,count,10.0,2,43,0.9,99909,28068,0.7806793408190534,0.21932065918094656,3309,0.9668798606732126,0.033120139326787375
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_10,10 groups,count,10.0,2,43,0.95,94748,33229,0.7403517819608211,0.2596482180391789,2043,0.9784375395786719,0.021562460421328155
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_10,10 groups,count,10.0,2,43,0.5,122605,5372,0.9580237073849207,0.04197629261507927,4412,0.9640145181681008,0.03598548183189919
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_10,10 groups,count,10.0,2,43,0.7,116406,11571,0.9095853161114887,0.09041468388851122,2688,0.9769084067831555,0.023091593216844494
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_10,10 groups,count,10.0,2,43,0.8,112140,15837,0.8762512013877494,0.12374879861225063,2010,0.9820759764579989,0.01792402354200107
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_10,10 groups,count,10.0,2,43,0.9,105070,22907,0.8210068996772858,0.17899310032271423,1294,0.9876844008756067,0.012315599124393261
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_10,10 groups,count,10.0,2,43,0.95,98051,29926,0.7661611070739274,0.23383889292607266,784,0.9920041610998358,0.0079958389001642
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_10,10 groups,count,10.0,2,43,0.5,125919,2058,0.9839189854426967,0.016081014557303267,4529,0.9640324335485511,0.03596756645144895
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_10,10 groups,count,10.0,2,43,0.7,121943,6034,0.9528509028966142,0.047149097103385766,3099,0.9745864871292325,0.02541351287076749
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_10,10 groups,count,10.0,2,43,0.8,119193,8784,0.9313626667291779,0.0686373332708221,2402,0.9798478098546055,0.020152190145394443
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_10,10 groups,count,10.0,2,43,0.9,114720,13257,0.8964110738648351,0.10358892613516492,1616,0.9859135285913528,0.01408647140864714
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_10,10 groups,count,10.0,2,43,0.95,110364,17613,0.862373707775616,0.13762629222438408,1076,0.9902504439853576,0.009749556014642455
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_75,75%,percentage,0.75,3,44,0.5,55245,72732,0.43167912984364376,0.5683208701563562,18,0.9996741786587021,0.000325821341297855
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_75,75%,percentage,0.75,3,44,0.7,14633,113344,0.11434085812294396,0.8856591418770561,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_75,75%,percentage,0.75,3,44,0.8,4254,123723,0.03324034787500879,0.9667596521249913,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_75,75%,percentage,0.75,3,44,0.9,531,127446,0.004149183056330434,0.9958508169436696,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_75,75%,percentage,0.75,3,44,0.95,102,127875,0.000797018214210366,0.9992029817857896,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_75,75%,percentage,0.75,3,44,0.5,75078,52899,0.5866522890831947,0.4133477109168054,63,0.9991608726924,0.000839127307600096
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_75,75%,percentage,0.75,3,44,0.7,24895,103082,0.1945271415957555,0.8054728584042445,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_75,75%,percentage,0.75,3,44,0.8,7833,120144,0.06120631050891957,0.9387936894910804,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_75,75%,percentage,0.75,3,44,0.9,949,127028,0.007415394953780757,0.9925846050462193,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_75,75%,percentage,0.75,3,44,0.95,148,127829,0.0011564578010111193,0.9988435421989889,0,1.0,0.0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_75,75%,percentage,0.75,3,44,0.5,124044,3933,0.9692679153285356,0.030732084671464405,4979,0.9598610170584632,0.04013898294153687
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_75,75%,percentage,0.75,3,44,0.7,120146,7831,0.9388093172992023,0.0611906827007978,3279,0.972708205017229,0.027291794982770963
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_75,75%,percentage,0.75,3,44,0.8,117664,10313,0.9194152074200833,0.0805847925799167,2482,0.9789060375305956,0.021093962469404405
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_75,75%,percentage,0.75,3,44,0.9,113246,14731,0.8848933792790892,0.11510662072091078,1456,0.9871430337495364,0.012856966250463592
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_75,75%,percentage,0.75,3,44,0.95,109708,18269,0.8572477867116748,0.14275221328832524,869,0.9920789732745106,0.00792102672548948
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_75,75%,percentage,0.75,3,44,0.5,124058,3919,0.969377309985388,0.030622690014612,4630,0.962678747037676,0.037321252962324074
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_75,75%,percentage,0.75,3,44,0.7,120198,7779,0.9392156403103683,0.06078435968963173,2977,0.9752325329872378,0.024767467012762275
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_75,75%,percentage,0.75,3,44,0.8,117613,10364,0.9190166983129782,0.08098330168702189,2187,0.9814051167813082,0.01859488321869181
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_75,75%,percentage,0.75,3,44,0.9,113907,14070,0.8900583698633349,0.10994163013666518,1257,0.9889646817140298,0.011035318285970134
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_75,75%,percentage,0.75,3,44,0.95,110464,17513,0.8631550981817045,0.13684490181829548,770,0.993029403244496,0.006970596755504056
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_75,75%,percentage,0.75,3,44,0.5,127748,229,0.9982106159700571,0.0017893840299428804,1379,0.9892053104549582,0.010794689545041801
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_75,75%,percentage,0.75,3,44,0.7,126884,1093,0.9914594028614516,0.008540597138548333,1123,0.9911493962989818,0.008850603701018252
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_75,75%,percentage,0.75,3,44,0.8,125999,1978,0.9845440977675676,0.01545590223243239,989,0.9921507313550108,0.007849268644989246
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_75,75%,percentage,0.75,3,44,0.9,124007,3970,0.9689788008782828,0.031021199121717184,775,0.9937503528026643,0.0062496471973356345
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_75,75%,percentage,0.75,3,44,0.95,121076,6901,0.9460762480758261,0.053923751924173875,576,0.9952426575043775,0.004757342495622584
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_75,75%,percentage,0.75,3,44,0.5,127914,63,0.9995077240441642,0.0004922759558358143,1426,0.9888518848601404,0.011148115139859593
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_75,75%,percentage,0.75,3,44,0.7,127318,659,0.9948506372238761,0.005149362776123835,1186,0.9906847421417239,0.009315257858276128
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_75,75%,percentage,0.75,3,44,0.8,126827,1150,0.9910140103299812,0.008985989670018832,1047,0.9917446600487277,0.008255339951272206
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_75,75%,percentage,0.75,3,44,0.9,125550,2427,0.9810356548442298,0.01896434515577018,837,0.9933333333333333,0.006666666666666667
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_75,75%,percentage,0.75,3,44,0.95,124117,3860,0.9698383303249802,0.03016166967501973,645,0.9948032904436943,0.0051967095563057435
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_50,50%,percentage,0.5,3,44,0.5,9851,118126,0.0769747689037874,0.9230252310962126,43,0.9956349609176733,0.004365039082326667
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_50,50%,percentage,0.5,3,44,0.7,718,127259,0.005610383115716105,0.9943896168842838,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_50,50%,percentage,0.5,3,44,0.8,39,127938,0.00030474225837455167,0.9996952577416255,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_50,50%,percentage,0.5,3,44,0.9,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_50,50%,percentage,0.5,3,44,0.95,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_50,50%,percentage,0.5,3,44,0.5,15496,112481,0.12108425732748854,0.8789157426725115,44,0.9971605575632422,0.002839442436757873
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_50,50%,percentage,0.5,3,44,0.7,974,127003,0.007610742555302906,0.9923892574446971,1,0.9989733059548255,0.001026694045174538
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_50,50%,percentage,0.5,3,44,0.8,63,127914,0.0004922759558358143,0.9995077240441642,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_50,50%,percentage,0.5,3,44,0.9,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_50,50%,percentage,0.5,3,44,0.95,0,127977,0.0,1.0,0,,
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_50,50%,percentage,0.5,3,44,0.5,111701,16276,0.8728208975050205,0.12717910249497957,13565,0.8785597264124761,0.12144027358752384
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_50,50%,percentage,0.5,3,44,0.7,100994,26983,0.7891574267251147,0.21084257327488534,8334,0.9174802463512683,0.08251975364873161
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_50,50%,percentage,0.5,3,44,0.8,95044,32933,0.7426646975628434,0.2573353024371567,6264,0.9340936829258027,0.06590631707419721
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_50,50%,percentage,0.5,3,44,0.9,86560,41417,0.6763715355102871,0.323628464489713,3969,0.9541474121996303,0.04585258780036969
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_50,50%,percentage,0.5,3,44,0.95,79274,48703,0.619439430522672,0.38056056947732797,2470,0.9688422433584782,0.03115775664152181
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_50,50%,percentage,0.5,3,44,0.5,112312,15665,0.8775951928862218,0.12240480711377826,13556,0.8793005199800555,0.12069948001994445
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_50,50%,percentage,0.5,3,44,0.7,101901,26076,0.7962446377083382,0.20375536229166177,8487,0.9167132805369917,0.08328671946300821
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_50,50%,percentage,0.5,3,44,0.8,96087,31890,0.7508145994983474,0.24918540050165264,6229,0.9351733325007545,0.06482666749924547
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_50,50%,percentage,0.5,3,44,0.9,87923,40054,0.6870218867452745,0.31297811325472547,3660,0.9583726669927095,0.04162733300729047
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_50,50%,percentage,0.5,3,44,0.95,80227,47750,0.6268860810926964,0.37311391890730367,2154,0.9731511835167712,0.026848816483228836
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_50,50%,percentage,0.5,3,44,0.5,119073,8904,0.9304249982418716,0.06957500175812842,4960,0.9583448808713982,0.04165511912860178
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_50,50%,percentage,0.5,3,44,0.7,109264,18713,0.8537784133086413,0.1462215866913586,2689,0.9753898813881974,0.024610118611802605
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_50,50%,percentage,0.5,3,44,0.8,102150,25827,0.7981902998194988,0.20180970018050118,1851,0.9818795888399413,0.018120411160058737
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_50,50%,percentage,0.5,3,44,0.9,90281,37696,0.7054470725208436,0.2945529274791564,1029,0.9886022529657403,0.0113977470342597
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_50,50%,percentage,0.5,3,44,0.95,78847,49130,0.6161028934886738,0.38389710651132625,639,0.9918956967291083,0.008104303270891728
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_50,50%,percentage,0.5,3,44,0.5,124280,3697,0.9711119966869047,0.028888003313095323,5342,0.9570164145477953,0.0429835854522047
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_50,50%,percentage,0.5,3,44,0.7,118534,9443,0.926213303953054,0.07378669604694593,3323,0.9719658494609141,0.028034150539085832
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_50,50%,percentage,0.5,3,44,0.8,114532,13445,0.8949420599013885,0.10505794009861147,2427,0.9788094157091468,0.02119058429085321
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_50,50%,percentage,0.5,3,44,0.9,107848,20129,0.8427139251584269,0.1572860748415731,1452,0.9865366070766264,0.013463392923373637
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_50,50%,percentage,0.5,3,44,0.95,101115,26862,0.7901029091164818,0.20989709088351813,905,0.9910497947881125,0.008950205211887455
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_25,25%,percentage,0.25,3,44,0.5,902,127075,0.007048141462919118,0.9929518585370809,17,0.9811529933481153,0.018847006651884702
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_25,25%,percentage,0.25,3,44,0.7,1,127976,7.81390406088594e-06,0.9999921860959391,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_25,25%,percentage,0.25,3,44,0.8,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_25,25%,percentage,0.25,3,44,0.9,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_25,25%,percentage,0.25,3,44,0.95,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_25,25%,percentage,0.25,3,44,0.5,898,127079,0.007016885846675575,0.9929831141533244,36,0.9599109131403119,0.0400890868596882
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_25,25%,percentage,0.25,3,44,0.7,1,127976,7.81390406088594e-06,0.9999921860959391,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_25,25%,percentage,0.25,3,44,0.8,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_25,25%,percentage,0.25,3,44,0.9,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_25,25%,percentage,0.25,3,44,0.95,0,127977,0.0,1.0,0,,
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_25,25%,percentage,0.25,3,44,0.5,85874,42103,0.6710111973245193,0.32898880267548075,24866,0.710436220509118,0.28956377949088197
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_25,25%,percentage,0.25,3,44,0.7,68163,59814,0.5326191425021684,0.46738085749783165,14223,0.7913384094009946,0.20866159059900533
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_25,25%,percentage,0.25,3,44,0.8,60090,67887,0.4695374950186362,0.5304625049813638,10309,0.8284406723248461,0.17155932767515394
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_25,25%,percentage,0.25,3,44,0.9,48817,79160,0.38145135454026896,0.6185486454597311,5479,0.8877645082655632,0.11223549173443677
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_25,25%,percentage,0.25,3,44,0.95,41120,86857,0.32130773498362986,0.6786922650163701,3664,0.9108949416342412,0.08910505836575876
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_25,25%,percentage,0.25,3,44,0.5,88335,39642,0.6902412152183596,0.30975878478164043,26314,0.7021112809192279,0.2978887190807721
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_25,25%,percentage,0.25,3,44,0.7,72098,55879,0.5633668549817545,0.43663314501824546,16619,0.7694942994257816,0.23050570057421843
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_25,25%,percentage,0.25,3,44,0.8,63300,64677,0.49462012705408004,0.50537987294592,11873,0.812432859399684,0.18756714060031596
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_25,25%,percentage,0.25,3,44,0.9,52020,75957,0.4064792892472866,0.5935207107527134,6919,0.8669934640522876,0.13300653594771242
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_25,25%,percentage,0.25,3,44,0.95,42581,85396,0.33272384881658423,0.6672761511834158,3713,0.9128014842300557,0.08719851576994433
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_25,25%,percentage,0.25,3,44,0.5,67185,60792,0.5249771443306219,0.4750228556693781,13039,0.8059239413559575,0.19407605864404257
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_25,25%,percentage,0.25,3,44,0.7,45257,82720,0.353633856083515,0.646366143916485,5452,0.8795324480190909,0.12046755198090903
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_25,25%,percentage,0.25,3,44,0.8,34282,93695,0.26787625901529183,0.7321237409847082,2877,0.9160784084942536,0.08392159150574646
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_25,25%,percentage,0.25,3,44,0.9,22496,105481,0.17578158575369013,0.8242184142463099,1370,0.9391002844950214,0.06089971550497866
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_25,25%,percentage,0.25,3,44,0.95,14518,113459,0.11344225915594208,0.8865577408440579,762,0.9475134316021491,0.052486568397850944
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_25,25%,percentage,0.25,3,44,0.5,89122,38855,0.6963907577142768,0.3036092422857232,18003,0.7979960054756401,0.20200399452435985
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_25,25%,percentage,0.25,3,44,0.7,69571,58406,0.5436211194198958,0.45637888058010423,9815,0.858921102183381,0.141078897816619
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_25,25%,percentage,0.25,3,44,0.8,59236,68741,0.46286442095063957,0.5371355790493604,6508,0.8901343777432642,0.10986562225673577
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_25,25%,percentage,0.25,3,44,0.9,45701,82276,0.3571032294865484,0.6428967705134516,3420,0.9251657512964705,0.07483424870352946
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_25,25%,percentage,0.25,3,44,0.95,34983,92994,0.2733538057619729,0.7266461942380271,1678,0.9520338450104336,0.04796615498956636
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_10,10%,percentage,0.1,3,44,0.5,4,127973,3.125561624354376e-05,0.9999687443837565,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_10,10%,percentage,0.1,3,44,0.7,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_10,10%,percentage,0.1,3,44,0.8,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_10,10%,percentage,0.1,3,44,0.9,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_10,10%,percentage,0.1,3,44,0.95,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_10,10%,percentage,0.1,3,44,0.5,31,127946,0.00024223102588746416,0.9997577689741125,31,0.0,1.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_10,10%,percentage,0.1,3,44,0.7,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_10,10%,percentage,0.1,3,44,0.8,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_10,10%,percentage,0.1,3,44,0.9,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_10,10%,percentage,0.1,3,44,0.95,0,127977,0.0,1.0,0,,
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_10,10%,percentage,0.1,3,44,0.5,59163,68814,0.4622940059541949,0.5377059940458051,28658,0.5156094180484424,0.48439058195155754
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_10,10%,percentage,0.1,3,44,0.7,38907,89070,0.3040155652968893,0.6959844347031107,14543,0.6262112216310689,0.37378877836893104
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_10,10%,percentage,0.1,3,44,0.8,33284,94693,0.26007798276252764,0.7399220172374723,11235,0.6624504266314145,0.3375495733685855
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_10,10%,percentage,0.1,3,44,0.9,21767,106210,0.17008524969330427,0.8299147503066957,3964,0.8178894657049662,0.18211053429503377
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_10,10%,percentage,0.1,3,44,0.95,16858,111119,0.1317267946584152,0.8682732053415848,2515,0.8508126705421758,0.14918732945782417
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_10,10%,percentage,0.1,3,44,0.5,62208,65769,0.48608734381959257,0.5139126561804074,30567,0.5086323302469136,0.49136766975308643
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_10,10%,percentage,0.1,3,44,0.7,47401,80576,0.37038686639005447,0.6296131336099455,20971,0.5575831733507732,0.4424168266492268
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_10,10%,percentage,0.1,3,44,0.8,37181,90796,0.29052876688780016,0.7094712331121998,13111,0.6473736585890643,0.3526263414109357
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_10,10%,percentage,0.1,3,44,0.9,27455,100522,0.2145307359916235,0.7854692640083765,7924,0.7113822618830814,0.2886177381169186
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_10,10%,percentage,0.1,3,44,0.95,18940,109037,0.1479953429131797,0.8520046570868203,3332,0.8240760295670538,0.17592397043294614
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_10,10%,percentage,0.1,3,44,0.5,24252,103725,0.18950280128460584,0.8104971987153942,12322,0.49191819231403594,0.508081807685964
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_10,10%,percentage,0.1,3,44,0.7,10345,117632,0.08083483750986506,0.9191651624901349,5290,0.4886418559690672,0.5113581440309328
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_10,10%,percentage,0.1,3,44,0.8,4508,123469,0.03522507950647382,0.9647749204935262,1762,0.6091393078970718,0.3908606921029281
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_10,10%,percentage,0.1,3,44,0.9,2621,125356,0.02048024254358205,0.979519757456418,1040,0.6032048836322015,0.3967951163677986
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_10,10%,percentage,0.1,3,44,0.95,1658,126319,0.01295545293294889,0.9870445470670511,725,0.5627261761158022,0.43727382388419783
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_10,10%,percentage,0.1,3,44,0.5,42938,85039,0.3355134125663205,0.6644865874336795,22065,0.48611952117005913,0.5138804788299408
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_10,10%,percentage,0.1,3,44,0.7,26185,101792,0.20460707783429835,0.7953929221657017,11558,0.5586022531983961,0.441397746801604
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_10,10%,percentage,0.1,3,44,0.8,19314,108663,0.15091774303195105,0.849082256968049,8374,0.5664284974629802,0.43357150253701976
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_10,10%,percentage,0.1,3,44,0.9,10694,117283,0.08356189002711424,0.9164381099728858,4728,0.5578829250046755,0.4421170749953245
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_10,10%,percentage,0.1,3,44,0.95,4793,123184,0.03745204216382631,0.9625479578361736,1455,0.6964322970999374,0.3035677029000626
+Random Forest Weighted,RF Weighted,random_forest,weighted,initial_only,1 group,count,1.0,3,44,0.5,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,initial_only,1 group,count,1.0,3,44,0.7,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,initial_only,1 group,count,1.0,3,44,0.8,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,initial_only,1 group,count,1.0,3,44,0.9,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,initial_only,1 group,count,1.0,3,44,0.95,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,initial_only,1 group,count,1.0,3,44,0.5,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,initial_only,1 group,count,1.0,3,44,0.7,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,initial_only,1 group,count,1.0,3,44,0.8,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,initial_only,1 group,count,1.0,3,44,0.9,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,initial_only,1 group,count,1.0,3,44,0.95,0,127977,0.0,1.0,0,,
+XGBoost Weighted,XGB Weighted,xgboost,weighted,initial_only,1 group,count,1.0,3,44,0.5,42524,85453,0.3322784562851137,0.6677215437148862,24054,0.4343429592700593,0.5656570407299407
+XGBoost Weighted,XGB Weighted,xgboost,weighted,initial_only,1 group,count,1.0,3,44,0.7,24918,103059,0.19470686138915586,0.8052931386108442,10871,0.5637290312224095,0.4362709687775905
+XGBoost Weighted,XGB Weighted,xgboost,weighted,initial_only,1 group,count,1.0,3,44,0.8,22594,105383,0.17654734835165695,0.823452651648343,9629,0.5738249092679473,0.42617509073205273
+XGBoost Weighted,XGB Weighted,xgboost,weighted,initial_only,1 group,count,1.0,3,44,0.9,12547,115430,0.09804105425193589,0.9019589457480641,2184,0.825934486331394,0.17406551366860604
+XGBoost Weighted,XGB Weighted,xgboost,weighted,initial_only,1 group,count,1.0,3,44,0.95,9058,118919,0.07077834298350485,0.9292216570164952,1215,0.8658644292338264,0.13413557076617355
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,initial_only,1 group,count,1.0,3,44,0.5,45818,82159,0.35801745626167203,0.641982543738328,25876,0.4352437906499629,0.5647562093500371
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,initial_only,1 group,count,1.0,3,44,0.7,35901,92076,0.2805269696898661,0.7194730303101339,19597,0.4541377677502019,0.545862232249798
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,initial_only,1 group,count,1.0,3,44,0.8,25970,102007,0.20292708846120788,0.7970729115387921,10713,0.5874855602618406,0.41251443973815943
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,initial_only,1 group,count,1.0,3,44,0.9,18679,109298,0.14595591395328847,0.8540440860467116,7085,0.6206970394560737,0.3793029605439263
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,initial_only,1 group,count,1.0,3,44,0.95,10472,117505,0.08182720332559756,0.9181727966744024,1755,0.8324102368220015,0.16758976317799848
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,initial_only,1 group,count,1.0,3,44,0.5,13359,114618,0.10438594434937527,0.8956140556506247,7907,0.40811437981884874,0.5918856201811513
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,initial_only,1 group,count,1.0,3,44,0.7,5679,122298,0.04437516116177125,0.9556248388382288,4278,0.2466983623877443,0.7533016376122557
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,initial_only,1 group,count,1.0,3,44,0.8,999,126978,0.007806090156825055,0.9921939098431749,624,0.37537537537537535,0.6246246246246246
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,initial_only,1 group,count,1.0,3,44,0.9,939,127038,0.007337255913171898,0.9926627440868281,610,0.3503727369542066,0.6496272630457934
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,initial_only,1 group,count,1.0,3,44,0.95,747,127230,0.0058369863334817975,0.9941630136665182,555,0.2570281124497992,0.7429718875502008
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,initial_only,1 group,count,1.0,3,44,0.5,28953,99024,0.22623596427483064,0.7737640357251694,19339,0.3320554001312472,0.6679445998687528
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,initial_only,1 group,count,1.0,3,44,0.7,14761,113216,0.11534103784273737,0.8846589621572626,8174,0.4462434794390624,0.5537565205609376
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,initial_only,1 group,count,1.0,3,44,0.8,11573,116404,0.09043031169663299,0.909569688303367,6987,0.3962671735937095,0.6037328264062906
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,initial_only,1 group,count,1.0,3,44,0.9,6794,121183,0.05308766418965908,0.946912335810341,4996,0.26464527524286136,0.7353547247571387
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,initial_only,1 group,count,1.0,3,44,0.95,3092,124885,0.024160591356259326,0.9758394086437406,2406,0.221862871927555,0.7781371280724451
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_2,2 groups,count,2.0,3,44,0.5,543,127434,0.004242949905061065,0.995757050094939,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_2,2 groups,count,2.0,3,44,0.7,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_2,2 groups,count,2.0,3,44,0.8,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_2,2 groups,count,2.0,3,44,0.9,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_2,2 groups,count,2.0,3,44,0.95,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_2,2 groups,count,2.0,3,44,0.5,414,127563,0.0032349562812067794,0.9967650437187933,28,0.9323671497584541,0.06763285024154589
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_2,2 groups,count,2.0,3,44,0.7,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_2,2 groups,count,2.0,3,44,0.8,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_2,2 groups,count,2.0,3,44,0.9,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_2,2 groups,count,2.0,3,44,0.95,0,127977,0.0,1.0,0,,
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_2,2 groups,count,2.0,3,44,0.5,60794,67183,0.4750384834774999,0.5249615165225001,26889,0.5577030628022502,0.44229693719774976
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_2,2 groups,count,2.0,3,44,0.7,42389,85588,0.3312235792368941,0.6687764207631058,13728,0.6761423954327773,0.3238576045672226
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_2,2 groups,count,2.0,3,44,0.8,36831,91146,0.28779390046649006,0.7122060995335099,10627,0.7114658847166789,0.2885341152833211
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_2,2 groups,count,2.0,3,44,0.9,26240,101737,0.20503684255764706,0.7949631574423529,3639,0.8613185975609756,0.13868140243902438
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_2,2 groups,count,2.0,3,44,0.95,21123,106854,0.16505309547809371,0.8349469045219062,2231,0.8943805330682195,0.10561946693178052
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_2,2 groups,count,2.0,3,44,0.5,63301,64676,0.49462794095814094,0.5053720590418591,28351,0.5521239790840587,0.4478760209159413
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_2,2 groups,count,2.0,3,44,0.7,49744,78233,0.38869484360471024,0.6113051563952898,19258,0.6128578321003538,0.3871421678996462
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_2,2 groups,count,2.0,3,44,0.8,40708,87269,0.3180884065105449,0.6819115934894552,12488,0.6932298319740592,0.30677016802594087
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_2,2 groups,count,2.0,3,44,0.9,31313,96664,0.24467677785852146,0.7553232221414785,7591,0.7575767253217514,0.24242327467824865
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_2,2 groups,count,2.0,3,44,0.95,22771,105206,0.17793040937043375,0.8220695906295663,3106,0.8635984366079663,0.13640156339203371
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_2,2 groups,count,2.0,3,44,0.5,30342,97635,0.2370894770154012,0.7629105229845988,11552,0.6192736141322259,0.380726385867774
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_2,2 groups,count,2.0,3,44,0.7,17718,110259,0.1384467521507771,0.8615532478492229,4991,0.7183090642284682,0.28169093577153176
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_2,2 groups,count,2.0,3,44,0.8,10956,117021,0.08560913289106636,0.9143908671089337,1573,0.856425702811245,0.14357429718875503
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_2,2 groups,count,2.0,3,44,0.9,6801,121176,0.05314236151808528,0.9468576384819147,953,0.8598735480076459,0.14012645199235407
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_2,2 groups,count,2.0,3,44,0.95,3898,124079,0.030458598029333397,0.9695414019706666,677,0.8263211903540277,0.1736788096459723
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_2,2 groups,count,2.0,3,44,0.5,45045,82932,0.35197730842260716,0.6480226915773928,19697,0.5627261627261627,0.4372738372738373
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_2,2 groups,count,2.0,3,44,0.7,31040,96937,0.2425435820498996,0.7574564179501004,10657,0.6566688144329897,0.3433311855670103
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_2,2 groups,count,2.0,3,44,0.8,25028,102949,0.1955663908358533,0.8044336091641466,7772,0.6894677960684034,0.3105322039315966
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_2,2 groups,count,2.0,3,44,0.9,17308,110669,0.13524305148581386,0.8647569485141862,4534,0.7380402126184423,0.2619597873815577
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_2,2 groups,count,2.0,3,44,0.95,10577,117400,0.08264766325199059,0.9173523367480094,1342,0.8731209227569254,0.1268790772430746
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_3,3 groups,count,3.0,3,44,0.5,1937,126040,0.015135532165936067,0.9848644678340639,2,0.9989674754775426,0.0010325245224574084
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_3,3 groups,count,3.0,3,44,0.7,53,127924,0.00041413691522695483,0.999585863084773,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_3,3 groups,count,3.0,3,44,0.8,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_3,3 groups,count,3.0,3,44,0.9,0,127977,0.0,1.0,0,,
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_3,3 groups,count,3.0,3,44,0.95,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_3,3 groups,count,3.0,3,44,0.5,2133,125844,0.01666705736186971,0.9833329426381303,26,0.9878105954055321,0.012189404594467886
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_3,3 groups,count,3.0,3,44,0.7,8,127969,6.251123248708752e-05,0.9999374887675129,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_3,3 groups,count,3.0,3,44,0.8,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_3,3 groups,count,3.0,3,44,0.9,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_3,3 groups,count,3.0,3,44,0.95,0,127977,0.0,1.0,0,,
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_3,3 groups,count,3.0,3,44,0.5,73426,54551,0.573743719574611,0.42625628042538893,26259,0.6423746356876311,0.3576253643123689
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_3,3 groups,count,3.0,3,44,0.7,55910,72067,0.43687537604413296,0.563124623955867,14256,0.7450187801824361,0.25498121981756394
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_3,3 groups,count,3.0,3,44,0.8,48672,79305,0.3803183384514405,0.6196816615485595,10316,0.7880506245890861,0.21194937541091388
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_3,3 groups,count,3.0,3,44,0.9,38213,89764,0.29859271587863445,0.7014072841213655,4401,0.8848297699735692,0.1151702300264308
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_3,3 groups,count,3.0,3,44,0.95,32268,95709,0.25213905623666755,0.7478609437633325,2866,0.9111813561423082,0.08881864385769184
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_3,3 groups,count,3.0,3,44,0.5,76199,51778,0.5954116755354478,0.40458832446455223,27906,0.6337747214530375,0.3662252785469626
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_3,3 groups,count,3.0,3,44,0.7,61102,66875,0.47744516592825276,0.5225548340717473,17804,0.7086183758305784,0.29138162416942165
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_3,3 groups,count,3.0,3,44,0.8,52490,75487,0.410151824155903,0.589848175844097,12308,0.7655172413793103,0.23448275862068965
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_3,3 groups,count,3.0,3,44,0.9,42229,85748,0.3299733545871524,0.6700266454128476,7120,0.831395486514007,0.16860451348599304
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_3,3 groups,count,3.0,3,44,0.95,33735,94242,0.2636020534939872,0.7363979465060128,3467,0.8972283978064325,0.10277160219356751
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_3,3 groups,count,3.0,3,44,0.5,45552,82425,0.3559389577814764,0.6440610422185237,12440,0.7269055145767475,0.27309448542325254
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_3,3 groups,count,3.0,3,44,0.7,30967,97010,0.24197316705345492,0.758026832946545,5160,0.833371007847063,0.166628992152937
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_3,3 groups,count,3.0,3,44,0.8,23648,104329,0.18478320323183073,0.8152167967681693,2220,0.9061231393775372,0.09387686062246278
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_3,3 groups,count,3.0,3,44,0.9,16758,111219,0.1309454042523266,0.8690545957476734,1116,0.9334049409237379,0.06659505907626208
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_3,3 groups,count,3.0,3,44,0.95,12320,115657,0.09626729803011479,0.9037327019698852,735,0.9403409090909091,0.05965909090909091
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_3,3 groups,count,3.0,3,44,0.5,63272,64705,0.4944013377403752,0.5055986622596248,19345,0.6942565431786573,0.3057434568213428
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_3,3 groups,count,3.0,3,44,0.7,47083,80894,0.3679020448986927,0.6320979551013073,10472,0.7775842660832997,0.2224157339167003
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_3,3 groups,count,3.0,3,44,0.8,39821,88156,0.311157473608539,0.6888425263914609,7323,0.8161020567037492,0.18389794329625073
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_3,3 groups,count,3.0,3,44,0.9,30253,97724,0.23639403955398236,0.7636059604460177,3690,0.8780286252603048,0.12197137473969524
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_3,3 groups,count,3.0,3,44,0.95,23044,104933,0.18006360517905562,0.8199363948209444,1511,0.9344297864954001,0.06557021350459989
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_5,5 groups,count,5.0,3,44,0.5,10112,117865,0.07901419786367862,0.9209858021363214,12,0.9988132911392406,0.0011867088607594937
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_5,5 groups,count,5.0,3,44,0.7,1251,126726,0.00977519398016831,0.9902248060198316,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_5,5 groups,count,5.0,3,44,0.8,125,127852,0.0009767380076107425,0.9990232619923892,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_5,5 groups,count,5.0,3,44,0.9,4,127973,3.125561624354376e-05,0.9999687443837565,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_5,5 groups,count,5.0,3,44,0.95,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_5,5 groups,count,5.0,3,44,0.5,10035,117942,0.07841252725099042,0.9215874727490095,17,0.9983059292476333,0.0016940707523667164
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_5,5 groups,count,5.0,3,44,0.7,1149,126828,0.008978175765957946,0.9910218242340421,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_5,5 groups,count,5.0,3,44,0.8,148,127829,0.0011564578010111193,0.9988435421989889,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_5,5 groups,count,5.0,3,44,0.9,0,127977,0.0,1.0,0,,
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_5,5 groups,count,5.0,3,44,0.95,0,127977,0.0,1.0,0,,
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_5,5 groups,count,5.0,3,44,0.5,92025,35952,0.7190745212030286,0.28092547879697133,22138,0.7594349361586525,0.24056506384134746
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_5,5 groups,count,5.0,3,44,0.7,76389,51588,0.5968963173070161,0.4031036826929839,12594,0.8351333307151553,0.16486666928484467
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_5,5 groups,count,5.0,3,44,0.8,68881,59096,0.5382295256178845,0.46177047438211555,8803,0.8721998809541093,0.12780011904589073
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_5,5 groups,count,5.0,3,44,0.9,59427,68550,0.4643568766262688,0.5356431233737312,5057,0.9149039998653811,0.08509600013461895
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_5,5 groups,count,5.0,3,44,0.95,52571,75406,0.41078475038483475,0.5892152496151652,3435,0.9346597934222289,0.06534020657777101
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_5,5 groups,count,5.0,3,44,0.5,93916,34061,0.733850613782164,0.266149386217836,22772,0.7575280037480302,0.24247199625196986
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_5,5 groups,count,5.0,3,44,0.7,79381,48596,0.6202755182571869,0.37972448174281315,13964,0.8240888877691135,0.17591111223088648
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_5,5 groups,count,5.0,3,44,0.8,71855,56122,0.5614680762949592,0.43853192370504074,10062,0.8599679910931738,0.14003200890682624
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_5,5 groups,count,5.0,3,44,0.9,61938,66039,0.48397758972315336,0.5160224102768466,5677,0.9083438276986664,0.09165617230133359
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_5,5 groups,count,5.0,3,44,0.95,53848,74129,0.42076310587058613,0.5792368941294139,3225,0.9401091962561283,0.05989080374387164
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_5,5 groups,count,5.0,3,44,0.5,78451,49526,0.6130085874805629,0.3869914125194371,11121,0.8582427247581292,0.14175727524187073
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_5,5 groups,count,5.0,3,44,0.7,60429,67548,0.4721864084952765,0.5278135915047235,4753,0.921345711496136,0.07865428850386404
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_5,5 groups,count,5.0,3,44,0.8,51610,76367,0.4032755885823234,0.5967244114176766,2708,0.9475295485371052,0.052470451462894786
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_5,5 groups,count,5.0,3,44,0.9,41565,86412,0.3247849222907241,0.6752150777092759,1297,0.9687958619030435,0.031204138096956574
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_5,5 groups,count,5.0,3,44,0.95,34451,93526,0.26919680880158153,0.7308031911984184,798,0.9768366665699109,0.02316333343008911
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_5,5 groups,count,5.0,3,44,0.5,96979,30998,0.7577846019206577,0.2422153980793424,15319,0.8420379669825426,0.1579620330174574
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_5,5 groups,count,5.0,3,44,0.7,80410,47567,0.6283160255358384,0.3716839744641615,8313,0.8966173361522198,0.10338266384778012
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_5,5 groups,count,5.0,3,44,0.8,72092,55885,0.5633199715573892,0.4366800284426108,5562,0.9228485823669755,0.07715141763302447
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_5,5 groups,count,5.0,3,44,0.9,61419,66558,0.47992217351555355,0.5200778264844464,2996,0.9512203064198375,0.04877969358016249
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_5,5 groups,count,5.0,3,44,0.95,53034,74943,0.41440258796502494,0.5855974120349751,1610,0.9696421163781725,0.03035788362182751
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_10,10 groups,count,10.0,3,44,0.5,31567,96410,0.24666150948998647,0.7533384905100136,49,0.9984477460639275,0.0015522539360724808
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_10,10 groups,count,10.0,3,44,0.7,14126,113851,0.1103792087640748,0.8896207912359252,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_10,10 groups,count,10.0,3,44,0.8,6740,121237,0.05266571337037124,0.9473342866296287,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_10,10 groups,count,10.0,3,44,0.9,1000,126977,0.00781390406088594,0.9921860959391141,0,1.0,0.0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_10,10 groups,count,10.0,3,44,0.95,64,127913,0.0005000898598967002,0.9994999101401033,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_10,10 groups,count,10.0,3,44,0.5,43907,84070,0.343085085601319,0.656914914398681,58,0.9986790261233972,0.0013209738766028197
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_10,10 groups,count,10.0,3,44,0.7,16577,111400,0.12953108761730622,0.8704689123826937,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_10,10 groups,count,10.0,3,44,0.8,5865,122112,0.04582854731709604,0.9541714526829039,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_10,10 groups,count,10.0,3,44,0.9,659,127318,0.005149362776123835,0.9948506372238761,0,1.0,0.0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_10,10 groups,count,10.0,3,44,0.95,60,127917,0.0004688342436531564,0.9995311657563468,0,1.0,0.0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_10,10 groups,count,10.0,3,44,0.5,116929,11048,0.9136719879353321,0.08632801206466786,11063,0.9053870297359936,0.09461297026400636
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_10,10 groups,count,10.0,3,44,0.7,109283,18694,0.8539268774857982,0.14607312251420176,7146,0.934610140644016,0.065389859355984
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_10,10 groups,count,10.0,3,44,0.8,105028,22949,0.8206787157067286,0.17932128429327146,5539,0.947261682598926,0.052738317401074
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_10,10 groups,count,10.0,3,44,0.9,98918,29059,0.7729357618947155,0.22706423810528453,3755,0.9620392648456297,0.03796073515437029
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_10,10 groups,count,10.0,3,44,0.95,93546,34431,0.7309594692796362,0.2690405307203638,2354,0.9748359096059692,0.025164090394030746
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_10,10 groups,count,10.0,3,44,0.5,116734,11243,0.9121482766434593,0.08785172335654062,10460,0.9103945722754296,0.08960542772457039
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_10,10 groups,count,10.0,3,44,0.7,109432,18545,0.8550911491908703,0.14490885080912977,6753,0.938290445207983,0.06170955479201696
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_10,10 groups,count,10.0,3,44,0.8,105496,22481,0.8243356228072232,0.17566437719277683,5238,0.9503488283915977,0.04965117160840221
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_10,10 groups,count,10.0,3,44,0.9,100085,27892,0.7820545879337694,0.21794541206623064,3418,0.965849028325923,0.03415097167407703
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_10,10 groups,count,10.0,3,44,0.95,94850,33127,0.7411488001750315,0.25885119982496857,2134,0.9775013178703216,0.02249868212967844
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_10,10 groups,count,10.0,3,44,0.5,122610,5367,0.9580627769052251,0.04193722309477484,4430,0.9638691786966805,0.03613082130331947
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_10,10 groups,count,10.0,3,44,0.7,116594,11383,0.9110543300749353,0.08894566992506465,2785,0.9761136936720586,0.023886306327941403
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_10,10 groups,count,10.0,3,44,0.8,112308,15669,0.8775639372699782,0.1224360627300218,2078,0.9814973109662714,0.018502689033728675
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_10,10 groups,count,10.0,3,44,0.9,105157,22820,0.8216867093305829,0.17831329066941717,1310,0.9875424365472579,0.01245756345274209
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_10,10 groups,count,10.0,3,44,0.95,98220,29757,0.7674816568602171,0.23251834313978292,800,0.9918550193443291,0.008144980655670942
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_10,10 groups,count,10.0,3,44,0.5,125826,2151,0.9831922923650344,0.016807707634965658,4626,0.9632349434933957,0.03676505650660436
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_10,10 groups,count,10.0,3,44,0.7,121860,6117,0.9522023488595607,0.047797651140439296,3160,0.9740686033152798,0.025931396684720172
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_10,10 groups,count,10.0,3,44,0.8,119262,8715,0.931901826109379,0.06809817389062098,2452,0.9794402240445406,0.02055977595545941
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_10,10 groups,count,10.0,3,44,0.9,114833,13144,0.8972940450237152,0.1027059549762848,1676,0.9854048923218935,0.014595107678106468
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_10,10 groups,count,10.0,3,44,0.95,110515,17462,0.8635536072888097,0.1364463927111903,1116,0.9899018232819075,0.010098176718092567

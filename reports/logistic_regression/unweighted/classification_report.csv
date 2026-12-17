@@ -1,0 +1,53 @@
+,precision,recall,f1-score,support
+Acute COPD exacerbation / infection,1.0,1.0,1.0,1694.0
+Acute dystonic reactions,1.0,1.0,1.0,2980.0
+Acute laryngitis,0.9958944281524926,0.996771353096566,0.9963326976675957,3407.0
+Acute otitis media,1.0,1.0,1.0,3467.0
+Acute pulmonary edema,1.0,1.0,1.0,2500.0
+Acute rhinosinusitis,0.9924717691342535,0.8478027867095391,0.9144508670520232,1866.0
+Allergic sinusitis,1.0,1.0,1.0,1212.0
+Anaphylaxis,1.0,1.0,1.0,3754.0
+Anemia,1.0,1.0,1.0,6903.0
+Atrial fibrillation,1.0,1.0,1.0,2443.0
+Boerhaave,1.0,1.0,1.0,2075.0
+Bronchiectasis,1.0,1.0,1.0,2140.0
+Bronchiolitis,1.0,1.0,1.0,26.0
+Bronchitis,1.0,1.0,1.0,3543.0
+Bronchospasm / acute asthma exacerbation,1.0,1.0,1.0,1814.0
+Chagas,1.0,1.0,1.0,1124.0
+Chronic rhinosinusitis,0.9049849447975912,0.9955833640044166,0.9481247809323519,2717.0
+Cluster headache,1.0,1.0,1.0,2838.0
+Croup,1.0,0.9946524064171123,0.9973190348525469,187.0
+Ebola,1.0,1.0,1.0,90.0
+Epiglottitis,1.0,1.0,1.0,2248.0
+GERD,1.0,1.0,1.0,3426.0
+Guillain-Barré syndrome,1.0,1.0,1.0,1950.0
+HIV (initial infection),1.0,1.0,1.0,3852.0
+Influenza,1.0,1.0,1.0,3590.0
+Inguinal hernia,1.0,1.0,1.0,2632.0
+Larygospasm,0.9950738916256158,1.0,0.9975308641975309,202.0
+Localized edema,1.0,1.0,1.0,3694.0
+Myasthenia gravis,1.0,1.0,1.0,1746.0
+Myocarditis,1.0,1.0,1.0,1547.0
+PSVT,1.0,1.0,1.0,2288.0
+Pancreatic neoplasm,1.0,1.0,1.0,2582.0
+Panic attack,1.0,1.0,1.0,3237.0
+Pericarditis,1.0,1.0,1.0,3032.0
+Pneumonia,1.0,1.0,1.0,3484.0
+Possible NSTEMI / STEMI,1.0,0.99932042133877,0.9996600951733514,2943.0
+Pulmonary embolism,1.0,1.0,1.0,3725.0
+Pulmonary neoplasm,1.0,1.0,1.0,1861.0
+SLE,1.0,1.0,1.0,1579.0
+Sarcoidosis,1.0,1.0,1.0,3028.0
+Scombroid food poisoning,1.0,1.0,1.0,2250.0
+Spontaneous pneumothorax,1.0,1.0,1.0,1405.0
+Spontaneous rib fracture,1.0,1.0,1.0,782.0
+Stable angina,0.9782608695652174,1.0,0.989010989010989,2340.0
+Tuberculosis,1.0,1.0,1.0,1826.0
+URTI,1.0,1.0,1.0,8656.0
+Unstable angina,1.0,0.9818049490538574,0.9908189496878443,2748.0
+Viral pharyngitis,0.9986653724824072,0.9983020012128563,0.9984836537878329,8245.0
+Whooping cough,1.0,1.0,1.0,299.0
+accuracy,0.9970775998812287,0.9970775998812287,0.9970775998812287,0.9970775998812287
+macro avg,0.9972520668521954,0.9962089241190432,0.9965659578033074,127977.0
+weighted avg,0.9972724793513174,0.9970775998812287,0.9970422756929359,127977.0

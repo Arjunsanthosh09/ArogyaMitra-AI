@@ -1,0 +1,304 @@
+{
+  "mapping_id": "20261217T011506Z_ba56ccd002",
+  "corpus_build_id": "20261216T170824Z_dc006bd4b5",
+  "corpus_manifest_sha256": "58b0c9927bf63aa1a78069efb31e6b404d6dea0cffb0e4d0e262a985ba9f6eac",
+  "terminology_sha256": "63afbc20f93021fe5551bfef8260e4ad5ba83f1e2627bab05b39980bdfd2682a",
+  "approved_for_patient_use": false,
+  "clinical_accuracy_measured": false,
+  "conditions": [
+    {
+      "condition": "Acute COPD exacerbation / infection",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Acute dystonic reactions",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Acute laryngitis",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Acute otitis media",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Acute pulmonary edema",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Acute rhinosinusitis",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Allergic sinusitis",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Anaphylaxis",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Anemia",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Atrial fibrillation",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Boerhaave",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Bronchiectasis",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Bronchiolitis",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Bronchitis",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Bronchospasm / acute asthma exacerbation",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Chagas",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Chronic rhinosinusitis",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Cluster headache",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Croup",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Ebola",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Epiglottitis",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "GERD",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Guillain-Barré syndrome",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "HIV (initial infection)",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Influenza",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Inguinal hernia",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Larygospasm",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Localized edema",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Myasthenia gravis",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Myocarditis",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Pancreatic neoplasm",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Panic attack",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Pericarditis",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Pneumonia",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Possible NSTEMI / STEMI",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "PSVT",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Pulmonary embolism",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Pulmonary neoplasm",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Sarcoidosis",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Scombroid food poisoning",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "SLE",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Spontaneous pneumothorax",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Spontaneous rib fracture",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Stable angina",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Tuberculosis",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Unstable angina",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "URTI",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Viral pharyngitis",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    },
+    {
+      "condition": "Whooping cough",
+      "specific_research_topics": [],
+      "context_research_topics": [],
+      "approved_for_patient_use": false
+    }
+  ]
+}

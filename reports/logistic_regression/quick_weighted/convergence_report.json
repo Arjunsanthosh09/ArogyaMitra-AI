@@ -1,0 +1,8 @@
+{
+    "converged": false,
+    "iterations_completed": 50,
+    "maximum_iterations": 50,
+    "warnings": [
+        "The max_iter was reached which means the coef_ did not converge"
+    ]
+}

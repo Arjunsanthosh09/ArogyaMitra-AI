@@ -1,0 +1,309 @@
+{
+    "Acute COPD exacerbation / infection": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1694.0
+    },
+    "Acute dystonic reactions": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2980.0
+    },
+    "Acute laryngitis": {
+        "precision": 0.9944428195378766,
+        "recall": 0.9979454065159965,
+        "f1-score": 0.9961910342806914,
+        "support": 3407.0
+    },
+    "Acute otitis media": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3467.0
+    },
+    "Acute pulmonary edema": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2500.0
+    },
+    "Acute rhinosinusitis": {
+        "precision": 0.9876160990712074,
+        "recall": 0.8547695605573419,
+        "f1-score": 0.9164033323757541,
+        "support": 1866.0
+    },
+    "Allergic sinusitis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1212.0
+    },
+    "Anaphylaxis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3754.0
+    },
+    "Anemia": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6903.0
+    },
+    "Atrial fibrillation": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2443.0
+    },
+    "Boerhaave": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2075.0
+    },
+    "Bronchiectasis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2140.0
+    },
+    "Bronchiolitis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 26.0
+    },
+    "Bronchitis": {
+        "precision": 0.9997177533163986,
+        "recall": 0.9997177533163986,
+        "f1-score": 0.9997177533163986,
+        "support": 3543.0
+    },
+    "Bronchospasm / acute asthma exacerbation": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1814.0
+    },
+    "Chagas": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1124.0
+    },
+    "Chronic rhinosinusitis": {
+        "precision": 0.9086927223719676,
+        "recall": 0.9926389400073611,
+        "f1-score": 0.9488126649076517,
+        "support": 2717.0
+    },
+    "Cluster headache": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2838.0
+    },
+    "Croup": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 187.0
+    },
+    "Ebola": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 90.0
+    },
+    "Epiglottitis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2248.0
+    },
+    "GERD": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3426.0
+    },
+    "Guillain-Barré syndrome": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1950.0
+    },
+    "HIV (initial infection)": {
+        "precision": 0.9997404619776797,
+        "recall": 1.0,
+        "f1-score": 0.999870214146658,
+        "support": 3852.0
+    },
+    "Influenza": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3590.0
+    },
+    "Inguinal hernia": {
+        "precision": 1.0,
+        "recall": 0.9996200607902735,
+        "f1-score": 0.999809994299829,
+        "support": 2632.0
+    },
+    "Larygospasm": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 202.0
+    },
+    "Localized edema": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3694.0
+    },
+    "Myasthenia gravis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1746.0
+    },
+    "Myocarditis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1547.0
+    },
+    "PSVT": {
+        "precision": 0.999563128003495,
+        "recall": 1.0,
+        "f1-score": 0.9997815162770374,
+        "support": 2288.0
+    },
+    "Pancreatic neoplasm": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2582.0
+    },
+    "Panic attack": {
+        "precision": 1.0,
+        "recall": 0.9996910719802286,
+        "f1-score": 0.999845512127298,
+        "support": 3237.0
+    },
+    "Pericarditis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3032.0
+    },
+    "Pneumonia": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3484.0
+    },
+    "Possible NSTEMI / STEMI": {
+        "precision": 1.0,
+        "recall": 0.99932042133877,
+        "f1-score": 0.9996600951733514,
+        "support": 2943.0
+    },
+    "Pulmonary embolism": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3725.0
+    },
+    "Pulmonary neoplasm": {
+        "precision": 1.0,
+        "recall": 0.999462654486835,
+        "f1-score": 0.999731255038968,
+        "support": 1861.0
+    },
+    "SLE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1579.0
+    },
+    "Sarcoidosis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3028.0
+    },
+    "Scombroid food poisoning": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2250.0
+    },
+    "Spontaneous pneumothorax": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1405.0
+    },
+    "Spontaneous rib fracture": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 782.0
+    },
+    "Stable angina": {
+        "precision": 0.9774436090225563,
+        "recall": 1.0,
+        "f1-score": 0.9885931558935361,
+        "support": 2340.0
+    },
+    "Tuberculosis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1826.0
+    },
+    "URTI": {
+        "precision": 0.9998844865426822,
+        "recall": 1.0,
+        "f1-score": 0.9999422399353087,
+        "support": 8656.0
+    },
+    "Unstable angina": {
+        "precision": 1.0,
+        "recall": 0.9810771470160117,
+        "f1-score": 0.9904481998530492,
+        "support": 2748.0
+    },
+    "Viral pharyngitis": {
+        "precision": 0.9991497631483056,
+        "recall": 0.9976955730745907,
+        "f1-score": 0.9984221386090545,
+        "support": 8245.0
+    },
+    "Whooping cough": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 299.0
+    },
+    "accuracy": 0.9970697859771678,
+    "macro avg": {
+        "precision": 0.997270425367187,
+        "recall": 0.9963660936547716,
+        "f1-score": 0.9966781450251957,
+        "support": 127977.0
+    },
+    "weighted avg": {
+        "precision": 0.9972345429874985,
+        "recall": 0.9970697859771678,
+        "f1-score": 0.9970385710703564,
+        "support": 127977.0
+    }
+}

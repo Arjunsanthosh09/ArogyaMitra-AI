@@ -1,0 +1,117 @@
+{
+  "project": "ArogyaMitra AI",
+  "phase": "18.3.2",
+  "status": "coverage_proposal_ready",
+  "audit_id": "20261217T012655Z_b5790f17f1",
+  "corpus_build_id": "20261216T170824Z_dc006bd4b5",
+  "corpus_manifest_sha256": "58b0c9927bf63aa1a78069efb31e6b404d6dea0cffb0e4d0e262a985ba9f6eac",
+  "baseline_mapping_id": "20261217T011506Z_ba56ccd002",
+  "baseline_manifest_sha256": "83b934f92bb48ee0efcaa93a322885e102e224bf71fec5d6b063d81a1975f8b9",
+  "original_terminology_sha256": "63afbc20f93021fe5551bfef8260e4ad5ba83f1e2627bab05b39980bdfd2682a",
+  "proposed_terminology_sha256": "1f8af62a944310f4051968593d7298879d44d60f583f83f205cc740762b9b508",
+  "extension_sha256": "f60f98e8bc23a3ded419a675ed16408996c8832457431e224d9e8aa0db83eeb4",
+  "medlineplus_documents": 1002,
+  "before": {
+    "condition_count": 49,
+    "status_counts": {
+      "context_only_review": 29,
+      "unmatched": 6,
+      "specific_candidate_review": 14
+    },
+    "any_candidate": 43,
+    "specific_candidates": 14,
+    "context_only": 29,
+    "lexical_only": 0,
+    "unmatched": 6,
+    "candidate_count": 44,
+    "retrieval_coverage_percent": 87.7551,
+    "specific_candidate_percent": 28.5714
+  },
+  "after": {
+    "condition_count": 49,
+    "status_counts": {
+      "context_only_review": 31,
+      "specific_candidate_review": 14,
+      "unmatched": 4
+    },
+    "any_candidate": 45,
+    "specific_candidates": 14,
+    "context_only": 31,
+    "lexical_only": 0,
+    "unmatched": 4,
+    "candidate_count": 46,
+    "retrieval_coverage_percent": 91.8367,
+    "specific_candidate_percent": 28.5714
+  },
+  "newly_covered_conditions": [
+    "Acute pulmonary edema",
+    "Boerhaave"
+  ],
+  "newly_specific_conditions": [],
+  "remaining_unmatched_conditions": [
+    "Epiglottitis",
+    "Influenza",
+    "Larygospasm",
+    "Myocarditis"
+  ],
+  "conditions_without_specific_candidate": [
+    "Acute COPD exacerbation / infection",
+    "Acute dystonic reactions",
+    "Acute laryngitis",
+    "Acute otitis media",
+    "Acute pulmonary edema",
+    "Acute rhinosinusitis",
+    "Allergic sinusitis",
+    "Boerhaave",
+    "Bronchiectasis",
+    "Bronchiolitis",
+    "Bronchitis",
+    "Bronchospasm / acute asthma exacerbation",
+    "Chronic rhinosinusitis",
+    "Cluster headache",
+    "Epiglottitis",
+    "HIV (initial infection)",
+    "Influenza",
+    "Inguinal hernia",
+    "Larygospasm",
+    "Localized edema",
+    "Myocarditis",
+    "Pancreatic neoplasm",
+    "Panic attack",
+    "Pericarditis",
+    "Possible NSTEMI / STEMI",
+    "PSVT",
+    "Pulmonary neoplasm",
+    "Scombroid food poisoning",
+    "SLE",
+    "Spontaneous pneumothorax",
+    "Spontaneous rib fracture",
+    "Stable angina",
+    "Unstable angina",
+    "URTI",
+    "Viral pharyngitis"
+  ],
+  "terminology_additions": 2,
+  "search_hints": 43,
+  "reference_pointers": 6,
+  "baseline_review_counts": {
+    "pending": 44
+  },
+  "proposed_review_counts": {
+    "pending": 46
+  },
+  "baseline_modified": false,
+  "reviews_carried_forward": 0,
+  "clinical_accuracy_measured": false,
+  "clinically_approved_mappings": 0,
+  "approved_for_patient_use": false,
+  "external_pages_downloaded": 0,
+  "guideline_pages_indexed": 0,
+  "limitations": [
+    "Coverage counts retrieval candidates, not diagnostic accuracy.",
+    "Broad context and text mentions are not condition equivalence or care guidance.",
+    "External reference links are not indexed or licensed for reuse by this audit.",
+    "All proposed candidate IDs belong to the new terminology hash. Review again before any research acceptance.",
+    "No active terminology, mapping pointer, review decisions, corpus, models or database altered."
+  ]
+}

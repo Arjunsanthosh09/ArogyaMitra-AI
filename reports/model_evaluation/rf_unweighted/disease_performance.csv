@@ -1,0 +1,50 @@
+model,short_name,disease,precision,recall,f1_score,validation_support,training_support,rare_disease
+Random Forest Unweighted,RF Unweighted,Acute COPD exacerbation / infection,1.0,1.0,1.0,1694,17661,False
+Random Forest Unweighted,RF Unweighted,Acute dystonic reactions,1.0,1.0,1.0,2980,25982,False
+Random Forest Unweighted,RF Unweighted,Acute laryngitis,0.9970527556734453,0.9929556794834165,0.995,3407,24129,False
+Random Forest Unweighted,RF Unweighted,Acute otitis media,1.0,0.9997115661955581,0.9998557622962643,3467,25917,False
+Random Forest Unweighted,RF Unweighted,Acute pulmonary edema,1.0,1.0,1.0,2500,19018,False
+Random Forest Unweighted,RF Unweighted,Acute rhinosinusitis,1.0,0.6109324758842444,0.7584830339321357,1866,13578,False
+Random Forest Unweighted,RF Unweighted,Allergic sinusitis,1.0,1.0,1.0,1212,26203,False
+Random Forest Unweighted,RF Unweighted,Anaphylaxis,1.0,1.0,1.0,3754,27718,False
+Random Forest Unweighted,RF Unweighted,Anemia,1.0,1.0,1.0,6903,50665,False
+Random Forest Unweighted,RF Unweighted,Atrial fibrillation,1.0,1.0,1.0,2443,21036,False
+Random Forest Unweighted,RF Unweighted,Boerhaave,1.0,0.9995180722891567,0.9997589780670041,2075,15080,False
+Random Forest Unweighted,RF Unweighted,Bronchiectasis,1.0,0.9995327102803738,0.9997663005375088,2140,18795,False
+Random Forest Unweighted,RF Unweighted,Bronchiolitis,1.0,0.9615384615384616,0.9803921568627451,26,261,True
+Random Forest Unweighted,RF Unweighted,Bronchitis,1.0,1.0,1.0,3543,26400,False
+Random Forest Unweighted,RF Unweighted,Bronchospasm / acute asthma exacerbation,1.0,1.0,1.0,1814,19875,False
+Random Forest Unweighted,RF Unweighted,Chagas,1.0,1.0,1.0,1124,9252,False
+Random Forest Unweighted,RF Unweighted,Chronic rhinosinusitis,0.7891373801916933,1.0,0.8821428571428571,2717,20579,False
+Random Forest Unweighted,RF Unweighted,Cluster headache,0.9996477632969355,1.0,0.9998238506253303,2838,20804,False
+Random Forest Unweighted,RF Unweighted,Croup,1.0,0.9946524064171123,0.9973190348525469,187,2852,False
+Random Forest Unweighted,RF Unweighted,Ebola,1.0,1.0,1.0,90,718,True
+Random Forest Unweighted,RF Unweighted,Epiglottitis,1.0,1.0,1.0,2248,17209,False
+Random Forest Unweighted,RF Unweighted,GERD,1.0,1.0,1.0,3426,25979,False
+Random Forest Unweighted,RF Unweighted,Guillain-Barré syndrome,1.0,1.0,1.0,1950,22867,False
+Random Forest Unweighted,RF Unweighted,HIV (initial infection),1.0,1.0,1.0,3852,29013,False
+Random Forest Unweighted,RF Unweighted,Influenza,1.0,1.0,1.0,3590,26812,False
+Random Forest Unweighted,RF Unweighted,Inguinal hernia,1.0,1.0,1.0,2632,20235,False
+Random Forest Unweighted,RF Unweighted,Larygospasm,0.9950738916256158,1.0,0.9975308641975309,202,10998,False
+Random Forest Unweighted,RF Unweighted,Localized edema,1.0,1.0,1.0,3694,27825,False
+Random Forest Unweighted,RF Unweighted,Myasthenia gravis,1.0,1.0,1.0,1746,18566,False
+Random Forest Unweighted,RF Unweighted,Myocarditis,0.9993535875888817,0.9993535875888817,0.9993535875888817,1547,11073,False
+Random Forest Unweighted,RF Unweighted,PSVT,0.9991266375545852,1.0,0.999563128003495,2288,18781,False
+Random Forest Unweighted,RF Unweighted,Pancreatic neoplasm,1.0,1.0,1.0,2582,18846,False
+Random Forest Unweighted,RF Unweighted,Panic attack,1.0,1.0,1.0,3237,25019,False
+Random Forest Unweighted,RF Unweighted,Pericarditis,1.0,0.9993403693931399,0.999670075882547,3032,22785,False
+Random Forest Unweighted,RF Unweighted,Pneumonia,1.0,1.0,1.0,3484,25761,False
+Random Forest Unweighted,RF Unweighted,Possible NSTEMI / STEMI,1.0,0.9996602106693849,0.9998300764655905,2943,21260,False
+Random Forest Unweighted,RF Unweighted,Pulmonary embolism,1.0,1.0,1.0,3725,27468,False
+Random Forest Unweighted,RF Unweighted,Pulmonary neoplasm,1.0,1.0,1.0,1861,14457,False
+Random Forest Unweighted,RF Unweighted,SLE,1.0,1.0,1.0,1579,11867,False
+Random Forest Unweighted,RF Unweighted,Sarcoidosis,1.0,1.0,1.0,3028,21285,False
+Random Forest Unweighted,RF Unweighted,Scombroid food poisoning,1.0,1.0,1.0,2250,18535,False
+Random Forest Unweighted,RF Unweighted,Spontaneous pneumothorax,0.9950424929178471,1.0,0.997515086971956,1405,10162,False
+Random Forest Unweighted,RF Unweighted,Spontaneous rib fracture,1.0,0.9923273657289002,0.9961489088575096,782,5712,False
+Random Forest Unweighted,RF Unweighted,Stable angina,0.9539339584182633,1.0,0.9764239515960776,2340,16995,False
+Random Forest Unweighted,RF Unweighted,Tuberculosis,0.9989059080962801,1.0,0.9994526546250684,1826,16245,False
+Random Forest Unweighted,RF Unweighted,URTI,1.0,1.0,1.0,8656,64368,False
+Random Forest Unweighted,RF Unweighted,Unstable angina,1.0,0.9592430858806404,0.9791976225854383,2748,21244,False
+Random Forest Unweighted,RF Unweighted,Viral pharyngitis,0.9970940791863422,0.9987871437234688,0.9979398933591856,8245,61642,False
+Random Forest Unweighted,RF Unweighted,Whooping cough,1.0,1.0,1.0,299,6070,False

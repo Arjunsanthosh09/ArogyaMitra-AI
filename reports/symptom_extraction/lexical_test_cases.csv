@@ -1,0 +1,29 @@
+case,expected_contexts,actual_contexts,status,passed
+simple,"{""fever"": ""reported""}","{""fever"": ""reported""}",suggestions_available,True
+synonym,"{""headache"": ""reported""}","{""headache"": ""reported""}",suggestions_available,True
+multi,"{""headache"": ""reported"", ""fever"": ""reported""}","{""headache"": ""reported"", ""fever"": ""reported""}",suggestions_available,True
+negated,"{""cough"": ""denied""}","{""cough"": ""denied""}",suggestions_available,True
+negated_list,"{""cough"": ""denied"", ""fever"": ""denied""}","{""cough"": ""denied"", ""fever"": ""denied""}",suggestions_available,True
+contrast,"{""cough"": ""denied"", ""headache"": ""reported""}","{""cough"": ""denied"", ""headache"": ""reported""}",suggestions_available,True
+reset_scope,"{""cough"": ""denied"", ""fever"": ""reported""}","{""cough"": ""denied"", ""fever"": ""reported""}",suggestions_available,True
+post_negation,"{""fever"": ""denied""}","{""fever"": ""denied""}",suggestions_available,True
+uncertainty,"{""fever"": ""uncertain""}","{""fever"": ""uncertain""}",suggestions_available,True
+hypothetical,"{""fever"": ""uncertain""}","{""fever"": ""uncertain""}",suggestions_available,True
+historical,"{""cough"": ""historical_or_uncertain""}","{""cough"": ""historical_or_uncertain""}",suggestions_available,True
+other_person,"{""headache"": ""other_person""}","{""headache"": ""other_person""}",suggestions_available,True
+conflict,"{""fever"": ""conflicting_or_uncertain""}","{""fever"": ""conflicting_or_uncertain""}",suggestions_available,True
+multilingual,"{""fever"": ""uncertain"", ""headache"": ""uncertain""}","{""fever"": ""uncertain"", ""headache"": ""uncertain""}",suggestions_available,True
+mixed_language,"{""fever"": ""uncertain"", ""cough"": ""uncertain""}","{""fever"": ""uncertain"", ""cough"": ""uncertain""}",suggestions_available,True
+uppercase,"{""cough"": ""reported""}","{""cough"": ""reported""}",suggestions_available,True
+spelling,{},{},suggestions_available,True
+unknown,{},{},no_supported_mentions,True
+boundaries,{},{},no_supported_mentions,True
+duration,"{""fever"": ""reported"", ""cough"": ""denied""}","{""fever"": ""reported"", ""cough"": ""denied""}",suggestions_available,True
+breathing_phrase,"{""breathing_difficulty"": ""reported""}","{""breathing_difficulty"": ""reported""}",suggestions_available,True
+chest_phrase,"{""chest_pain"": ""reported""}","{""chest_pain"": ""reported""}",suggestions_available,True
+abdominal_phrase,"{""abdominal_pain"": ""reported""}","{""abdominal_pain"": ""reported""}",suggestions_available,True
+vomit_synonym,"{""vomiting"": ""reported""}","{""vomiting"": ""reported""}",suggestions_available,True
+diarrhea_synonym,"{""diarrhea"": ""reported""}","{""diarrhea"": ""reported""}",suggestions_available,True
+duration_relative,"{""headache"": ""reported""}","{""headache"": ""reported""}",suggestions_available,True
+rash,"{""rash"": ""reported"", ""itching"": ""reported""}","{""rash"": ""reported"", ""itching"": ""reported""}",suggestions_available,True
+real_input_block,{},{},research_input_required,True

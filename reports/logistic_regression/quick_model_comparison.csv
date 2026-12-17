@@ -1,0 +1,2 @@
+model,accuracy,balanced_accuracy,macro_f1,weighted_f1,top_3_accuracy,log_loss,converged,iterations,training_time_seconds
+quick_weighted,0.9967337881025496,0.9959588782168011,0.9963080232887265,0.9966892521265197,1.0,0.01309999544173479,False,50,26.811564207077026

@@ -1,0 +1,7 @@
+verified,prediction_agreement,maximum_probability_difference,mean_probability_difference,model
+True,1.0,0.0,0.0,Random Forest Weighted
+True,1.0,0.0,0.0,Random Forest Unweighted
+True,1.0,0.0,0.0,XGBoost Weighted
+True,1.0,0.0,0.0,XGBoost Unweighted
+True,1.0,0.0,0.0,Logistic Regression Weighted
+True,1.0,0.0,0.0,Logistic Regression Unweighted

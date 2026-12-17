@@ -1,0 +1,62 @@
+{
+  "project": "ArogyaMitra AI",
+  "phase": "18.2",
+  "status": "corpus_prepared_for_research_review",
+  "build_id": "20261216T170824Z_dc006bd4b5",
+  "created_at_utc": "2026-12-16T17:08:24.712991+00:00",
+  "condition_count": 49,
+  "locked_manifest_classes_verified": true,
+  "medlineplus_snapshot": "datasets/medlineplus/mplus_topics_2026-12-10.xml",
+  "medlineplus_snapshot_sha256": "607dd31df92d9cb6642d0896d16577de0ed8baf54ee7f23170adc5f1b67f5752",
+  "english_topics_inspected": 1017,
+  "medlineplus_documents": 1002,
+  "medlineplus_excluded_by_inspection": 1,
+  "medlineplus_additional_review": 14,
+  "medlineplus_exact_duplicate_occurrences": 0,
+  "icmr_pdf_pages": 268,
+  "who_pdf_pages": 240,
+  "pdf_pages_processed": 508,
+  "pdf_native_status_counts": {
+    "text_present_unverified": 456,
+    "no_extractable_text": 8,
+    "sparse_or_corrupt_text": 44
+  },
+  "pdf_extraction_review_pages": 109,
+  "pdf_audit_mismatch_pages": 0,
+  "pdf_exact_duplicate_occurrences": 20,
+  "all_pdf_pages_require_manual_layout_review": true,
+  "guideline_text_retained": false,
+  "guideline_index_eligible_pages": 0,
+  "ocr": {
+    "enabled": true,
+    "attempted": 0,
+    "succeeded": 0,
+    "failed": 0,
+    "max_pages": 80,
+    "dpi": 200,
+    "problem": "English Tesseract language data not found"
+  },
+  "pdf_ocr_status_counts": {
+    "not_needed": 399,
+    "ocr_language_data_unavailable": 109
+  },
+  "review_queue_rows": 124,
+  "approved_condition_mappings": 0,
+  "approved_patient_care_documents": 0,
+  "clinical_accuracy_measured": false,
+  "patient_care_content_approved": false,
+  "source_references": {
+    "medlineplus": "https://medlineplus.gov/xml.html",
+    "medlineplus_terms": "https://medlineplus.gov/about/using/usingcontent/",
+    "icmr": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "who": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured"
+  },
+  "limitations": [
+    "Only the eligible MedlinePlus full-summary element is parsed; no linked third-party page fetched.",
+    "XML headings are preserved when explicitly present. No inferred remedy or section labels.",
+    "PDFs are clinician-oriented reference material. All page layouts, licensing and medical meaning require review.",
+    "OCR text may contain dangerous numeric, negation or unit errors. It is never merged with native text or indexed.",
+    "Exact duplicates retain all citations; no clinical equivalence is inferred. File hashes do not establish publisher authenticity.",
+    "No document is approved for real patient care, and no actual medical advice, prediction or database write is performed."
+  ]
+}

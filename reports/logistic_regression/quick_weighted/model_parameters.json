@@ -1,0 +1,11 @@
+{
+    "solver": "saga",
+    "C": 1.0,
+    "tol": 0.001,
+    "max_iter": 50,
+    "fit_intercept": true,
+    "class_weight": "balanced",
+    "random_state": 42,
+    "verbose": 1,
+    "warm_start": false
+}

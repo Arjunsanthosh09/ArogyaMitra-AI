@@ -1,0 +1,419 @@
+{
+  "schema_version": 1,
+  "research_only": true,
+  "quick_mode": false,
+  "selection_partition": "policy_development",
+  "selected_candidate": "hybrid_evidence_routed",
+  "enabled_for_research": true,
+  "selection_criterion": "maximum development accepted cases, then fewer errors, higher all-case accuracy, ID",
+  "development_ranking": [
+    {
+      "candidate": "hybrid_evidence_routed",
+      "partition": "policy_development",
+      "cases": 30712,
+      "accepted": 15225,
+      "abstained": 15487,
+      "errors_accepted": 243,
+      "coverage": 0.49573456629330553,
+      "accuracy_all": 0.6926282886168273,
+      "accepted_accuracy": 0.984039408866995,
+      "risk": 0.015960591133004926,
+      "log_loss_all": 1.312425332514526,
+      "mean_confidence": 0.6862199642852179,
+      "mean_entropy": 0.33536569945275413,
+      "mean_margin": 0.6421001368292194
+    },
+    {
+      "candidate": "lr_unweighted",
+      "partition": "policy_development",
+      "cases": 30712,
+      "accepted": 15225,
+      "abstained": 15487,
+      "errors_accepted": 243,
+      "coverage": 0.49573456629330553,
+      "accuracy_all": 0.6768689762959104,
+      "accepted_accuracy": 0.984039408866995,
+      "risk": 0.015960591133004926,
+      "log_loss_all": 1.3512628604735215,
+      "mean_confidence": 0.6500855409952939,
+      "mean_entropy": 0.34853783248178366,
+      "mean_margin": 0.5965738742250799
+    },
+    {
+      "candidate": "lr_weighted",
+      "partition": "policy_development",
+      "cases": 30712,
+      "accepted": 14307,
+      "abstained": 16405,
+      "errors_accepted": 210,
+      "coverage": 0.4658439697837979,
+      "accuracy_all": 0.658211773899453,
+      "accepted_accuracy": 0.9853218704130845,
+      "risk": 0.014678129586915495,
+      "log_loss_all": 1.4521373387776062,
+      "mean_confidence": 0.6239791257256705,
+      "mean_entropy": 0.37431714910283936,
+      "mean_margin": 0.5703187738474991
+    },
+    {
+      "candidate": "xgb_unweighted",
+      "partition": "policy_development",
+      "cases": 30712,
+      "accepted": 13550,
+      "abstained": 17162,
+      "errors_accepted": 168,
+      "coverage": 0.4411956238603803,
+      "accuracy_all": 0.648866892419901,
+      "accepted_accuracy": 0.9876014760147601,
+      "risk": 0.012398523985239853,
+      "log_loss_all": 1.4820021838180262,
+      "mean_confidence": 0.6573958481971108,
+      "mean_entropy": 0.37834529399956035,
+      "mean_margin": 0.6098061043699371
+    },
+    {
+      "candidate": "xgb_weighted",
+      "partition": "policy_development",
+      "cases": 30712,
+      "accepted": 13473,
+      "abstained": 17239,
+      "errors_accepted": 180,
+      "coverage": 0.43868846053659805,
+      "accuracy_all": 0.6491924980463663,
+      "accepted_accuracy": 0.9866399465597863,
+      "risk": 0.013360053440213761,
+      "log_loss_all": 1.5163827425603629,
+      "mean_confidence": 0.6503594472790203,
+      "mean_entropy": 0.3862565498272754,
+      "mean_margin": 0.6064578283095569
+    },
+    {
+      "candidate": "rf_unweighted",
+      "partition": "policy_development",
+      "cases": 30712,
+      "accepted": 13219,
+      "abstained": 17493,
+      "errors_accepted": 255,
+      "coverage": 0.43041807762438133,
+      "accuracy_all": 0.5614092211513415,
+      "accepted_accuracy": 0.9807095846887056,
+      "risk": 0.01929041531129435,
+      "log_loss_all": 2.950769984538615,
+      "mean_confidence": 0.5083316019434541,
+      "mean_entropy": 0.46980266009523475,
+      "mean_margin": 0.44718173446055015
+    },
+    {
+      "candidate": "rf_weighted",
+      "partition": "policy_development",
+      "cases": 30712,
+      "accepted": 11815,
+      "abstained": 18897,
+      "errors_accepted": 198,
+      "coverage": 0.3847030476686637,
+      "accuracy_all": 0.5168663714508986,
+      "accepted_accuracy": 0.9832416419805332,
+      "risk": 0.01675835801946678,
+      "log_loss_all": 3.3820463169898116,
+      "mean_confidence": 0.45772183646356523,
+      "mean_entropy": 0.520635759201759,
+      "mean_margin": 0.3978862800635884
+    }
+  ],
+  "rules": {
+    "1_2": {
+      "enabled": false,
+      "reason": "insufficient_evidence"
+    },
+    "3_4": {
+      "enabled": false,
+      "reason": "insufficient_evidence"
+    },
+    "5_9": {
+      "enabled": true,
+      "min_confidence": 0.9,
+      "min_margin": 0.0,
+      "max_entropy": 0.35,
+      "min_votes": 3
+    },
+    "10_14": {
+      "enabled": true,
+      "min_confidence": 0.7,
+      "min_margin": 0.0,
+      "max_entropy": 0.6,
+      "min_votes": 3
+    },
+    "15_plus": {
+      "enabled": true,
+      "min_confidence": 0.5,
+      "min_margin": 0.0,
+      "max_entropy": 0.6,
+      "min_votes": 1
+    }
+  },
+  "all_candidate_rules": {
+    "rf_weighted": {
+      "1_2": {
+        "enabled": false,
+        "reason": "insufficient_evidence"
+      },
+      "3_4": {
+        "enabled": false,
+        "reason": "insufficient_evidence"
+      },
+      "5_9": {
+        "enabled": true,
+        "min_confidence": 0.7,
+        "min_margin": 0.0,
+        "max_entropy": 0.6,
+        "min_votes": 1
+      },
+      "10_14": {
+        "enabled": true,
+        "min_confidence": 0.5,
+        "min_margin": 0.25,
+        "max_entropy": 0.6,
+        "min_votes": 3
+      },
+      "15_plus": {
+        "enabled": true,
+        "min_confidence": 0.5,
+        "min_margin": 0.1,
+        "max_entropy": 0.35,
+        "min_votes": 1
+      }
+    },
+    "rf_unweighted": {
+      "1_2": {
+        "enabled": false,
+        "reason": "insufficient_evidence"
+      },
+      "3_4": {
+        "enabled": false,
+        "reason": "insufficient_evidence"
+      },
+      "5_9": {
+        "enabled": true,
+        "min_confidence": 0.5,
+        "min_margin": 0.0,
+        "max_entropy": 0.35,
+        "min_votes": 3
+      },
+      "10_14": {
+        "enabled": true,
+        "min_confidence": 0.5,
+        "min_margin": 0.25,
+        "max_entropy": 0.6,
+        "min_votes": 3
+      },
+      "15_plus": {
+        "enabled": true,
+        "min_confidence": 0.5,
+        "min_margin": 0.1,
+        "max_entropy": 0.6,
+        "min_votes": 1
+      }
+    },
+    "xgb_weighted": {
+      "1_2": {
+        "enabled": false,
+        "reason": "insufficient_evidence"
+      },
+      "3_4": {
+        "enabled": false,
+        "reason": "insufficient_evidence"
+      },
+      "5_9": {
+        "enabled": true,
+        "min_confidence": 0.9,
+        "min_margin": 0.0,
+        "max_entropy": 0.35,
+        "min_votes": 5
+      },
+      "10_14": {
+        "enabled": true,
+        "min_confidence": 0.5,
+        "min_margin": 0.0,
+        "max_entropy": 1.0,
+        "min_votes": 5
+      },
+      "15_plus": {
+        "enabled": true,
+        "min_confidence": 0.5,
+        "min_margin": 0.0,
+        "max_entropy": 1.0,
+        "min_votes": 3
+      }
+    },
+    "xgb_unweighted": {
+      "1_2": {
+        "enabled": false,
+        "reason": "insufficient_evidence"
+      },
+      "3_4": {
+        "enabled": false,
+        "reason": "insufficient_evidence"
+      },
+      "5_9": {
+        "enabled": true,
+        "min_confidence": 0.9,
+        "min_margin": 0.0,
+        "max_entropy": 0.35,
+        "min_votes": 5
+      },
+      "10_14": {
+        "enabled": true,
+        "min_confidence": 0.5,
+        "min_margin": 0.0,
+        "max_entropy": 1.0,
+        "min_votes": 5
+      },
+      "15_plus": {
+        "enabled": true,
+        "min_confidence": 0.5,
+        "min_margin": 0.0,
+        "max_entropy": 1.0,
+        "min_votes": 3
+      }
+    },
+    "lr_weighted": {
+      "1_2": {
+        "enabled": false,
+        "reason": "insufficient_evidence"
+      },
+      "3_4": {
+        "enabled": false,
+        "reason": "insufficient_evidence"
+      },
+      "5_9": {
+        "enabled": true,
+        "min_confidence": 0.95,
+        "min_margin": 0.0,
+        "max_entropy": 0.35,
+        "min_votes": 1
+      },
+      "10_14": {
+        "enabled": true,
+        "min_confidence": 0.7,
+        "min_margin": 0.0,
+        "max_entropy": 0.6,
+        "min_votes": 3
+      },
+      "15_plus": {
+        "enabled": true,
+        "min_confidence": 0.5,
+        "min_margin": 0.0,
+        "max_entropy": 0.6,
+        "min_votes": 1
+      }
+    },
+    "lr_unweighted": {
+      "1_2": {
+        "enabled": false,
+        "reason": "insufficient_evidence"
+      },
+      "3_4": {
+        "enabled": false,
+        "reason": "insufficient_evidence"
+      },
+      "5_9": {
+        "enabled": true,
+        "min_confidence": 0.9,
+        "min_margin": 0.0,
+        "max_entropy": 0.35,
+        "min_votes": 3
+      },
+      "10_14": {
+        "enabled": true,
+        "min_confidence": 0.7,
+        "min_margin": 0.0,
+        "max_entropy": 0.6,
+        "min_votes": 3
+      },
+      "15_plus": {
+        "enabled": true,
+        "min_confidence": 0.5,
+        "min_margin": 0.0,
+        "max_entropy": 0.6,
+        "min_votes": 1
+      }
+    },
+    "hybrid_evidence_routed": {
+      "1_2": {
+        "enabled": false,
+        "reason": "insufficient_evidence"
+      },
+      "3_4": {
+        "enabled": false,
+        "reason": "insufficient_evidence"
+      },
+      "5_9": {
+        "enabled": true,
+        "min_confidence": 0.9,
+        "min_margin": 0.0,
+        "max_entropy": 0.35,
+        "min_votes": 3
+      },
+      "10_14": {
+        "enabled": true,
+        "min_confidence": 0.7,
+        "min_margin": 0.0,
+        "max_entropy": 0.6,
+        "min_votes": 3
+      },
+      "15_plus": {
+        "enabled": true,
+        "min_confidence": 0.5,
+        "min_margin": 0.0,
+        "max_entropy": 0.6,
+        "min_votes": 1
+      }
+    }
+  },
+  "fixed_hybrid_routing": {
+    "1_2": "xgb_weighted",
+    "3_4": "xgb_unweighted",
+    "5_9": "lr_unweighted",
+    "10_14": "lr_unweighted",
+    "15_plus": "lr_unweighted"
+  },
+  "target_empirical_development_risk": 0.02,
+  "min_accepted_per_bucket": 200,
+  "minimum_evidence_groups": 5,
+  "feature_order_sha256": "7b096b57448b0b8abaebcd18a15c0fdd210bc248844c76faf494761383691191",
+  "disease_order_sha256": "af9094346cbba15369dfdeef921fe1751b89935eaf417dd6647113a0b76de547",
+  "calibration_split_sha256": "789d09ef4c3ed858a444195a636e7989d4710cb5730aa126abc580fa47a47d49",
+  "source_artifacts": {
+    "rf_weighted": {
+      "model_file": "random_forest_weighted.joblib",
+      "model_sha256": "8d456495fd7377fd0879ee2fbcbaa88abac910d1952c4f6c1aa73675e9f3b0bb",
+      "calibration_sha256": "c593ab6614cae07f71609d0c38e34d7bb3255ec0f2d765e01056d9f643b8ff55"
+    },
+    "rf_unweighted": {
+      "model_file": "random_forest_unweighted.joblib",
+      "model_sha256": "7f6fe18f1ff886b5d77fbc29481f0cd1fd06e5ee504db41f6d65e3be26c42c2e",
+      "calibration_sha256": "b0ad15febdc6d800aa3a5d9ddcd700f90e6ac5fc77850149683ca477df13981b"
+    },
+    "xgb_weighted": {
+      "model_file": "xgboost_weighted.ubj",
+      "model_sha256": "c4f6be0f975e78194ae5d9dd85feea706db96860d28307a1f6588201ce12b8d6",
+      "calibration_sha256": "25884480711c91aae27923f4a594ced98cb798168755e52f6d56a559dd3de592"
+    },
+    "xgb_unweighted": {
+      "model_file": "xgboost_unweighted.ubj",
+      "model_sha256": "9742fd0926fd54f0d56ad14ef9f3f73822ca90df8c74a542153a3a94794cb544",
+      "calibration_sha256": "ca1f3e41e74b86b207b3827271a07bd575e30e9bbb7a7e22d0ef6a8a27210fbe"
+    },
+    "lr_weighted": {
+      "model_file": "logistic_regression_weighted.joblib",
+      "model_sha256": "0a023f05b1161f11d4a97ae298db93717aaf01902fa9052ee210a5c45da78b54",
+      "calibration_sha256": "a95252a88de26ff4eb23ed5800693a350592cdd0baca44a5a5840a92394d9dec"
+    },
+    "lr_unweighted": {
+      "model_file": "logistic_regression_unweighted.joblib",
+      "model_sha256": "4f89a20a39fbebea328aad7cd6bc9dbe284b9a4cdb20650df5f9fa5444be2b90",
+      "calibration_sha256": "9948bc10eccb02cc72ae82fba5a5326dbe885f8fbbf2ec60888d099d44ed3280"
+    }
+  },
+  "limitation": "Research on simulated DDXPlus validation records previously used in model development. No clinical safety, diagnostic probability, OOD detection, or emergency clearance is established. Do not use for patient decisions."
+}

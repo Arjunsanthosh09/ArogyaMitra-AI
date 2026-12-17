@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "quick_mode": false,
+  "explained_cases": 480,
+  "observed_group_perturbations": 5513,
+  "distinct_evidence_ids_observed": 201,
+  "lr_logit_reconstruction_cases": 390,
+  "lr_max_absolute_reconstruction_residual": 1.0027957841884927e-05,
+  "deletion_checks": 1202,
+  "fraction_top_removal_exceeded_random": 0.956738768718802,
+  "mean_top_support_drop": 0.29896850353931576,
+  "mean_random_drop": 0.09990420697222463,
+  "test_records_read": false,
+  "model_or_threshold_changes": false,
+  "limitation": "Explanation of a statistical model on an encoded input. Removing an evidence group is a mathematical perturbation that may create an implausible record. Scores, attributions and directions are not clinical evidence, causation, diagnosis, or treatment recommendations. Validation records are simulated and were used in prior model development. Explanations for abstained cases are offline research artifacts only."
+}

@@ -1,0 +1,15 @@
+{
+    "accuracy": 0.9869976636426858,
+    "balanced_accuracy": 0.9873407636925065,
+    "macro_precision": 0.9842780046143398,
+    "macro_recall": 0.9873407636925065,
+    "macro_f1": 0.9853772017126664,
+    "weighted_precision": 0.9877069641223686,
+    "weighted_recall": 0.9869976636426858,
+    "weighted_f1": 0.9869851014305171,
+    "top_3_accuracy": 0.9994217710994945,
+    "top_5_accuracy": 0.9997968384944169,
+    "log_loss": 0.5440313220024109,
+    "validation_cases": 127977,
+    "evaluation_time_seconds": 0.9355688095092773
+}

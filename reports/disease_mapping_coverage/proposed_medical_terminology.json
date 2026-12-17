@@ -1,0 +1,581 @@
+{
+  "schema_version": 1,
+  "version": "18.3.2-proposed",
+  "status": "research_candidates_only",
+  "description": "Research-only coverage proposal; review required; no patient-care approval.",
+  "condition_rules": {
+    "Acute COPD exacerbation / infection": {
+      "scope": "compound_or_uncertain",
+      "terms": [
+        {
+          "term": "COPD",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/copd.html",
+          "note": "General COPD topic does not establish an acute exacerbation or infection."
+        },
+        {
+          "term": "COPD exacerbation",
+          "relationship": "specific_terminology_candidate",
+          "reference_url": "https://medlineplus.gov/ency/patientinstructions/000698.htm",
+          "note": "Exacerbation terminology; the additional infection label remains unresolved."
+        },
+        {
+          "term": "COPD flare-up",
+          "relationship": "specific_terminology_candidate",
+          "reference_url": "https://medlineplus.gov/ency/patientinstructions/000698.htm",
+          "note": "Exacerbation terminology; the additional infection label remains unresolved."
+        }
+      ]
+    },
+    "Acute dystonic reactions": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Dystonia",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/dystonia.html",
+          "note": "General dystonia is broader than an acute reaction."
+        }
+      ]
+    },
+    "Acute laryngitis": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Laryngitis",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/ency/article/001385.htm",
+          "note": "Acute subtype must be preserved."
+        },
+        {
+          "term": "Voice Disorders",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/voicedisorders.html",
+          "note": "General voice disorders are not a laryngitis diagnosis."
+        }
+      ]
+    },
+    "Acute otitis media": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Ear Infections",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/earinfections.html",
+          "note": "General article does not establish acute middle-ear infection."
+        }
+      ]
+    },
+    "Acute pulmonary edema": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Pulmonary edema",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/ency/article/000140.htm",
+          "note": "Unspecified pulmonary edema is broader than acute pulmonary edema."
+        },
+        {
+          "term": "Edema",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/edema.html",
+          "note": "General fluid-associated swelling is background only; it does not establish pulmonary location or acuity."
+        }
+      ]
+    },
+    "Acute rhinosinusitis": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Sinusitis",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/sinusitis.html",
+          "note": "Acute duration and subtype require review."
+        }
+      ]
+    },
+    "Allergic sinusitis": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Sinusitis",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/sinusitis.html",
+          "note": "Allergic cause is not implied by the general topic."
+        }
+      ]
+    },
+    "Anaphylaxis": {
+      "scope": "condition_specific_review",
+      "terms": []
+    },
+    "Anemia": {
+      "scope": "condition_specific_review",
+      "terms": []
+    },
+    "Atrial fibrillation": {
+      "scope": "condition_specific_review",
+      "terms": []
+    },
+    "Boerhaave": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Boerhaave syndrome",
+          "relationship": "specific_terminology_candidate",
+          "reference_url": "https://medlineplus.gov/ency/article/000231.htm",
+          "note": "Expanded syndrome name."
+        },
+        {
+          "term": "Esophageal perforation",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/ency/article/000231.htm",
+          "note": "Multiple mechanisms of esophageal perforation; not all are Boerhaave syndrome."
+        },
+        {
+          "term": "Esophagus Disorders",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/esophagusdisorders.html",
+          "note": "General esophageal conditions are background only; not evidence of spontaneous perforation."
+        }
+      ]
+    },
+    "Bronchiectasis": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Bronchial Disorders",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/bronchialdisorders.html",
+          "note": "General airway disorders topic; not equivalent."
+        }
+      ]
+    },
+    "Bronchiolitis": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Bronchial Disorders",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/bronchialdisorders.html",
+          "note": "General airway disorders topic; distinguish bronchiolitis from bronchitis."
+        }
+      ]
+    },
+    "Bronchitis": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Bronchial Disorders",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/bronchialdisorders.html",
+          "note": "Broad airway topic."
+        },
+        {
+          "term": "Acute Bronchitis",
+          "relationship": "related_context",
+          "reference_url": "https://medlineplus.gov/acutebronchitis.html",
+          "note": "The model label does not specify acute versus chronic bronchitis."
+        }
+      ]
+    },
+    "Bronchospasm / acute asthma exacerbation": {
+      "scope": "compound_or_uncertain",
+      "terms": [
+        {
+          "term": "Asthma",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/asthma.html",
+          "note": "General asthma is not equivalent to the acute compound label."
+        },
+        {
+          "term": "Asthma attack",
+          "relationship": "specific_terminology_candidate",
+          "reference_url": "https://medlineplus.gov/asthma.html",
+          "note": "Search aid for the second component only; bronchospasm is not always asthma."
+        }
+      ]
+    },
+    "Chagas": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Chagas Disease",
+          "relationship": "specific_terminology_candidate",
+          "reference_url": "https://medlineplus.gov/chagasdisease.html",
+          "note": "Expanded disease name."
+        }
+      ]
+    },
+    "Chronic rhinosinusitis": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Sinusitis",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/sinusitis.html",
+          "note": "Chronic duration and subtype require review."
+        }
+      ]
+    },
+    "Cluster headache": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Headache",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/ency/article/000786.htm",
+          "note": "A general headache topic does not identify the cluster subtype."
+        }
+      ]
+    },
+    "Croup": {
+      "scope": "condition_specific_review",
+      "terms": []
+    },
+    "Ebola": {
+      "scope": "condition_specific_review",
+      "terms": []
+    },
+    "Epiglottitis": {
+      "scope": "condition_specific_review",
+      "terms": []
+    },
+    "GERD": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Gastroesophageal reflux disease",
+          "relationship": "specific_terminology_candidate",
+          "reference_url": "https://medlineplus.gov/gerd.html",
+          "note": "Expanded abbreviation; avoid conflating isolated heartburn with GERD."
+        }
+      ]
+    },
+    "Guillain-Barré syndrome": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Guillain-Barre syndrome",
+          "relationship": "specific_terminology_candidate",
+          "reference_url": "https://medlineplus.gov/guillainbarresyndrome.html",
+          "note": "Accent spelling variant of the named syndrome."
+        },
+        {
+          "term": "GBS",
+          "relationship": "specific_terminology_candidate",
+          "reference_url": "https://medlineplus.gov/guillainbarresyndrome.html",
+          "note": "Abbreviation limited to this condition and exact corpus title/alias."
+        }
+      ]
+    },
+    "HIV (initial infection)": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "HIV",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/ency/article/003538.htm",
+          "note": "Do not infer the initial infection stage from a general HIV article."
+        },
+        {
+          "term": "HIV/AIDS",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/ency/article/002187.htm",
+          "note": "General HIV information is not equivalent to early infection."
+        },
+        {
+          "term": "HIV and AIDS",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/ency/article/002187.htm",
+          "note": "General HIV information is not equivalent to early infection."
+        }
+      ]
+    },
+    "Inguinal hernia": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Hernia",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/hernia.html",
+          "note": "General hernia article does not establish inguinal subtype."
+        }
+      ]
+    },
+    "Influenza": {
+      "scope": "condition_specific_review",
+      "terms": []
+    },
+    "Larygospasm": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Laryngospasm",
+          "relationship": "specific_terminology_candidate",
+          "reference_url": "https://www.ncbi.nlm.nih.gov/medgen/44071",
+          "note": "Candidate correction of the misspelled dataset label; verify source."
+        },
+        {
+          "term": "Laryngeal spasm",
+          "relationship": "specific_terminology_candidate",
+          "reference_url": "https://www.ncbi.nlm.nih.gov/medgen/44071",
+          "note": "Terminology search aid; not laryngitis or voice disorder."
+        },
+        {
+          "term": "Laryngismus",
+          "relationship": "specific_terminology_candidate",
+          "reference_url": "https://www.ncbi.nlm.nih.gov/mesh/68007826",
+          "note": "Related terminology from NLM MeSH; exact topic candidate only."
+        }
+      ]
+    },
+    "Localized edema": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Edema",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/edema.html",
+          "note": "General edema does not specify location or underlying cause."
+        }
+      ]
+    },
+    "Myasthenia gravis": {
+      "scope": "condition_specific_review",
+      "terms": []
+    },
+    "Myocarditis": {
+      "scope": "condition_specific_review",
+      "terms": []
+    },
+    "Pancreatic neoplasm": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Pancreatic Cancer",
+          "relationship": "related_context",
+          "reference_url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/neoplasm",
+          "note": "Neoplasm may be benign or malignant; do not infer cancer."
+        }
+      ]
+    },
+    "Panic attack": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Panic Disorder",
+          "relationship": "related_context",
+          "reference_url": "https://medlineplus.gov/panicdisorder.html",
+          "note": "A panic attack alone does not establish panic disorder."
+        }
+      ]
+    },
+    "Pericarditis": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Pericardial Disorders",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/pericardialdisorders.html",
+          "note": "Broader category containing multiple conditions."
+        }
+      ]
+    },
+    "Pneumonia": {
+      "scope": "condition_specific_review",
+      "terms": []
+    },
+    "Possible NSTEMI / STEMI": {
+      "scope": "compound_or_uncertain",
+      "terms": [
+        {
+          "term": "Heart Attack",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/heartattack.html",
+          "note": "A possible compound label is not a confirmed myocardial infarction."
+        },
+        {
+          "term": "Myocardial infarction",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/heartattack.html",
+          "note": "General MI topic does not distinguish NSTEMI and STEMI."
+        }
+      ]
+    },
+    "PSVT": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Paroxysmal supraventricular tachycardia",
+          "relationship": "specific_terminology_candidate",
+          "reference_url": "https://medlineplus.gov/ency/article/000183.htm",
+          "note": "Expanded specific abbreviation."
+        },
+        {
+          "term": "Supraventricular tachycardia",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/ency/article/000183.htm",
+          "note": "Broader rhythm category, not necessarily paroxysmal."
+        },
+        {
+          "term": "Arrhythmia",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/arrhythmia.html",
+          "note": "General rhythm disorder category, not equivalent."
+        }
+      ]
+    },
+    "Pulmonary embolism": {
+      "scope": "condition_specific_review",
+      "terms": []
+    },
+    "Pulmonary neoplasm": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Lung Cancer",
+          "relationship": "related_context",
+          "reference_url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/neoplasm",
+          "note": "Neoplasm may be benign or malignant; do not infer cancer."
+        }
+      ]
+    },
+    "Sarcoidosis": {
+      "scope": "condition_specific_review",
+      "terms": []
+    },
+    "Scombroid food poisoning": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Scombroid poisoning",
+          "relationship": "specific_terminology_candidate",
+          "reference_url": "https://medlineplus.gov/ency/article/002851.htm",
+          "note": "Specific alternate wording."
+        },
+        {
+          "term": "Foodborne Illness",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/foodborneillness.html",
+          "note": "General foodborne illness is broader than scombroid poisoning."
+        }
+      ]
+    },
+    "SLE": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Systemic lupus erythematosus",
+          "relationship": "specific_terminology_candidate",
+          "reference_url": "https://medlineplus.gov/lupus.html",
+          "note": "Expanded abbreviation; other lupus forms should not be treated as identical."
+        },
+        {
+          "term": "Lupus",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/lupus.html",
+          "note": "General lupus education may cover multiple forms; preserve the systemic subtype."
+        }
+      ]
+    },
+    "Spontaneous pneumothorax": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Pneumothorax",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/collapsedlung.html",
+          "note": "General pneumothorax does not specify spontaneous origin."
+        },
+        {
+          "term": "Collapsed Lung",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/collapsedlung.html",
+          "note": "Topic also covers other collapse mechanisms; not equivalent."
+        }
+      ]
+    },
+    "Spontaneous rib fracture": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Rib fracture",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/ency/patientinstructions/000539.htm",
+          "note": "General rib injury article may assume trauma; spontaneous origin is not established."
+        },
+        {
+          "term": "Fractures",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/fractures.html",
+          "note": "General fracture topic is not specific to site or spontaneous origin."
+        }
+      ]
+    },
+    "Stable angina": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Angina",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/angina.html",
+          "note": "General topic does not establish stable subtype."
+        }
+      ]
+    },
+    "Tuberculosis": {
+      "scope": "condition_specific_review",
+      "terms": []
+    },
+    "Unstable angina": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Angina",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/angina.html",
+          "note": "General topic does not establish unstable subtype; do not substitute stable angina."
+        }
+      ]
+    },
+    "URTI": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Upper respiratory tract infection",
+          "relationship": "specific_terminology_candidate",
+          "reference_url": "https://medlineplus.gov/ency/article/002070.htm",
+          "note": "Expanded abbreviation."
+        },
+        {
+          "term": "Common Cold",
+          "relationship": "related_context",
+          "reference_url": "https://medlineplus.gov/commoncold.html",
+          "note": "A cold is only one cause/type of upper respiratory infection."
+        }
+      ]
+    },
+    "Viral pharyngitis": {
+      "scope": "condition_specific_review",
+      "terms": [
+        {
+          "term": "Pharyngitis",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/ency/article/001392.htm",
+          "note": "General pharyngitis does not determine viral cause."
+        },
+        {
+          "term": "Sore Throat",
+          "relationship": "broader_context",
+          "reference_url": "https://medlineplus.gov/sorethroat.html",
+          "note": "Symptom topic is not a viral etiology diagnosis."
+        }
+      ]
+    },
+    "Whooping cough": {
+      "scope": "condition_specific_review",
+      "terms": []
+    }
+  }
+}

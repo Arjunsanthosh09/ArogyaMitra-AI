@@ -1,0 +1,61 @@
+model,actual_disease,predicted_disease,error_count,actual_disease_support,error_rate
+Random Forest Unweighted,Acute rhinosinusitis,Chronic rhinosinusitis,726,1866,0.3890675241157556
+Random Forest Weighted,Acute rhinosinusitis,Chronic rhinosinusitis,304,1866,0.16291532690246516
+XGBoost Unweighted,Acute rhinosinusitis,Chronic rhinosinusitis,288,1866,0.15434083601286175
+Logistic Regression Unweighted,Acute rhinosinusitis,Chronic rhinosinusitis,284,1866,0.15219721329046088
+XGBoost Weighted,Acute rhinosinusitis,Chronic rhinosinusitis,271,1866,0.1452304394426581
+Logistic Regression Weighted,Acute rhinosinusitis,Chronic rhinosinusitis,271,1866,0.1452304394426581
+Random Forest Weighted,Unstable angina,Stable angina,167,2748,0.06077147016011645
+Random Forest Unweighted,Unstable angina,Stable angina,112,2748,0.040756914119359534
+Random Forest Weighted,Chronic rhinosinusitis,Acute rhinosinusitis,58,2717,0.021347073978652927
+XGBoost Weighted,Unstable angina,Stable angina,52,2748,0.018922852983988356
+Logistic Regression Unweighted,Unstable angina,Stable angina,50,2748,0.018195050946142648
+Logistic Regression Weighted,Unstable angina,Stable angina,50,2748,0.018195050946142648
+XGBoost Unweighted,Unstable angina,Stable angina,50,2748,0.018195050946142648
+Random Forest Weighted,Acute laryngitis,Viral pharyngitis,30,3407,0.008805400645729381
+Logistic Regression Weighted,Viral pharyngitis,Acute laryngitis,26,8245,0.003153426318981201
+Random Forest Unweighted,Acute laryngitis,Viral pharyngitis,24,3407,0.007044320516583505
+XGBoost Weighted,Chronic rhinosinusitis,Acute rhinosinusitis,20,2717,0.00736105999263894
+XGBoost Weighted,Viral pharyngitis,Acute laryngitis,19,8245,0.002304426925409339
+Logistic Regression Weighted,Chronic rhinosinusitis,Acute rhinosinusitis,15,2717,0.005520794994479205
+Logistic Regression Unweighted,Viral pharyngitis,Acute laryngitis,14,8245,0.0016979987871437235
+XGBoost Unweighted,Viral pharyngitis,Acute laryngitis,14,8245,0.0016979987871437235
+Random Forest Weighted,Viral pharyngitis,Acute laryngitis,13,8245,0.0015767131594906004
+XGBoost Unweighted,Acute laryngitis,Viral pharyngitis,12,3407,0.0035221602582917524
+Logistic Regression Unweighted,Chronic rhinosinusitis,Acute rhinosinusitis,12,2717,0.004416635995583364
+Logistic Regression Unweighted,Acute laryngitis,Viral pharyngitis,11,3407,0.003228646903434106
+Random Forest Unweighted,Viral pharyngitis,Acute laryngitis,10,8245,0.001212856276531231
+XGBoost Weighted,Acute laryngitis,Viral pharyngitis,7,3407,0.002054593484003522
+XGBoost Unweighted,Chronic rhinosinusitis,Acute rhinosinusitis,7,2717,0.002576370997423629
+Random Forest Unweighted,Spontaneous rib fracture,Spontaneous pneumothorax,6,782,0.0076726342710997444
+Logistic Regression Weighted,Possible NSTEMI / STEMI,Stable angina,3,2943,0.0010193679918450561
+XGBoost Weighted,Possible NSTEMI / STEMI,Stable angina,2,2943,0.0006795786612300374
+Logistic Regression Unweighted,Possible NSTEMI / STEMI,Stable angina,2,2943,0.0006795786612300374
+XGBoost Unweighted,Possible NSTEMI / STEMI,Stable angina,2,2943,0.0006795786612300374
+Random Forest Weighted,Possible NSTEMI / STEMI,Stable angina,2,2943,0.0006795786612300374
+Random Forest Unweighted,Myocarditis,PSVT,1,1547,0.0006464124111182935
+Random Forest Unweighted,Croup,Larygospasm,1,187,0.0053475935828877
+Random Forest Unweighted,Acute otitis media,PSVT,1,3467,0.00028843380444188056
+Random Forest Unweighted,Boerhaave,Cluster headache,1,2075,0.00048192771084337347
+Random Forest Weighted,Pericarditis,Spontaneous pneumothorax,1,3032,0.00032981530343007914
+Random Forest Weighted,Acute COPD exacerbation / infection,Bronchiectasis,1,1694,0.0005903187721369539
+Random Forest Weighted,Acute otitis media,PSVT,1,3467,0.00028843380444188056
+Random Forest Weighted,Pericarditis,Myocarditis,1,3032,0.00032981530343007914
+Random Forest Weighted,Viral pharyngitis,Bronchitis,1,8245,0.00012128562765312311
+Random Forest Unweighted,Pericarditis,Myocarditis,1,3032,0.00032981530343007914
+XGBoost Weighted,Bronchitis,URTI,1,3543,0.0002822466836014677
+Random Forest Unweighted,Pericarditis,Spontaneous pneumothorax,1,3032,0.00032981530343007914
+Random Forest Unweighted,Possible NSTEMI / STEMI,Stable angina,1,2943,0.0003397893306150187
+Random Forest Unweighted,Bronchiectasis,Tuberculosis,1,2140,0.00046728971962616824
+Random Forest Unweighted,Bronchiolitis,Tuberculosis,1,26,0.038461538461538464
+XGBoost Weighted,Panic attack,PSVT,1,3237,0.00030892801977139327
+XGBoost Weighted,Pulmonary neoplasm,Bronchitis,1,1861,0.0005373455131649651
+XGBoost Weighted,Inguinal hernia,HIV (initial infection),1,2632,0.00037993920972644377
+XGBoost Unweighted,Pulmonary neoplasm,Bronchitis,1,1861,0.0005373455131649651
+XGBoost Unweighted,Panic attack,PSVT,1,3237,0.00030892801977139327
+XGBoost Unweighted,Croup,Larygospasm,1,187,0.0053475935828877
+XGBoost Unweighted,Inguinal hernia,HIV (initial infection),1,2632,0.00037993920972644377
+Logistic Regression Weighted,Possible NSTEMI / STEMI,Unstable angina,1,2943,0.0003397893306150187
+Logistic Regression Weighted,Croup,Larygospasm,1,187,0.0053475935828877
+Logistic Regression Weighted,Acute laryngitis,Viral pharyngitis,1,3407,0.000293513354857646
+Logistic Regression Unweighted,Croup,Larygospasm,1,187,0.0053475935828877

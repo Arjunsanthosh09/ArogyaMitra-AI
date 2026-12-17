@@ -1,10 +1,23 @@
 from datetime import timedelta
 
-from flask import Flask
+from flask import Flask, app
 from app.routes.medical_history import medical_history_bp
 from app.config import Config
 from app.routes.emergency_contacts import (
     emergency_contacts_bp
+)
+from app.services.triage_service import (
+    init_triage_service
+)
+from app.services.symptom_extractor import (
+    init_symptom_extractor
+)
+from app.services.adaptive_questioning import (
+    init_adaptive_questioning
+)
+from app.routes.research_assessment import (
+    research_assessment_bp,
+    init_research_assessment
 )
 from app.routes.medical_card import medical_card_bp
 from app.extensions import (
@@ -14,8 +27,12 @@ from app.extensions import (
     init_db,
     test_db_connection
 )
+from app.services.prediction_service import (
+    init_prediction_service
+)
 
 from app.models.user import User
+
 
 
 def create_app():
@@ -58,7 +75,7 @@ def create_app():
     limiter.init_app(app)
 
     init_db(app)
-
+    init_prediction_service(app)
     # Load authenticated users
 
     @login_manager.user_loader
@@ -141,6 +158,45 @@ def create_app():
             print(
                 "[ERROR] MySQL connection failed."
             )
+    # Initialise AI prediction service
+    init_prediction_service(app)
+
+    # Initialise emergency screening service
+    init_triage_service(app)
+    # Initialise prediction service
+    init_prediction_service(app)
+
+    # Initialise emergency screening
+    init_triage_service(app)
+
+    # Initialise symptom extraction
+    init_symptom_extractor(app)
+
+    # Phase 13 - Disease prediction
+    init_prediction_service(app)
+
+    # Phase 14 - Emergency screening
+    init_triage_service(app)
+
+    # Phase 15 - Symptom extraction
+    init_symptom_extractor(app)
+
+    # Phase 16 - Adaptive questioning
+    init_adaptive_questioning(app)
+
+    init_prediction_service(app)
+
+    init_triage_service(app)
+
+    init_symptom_extractor(app)
+
+    init_adaptive_questioning(app)
+
+    init_research_assessment(app)
+
+    app.register_blueprint(
+        research_assessment_bp
+    )
 
     return app
 

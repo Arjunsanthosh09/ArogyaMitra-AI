@@ -1,0 +1,10 @@
+{
+  "calibration_fit_cases": 76785,
+  "policy_development_cases": 3000,
+  "policy_check_cases": 2000,
+  "shared_exact_signatures": 0,
+  "development_seed": 1298,
+  "development_mask_seed": 1398,
+  "check_mask_seed": 1498,
+  "one_budget_per_case": true
+}

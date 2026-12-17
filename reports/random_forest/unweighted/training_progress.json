@@ -1,0 +1,42 @@
+[
+    {
+        "trees_completed": 5,
+        "elapsed_seconds": 12.276100397109985
+    },
+    {
+        "trees_completed": 10,
+        "elapsed_seconds": 17.078125953674316
+    },
+    {
+        "trees_completed": 15,
+        "elapsed_seconds": 29.672197341918945
+    },
+    {
+        "trees_completed": 20,
+        "elapsed_seconds": 45.213610887527466
+    },
+    {
+        "trees_completed": 25,
+        "elapsed_seconds": 55.135669231414795
+    },
+    {
+        "trees_completed": 30,
+        "elapsed_seconds": 61.34915900230408
+    },
+    {
+        "trees_completed": 35,
+        "elapsed_seconds": 66.12380290031433
+    },
+    {
+        "trees_completed": 40,
+        "elapsed_seconds": 72.34358859062195
+    },
+    {
+        "trees_completed": 45,
+        "elapsed_seconds": 81.4049277305603
+    },
+    {
+        "trees_completed": 50,
+        "elapsed_seconds": 98.81077361106873
+    }
+]

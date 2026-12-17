@@ -1,0 +1,462 @@
+scenario,source_model,evidence_id,evidence_label,observed_cases,mean_absolute_score_delta,mean_signed_score_delta,top_class_change_rate
+full_evidence,lr_unweighted,E_212,"Have you noticed that the tone of your voice has become deeper, softer or hoarse?",12,0.0760541186683195,0.07605407533243058,0.08333333333333333
+full_evidence,lr_unweighted,E_50,Have you had significantly increased sweating?,23,0.04140910851524986,0.04140908768830928,0.043478260869565216
+full_evidence,lr_unweighted,E_182,Do you have greenish or yellowish nasal discharge?,8,0.03202599474806413,-0.03202248236903167,0.0
+full_evidence,lr_unweighted,E_55,Do you feel pain somewhere?,209,0.0274259689535247,0.027414248601041274,0.028708133971291867
+full_evidence,lr_unweighted,E_103,Have you lost your sense of smell?,8,0.026686414061078564,0.02668640386414632,0.0
+full_evidence,lr_unweighted,E_59,How fast did the pain appear?,209,0.006412918891775054,0.006396620894424451,0.004784688995215311
+full_evidence,lr_unweighted,E_58,How precisely is the pain located?,209,0.005856986618468302,0.0017394099119043814,0.004784688995215311
+full_evidence,lr_unweighted,E_121,Do you have a deviated nasal septum?,6,0.0037493690898777743,0.0037493690898777743,0.0
+full_evidence,lr_unweighted,E_56,How intense is the pain?,209,0.0034078872639615103,0.0033908907391154448,0.0
+full_evidence,lr_unweighted,E_45,Have you been coughing up blood?,21,0.0033170818949976337,0.0033170818949976337,0.0
+full_evidence,lr_unweighted,E_57,Does the pain radiate to another location?,209,0.0031941507490599198,-0.003041426470427584,0.0
+full_evidence,lr_unweighted,E_218,Do you have symptoms that are increased with physical exertion but alleviated with rest?,12,0.0030689650925168157,-0.0026931889244430074,0.0
+full_evidence,lr_unweighted,E_53,"Do you have pain somewhere, related to your reason for consulting?",206,0.0026645457792693365,-0.0019444112454380079,0.0
+full_evidence,lr_unweighted,E_118,Have you ever had pneumonia?,8,0.0025912170421912434,-0.002581513894608742,0.0
+full_evidence,lr_unweighted,E_125,Have you ever been diagnosed with gastroesophageal reflux?,11,0.0023943076999750927,-0.0023811562871523277,0.0
+full_evidence,lr_unweighted,E_35,Do you regularly drink coffee or tea?,3,0.0019818092001892365,0.0019818092001892365,0.0
+full_evidence,lr_unweighted,E_204,Have you traveled out of the country in the last 4 weeks?,240,0.0019038496508963743,-0.0004611357690665392,0.0
+full_evidence,lr_unweighted,E_54,Characterize your pain:,209,0.0018635945304332966,-0.0015086346035962227,0.0
+full_evidence,lr_unweighted,E_120,Do you have polyps in your nose?,9,0.0018175863314928585,-0.0018031289555499536,0.0
+full_evidence,lr_unweighted,E_226,Are you more likely to develop common allergies than the general population?,18,0.001482587135618564,0.001482587135618564,0.0
+full_evidence,lr_unweighted,E_152,Where is the swelling located?,26,0.0011868269122395786,0.0011868269122395786,0.0
+full_evidence,lr_unweighted,E_181,Do you have nasal congestion or a clear runny nose?,51,0.0011081045155874264,0.0011076821203235103,0.0
+full_evidence,lr_unweighted,E_71,Do you have high cholesterol or do you take medications to treat high cholesterol?,6,0.0010877144156384115,0.0009857168571888082,0.0
+full_evidence,lr_unweighted,E_16,Do you feel anxious?,9,0.0010843230218146038,0.001084290378940521,0.0
+full_evidence,lr_unweighted,E_201,Do you have a cough?,77,0.001041210265443575,0.0009552183124426116,0.0
+full_evidence,lr_unweighted,E_124,Do you have asthma or have you ever had to use a bronchodilator in the past?,28,0.001025105562660698,0.001025105562660698,0.0
+full_evidence,lr_unweighted,E_143,"Do you exercise regularly, 4 times per week or more?",4,0.0009849852910561174,-0.0008524206878328666,0.0
+full_evidence,lr_unweighted,E_91,Do you have a fever (either felt or measured with a thermometer)?,60,0.0007868186394774361,0.0007862748252425112,0.0
+full_evidence,lr_unweighted,E_155,"Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations?",20,0.0007285207629860568,0.0007284692717894059,0.0
+full_evidence,lr_unweighted,E_225,Do you have close family members who had a cardiovascular disease problem before the age of 50?,6,0.0007096279684136361,0.0006422008910603368,0.0
+full_evidence,lr_unweighted,E_14,Do you have chest pain even at rest?,4,0.0006710323426945275,0.0006710323426945275,0.0
+full_evidence,lr_unweighted,E_175,"Have you noticed any new fatigue, generalized and vague discomfort, diffuse (widespread) muscle aches or a change in your general well-being related to your consultation today?",9,0.0005086111211906176,0.0005086111211906176,0.0
+full_evidence,lr_unweighted,E_78,Do you drink alcohol excessively or do you have an addiction to alcohol?,22,0.00041088879664009546,-0.00033371136095109143,0.0
+full_evidence,lr_unweighted,E_3,Have you ever had a pericarditis?,5,0.0004081942535200334,0.0004081942535200334,0.0
+full_evidence,lr_unweighted,E_89,Do you constantly feel fatigued or do you have non-restful sleep?,20,0.00037951113373585477,-0.0003133438359775087,0.0
+full_evidence,lr_unweighted,E_79,Do you smoke cigarettes?,77,0.00036997254263968984,0.00031573789446764705,0.0
+full_evidence,lr_unweighted,E_21,Have you ever had a spontaneous pneumothorax?,4,0.0003322604814712249,0.0003322604814712249,0.0
+full_evidence,lr_unweighted,E_116,Have you had a cold in the last 2 weeks?,17,0.0002672519547321865,0.0002672519547321865,0.0
+full_evidence,lr_unweighted,E_66,Are you experiencing shortness of breath or difficulty breathing in a significant way?,78,0.00023311654465582373,-0.00021929275475677474,0.0
+full_evidence,lr_unweighted,E_105,Have you ever had a heart attack or do you have angina (chest pain)?,14,0.0002097920263079819,-0.0001948561250305942,0.0
+full_evidence,lr_unweighted,E_227,Are you immunosuppressed?,21,0.00018834663247545622,0.00018834663247545622,0.0
+full_evidence,lr_unweighted,E_20,Do you have Rheumatoid Arthritis?,1,0.0001519886653946756,0.0001519886653946756,0.0
+full_evidence,lr_unweighted,E_169,Is your nose or the back of your throat itchy?,2,0.0001449005939412884,0.0001449005939412884,0.0
+full_evidence,lr_unweighted,E_165,Have any of your family members ever had a pneumothorax?,4,0.0001148361570195433,0.0001148361570195433,0.0
+full_evidence,lr_unweighted,E_114,Are you more irritable or has your mood been very unstable recently?,5,0.00010263059742079416,0.00010263059742079416,0.0
+full_evidence,lr_unweighted,E_97,Do you have a sore throat?,26,8.558697085571707e-05,8.538918533587466e-05,0.0
+full_evidence,lr_unweighted,E_86,"Do you have any close family members who suffer from allergies (any type), hay fever or eczema?",2,8.454615325437231e-05,8.454615325437231e-05,0.0
+full_evidence,lr_unweighted,E_133,Where is the affected region located?,51,7.803751988374529e-05,7.80375055167845e-05,0.0
+full_evidence,lr_unweighted,E_49,Do you attend or work in a daycare?,32,7.708565991249375e-05,-5.861528687521947e-05,0.0
+full_evidence,lr_unweighted,E_191,Are you a former smoker?,5,7.167945728070446e-05,7.167945728070446e-05,0.0
+full_evidence,lr_unweighted,E_119,Have you been diagnosed with chronic sinusitis?,5,6.742942612869562e-05,6.742942612869562e-05,0.0
+full_evidence,lr_unweighted,E_62,Do you regularly take stimulant drugs?,7,6.613812618107482e-05,6.613812618107482e-05,0.0
+full_evidence,lr_unweighted,E_224,Do you have family members who have had lung cancer?,2,6.473223079428436e-05,6.473223079428436e-05,0.0
+full_evidence,lr_unweighted,E_87,Do you have any family members who have asthma?,6,5.8508048453476125e-05,5.8508048453476125e-05,0.0
+full_evidence,lr_unweighted,E_69,Do you have diabetes?,15,5.5093544308696764e-05,-4.8613286533464677e-05,0.0
+full_evidence,lr_unweighted,E_101,Have you been hospitalized for an asthma attack in the past year?,5,5.14910207946917e-05,5.14910207946917e-05,0.0
+full_evidence,lr_unweighted,E_209,Are your vaccinations up to date?,12,5.037230024461844e-05,5.035902032536158e-05,0.0
+full_evidence,lr_unweighted,E_213,Have you recently taken decongestants or other substances that may have stimulant effects?,3,4.98542771371809e-05,4.98542771371809e-05,0.0
+full_evidence,lr_unweighted,E_19,Have you been diagnosed with hyperthyroidism?,3,4.525612521640484e-05,4.525612521640484e-05,0.0
+full_evidence,lr_unweighted,E_60,Do you consume energy drinks regularly?,2,4.473112069619534e-05,4.473112069619534e-05,0.0
+full_evidence,lr_unweighted,E_187,Did you eat dark-fleshed fish (such as tuna) or Swiss cheese before the reaction occurred?,6,4.1666324893422736e-05,4.1666324893422736e-05,0.0
+full_evidence,lr_unweighted,E_220,Do you have pain that is increased when you breathe in deeply?,18,3.9196164050785904e-05,3.875529671148397e-05,0.0
+full_evidence,lr_unweighted,E_104,Do you have high blood pressure or do you take medications to treat high blood pressure?,9,3.8825873861219546e-05,3.881002696942076e-05,0.0
+full_evidence,lr_unweighted,E_139,Do you have a known heart defect?,2,3.843000588360512e-05,3.843000588360512e-05,0.0
+full_evidence,lr_unweighted,E_184,Do you take medication that dilates your blood vessels?,4,3.59490463184009e-05,3.59490463184009e-05,0.0
+full_evidence,lr_unweighted,E_92,Did your cheeks suddenly turn red?,5,3.569132904528427e-05,3.569132904528427e-05,0.0
+full_evidence,lr_unweighted,E_208,"Is your BMI less than 18.5, or are you underweight?",19,3.373374014898666e-05,3.373374014898666e-05,0.0
+full_evidence,lr_unweighted,E_161,Have you recently had a loss of appetite or do you get full more quickly then usually?,9,3.095105276240684e-05,3.095065923430784e-05,0.0
+full_evidence,lr_unweighted,E_25,Have any of your family members been diagnosed with cluster headaches?,6,3.0655486720210234e-05,3.0655486720210234e-05,0.0
+full_evidence,lr_unweighted,E_0,Have you recently had a viral infection?,7,2.8288450945998127e-05,2.8288450945998127e-05,0.0
+full_evidence,lr_unweighted,E_76,Do you feel slightly dizzy or lightheaded?,16,2.722084606336661e-05,2.722084606336661e-05,0.0
+full_evidence,lr_unweighted,E_196,Have you had surgery within the last month?,9,2.2605494168301573e-05,2.2605494168301573e-05,0.0
+full_evidence,lr_unweighted,E_164,Do you feel your heart is beating very irregularly or in a disorganized pattern?,4,2.1656016514243204e-05,2.1656016514243204e-05,0.0
+full_evidence,lr_unweighted,E_41,Have you been in contact with a person with similar symptoms in the past 2 weeks?,28,1.9351980400578966e-05,1.9351850173868596e-05,0.0
+full_evidence,lr_unweighted,E_31,Do you have severe Chronic Obstructive Pulmonary Disease (COPD)?,7,1.9097120636111876e-05,1.9097120636111876e-05,0.0
+full_evidence,lr_unweighted,E_219,Are your symptoms more prominent at night?,6,1.8965067654123462e-05,1.8965067654123462e-05,0.0
+full_evidence,lr_unweighted,E_170,Do you have severe itching in one or both eyes?,1,1.88971527592674e-05,1.88971527592674e-05,0.0
+full_evidence,lr_unweighted,E_134,How intense is the pain caused by the rash?,50,1.8838711726298917e-05,1.882889734294846e-05,0.0
+full_evidence,lr_unweighted,E_74,Have you noticed a diffuse (widespread) redness in one or both eyes?,6,1.8221621466492827e-05,1.8221621466492827e-05,0.0
+full_evidence,lr_unweighted,E_43,Have you lost consciousness associated with violent and sustained muscle contractions or had an absence episode?,4,1.7040290200248664e-05,1.7040290200248664e-05,0.0
+full_evidence,lr_unweighted,E_198,Do you work in agriculture?,7,1.6902765863603874e-05,1.6902765863603874e-05,0.0
+full_evidence,lr_unweighted,E_22,Do you have a known issue with one of your heart valves?,9,1.6681178614616795e-05,1.6681178614616795e-05,0.0
+full_evidence,lr_unweighted,E_223,Are there members of your family who have been diagnosed with pancreatic cancer?,3,1.6213814122756354e-05,1.6213814122756354e-05,0.0
+full_evidence,lr_unweighted,E_130,What color is the rash?,51,1.576487959304636e-05,1.5755144802891548e-05,0.0
+full_evidence,lr_unweighted,E_77,Do you have a cough that produces colored or more abundant sputum than usual?,20,1.4754086787560628e-05,1.4754086787560628e-05,0.0
+full_evidence,lr_unweighted,E_10,Are you currently taking or have you recently taken anti-inflammatory drugs (NSAIDs)?,2,1.442304702736763e-05,1.442304702736763e-05,0.0
+full_evidence,lr_unweighted,E_163,Have you had any vaginal discharge?,2,1.4352513699356084e-05,1.4352513699356084e-05,0.0
+full_evidence,lr_unweighted,E_148,Are you feeling nauseous or do you feel like vomiting?,18,1.4147502363750756e-05,1.4144623459610983e-05,0.0
+full_evidence,lr_unweighted,E_188,Do you have pale stools and dark urine?,2,1.252835308795941e-05,1.252835308795941e-05,0.0
+full_evidence,lr_unweighted,E_131,Do your lesions peel off?,51,1.1878420146879185e-05,1.1853972231544305e-05,0.0
+full_evidence,lr_unweighted,E_72,Have you had one or several flare ups of chronic obstructive pulmonary disease (COPD) in the past year?,3,1.1659930876299166e-05,1.1659930876299166e-05,0.0
+full_evidence,lr_unweighted,E_48,Do you live with 4 or more people?,31,1.1346280752141857e-05,1.123218119857308e-05,0.0
+full_evidence,lr_unweighted,E_88,Do you feel so tired that you are unable to do your usual activities or are you stuck in your bed all day long?,20,1.00482194288376e-05,1.0035982444445146e-05,0.0
+full_evidence,lr_unweighted,E_214,Have you noticed a wheezing sound when you exhale?,21,9.87183151484896e-06,9.693070425965095e-06,0.0
+full_evidence,lr_unweighted,E_159,Did you lose consciousness?,10,9.67817249745151e-06,9.67817249745151e-06,0.0
+full_evidence,lr_unweighted,E_9,Do you have swollen or painful lymph nodes?,12,9.398376593037586e-06,9.398376593037586e-06,0.0
+full_evidence,lr_unweighted,E_135,Is the lesion (or are the lesions) larger than 1cm?,51,8.74466722613226e-06,8.719575002012405e-06,0.0
+full_evidence,lr_unweighted,E_94,Have you had chills or shivers?,7,8.740593090686818e-06,8.74014401238846e-06,0.0
+full_evidence,lr_unweighted,E_149,Do you take a calcium channel blockers (medication)?,4,8.239647195096289e-06,8.239647195096289e-06,0.0
+full_evidence,lr_unweighted,E_217,Are your symptoms worse when lying down and alleviated while sitting up?,10,7.374299358131609e-06,7.374299358131609e-06,0.0
+full_evidence,lr_unweighted,E_216,Do you have pain that is increased with movement?,4,7.2214466049491666e-06,7.2214466049491666e-06,0.0
+full_evidence,lr_unweighted,E_123,Do you have a chronic obstructive pulmonary disease (COPD)?,14,7.0410742268798924e-06,7.022050323157725e-06,0.0
+full_evidence,lr_unweighted,E_6,Do you have chronic pancreatitis?,3,7.0215137233005836e-06,7.0215137233005836e-06,0.0
+full_evidence,lr_unweighted,E_158,Were you diagnosed with endocrine disease or a hormone dysfunction?,4,7.000021995801076e-06,7.000021995801076e-06,0.0
+full_evidence,lr_unweighted,E_110,Have you been unable to move or get up for more than 3 consecutive days within the last 4 weeks?,4,6.991989983468061e-06,6.991989983468061e-06,0.0
+full_evidence,lr_unweighted,E_70,Are you significantly overweight compared to people of the same height as you?,20,6.84524396026287e-06,6.41711293871694e-06,0.0
+full_evidence,lr_unweighted,E_33,Do you have pain that improves when you lean forward?,2,6.7214365137568954e-06,6.7214365137568954e-06,0.0
+full_evidence,lr_unweighted,E_151,Do you have swelling in one or more areas of your body?,24,6.642499471419076e-06,6.642499471419076e-06,0.0
+full_evidence,lr_unweighted,E_137,Have you ever had surgery to remove lymph nodes?,5,5.7467890185458614e-06,5.7467890185458614e-06,0.0
+full_evidence,lr_unweighted,E_44,Do you take corticosteroids?,7,5.312454776323123e-06,5.312454776323123e-06,0.0
+full_evidence,lr_unweighted,E_211,Have you vomited several times or have you made several efforts to vomit?,1,5.248754532338751e-06,5.248754532338751e-06,0.0
+full_evidence,lr_unweighted,E_215,Do you have symptoms that get worse after eating?,8,5.035491482702215e-06,5.035491482702215e-06,0.0
+full_evidence,lr_unweighted,E_190,Have you noticed that you produce more saliva than usual?,3,5.026847184212239e-06,5.026610831497062e-06,0.0
+full_evidence,lr_unweighted,E_173,"Do you have a burning sensation that starts in your stomach then goes up into your throat, and can be associated with a bitter taste in your mouth?",7,4.37501587486582e-06,4.37501587486582e-06,0.0
+full_evidence,lr_unweighted,E_34,Do you have an active cancer?,5,4.368482820749087e-06,4.368482820749087e-06,0.0
+full_evidence,lr_unweighted,E_63,Do you have difficulty articulating words/speaking?,2,4.2177049844882575e-06,4.2177049844882575e-06,0.0
+full_evidence,lr_unweighted,E_126,Do you have liver cirrhosis?,5,4.01946412935672e-06,4.01946412935672e-06,0.0
+full_evidence,lr_unweighted,E_38,Do you have pain or weakness in your jaw?,1,4.017563918989886e-06,4.017563918989886e-06,0.0
+full_evidence,lr_unweighted,E_132,Is the rash swollen?,51,3.842056570492388e-06,3.7982583810293813e-06,0.0
+full_evidence,lr_unweighted,E_186,Have you ever been diagnosed with obstructive sleep apnea (OSA)?,3,3.7017007353812303e-06,3.7017007353812303e-06,0.0
+full_evidence,lr_unweighted,E_98,Do you have a hiatal hernia?,5,3.5780531621343316e-06,3.5780531621343316e-06,0.0
+full_evidence,lr_unweighted,E_171,Do you feel like you are detached from your own body or your surroundings?,5,3.539897577997664e-06,3.539897577997664e-06,0.0
+full_evidence,lr_unweighted,E_65,"Do you have difficulty swallowing, or have a feeling of discomfort/blockage when swallowing?",7,3.486484212254583e-06,3.486484212254583e-06,0.0
+full_evidence,lr_unweighted,E_136,How severe is the itching?,51,3.402608693104479e-06,3.3488439302099963e-06,0.0
+full_evidence,lr_unweighted,E_96,Have you gained weight recently?,3,3.329586263515575e-06,3.329586263515575e-06,0.0
+full_evidence,lr_unweighted,E_113,Do you have chronic kidney failure?,12,3.3088444614526313e-06,3.3088444614526313e-06,0.0
+full_evidence,lr_unweighted,E_222,Are you exposed to secondhand cigarette smoke on a daily basis?,18,3.1972538141343697e-06,3.1972538141343697e-06,0.0
+full_evidence,lr_unweighted,E_24,Have you ever had a diagnosis of anemia?,11,3.113075119707467e-06,3.113075119707467e-06,0.0
+full_evidence,lr_unweighted,E_80,Have you ever been diagnosed with depression?,5,3.067187591776488e-06,3.067187591776488e-06,0.0
+full_evidence,lr_unweighted,E_203,Do you have intense coughing fits?,9,3.049087216365641e-06,3.049087216365641e-06,0.0
+full_evidence,lr_unweighted,E_7,Do you have a poor diet?,8,2.9614927490179133e-06,2.9614927490179133e-06,0.0
+full_evidence,lr_unweighted,E_111,Do you feel like you are dying or were you afraid that you were about do die?,6,2.9307539817594965e-06,2.9307539817594965e-06,0.0
+full_evidence,lr_unweighted,E_150,Have you been able to pass stools or gas since your symptoms increased?,4,2.9040326384455195e-06,2.9040326384455195e-06,0.0
+full_evidence,lr_unweighted,E_81,Do you suffer from chronic anxiety?,7,2.7428990473048794e-06,2.7428990473048794e-06,0.0
+full_evidence,lr_unweighted,E_146,Are you taking any new oral anticoagulants ((NOACs)?,12,2.700960424410296e-06,2.700960424410296e-06,0.0
+full_evidence,lr_unweighted,E_127,Do you feel that your eyes produce excessive tears?,4,2.6435716646566743e-06,2.6435716646566743e-06,0.0
+full_evidence,lr_unweighted,E_106,Do you have heart failure?,14,2.5710864432799367e-06,2.5710864432799367e-06,0.0
+full_evidence,lr_unweighted,E_82,Do you feel lightheaded and dizzy or do you feel like you are about to faint?,27,2.5631703680269644e-06,2.449571235202191e-06,0.0
+full_evidence,lr_unweighted,E_162,Have you had an involuntary weight loss over the last 3 months?,8,2.554739774576764e-06,2.554739774576764e-06,0.0
+full_evidence,lr_unweighted,E_115,Have you had unprotected sex with more than one partner in the last 6 months?,5,2.492763090167216e-06,2.492763090167216e-06,0.0
+full_evidence,lr_unweighted,E_26,Do you have any family members who have been diagnosed with anemia?,13,2.3450562323796146e-06,2.3450562323796146e-06,0.0
+full_evidence,lr_unweighted,E_189,Have you had sexual intercourse with an HIV-positive partner in the past 12 months?,6,2.3232952305329846e-06,2.3232952305329846e-06,0.0
+full_evidence,lr_unweighted,E_179,Have you noticed light red blood or blood clots in your stool?,8,2.30607128008653e-06,2.30607128008653e-06,0.0
+full_evidence,lr_unweighted,E_37,Do you have metastatic cancer?,3,2.2854904222491257e-06,2.2854904222491257e-06,0.0
+full_evidence,lr_unweighted,E_154,Is your skin much paler than usual?,7,2.192370755969643e-06,2.192370755969643e-06,0.0
+full_evidence,lr_unweighted,E_30,Do you feel your abdomen is bloated or distended (swollen due to pressure from inside)?,5,2.1308323276292286e-06,2.1308323276292286e-06,0.0
+full_evidence,lr_unweighted,E_144,Do you have diffuse (widespread) muscle pain?,24,2.108040240182222e-06,2.100962085971325e-06,0.0
+full_evidence,lr_unweighted,E_140,Have you recently had stools that were black (like coal)?,12,2.08879027089696e-06,2.08879027089696e-06,0.0
+full_evidence,lr_unweighted,E_153,Are you being treated for osteoporosis?,4,1.9506436198524213e-06,1.9506436198524213e-06,0.0
+full_evidence,lr_unweighted,E_46,Have you had 2 or more asthma attacks in the past year?,2,1.661132963626244e-06,1.661132963626244e-06,0.0
+full_evidence,lr_unweighted,E_172,Do you have a hard time opening/raising one or both eyelids?,2,1.5803338192510452e-06,1.5803338192510452e-06,0.0
+full_evidence,lr_unweighted,E_27,Have you ever had a sexually transmitted infection?,6,1.5381734855823836e-06,1.5381734855823836e-06,0.0
+full_evidence,lr_unweighted,E_129,"Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for?",41,1.4697078452247238e-06,1.298862362065751e-06,0.0
+full_evidence,lr_unweighted,E_160,Were you born prematurely or did you suffer any complication at birth?,3,1.4119354833086462e-06,1.4119354833086462e-06,0.0
+full_evidence,lr_unweighted,E_61,Are you currently using intravenous drugs?,8,1.2597803890623815e-06,1.2597803890623815e-06,0.0
+full_evidence,lr_unweighted,E_157,"Have you recently had numbness, loss of sensation or tingling, in both arms and legs and around your mouth?",7,1.1471036519708884e-06,1.1471036519708884e-06,0.0
+full_evidence,lr_unweighted,E_5,Have you ever had fluid in your lungs?,4,1.1222892697393405e-06,1.1222892697393405e-06,0.0
+full_evidence,lr_unweighted,E_51,Have you had diarrhea or an increase in stool frequency?,16,9.238655902521486e-07,8.913881531930068e-07,0.0
+full_evidence,lr_unweighted,E_177,"Do you currently, or did you ever, have numbness, loss of sensitivity or tingling anywhere on your body?",6,8.685877703196176e-07,8.685877703196176e-07,0.0
+full_evidence,lr_unweighted,E_109,Have you ever had deep vein thrombosis (DVT)?,6,7.970219915905593e-07,7.970219915905593e-07,0.0
+full_evidence,lr_unweighted,E_194,Have you noticed a high pitched sound when breathing in?,9,6.745073149522835e-07,6.685383394655631e-07,0.0
+full_evidence,lr_unweighted,E_200,Do you work in the mining sector?,1,6.499413882643523e-07,6.499413882643523e-07,0.0
+full_evidence,lr_unweighted,E_167,Do you think you are pregnant or are you currently pregnant?,8,6.024721243280684e-07,6.024721243280684e-07,0.0
+full_evidence,lr_unweighted,E_1,Are you currently being treated or have you recently been treated with an oral antibiotic for an ear infection?,2,5.92200682658639e-07,5.92200682658639e-07,0.0
+full_evidence,lr_unweighted,E_185,Have you ever had a head trauma?,6,5.827278536374436e-07,5.827278536374436e-07,0.0
+full_evidence,lr_unweighted,E_75,Do you feel like you are (or were) choking or suffocating?,4,5.437343054137678e-07,5.437343054137678e-07,0.0
+full_evidence,lr_unweighted,E_138,Do you suffer from fibromyalgia?,2,5.350025099049027e-07,5.350025099049027e-07,0.0
+full_evidence,lr_unweighted,E_210,Have you recently thrown up blood or something resembling coffee beans?,4,5.277657926516799e-07,3.6487733337531303e-07,0.0
+full_evidence,lr_unweighted,E_12,Do you have a known severe food allergy?,6,4.777633998420683e-07,4.777633998420683e-07,0.0
+full_evidence,lr_unweighted,E_197,Do you have a known kidney problem resulting in an inability to retain proteins?,2,4.5572563839302305e-07,4.5572563839302305e-07,0.0
+full_evidence,lr_unweighted,E_29,Do any members of your immediate family have a psychiatric illness?,3,3.8372562845741715e-07,3.8372562845741715e-07,0.0
+full_evidence,lr_unweighted,E_84,Do you feel weakness in both arms and/or both legs?,3,3.7835346818522925e-07,3.7835346818522925e-07,0.0
+full_evidence,lr_unweighted,E_199,Do you work in construction?,2,3.6711226208963055e-07,3.6711226208963055e-07,0.0
+full_evidence,lr_unweighted,E_52,Do you have the perception of seeing two images of a single object seen overlapping or adjacent to each other (double vision)?,1,3.6604941555662407e-07,3.6604941555662407e-07,0.0
+full_evidence,lr_unweighted,E_168,Do you have trouble keeping your tongue in your mouth?,1,3.511456119209555e-07,3.511456119209555e-07,0.0
+full_evidence,lr_unweighted,E_8,Do you currently undergo dialysis?,3,3.2954544767112753e-07,3.2954544767112753e-07,0.0
+full_evidence,lr_unweighted,E_2,Are you infected with the human immunodeficiency virus (HIV)?,3,3.142692234225919e-07,3.142692234225919e-07,0.0
+full_evidence,lr_unweighted,E_192,Do you feel that muscle spasms or soreness in your neck are keeping you from turning your head to one side?,1,2.7758485021678325e-07,2.7758485021678325e-07,0.0
+full_evidence,lr_unweighted,E_99,Have you ever had a migraine or is a member of your family known to have migraines?,4,2.745781553514792e-07,2.745781553514792e-07,0.0
+full_evidence,lr_unweighted,E_193,"Do you have annoying muscle spasms in your face, neck or any other part of your body?",1,2.607312994395983e-07,2.607312994395983e-07,0.0
+full_evidence,lr_unweighted,E_102,Are you consulting because you have high blood pressure?,1,2.5616146426266084e-07,2.5616146426266084e-07,0.0
+full_evidence,lr_unweighted,E_42,Have you been in contact with or ate something that you have an allergy to?,6,2.3832792546881384e-07,2.3832792546881384e-07,0.0
+full_evidence,lr_unweighted,E_205,Do you suddenly have difficulty or an inability to open your mouth or have jaw pain when opening it?,1,2.269103442920084e-07,2.269103442920084e-07,0.0
+full_evidence,lr_unweighted,E_206,Do you have painful mouth ulcers or sores?,1,2.1421757800954566e-07,2.1421757800954566e-07,0.0
+full_evidence,lr_unweighted,E_107,Have you ever had a stroke?,1,1.8121329936615638e-07,1.8121329936615638e-07,0.0
+full_evidence,lr_unweighted,E_93,"Do you have numbness, loss of sensation or tingling in the feet?",2,1.5039477324618744e-07,1.5039477324618744e-07,0.0
+full_evidence,lr_unweighted,E_67,Do you have bouts of choking or shortness of breath that wake you up at night?,2,1.4960318689416496e-07,1.4960318689416496e-07,0.0
+full_evidence,lr_unweighted,E_128,Have you ever felt like you were suffocating for a very short time associated with inability to breathe or speak?,1,1.4889695143516235e-07,1.4889695143516235e-07,0.0
+full_evidence,lr_unweighted,E_83,Have you noticed weakness in your facial muscles and/or eyes?,2,1.1963580781593208e-07,1.1963580781593208e-07,0.0
+full_evidence,lr_unweighted,E_28,Are there any members of your family who have been diagnosed myasthenia gravis?,1,1.0176952247586968e-07,1.0176952247586968e-07,0.0
+full_evidence,lr_unweighted,E_141,Did you have your first menstrual period before the age of 12?,1,8.971209741748254e-08,8.971209741748254e-08,0.0
+full_evidence,lr_unweighted,E_95,Do you have Parkinson’s disease?,3,8.531840770912662e-08,8.531840770912662e-08,0.0
+full_evidence,lr_unweighted,E_90,Do your symptoms of muscle weakness increase with fatigue and/or stress?,1,7.657159972751515e-08,7.657159972751515e-08,0.0
+full_evidence,lr_unweighted,E_176,"Did you previously, or do you currently, have any weakness/paralysis in one or more of your limbs or in your face?",1,6.380999517663355e-08,6.380999517663355e-08,0.0
+full_evidence,lr_unweighted,E_145,Do you have very abundant or very long menstruation periods?,3,3.063310346126021e-08,3.063310346126021e-08,0.0
+full_evidence,lr_unweighted,E_221,"Are the symptoms or pain increased with coughing, with an effort like lifting a weight or from forcing a bowel movement?",1,2.694444023454423e-08,2.694444023454423e-08,0.0
+full_evidence,lr_unweighted,E_108,Do you have a problem with poor circulation?,2,1.321412046451087e-08,1.321412046451087e-08,0.0
+full_evidence,lr_unweighted,E_156,"Have you had weakness or paralysis on one side of the face, which may still be present or completely resolved?",1,1.1931304055856629e-08,1.1931304055856629e-08,0.0
+full_evidence,lr_unweighted,E_11,Have you breastfed one of your children for more than 9 months?,1,3.328891939879952e-09,3.328891939879952e-09,0.0
+full_evidence,lr_unweighted,E_207,Do you live in in a big city?,1,1.4023318062328372e-09,1.4023318062328372e-09,0.0
+full_evidence,lr_unweighted,E_13,Do you find that your symptoms have worsened over the last 2 weeks and that progressively less effort is required to cause the symptoms?,1,5.039013650787183e-11,5.039013650787183e-11,0.0
+mixed_evidence,lr_unweighted,E_212,"Have you noticed that the tone of your voice has become deeper, softer or hoarse?",3,0.478593511732337,0.478593511732337,0.6666666666666666
+mixed_evidence,lr_unweighted,E_188,Do you have pale stools and dark urine?,1,0.39653176156626047,0.39653176156626047,0.0
+mixed_evidence,lr_unweighted,E_45,Have you been coughing up blood?,10,0.28017930605650176,0.28017930605650176,0.3
+mixed_evidence,lr_unweighted,E_62,Do you regularly take stimulant drugs?,4,0.23166242437957169,0.17643364271727102,0.25
+mixed_evidence,lr_unweighted,E_157,"Have you recently had numbness, loss of sensation or tingling, in both arms and legs and around your mouth?",3,0.22579703618195182,0.22521571615491784,0.0
+mixed_evidence,lr_unweighted,E_143,"Do you exercise regularly, 4 times per week or more?",2,0.16943874644793938,0.16943874644793938,0.5
+mixed_evidence,lr_unweighted,E_133,Where is the affected region located?,20,0.15879661696288133,0.12983638644723014,0.15
+mixed_evidence,lr_unweighted,E_55,Do you feel pain somewhere?,83,0.1464736105761269,0.13545719733520334,0.10843373493975904
+mixed_evidence,lr_unweighted,E_113,Do you have chronic kidney failure?,6,0.14297003096701022,0.14297003096701022,0.0
+mixed_evidence,lr_unweighted,E_184,Do you take medication that dilates your blood vessels?,3,0.13946193357510336,0.13946193357510336,0.3333333333333333
+mixed_evidence,lr_unweighted,E_65,"Do you have difficulty swallowing, or have a feeling of discomfort/blockage when swallowing?",2,0.13099103681164836,0.13099103681164836,0.0
+mixed_evidence,lr_unweighted,E_94,Have you had chills or shivers?,3,0.12062126433005298,0.104586177028467,0.0
+mixed_evidence,lr_unweighted,E_203,Do you have intense coughing fits?,4,0.11851810817503405,0.11851810817503405,0.25
+mixed_evidence,lr_unweighted,E_194,Have you noticed a high pitched sound when breathing in?,5,0.1180469100006997,0.1180469100006997,0.4
+mixed_evidence,lr_unweighted,E_50,Have you had significantly increased sweating?,6,0.11552107445194121,0.10579711979278461,0.3333333333333333
+mixed_evidence,lr_unweighted,E_77,Do you have a cough that produces colored or more abundant sputum than usual?,9,0.11466434896805583,0.11466434896805583,0.2222222222222222
+mixed_evidence,lr_unweighted,E_3,Have you ever had a pericarditis?,2,0.11426967356751822,0.11426967356751822,0.5
+mixed_evidence,lr_unweighted,E_185,Have you ever had a head trauma?,2,0.11099165843127479,0.11099165843127479,0.0
+mixed_evidence,lr_unweighted,E_5,Have you ever had fluid in your lungs?,3,0.11072034767732615,0.11072034767732615,0.3333333333333333
+mixed_evidence,lr_unweighted,E_171,Do you feel like you are detached from your own body or your surroundings?,4,0.10774793281766111,0.10682558398149113,0.25
+mixed_evidence,lr_unweighted,E_61,Are you currently using intravenous drugs?,3,0.10195856578431539,0.10195856578431539,0.0
+mixed_evidence,lr_unweighted,E_75,Do you feel like you are (or were) choking or suffocating?,2,0.09946364725315587,0.09946364725315587,0.0
+mixed_evidence,lr_unweighted,E_144,Do you have diffuse (widespread) muscle pain?,9,0.09422843449636169,0.062422311811125515,0.0
+mixed_evidence,lr_unweighted,E_115,Have you had unprotected sex with more than one partner in the last 6 months?,2,0.09350892058518434,0.09350892058518434,0.0
+mixed_evidence,lr_unweighted,E_189,Have you had sexual intercourse with an HIV-positive partner in the past 12 months?,1,0.08885634601670844,0.08885634601670844,0.0
+mixed_evidence,lr_unweighted,E_104,Do you have high blood pressure or do you take medications to treat high blood pressure?,3,0.08806522278355887,0.08806522278355887,0.3333333333333333
+mixed_evidence,lr_unweighted,E_41,Have you been in contact with a person with similar symptoms in the past 2 weeks?,11,0.08748281241848715,0.08748096375952953,0.0
+mixed_evidence,lr_unweighted,E_27,Have you ever had a sexually transmitted infection?,1,0.08718009279515138,0.08718009279515138,0.0
+mixed_evidence,lr_unweighted,E_130,What color is the rash?,17,0.08498231167798943,0.07456210387193545,0.058823529411764705
+mixed_evidence,lr_unweighted,E_105,Have you ever had a heart attack or do you have angina (chest pain)?,4,0.08358955812507882,0.08354911343181079,0.0
+mixed_evidence,lr_unweighted,E_220,Do you have pain that is increased when you breathe in deeply?,11,0.08234087727145734,0.05361860931797961,0.09090909090909091
+mixed_evidence,lr_unweighted,E_97,Do you have a sore throat?,12,0.07750785463615754,0.07750785463615754,0.08333333333333333
+mixed_evidence,lr_unweighted,E_138,Do you suffer from fibromyalgia?,2,0.07488746307733352,0.07488746307733352,0.0
+mixed_evidence,lr_unweighted,E_223,Are there members of your family who have been diagnosed with pancreatic cancer?,2,0.07028226084004247,0.07028226084004247,0.0
+mixed_evidence,lr_unweighted,E_91,Do you have a fever (either felt or measured with a thermometer)?,29,0.0695173787849757,0.06037035546567605,0.10344827586206896
+mixed_evidence,lr_unweighted,E_54,Characterize your pain:,78,0.06786594327292822,0.061424266976358166,0.10256410256410256
+mixed_evidence,lr_unweighted,E_43,Have you lost consciousness associated with violent and sustained muscle contractions or had an absence episode?,1,0.06513115426793215,0.06513115426793215,0.0
+mixed_evidence,lr_unweighted,E_218,Do you have symptoms that are increased with physical exertion but alleviated with rest?,4,0.06345475170875169,-0.06345085851041314,0.0
+mixed_evidence,lr_unweighted,E_209,Are your vaccinations up to date?,9,0.06312406936048492,0.06305819618956042,0.2222222222222222
+mixed_evidence,lr_unweighted,E_201,Do you have a cough?,36,0.06177187300413186,0.05365763205188147,0.1388888888888889
+mixed_evidence,lr_unweighted,E_69,Do you have diabetes?,5,0.0603040550488849,0.06022929447712848,0.0
+mixed_evidence,lr_unweighted,E_42,Have you been in contact with or ate something that you have an allergy to?,4,0.05925841556789227,0.05925841556789227,0.0
+mixed_evidence,lr_unweighted,E_134,How intense is the pain caused by the rash?,13,0.05730912769067643,0.05126135498980407,0.07692307692307693
+mixed_evidence,lr_unweighted,E_12,Do you have a known severe food allergy?,5,0.05639208938203692,0.05639208938203692,0.0
+mixed_evidence,lr_unweighted,E_9,Do you have swollen or painful lymph nodes?,3,0.05557706407415012,0.05557706407415012,0.0
+mixed_evidence,lr_unweighted,E_132,Is the rash swollen?,18,0.055559087582010586,0.01841680394402853,0.0
+mixed_evidence,lr_unweighted,E_213,Have you recently taken decongestants or other substances that may have stimulant effects?,2,0.05257764101777851,-0.05257568273811519,0.0
+mixed_evidence,lr_unweighted,E_151,Do you have swelling in one or more areas of your body?,11,0.05198522903143294,0.05198522903143294,0.09090909090909091
+mixed_evidence,lr_unweighted,E_92,Did your cheeks suddenly turn red?,2,0.05093470331616895,0.05093470331616895,0.0
+mixed_evidence,lr_unweighted,E_182,Do you have greenish or yellowish nasal discharge?,3,0.050031635570706334,-0.050031635570706334,0.0
+mixed_evidence,lr_unweighted,E_49,Do you attend or work in a daycare?,14,0.04888458241136625,0.04888458241136625,0.07142857142857142
+mixed_evidence,lr_unweighted,E_167,Do you think you are pregnant or are you currently pregnant?,3,0.04835136533364811,0.03299164386731753,0.0
+mixed_evidence,lr_unweighted,E_181,Do you have nasal congestion or a clear runny nose?,27,0.047702780928145554,0.034330664119870485,0.037037037037037035
+mixed_evidence,lr_unweighted,E_155,"Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations?",9,0.04748874951498272,0.04367908951406374,0.0
+mixed_evidence,lr_unweighted,E_149,Do you take a calcium channel blockers (medication)?,2,0.04720268813779671,0.04720268813779671,0.0
+mixed_evidence,lr_unweighted,E_140,Have you recently had stools that were black (like coal)?,7,0.046428681174849315,0.046428681174849315,0.0
+mixed_evidence,lr_unweighted,E_161,Have you recently had a loss of appetite or do you get full more quickly then usually?,3,0.045237575069904744,0.045237575069904744,0.0
+mixed_evidence,lr_unweighted,E_129,"Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for?",16,0.04418355132215647,0.03693551404987003,0.0
+mixed_evidence,lr_unweighted,E_136,How severe is the itching?,13,0.03966726410684175,0.004833429869225354,0.0
+mixed_evidence,lr_unweighted,E_227,Are you immunosuppressed?,10,0.03931110175133009,0.03931110175133009,0.0
+mixed_evidence,lr_unweighted,E_187,Did you eat dark-fleshed fish (such as tuna) or Swiss cheese before the reaction occurred?,4,0.03844861296200064,0.03844861296200064,0.0
+mixed_evidence,lr_unweighted,E_57,Does the pain radiate to another location?,80,0.03660971788580323,0.024790872583477067,0.05
+mixed_evidence,lr_unweighted,E_135,Is the lesion (or are the lesions) larger than 1cm?,15,0.036137806631974606,0.0220284665458771,0.06666666666666667
+mixed_evidence,lr_unweighted,E_148,Are you feeling nauseous or do you feel like vomiting?,7,0.03594731964742247,0.03261005498560107,0.14285714285714285
+mixed_evidence,lr_unweighted,E_59,How fast did the pain appear?,80,0.033619308084109796,0.013164434807562653,0.025
+mixed_evidence,lr_unweighted,E_66,Are you experiencing shortness of breath or difficulty breathing in a significant way?,34,0.031689789995842335,0.011528150458095517,0.058823529411764705
+mixed_evidence,lr_unweighted,E_145,Do you have very abundant or very long menstruation periods?,2,0.031238809141483637,0.031238809141483637,0.0
+mixed_evidence,lr_unweighted,E_82,Do you feel lightheaded and dizzy or do you feel like you are about to faint?,17,0.029803278734129957,0.029803151219619933,0.0
+mixed_evidence,lr_unweighted,E_204,Have you traveled out of the country in the last 4 weeks?,101,0.029385904206646076,0.00548840942411404,0.04950495049504951
+mixed_evidence,lr_unweighted,E_76,Do you feel slightly dizzy or lightheaded?,7,0.028546800934237733,0.028546800934237733,0.0
+mixed_evidence,lr_unweighted,E_48,Do you live with 4 or more people?,14,0.025457335983977997,0.025451209842904412,0.0
+mixed_evidence,lr_unweighted,E_79,Do you smoke cigarettes?,30,0.024481665069197318,0.02385901130052608,0.06666666666666667
+mixed_evidence,lr_unweighted,E_53,"Do you have pain somewhere, related to your reason for consulting?",91,0.024461135177275807,0.0029229146283529556,0.02197802197802198
+mixed_evidence,lr_unweighted,E_131,Do your lesions peel off?,17,0.024168331073509738,0.020229424015273258,0.0
+mixed_evidence,lr_unweighted,E_89,Do you constantly feel fatigued or do you have non-restful sleep?,10,0.024133137339605367,0.02366078479000809,0.1
+mixed_evidence,lr_unweighted,E_124,Do you have asthma or have you ever had to use a bronchodilator in the past?,11,0.023662298418899497,0.023662298418899497,0.09090909090909091
+mixed_evidence,lr_unweighted,E_177,"Do you currently, or did you ever, have numbness, loss of sensitivity or tingling anywhere on your body?",3,0.021507747832754293,0.02056837285776662,0.0
+mixed_evidence,lr_unweighted,E_222,Are you exposed to secondhand cigarette smoke on a daily basis?,7,0.0211756399330904,0.0211756399330904,0.0
+mixed_evidence,lr_unweighted,E_70,Are you significantly overweight compared to people of the same height as you?,5,0.02115540268183268,-0.02112939459699309,0.0
+mixed_evidence,lr_unweighted,E_56,How intense is the pain?,75,0.020365490967388142,0.018303706648286948,0.013333333333333334
+mixed_evidence,lr_unweighted,E_58,How precisely is the pain located?,76,0.019829689534913448,0.003346862782550334,0.0
+mixed_evidence,lr_unweighted,E_215,Do you have symptoms that get worse after eating?,4,0.016812177674553036,-0.016670152704406777,0.0
+mixed_evidence,lr_unweighted,E_111,Do you feel like you are dying or were you afraid that you were about do die?,1,0.0165864383863511,0.0165864383863511,0.0
+mixed_evidence,lr_unweighted,E_80,Have you ever been diagnosed with depression?,1,0.014902479027959492,0.014902479027959492,0.0
+mixed_evidence,lr_unweighted,E_103,Have you lost your sense of smell?,3,0.014650923373696908,0.008664979567055161,0.0
+mixed_evidence,lr_unweighted,E_190,Have you noticed that you produce more saliva than usual?,2,0.01446329955635517,0.01446329955635517,0.0
+mixed_evidence,lr_unweighted,E_150,Have you been able to pass stools or gas since your symptoms increased?,2,0.014161317361912507,-0.01395278462622973,0.0
+mixed_evidence,lr_unweighted,E_123,Do you have a chronic obstructive pulmonary disease (COPD)?,9,0.011647277787017919,0.011647248194278795,0.0
+mixed_evidence,lr_unweighted,E_175,"Have you noticed any new fatigue, generalized and vague discomfort, diffuse (widespread) muscle aches or a change in your general well-being related to your consultation today?",2,0.011055382456193558,-0.011021488787783668,0.0
+mixed_evidence,lr_unweighted,E_51,Have you had diarrhea or an increase in stool frequency?,8,0.010982435251832526,0.010982370296958407,0.0
+mixed_evidence,lr_unweighted,E_30,Do you feel your abdomen is bloated or distended (swollen due to pressure from inside)?,2,0.01037149381440522,-0.01021413008269162,0.0
+mixed_evidence,lr_unweighted,E_33,Do you have pain that improves when you lean forward?,2,0.009967906540068294,0.009967906540068294,0.0
+mixed_evidence,lr_unweighted,E_1,Are you currently being treated or have you recently been treated with an oral antibiotic for an ear infection?,1,0.009342199183069333,0.009342199183069333,0.0
+mixed_evidence,lr_unweighted,E_210,Have you recently thrown up blood or something resembling coffee beans?,3,0.007765122710155448,-0.007673257351021774,0.0
+mixed_evidence,lr_unweighted,E_121,Do you have a deviated nasal septum?,3,0.0074613846686059455,0.0074613846686059455,0.0
+mixed_evidence,lr_unweighted,E_216,Do you have pain that is increased with movement?,3,0.0060268628333208785,0.0060268628333208785,0.0
+mixed_evidence,lr_unweighted,E_114,Are you more irritable or has your mood been very unstable recently?,3,0.005108353556011395,0.005108353556011395,0.0
+mixed_evidence,lr_unweighted,E_102,Are you consulting because you have high blood pressure?,1,0.004701872102252425,-0.004701872102252425,0.0
+mixed_evidence,lr_unweighted,E_16,Do you feel anxious?,3,0.004558583078656271,0.004558583078656271,0.0
+mixed_evidence,lr_unweighted,E_152,Where is the swelling located?,12,0.004514504962023093,0.004514504962023093,0.0
+mixed_evidence,lr_unweighted,E_35,Do you regularly drink coffee or tea?,2,0.00440262415302245,0.00440262415302245,0.0
+mixed_evidence,lr_unweighted,E_214,Have you noticed a wheezing sound when you exhale?,11,0.004380796897637979,0.003748767599447594,0.0
+mixed_evidence,lr_unweighted,E_141,Did you have your first menstrual period before the age of 12?,1,0.00242018696913765,-0.00242018696913765,0.0
+mixed_evidence,lr_unweighted,E_225,Do you have close family members who had a cardiovascular disease problem before the age of 50?,1,0.002214903171270044,0.002214903171270044,0.0
+mixed_evidence,lr_unweighted,E_120,Do you have polyps in your nose?,2,0.002054299694521755,-0.0015120582378729264,0.0
+mixed_evidence,lr_unweighted,E_71,Do you have high cholesterol or do you take medications to treat high cholesterol?,1,0.001908916700375629,0.001908916700375629,0.0
+mixed_evidence,lr_unweighted,E_106,Do you have heart failure?,3,0.0018911618520262758,-0.0018595097699084517,0.0
+mixed_evidence,lr_unweighted,E_125,Have you ever been diagnosed with gastroesophageal reflux?,5,0.0018211745800781332,-0.0003940484666139055,0.0
+mixed_evidence,lr_unweighted,E_153,Are you being treated for osteoporosis?,3,0.0013316498442526397,0.0013316498442526397,0.0
+mixed_evidence,lr_unweighted,E_116,Have you had a cold in the last 2 weeks?,6,0.0012688273589694192,0.0012688273589694192,0.0
+mixed_evidence,lr_unweighted,E_226,Are you more likely to develop common allergies than the general population?,8,0.000954691264218821,0.000954691264218821,0.0
+mixed_evidence,lr_unweighted,E_173,"Do you have a burning sensation that starts in your stomach then goes up into your throat, and can be associated with a bitter taste in your mouth?",4,0.0004985562713434588,0.0004985562713434588,0.0
+mixed_evidence,lr_unweighted,E_169,Is your nose or the back of your throat itchy?,2,0.0003617968784094816,0.0003617968784094816,0.0
+mixed_evidence,lr_unweighted,E_86,"Do you have any close family members who suffer from allergies (any type), hay fever or eczema?",2,0.00022895385989729622,0.00022895385989729622,0.0
+mixed_evidence,lr_unweighted,E_170,Do you have severe itching in one or both eyes?,1,0.0002233607817920813,0.0002233607817920813,0.0
+mixed_evidence,lr_unweighted,E_11,Have you breastfed one of your children for more than 9 months?,1,0.0001973429583845554,-0.0001973429583845554,0.0
+mixed_evidence,lr_unweighted,E_217,Are your symptoms worse when lying down and alleviated while sitting up?,2,0.0001365544313694511,0.0001365544313694511,0.0
+mixed_evidence,lr_unweighted,E_87,Do you have any family members who have asthma?,3,0.00011480219309611961,0.00011480219309611961,0.0
+mixed_evidence,lr_unweighted,E_119,Have you been diagnosed with chronic sinusitis?,3,0.00011025129211080416,0.00011025129211080416,0.0
+mixed_evidence,lr_unweighted,E_98,Do you have a hiatal hernia?,2,0.00010937371637559368,0.00010937371637559368,0.0
+mixed_evidence,lr_unweighted,E_198,Do you work in agriculture?,2,9.983850455641541e-05,9.983850455641541e-05,0.0
+mixed_evidence,lr_unweighted,E_197,Do you have a known kidney problem resulting in an inability to retain proteins?,1,9.773542225122167e-05,9.773542225122167e-05,0.0
+mixed_evidence,lr_unweighted,E_199,Do you work in construction?,2,9.20679675178726e-05,9.20679675178726e-05,0.0
+mixed_evidence,lr_unweighted,E_8,Do you currently undergo dialysis?,1,8.798294145351271e-05,8.798294145351271e-05,0.0
+mixed_evidence,lr_unweighted,E_101,Have you been hospitalized for an asthma attack in the past year?,3,8.422463137662077e-05,8.422463137662077e-05,0.0
+mixed_evidence,lr_unweighted,E_67,Do you have bouts of choking or shortness of breath that wake you up at night?,2,7.885067208734942e-05,7.885067208734942e-05,0.0
+mixed_evidence,lr_unweighted,E_126,Do you have liver cirrhosis?,1,6.810320191641406e-05,6.810320191641406e-05,0.0
+mixed_evidence,lr_unweighted,E_21,Have you ever had a spontaneous pneumothorax?,3,6.557051920375034e-05,6.557051920375034e-05,0.0
+mixed_evidence,lr_unweighted,E_196,Have you had surgery within the last month?,4,6.243424834825873e-05,6.243424834825873e-05,0.0
+mixed_evidence,lr_unweighted,E_109,Have you ever had deep vein thrombosis (DVT)?,1,5.556604366252493e-05,5.556604366252493e-05,0.0
+mixed_evidence,lr_unweighted,E_146,Are you taking any new oral anticoagulants ((NOACs)?,5,5.333551142994164e-05,5.333551142994164e-05,0.0
+mixed_evidence,lr_unweighted,E_88,Do you feel so tired that you are unable to do your usual activities or are you stuck in your bed all day long?,5,4.863933956722466e-05,4.863933956722466e-05,0.0
+mixed_evidence,lr_unweighted,E_179,Have you noticed light red blood or blood clots in your stool?,3,4.851027721049691e-05,4.851027721049691e-05,0.0
+mixed_evidence,lr_unweighted,E_10,Are you currently taking or have you recently taken anti-inflammatory drugs (NSAIDs)?,2,4.4972972978063464e-05,4.4972972978063464e-05,0.0
+mixed_evidence,lr_unweighted,E_31,Do you have severe Chronic Obstructive Pulmonary Disease (COPD)?,5,4.471702737232075e-05,4.471702737232075e-05,0.0
+mixed_evidence,lr_unweighted,E_26,Do you have any family members who have been diagnosed with anemia?,6,4.353246125184581e-05,4.353246125184581e-05,0.0
+mixed_evidence,lr_unweighted,E_208,"Is your BMI less than 18.5, or are you underweight?",6,3.8867194580867924e-05,3.8867194580867924e-05,0.0
+mixed_evidence,lr_unweighted,E_137,Have you ever had surgery to remove lymph nodes?,2,2.9520731892440644e-05,2.9520731892440644e-05,0.0
+mixed_evidence,lr_unweighted,E_0,Have you recently had a viral infection?,4,2.5761204014790318e-05,2.5761204014790318e-05,0.0
+mixed_evidence,lr_unweighted,E_158,Were you diagnosed with endocrine disease or a hormone dysfunction?,1,2.374827432283233e-05,2.374827432283233e-05,0.0
+mixed_evidence,lr_unweighted,E_44,Do you take corticosteroids?,3,2.373052526301785e-05,2.373052526301785e-05,0.0
+mixed_evidence,lr_unweighted,E_165,Have any of your family members ever had a pneumothorax?,3,2.3600178317299363e-05,2.3600178317299363e-05,0.0
+mixed_evidence,lr_unweighted,E_159,Did you lose consciousness?,7,2.0410332783327156e-05,2.0410332783327156e-05,0.0
+mixed_evidence,lr_unweighted,E_81,Do you suffer from chronic anxiety?,1,1.938409188739776e-05,1.938409188739776e-05,0.0
+mixed_evidence,lr_unweighted,E_110,Have you been unable to move or get up for more than 3 consecutive days within the last 4 weeks?,3,1.6990215471301973e-05,1.6990215471301973e-05,0.0
+mixed_evidence,lr_unweighted,E_22,Do you have a known issue with one of your heart valves?,3,1.4145685789686743e-05,1.4145685789686743e-05,0.0
+mixed_evidence,lr_unweighted,E_219,Are your symptoms more prominent at night?,1,1.353471986986765e-05,1.353471986986765e-05,0.0
+mixed_evidence,lr_unweighted,E_14,Do you have chest pain even at rest?,2,1.3334822535349122e-05,1.3334822535349122e-05,0.0
+mixed_evidence,lr_unweighted,E_34,Do you have an active cancer?,3,1.3274011803954266e-05,1.3274011803954266e-05,0.0
+mixed_evidence,lr_unweighted,E_7,Do you have a poor diet?,2,1.3025937978972113e-05,1.3025937978972113e-05,0.0
+mixed_evidence,lr_unweighted,E_6,Do you have chronic pancreatitis?,1,1.1780823923057682e-05,1.1780823923057682e-05,0.0
+mixed_evidence,lr_unweighted,E_24,Have you ever had a diagnosis of anemia?,4,8.280015710376842e-06,8.280015710376842e-06,0.0
+mixed_evidence,lr_unweighted,E_99,Have you ever had a migraine or is a member of your family known to have migraines?,1,7.990143703562325e-06,7.990143703562325e-06,0.0
+mixed_evidence,lr_unweighted,E_164,Do you feel your heart is beating very irregularly or in a disorganized pattern?,2,5.6623713957093535e-06,5.6623713957093535e-06,0.0
+mixed_evidence,lr_unweighted,E_127,Do you feel that your eyes produce excessive tears?,2,4.291841178449829e-06,4.291841178449829e-06,0.0
+mixed_evidence,lr_unweighted,E_19,Have you been diagnosed with hyperthyroidism?,2,3.434023220671989e-06,3.434023220671989e-06,0.0
+mixed_evidence,lr_unweighted,E_154,Is your skin much paler than usual?,1,2.7415980961009723e-06,2.7415980961009723e-06,0.0
+mixed_evidence,lr_unweighted,E_60,Do you consume energy drinks regularly?,1,2.5087085655517427e-06,2.5087085655517427e-06,0.0
+mixed_evidence,lr_unweighted,E_162,Have you had an involuntary weight loss over the last 3 months?,1,2.1474215500250082e-06,2.1474215500250082e-06,0.0
+mixed_evidence,lr_unweighted,E_25,Have any of your family members been diagnosed with cluster headaches?,2,1.9204100266678736e-06,1.9204100266678736e-06,0.0
+mixed_evidence,lr_unweighted,E_139,Do you have a known heart defect?,1,1.8378049491118986e-06,1.8378049491118986e-06,0.0
+mixed_evidence,lr_unweighted,E_191,Are you a former smoker?,1,1.8121760045897162e-06,1.8121760045897162e-06,0.0
+mixed_evidence,lr_unweighted,E_37,Do you have metastatic cancer?,1,1.782844492037583e-06,1.782844492037583e-06,0.0
+mixed_evidence,lr_unweighted,E_78,Do you drink alcohol excessively or do you have an addiction to alcohol?,5,1.291691245763893e-06,1.2165941407848991e-06,0.0
+mixed_evidence,lr_unweighted,E_72,Have you had one or several flare ups of chronic obstructive pulmonary disease (COPD) in the past year?,2,9.609875235572218e-07,9.609875235572218e-07,0.0
+mixed_evidence,lr_unweighted,E_2,Are you infected with the human immunodeficiency virus (HIV)?,1,9.355345993444786e-07,9.355345993444786e-07,0.0
+mixed_evidence,lr_unweighted,E_224,Do you have family members who have had lung cancer?,1,7.994054194160327e-07,7.994054194160327e-07,0.0
+mixed_evidence,lr_unweighted,E_200,Do you work in the mining sector?,1,6.499413882643523e-07,6.499413882643523e-07,0.0
+mixed_evidence,lr_unweighted,E_93,"Do you have numbness, loss of sensation or tingling in the feet?",2,1.5039477324618744e-07,1.5039477324618744e-07,0.0
+mixed_evidence,lr_unweighted,E_83,Have you noticed weakness in your facial muscles and/or eyes?,2,1.1963580781593208e-07,1.1963580781593208e-07,0.0
+mixed_evidence,lr_unweighted,E_84,Do you feel weakness in both arms and/or both legs?,2,8.113190275160775e-08,8.113190275160775e-08,0.0
+mixed_evidence,lr_unweighted,E_156,"Have you had weakness or paralysis on one side of the face, which may still be present or completely resolved?",1,1.1931304055856629e-08,1.1931304055856629e-08,0.0
+mixed_evidence,lr_unweighted,E_207,Do you live in in a big city?,1,1.4023318062328372e-09,1.4023318062328372e-09,0.0
+mixed_evidence,xgb_unweighted,E_212,"Have you noticed that the tone of your voice has become deeper, softer or hoarse?",1,0.8631374448459685,0.8631374448459685,1.0
+mixed_evidence,xgb_unweighted,E_14,Do you have chest pain even at rest?,1,0.831438288047929,0.831438288047929,1.0
+mixed_evidence,xgb_unweighted,E_224,Do you have family members who have had lung cancer?,1,0.7680423375380832,0.7680423375380832,1.0
+mixed_evidence,xgb_unweighted,E_111,Do you feel like you are dying or were you afraid that you were about do die?,2,0.7191048008208254,0.7191048008208254,1.0
+mixed_evidence,xgb_unweighted,E_97,Do you have a sore throat?,2,0.6269966514528111,0.6269966514528111,1.0
+mixed_evidence,xgb_unweighted,E_26,Do you have any family members who have been diagnosed with anemia?,1,0.5538554258134422,0.5538554258134422,0.0
+mixed_evidence,xgb_unweighted,E_181,Do you have nasal congestion or a clear runny nose?,2,0.5210856919022037,0.5210856919022037,0.5
+mixed_evidence,xgb_unweighted,E_103,Have you lost your sense of smell?,1,0.48960704319909853,0.48960704319909853,1.0
+mixed_evidence,xgb_unweighted,E_225,Do you have close family members who had a cardiovascular disease problem before the age of 50?,1,0.4488148861676685,0.4488148861676685,0.0
+mixed_evidence,xgb_unweighted,E_113,Do you have chronic kidney failure?,2,0.438832239534737,0.438832239534737,0.0
+mixed_evidence,xgb_unweighted,E_72,Have you had one or several flare ups of chronic obstructive pulmonary disease (COPD) in the past year?,1,0.42747642635083494,0.42747642635083494,0.0
+mixed_evidence,xgb_unweighted,E_54,Characterize your pain:,4,0.3839278497030238,0.3839278497030238,0.5
+mixed_evidence,xgb_unweighted,E_179,Have you noticed light red blood or blood clots in your stool?,1,0.3788338563273561,0.3788338563273561,0.0
+mixed_evidence,xgb_unweighted,E_222,Are you exposed to secondhand cigarette smoke on a daily basis?,1,0.37868314888658966,0.37868314888658966,1.0
+mixed_evidence,xgb_unweighted,E_201,Do you have a cough?,6,0.2607170898635398,0.23814661258434863,0.6666666666666666
+mixed_evidence,xgb_unweighted,E_220,Do you have pain that is increased when you breathe in deeply?,2,0.1915668579470151,0.1915668579470151,1.0
+mixed_evidence,xgb_unweighted,E_34,Do you have an active cancer?,1,0.1736022456138742,0.1736022456138742,1.0
+mixed_evidence,xgb_unweighted,E_24,Have you ever had a diagnosis of anemia?,1,0.15780585053256457,0.15780585053256457,0.0
+mixed_evidence,xgb_unweighted,E_208,"Is your BMI less than 18.5, or are you underweight?",1,0.14438696387483455,0.14438696387483455,1.0
+mixed_evidence,xgb_unweighted,E_114,Are you more irritable or has your mood been very unstable recently?,1,0.1286927249588895,-0.1286927249588895,0.0
+mixed_evidence,xgb_unweighted,E_91,Do you have a fever (either felt or measured with a thermometer)?,3,0.10067694127500854,0.09211856508019058,0.6666666666666666
+mixed_evidence,xgb_unweighted,E_49,Do you attend or work in a daycare?,4,0.07887563255702226,0.06420096544216436,0.0
+mixed_evidence,xgb_unweighted,E_77,Do you have a cough that produces colored or more abundant sputum than usual?,1,0.07847124552025786,0.07847124552025786,0.0
+mixed_evidence,xgb_unweighted,E_48,Do you live with 4 or more people?,1,0.07235996384324997,0.07235996384324997,0.0
+mixed_evidence,xgb_unweighted,E_140,Have you recently had stools that were black (like coal)?,1,0.06410541909430811,0.06410541909430811,0.0
+mixed_evidence,xgb_unweighted,E_45,Have you been coughing up blood?,1,0.055671366211954815,-0.055671366211954815,0.0
+mixed_evidence,xgb_unweighted,E_79,Do you smoke cigarettes?,2,0.05429397630853611,-0.05429397630853611,0.0
+mixed_evidence,xgb_unweighted,E_125,Have you ever been diagnosed with gastroesophageal reflux?,1,0.05370861989562081,0.05370861989562081,0.0
+mixed_evidence,xgb_unweighted,E_57,Does the pain radiate to another location?,3,0.040247661723020675,0.036741017138936925,0.3333333333333333
+mixed_evidence,xgb_unweighted,E_66,Are you experiencing shortness of breath or difficulty breathing in a significant way?,2,0.01608151046889595,0.01608151046889595,0.0
+mixed_evidence,xgb_unweighted,E_177,"Do you currently, or did you ever, have numbness, loss of sensitivity or tingling anywhere on your body?",1,0.0081624372437068,-0.0081624372437068,0.0
+mixed_evidence,xgb_unweighted,E_58,How precisely is the pain located?,5,0.0072787601051438775,0.006080396081205475,0.0
+mixed_evidence,xgb_unweighted,E_55,Do you feel pain somewhere?,1,0.006815154912399368,0.006815154912399368,0.0
+mixed_evidence,xgb_unweighted,E_53,"Do you have pain somewhere, related to your reason for consulting?",9,0.005099511072685002,-0.005099511072685002,0.0
+mixed_evidence,xgb_unweighted,E_50,Have you had significantly increased sweating?,1,0.004214374913460883,-0.004214374913460883,0.0
+mixed_evidence,xgb_unweighted,E_129,"Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for?",1,0.00381939383948518,-0.00381939383948518,1.0
+mixed_evidence,xgb_unweighted,E_56,How intense is the pain?,6,0.0027509733975005085,0.0007182180149817354,0.16666666666666666
+mixed_evidence,xgb_unweighted,E_148,Are you feeling nauseous or do you feel like vomiting?,2,0.001069819189836528,-0.001069819189836528,0.0
+mixed_evidence,xgb_unweighted,E_59,How fast did the pain appear?,4,0.000700421463869727,-0.000700421463869727,0.0
+mixed_evidence,xgb_unweighted,E_204,Have you traveled out of the country in the last 4 weeks?,4,0.0004547588384612271,0.00013898578062649172,0.0
+mixed_evidence,xgb_unweighted,E_51,Have you had diarrhea or an increase in stool frequency?,1,0.000150964363760428,-0.000150964363760428,0.0
+mixed_evidence,xgb_unweighted,E_137,Have you ever had surgery to remove lymph nodes?,1,0.0001019937325377196,-0.0001019937325377196,0.0
+mixed_evidence,xgb_unweighted,E_159,Did you lose consciousness?,1,0.0,0.0,0.0
+mixed_evidence,xgb_unweighted,E_186,Have you ever been diagnosed with obstructive sleep apnea (OSA)?,1,0.0,0.0,0.0
+mixed_evidence,xgb_weighted,E_216,Do you have pain that is increased with movement?,1,0.9327596130788716,0.9327596130788716,1.0
+mixed_evidence,xgb_weighted,E_101,Have you been hospitalized for an asthma attack in the past year?,1,0.6927413542851477,0.6927413542851477,1.0
+mixed_evidence,xgb_weighted,E_164,Do you feel your heart is beating very irregularly or in a disorganized pattern?,1,0.6912111593667101,0.6912111593667101,0.0
+mixed_evidence,xgb_weighted,E_212,"Have you noticed that the tone of your voice has become deeper, softer or hoarse?",1,0.5393680173191807,0.5393680173191807,1.0
+mixed_evidence,xgb_weighted,E_52,Do you have the perception of seeing two images of a single object seen overlapping or adjacent to each other (double vision)?,1,0.37327692286101266,0.37327692286101266,0.0
+mixed_evidence,xgb_weighted,E_76,Do you feel slightly dizzy or lightheaded?,1,0.35709436465409744,0.35709436465409744,1.0
+mixed_evidence,xgb_weighted,E_97,Do you have a sore throat?,2,0.29074965081511306,0.29074965081511306,1.0
+mixed_evidence,xgb_weighted,E_172,Do you have a hard time opening/raising one or both eyelids?,1,0.27307989468209665,0.27307989468209665,1.0
+mixed_evidence,xgb_weighted,E_175,"Have you noticed any new fatigue, generalized and vague discomfort, diffuse (widespread) muscle aches or a change in your general well-being related to your consultation today?",1,0.26350668918785697,0.26350668918785697,1.0
+mixed_evidence,xgb_weighted,E_105,Have you ever had a heart attack or do you have angina (chest pain)?,1,0.25858773525335776,0.25858773525335776,1.0
+mixed_evidence,xgb_weighted,E_114,Are you more irritable or has your mood been very unstable recently?,1,0.22082675156921946,0.22082675156921946,1.0
+mixed_evidence,xgb_weighted,E_45,Have you been coughing up blood?,3,0.21213796243265004,0.21213796243265004,1.0
+mixed_evidence,xgb_weighted,E_151,Do you have swelling in one or more areas of your body?,4,0.207093997815611,0.17210835188852286,0.75
+mixed_evidence,xgb_weighted,E_54,Characterize your pain:,1,0.20371179279654608,0.20371179279654608,0.0
+mixed_evidence,xgb_weighted,E_201,Do you have a cough?,8,0.1910748340371001,0.1910748340371001,1.0
+mixed_evidence,xgb_weighted,E_130,What color is the rash?,1,0.1444648320003336,0.1444648320003336,1.0
+mixed_evidence,xgb_weighted,E_181,Do you have nasal congestion or a clear runny nose?,1,0.13458603547434217,0.13458603547434217,0.0
+mixed_evidence,xgb_weighted,E_65,"Do you have difficulty swallowing, or have a feeling of discomfort/blockage when swallowing?",1,0.13214017520853072,0.13214017520853072,0.0
+mixed_evidence,xgb_weighted,E_2,Are you infected with the human immunodeficiency virus (HIV)?,1,0.11751387434238042,0.11751387434238042,1.0
+mixed_evidence,xgb_weighted,E_179,Have you noticed light red blood or blood clots in your stool?,1,0.109801195765197,0.109801195765197,1.0
+mixed_evidence,xgb_weighted,E_161,Have you recently had a loss of appetite or do you get full more quickly then usually?,1,0.051853894712254864,0.051853894712254864,1.0
+mixed_evidence,xgb_weighted,E_131,Do your lesions peel off?,1,0.05107356611223172,0.05107356611223172,1.0
+mixed_evidence,xgb_weighted,E_217,Are your symptoms worse when lying down and alleviated while sitting up?,1,0.04823286280258754,0.04823286280258754,1.0
+mixed_evidence,xgb_weighted,E_155,"Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations?",2,0.046063349437119726,0.046063349437119726,0.5
+mixed_evidence,xgb_weighted,E_214,Have you noticed a wheezing sound when you exhale?,1,0.02387179878934277,0.02387179878934277,1.0
+mixed_evidence,xgb_weighted,E_218,Do you have symptoms that are increased with physical exertion but alleviated with rest?,1,0.023643098889893438,0.023643098889893438,1.0
+mixed_evidence,xgb_weighted,E_222,Are you exposed to secondhand cigarette smoke on a daily basis?,1,0.021961103601112364,-0.021961103601112364,0.0
+mixed_evidence,xgb_weighted,E_41,Have you been in contact with a person with similar symptoms in the past 2 weeks?,1,0.019910706409146633,-0.019910706409146633,0.0
+mixed_evidence,xgb_weighted,E_82,Do you feel lightheaded and dizzy or do you feel like you are about to faint?,3,0.016872481640484393,0.010786555976226344,0.3333333333333333
+mixed_evidence,xgb_weighted,E_66,Are you experiencing shortness of breath or difficulty breathing in a significant way?,5,0.013617074761616763,0.013617074761616763,0.4
+mixed_evidence,xgb_weighted,E_55,Do you feel pain somewhere?,2,0.009176195507989565,-0.009176195507989565,0.0
+mixed_evidence,xgb_weighted,E_129,"Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for?",2,0.006744468864030108,-0.006744468864030108,0.0
+mixed_evidence,xgb_weighted,E_53,"Do you have pain somewhere, related to your reason for consulting?",19,0.006715391157838053,0.004120327592852534,0.05263157894736842
+mixed_evidence,xgb_weighted,E_56,How intense is the pain?,1,0.004500774516915315,-0.004500774516915315,0.0
+mixed_evidence,xgb_weighted,E_204,Have you traveled out of the country in the last 4 weeks?,3,0.002653230185846109,0.002653230185846109,0.0
+mixed_evidence,xgb_weighted,E_89,Do you constantly feel fatigued or do you have non-restful sleep?,2,0.002321768814285724,-0.002321768814285724,0.0
+mixed_evidence,xgb_weighted,E_140,Have you recently had stools that were black (like coal)?,1,0.0020284352082325513,-0.0020284352082325513,0.0
+mixed_evidence,xgb_weighted,E_133,Where is the affected region located?,1,0.0006945902854109953,-0.0006945902854109953,0.0
+mixed_evidence,xgb_weighted,E_59,How fast did the pain appear?,2,0.00023281347886217052,-0.00016584879519315754,0.0
+mixed_evidence,xgb_weighted,E_58,How precisely is the pain located?,3,0.00017687792043780126,-0.00017687792043780126,0.0
+mixed_evidence,xgb_weighted,E_43,Have you lost consciousness associated with violent and sustained muscle contractions or had an absence episode?,1,0.00011750707786915837,-0.00011750707786915837,0.0
+mixed_evidence,xgb_weighted,E_163,Have you had any vaginal discharge?,1,0.0,0.0,0.0
+mixed_evidence,xgb_weighted,E_74,Have you noticed a diffuse (widespread) redness in one or both eyes?,2,0.0,0.0,0.0

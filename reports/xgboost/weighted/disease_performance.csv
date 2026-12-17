@@ -1,0 +1,50 @@
+disease,precision,recall,f1_score,support
+Acute COPD exacerbation / infection,1.0,1.0,1.0,1694
+Acute dystonic reactions,1.0,1.0,1.0,2980
+Acute laryngitis,0.9944428195378766,0.9979454065159965,0.9961910342806914,3407
+Acute otitis media,1.0,1.0,1.0,3467
+Acute pulmonary edema,1.0,1.0,1.0,2500
+Acute rhinosinusitis,0.9876160990712074,0.8547695605573419,0.9164033323757541,1866
+Allergic sinusitis,1.0,1.0,1.0,1212
+Anaphylaxis,1.0,1.0,1.0,3754
+Anemia,1.0,1.0,1.0,6903
+Atrial fibrillation,1.0,1.0,1.0,2443
+Boerhaave,1.0,1.0,1.0,2075
+Bronchiectasis,1.0,1.0,1.0,2140
+Bronchiolitis,1.0,1.0,1.0,26
+Bronchitis,0.9997177533163986,0.9997177533163986,0.9997177533163986,3543
+Bronchospasm / acute asthma exacerbation,1.0,1.0,1.0,1814
+Chagas,1.0,1.0,1.0,1124
+Chronic rhinosinusitis,0.9086927223719676,0.9926389400073611,0.9488126649076517,2717
+Cluster headache,1.0,1.0,1.0,2838
+Croup,1.0,1.0,1.0,187
+Ebola,1.0,1.0,1.0,90
+Epiglottitis,1.0,1.0,1.0,2248
+GERD,1.0,1.0,1.0,3426
+Guillain-Barré syndrome,1.0,1.0,1.0,1950
+HIV (initial infection),0.9997404619776797,1.0,0.999870214146658,3852
+Influenza,1.0,1.0,1.0,3590
+Inguinal hernia,1.0,0.9996200607902735,0.999809994299829,2632
+Larygospasm,1.0,1.0,1.0,202
+Localized edema,1.0,1.0,1.0,3694
+Myasthenia gravis,1.0,1.0,1.0,1746
+Myocarditis,1.0,1.0,1.0,1547
+PSVT,0.999563128003495,1.0,0.9997815162770374,2288
+Pancreatic neoplasm,1.0,1.0,1.0,2582
+Panic attack,1.0,0.9996910719802286,0.999845512127298,3237
+Pericarditis,1.0,1.0,1.0,3032
+Pneumonia,1.0,1.0,1.0,3484
+Possible NSTEMI / STEMI,1.0,0.99932042133877,0.9996600951733514,2943
+Pulmonary embolism,1.0,1.0,1.0,3725
+Pulmonary neoplasm,1.0,0.999462654486835,0.999731255038968,1861
+SLE,1.0,1.0,1.0,1579
+Sarcoidosis,1.0,1.0,1.0,3028
+Scombroid food poisoning,1.0,1.0,1.0,2250
+Spontaneous pneumothorax,1.0,1.0,1.0,1405
+Spontaneous rib fracture,1.0,1.0,1.0,782
+Stable angina,0.9774436090225563,1.0,0.9885931558935361,2340
+Tuberculosis,1.0,1.0,1.0,1826
+URTI,0.9998844865426822,1.0,0.9999422399353087,8656
+Unstable angina,1.0,0.9810771470160117,0.9904481998530492,2748
+Viral pharyngitis,0.9991497631483056,0.9976955730745907,0.9984221386090545,8245
+Whooping cough,1.0,1.0,1.0,299

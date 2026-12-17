@@ -1,0 +1,125 @@
+﻿source,path,page,topic_id,title,url,status,issues,ocr_status
+medlineplus,,,160,Birth Control,https://medlineplus.gov/birthcontrol.html,extraction_review_required,"[""table_layout_requires_review""]",
+medlineplus,,,6781,Cholesterol Levels: What You Need to Know,https://medlineplus.gov/cholesterollevelswhatyouneedtoknow.html,extraction_review_required,"[""table_layout_requires_review""]",
+medlineplus,,,3181,COVID-19 (Coronavirus Disease 2019),https://medlineplus.gov/covid19coronavirusdisease2019.html,inspection_excluded,"[""missing_or_multiple_summary"",""short_or_empty_summary""]",
+medlineplus,,,299,Flu,https://medlineplus.gov/flu.html,extraction_review_required,"[""table_layout_requires_review""]",
+medlineplus,,,4224,Fluid and Electrolyte Balance,https://medlineplus.gov/fluidandelectrolytebalance.html,extraction_review_required,"[""table_layout_requires_review""]",
+medlineplus,,,6681,Guide to Good Posture,https://medlineplus.gov/guidetogoodposture.html,extraction_review_required,"[""image_not_extracted""]",
+medlineplus,,,6785,"HDL: The ""Good"" Cholesterol",https://medlineplus.gov/hdlthegoodcholesterol.html,extraction_review_required,"[""table_layout_requires_review""]",
+medlineplus,,,4119,Heart Surgery,https://medlineplus.gov/heartsurgery.html,extraction_review_required,"[""table_layout_requires_review""]",
+medlineplus,,,34,High Blood Pressure,https://medlineplus.gov/highbloodpressure.html,extraction_review_required,"[""table_layout_requires_review""]",
+medlineplus,,,6907,High Cholesterol in Children and Teens,https://medlineplus.gov/highcholesterolinchildrenandteens.html,extraction_review_required,"[""table_layout_requires_review""]",
+medlineplus,,,6807,How to Lower Cholesterol with Diet,https://medlineplus.gov/howtolowercholesterolwithdiet.html,extraction_review_required,"[""table_layout_requires_review""]",
+medlineplus,,,6450,How to Prevent High Blood Pressure,https://medlineplus.gov/howtopreventhighbloodpressure.html,extraction_review_required,"[""table_layout_requires_review""]",
+medlineplus,,,6783,"LDL: The ""Bad"" Cholesterol",https://medlineplus.gov/ldlthebadcholesterol.html,extraction_review_required,"[""table_layout_requires_review""]",
+medlineplus,,,1095,Peripheral Nerve Disorders,https://medlineplus.gov/peripheralnervedisorders.html,extraction_review_required,"[""table_layout_requires_review""]",
+medlineplus,,,4277,Triglycerides,https://medlineplus.gov/triglycerides.html,extraction_review_required,"[""table_layout_requires_review""]",
+icmr,datasets/icmr/cardiology/Cardiology (All).pdf,3,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/cardiology/Cardiology (All).pdf,7,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_1.pdf,3,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_1.pdf,5,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_1.pdf,6,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_1.pdf,9,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_1.pdf,17,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_1.pdf,25,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_1.pdf,32,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_1.pdf,39,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_1.pdf,46,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_1.pdf,54,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_1.pdf,63,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_1.pdf,68,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_2.pdf,3,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_2.pdf,7,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_2.pdf,13,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_2.pdf,24,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_3.pdf,2,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_3.pdf,8,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_3.pdf,23,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_3.pdf,30,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_3.pdf,35,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_3.pdf,41,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_3.pdf,43,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_3.pdf,45,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_3.pdf,56,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_3.pdf,60,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_3.pdf,64,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_3.pdf,67,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_4.pdf,2,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_4.pdf,7,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_4.pdf,12,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_4.pdf,14,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_4.pdf,15,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_4.pdf,23,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_4.pdf,24,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_4.pdf,28,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_4.pdf,31,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_4.pdf,35,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_4.pdf,36,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_4.pdf,40,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+icmr,datasets/icmr/volumes/stw_volume_4.pdf,53,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,1,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,2,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,3,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,8,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,9,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,10,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,11,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,12,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,14,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,16,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,17,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,23,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,24,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,38,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,39,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,40,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,48,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,56,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,57,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,58,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,59,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,60,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""replacement_character"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,64,,,,page_review_required,"[""manual_layout_review_required"",""replacement_character"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,67,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,68,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,72,,,,page_review_required,"[""manual_layout_review_required"",""replacement_character"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,73,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,74,,,,page_review_required,"[""manual_layout_review_required"",""replacement_character"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,77,,,,page_review_required,"[""manual_layout_review_required"",""replacement_character"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,78,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,83,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,85,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,86,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,87,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,88,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,89,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,90,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,91,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,92,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,99,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,103,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,105,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,107,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,108,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,109,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,110,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,111,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,119,,,,page_review_required,"[""manual_layout_review_required"",""replacement_character"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,121,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,127,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,129,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,131,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,132,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,133,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,134,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,135,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,136,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,142,,,,page_review_required,"[""manual_layout_review_required"",""replacement_character"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,145,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,150,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,176,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,177,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,196,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,208,,,,page_review_required,"[""control_character"",""manual_layout_review_required"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,224,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable
+who,datasets/who/basic_emergency_care.pdf,239,,,,page_review_required,"[""manual_layout_review_required"",""short_or_empty_text"",""source_license_not_evaluated""]",ocr_language_data_unavailable

@@ -1,0 +1,36 @@
+﻿condition,status,search_phrases,hint_count,available_hint_count,external_reference_count,action
+Acute COPD exacerbation / infection,context_only_review,"[""Acute COPD exacerbation / infection"",""COPD exacerbation"",""COPD flare-up""]",0,0,0,review_specific_source_coverage
+Acute dystonic reactions,context_only_review,"[""Acute dystonic reactions""]",0,0,0,review_specific_source_coverage
+Acute laryngitis,context_only_review,"[""Acute laryngitis""]",1,1,0,review_specific_source_coverage
+Acute otitis media,context_only_review,"[""Acute otitis media""]",1,1,0,review_specific_source_coverage
+Acute pulmonary edema,context_only_review,"[""Acute pulmonary edema"",""Pulmonary edema"",""Pulmonary oedema""]",2,2,1,review_specific_source_coverage
+Acute rhinosinusitis,context_only_review,"[""Acute rhinosinusitis""]",0,0,0,review_specific_source_coverage
+Allergic sinusitis,context_only_review,"[""Allergic sinusitis""]",1,1,0,review_specific_source_coverage
+Boerhaave,context_only_review,"[""Boerhaave"",""Boerhaave syndrome"",""Boerhaave's syndrome"",""Esophageal perforation"",""Oesophageal perforation"",""Spontaneous esophageal rupture""]",4,4,1,review_specific_source_coverage
+Bronchiectasis,context_only_review,"[""Bronchiectasis""]",1,1,0,review_specific_source_coverage
+Bronchiolitis,context_only_review,"[""Bronchiolitis""]",2,2,0,review_specific_source_coverage
+Bronchitis,context_only_review,"[""Bronchitis""]",5,13,0,review_specific_source_coverage
+Bronchospasm / acute asthma exacerbation,context_only_review,"[""Asthma attack"",""Bronchospasm / acute asthma exacerbation""]",4,4,0,review_specific_source_coverage
+Chronic rhinosinusitis,context_only_review,"[""Chronic rhinosinusitis""]",0,0,0,review_specific_source_coverage
+Cluster headache,context_only_review,"[""Cluster headache""]",1,1,0,review_specific_source_coverage
+Epiglottitis,unmatched,"[""Acute epiglottitis"",""Epiglottitis""]",0,0,1,review_specific_source_coverage
+HIV (initial infection),context_only_review,"[""HIV (initial infection)""]",0,0,0,review_specific_source_coverage
+Influenza,unmatched,"[""Flu"",""Influenza""]",4,4,1,review_specific_source_coverage
+Inguinal hernia,context_only_review,"[""Inguinal hernia""]",1,1,0,review_specific_source_coverage
+Larygospasm,unmatched,"[""Larygospasm"",""Laryngeal spasm"",""Laryngeal spasms"",""Laryngismus"",""Laryngospasm""]",0,0,1,review_specific_source_coverage
+Localized edema,context_only_review,"[""Localized edema""]",0,0,0,review_specific_source_coverage
+Myocarditis,unmatched,"[""Inflammation of the heart muscle"",""Myocarditis""]",1,1,1,review_specific_source_coverage
+Pancreatic neoplasm,context_only_review,"[""Pancreatic neoplasm""]",2,2,0,review_specific_source_coverage
+Panic attack,context_only_review,"[""Panic attack""]",2,2,0,review_specific_source_coverage
+Pericarditis,context_only_review,"[""Pericarditis""]",3,3,0,review_specific_source_coverage
+Possible NSTEMI / STEMI,context_only_review,"[""Possible NSTEMI / STEMI""]",0,0,0,review_specific_source_coverage
+PSVT,context_only_review,"[""Paroxysmal supraventricular tachycardia"",""PSVT""]",0,0,0,review_specific_source_coverage
+Pulmonary neoplasm,context_only_review,"[""Pulmonary neoplasm""]",1,1,0,review_specific_source_coverage
+Scombroid food poisoning,context_only_review,"[""Scombroid food poisoning"",""Scombroid poisoning""]",3,3,0,review_specific_source_coverage
+SLE,context_only_review,"[""SLE"",""Systemic lupus erythematosus""]",1,1,0,review_specific_source_coverage
+Spontaneous pneumothorax,context_only_review,"[""Spontaneous pneumothorax""]",0,0,0,review_specific_source_coverage
+Spontaneous rib fracture,context_only_review,"[""Spontaneous rib fracture""]",0,0,0,review_specific_source_coverage
+Stable angina,context_only_review,"[""Stable angina""]",1,1,0,review_specific_source_coverage
+Unstable angina,context_only_review,"[""Unstable angina""]",1,1,0,review_specific_source_coverage
+URTI,context_only_review,"[""Upper respiratory tract infection"",""URTI""]",0,0,0,review_specific_source_coverage
+Viral pharyngitis,context_only_review,"[""Viral pharyngitis""]",1,1,0,review_specific_source_coverage

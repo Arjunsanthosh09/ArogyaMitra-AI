@@ -1,0 +1,33 @@
+{
+    "split": "test",
+    "total_rows": 134529,
+    "total_columns": 6,
+    "unique_diseases": 49,
+    "unique_base_evidences": 223,
+    "unique_evidence_tokens": 504,
+    "missing_values": {
+        "AGE": 0,
+        "DIFFERENTIAL_DIAGNOSIS": 0,
+        "SEX": 0,
+        "PATHOLOGY": 0,
+        "EVIDENCES": 0,
+        "INITIAL_EVIDENCE": 0
+    },
+    "sex_distribution": {
+        "F": 69342,
+        "M": 65187
+    },
+    "minimum_age": 0,
+    "maximum_age": 109,
+    "average_age": 39.77333511733529,
+    "invalid_age_rows": 0,
+    "average_evidence_entries": 20.051468456615304,
+    "minimum_evidence_entries": 2,
+    "maximum_evidence_entries": 44,
+    "invalid_evidence_rows": 0,
+    "empty_evidence_rows": 0,
+    "invalid_evidence_items": 0,
+    "unknown_evidence_ids": {},
+    "missing_initial_evidence_rows": 0,
+    "initial_evidence_mismatches": 0
+}

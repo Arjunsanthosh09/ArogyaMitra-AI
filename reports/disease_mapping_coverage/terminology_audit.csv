@@ -1,0 +1,4 @@
+﻿condition,term,relationship,reference_url,matched_document_ids,status,added
+Acute pulmonary edema,Edema,broader_context,https://medlineplus.gov/edema.html,"[""medlineplus:1229""]",added_to_proposed_dictionary,True
+Boerhaave,Esophagus Disorders,broader_context,https://medlineplus.gov/esophagusdisorders.html,"[""medlineplus:246""]",added_to_proposed_dictionary,True
+Influenza,Flu,specific_terminology_candidate,https://medlineplus.gov/flu.html,[],no_matching_local_topic,False

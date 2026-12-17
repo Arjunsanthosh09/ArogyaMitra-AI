@@ -1,0 +1,13 @@
+model,short_name,disease,precision,recall,f1_score,validation_support,training_support,rare_disease
+Random Forest Weighted,RF Weighted,Bronchiolitis,1.0,1.0,1.0,26,261,True
+Random Forest Weighted,RF Weighted,Ebola,1.0,1.0,1.0,90,718,True
+Random Forest Unweighted,RF Unweighted,Bronchiolitis,1.0,0.9615384615384616,0.9803921568627451,26,261,True
+Random Forest Unweighted,RF Unweighted,Ebola,1.0,1.0,1.0,90,718,True
+XGBoost Weighted,XGB Weighted,Bronchiolitis,1.0,1.0,1.0,26,261,True
+XGBoost Weighted,XGB Weighted,Ebola,1.0,1.0,1.0,90,718,True
+XGBoost Unweighted,XGB Unweighted,Bronchiolitis,1.0,1.0,1.0,26,261,True
+XGBoost Unweighted,XGB Unweighted,Ebola,1.0,1.0,1.0,90,718,True
+Logistic Regression Weighted,LR Weighted,Bronchiolitis,1.0,1.0,1.0,26,261,True
+Logistic Regression Weighted,LR Weighted,Ebola,1.0,1.0,1.0,90,718,True
+Logistic Regression Unweighted,LR Unweighted,Bronchiolitis,1.0,1.0,1.0,26,261,True
+Logistic Regression Unweighted,LR Unweighted,Ebola,1.0,1.0,1.0,90,718,True

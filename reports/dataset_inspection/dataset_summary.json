@@ -1,0 +1,122 @@
+{
+    "dataset": "DDXPlus",
+    "project": "ArogyaMitra AI",
+    "total_patients": 1292579,
+    "total_unique_diseases": 49,
+    "metadata_conditions": 49,
+    "metadata_evidences": 223,
+    "training_class_imbalance_ratio": 246.6206896551724,
+    "dataset_splits": {
+        "train": {
+            "split": "train",
+            "total_rows": 1025602,
+            "total_columns": 6,
+            "unique_diseases": 49,
+            "unique_base_evidences": 223,
+            "unique_evidence_tokens": 515,
+            "missing_values": {
+                "AGE": 0,
+                "DIFFERENTIAL_DIAGNOSIS": 0,
+                "SEX": 0,
+                "PATHOLOGY": 0,
+                "EVIDENCES": 0,
+                "INITIAL_EVIDENCE": 0
+            },
+            "sex_distribution": {
+                "M": 497804,
+                "F": 527798
+            },
+            "minimum_age": 0,
+            "maximum_age": 109,
+            "average_age": 39.71484259976092,
+            "invalid_age_rows": 0,
+            "average_evidence_entries": 19.690989292142564,
+            "minimum_evidence_entries": 2,
+            "maximum_evidence_entries": 47,
+            "invalid_evidence_rows": 0,
+            "empty_evidence_rows": 0,
+            "invalid_evidence_items": 0,
+            "unknown_evidence_ids": {},
+            "missing_initial_evidence_rows": 0,
+            "initial_evidence_mismatches": 0
+        },
+        "validation": {
+            "split": "validation",
+            "total_rows": 132448,
+            "total_columns": 6,
+            "unique_diseases": 49,
+            "unique_base_evidences": 223,
+            "unique_evidence_tokens": 505,
+            "missing_values": {
+                "AGE": 0,
+                "DIFFERENTIAL_DIAGNOSIS": 0,
+                "SEX": 0,
+                "PATHOLOGY": 0,
+                "EVIDENCES": 0,
+                "INITIAL_EVIDENCE": 0
+            },
+            "sex_distribution": {
+                "F": 68133,
+                "M": 64315
+            },
+            "minimum_age": 0,
+            "maximum_age": 109,
+            "average_age": 39.80015553273738,
+            "invalid_age_rows": 0,
+            "average_evidence_entries": 20.13745771925586,
+            "minimum_evidence_entries": 2,
+            "maximum_evidence_entries": 45,
+            "invalid_evidence_rows": 0,
+            "empty_evidence_rows": 0,
+            "invalid_evidence_items": 0,
+            "unknown_evidence_ids": {},
+            "missing_initial_evidence_rows": 0,
+            "initial_evidence_mismatches": 0
+        },
+        "test": {
+            "split": "test",
+            "total_rows": 134529,
+            "total_columns": 6,
+            "unique_diseases": 49,
+            "unique_base_evidences": 223,
+            "unique_evidence_tokens": 504,
+            "missing_values": {
+                "AGE": 0,
+                "DIFFERENTIAL_DIAGNOSIS": 0,
+                "SEX": 0,
+                "PATHOLOGY": 0,
+                "EVIDENCES": 0,
+                "INITIAL_EVIDENCE": 0
+            },
+            "sex_distribution": {
+                "F": 69342,
+                "M": 65187
+            },
+            "minimum_age": 0,
+            "maximum_age": 109,
+            "average_age": 39.77333511733529,
+            "invalid_age_rows": 0,
+            "average_evidence_entries": 20.051468456615304,
+            "minimum_evidence_entries": 2,
+            "maximum_evidence_entries": 44,
+            "invalid_evidence_rows": 0,
+            "empty_evidence_rows": 0,
+            "invalid_evidence_items": 0,
+            "unknown_evidence_ids": {},
+            "missing_initial_evidence_rows": 0,
+            "initial_evidence_mismatches": 0
+        }
+    },
+    "prediction_target": "PATHOLOGY",
+    "candidate_input_features": [
+        "AGE",
+        "SEX",
+        "EVIDENCES",
+        "INITIAL_EVIDENCE"
+    ],
+    "excluded_input_features": [
+        "PATHOLOGY",
+        "DIFFERENTIAL_DIAGNOSIS"
+    ],
+    "dataset_limitation": "Simulated patient cases. Not clinically validated for deployment."
+}

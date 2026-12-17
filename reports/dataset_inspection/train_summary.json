@@ -1,0 +1,33 @@
+{
+    "split": "train",
+    "total_rows": 1025602,
+    "total_columns": 6,
+    "unique_diseases": 49,
+    "unique_base_evidences": 223,
+    "unique_evidence_tokens": 515,
+    "missing_values": {
+        "AGE": 0,
+        "DIFFERENTIAL_DIAGNOSIS": 0,
+        "SEX": 0,
+        "PATHOLOGY": 0,
+        "EVIDENCES": 0,
+        "INITIAL_EVIDENCE": 0
+    },
+    "sex_distribution": {
+        "M": 497804,
+        "F": 527798
+    },
+    "minimum_age": 0,
+    "maximum_age": 109,
+    "average_age": 39.71484259976092,
+    "invalid_age_rows": 0,
+    "average_evidence_entries": 19.690989292142564,
+    "minimum_evidence_entries": 2,
+    "maximum_evidence_entries": 47,
+    "invalid_evidence_rows": 0,
+    "empty_evidence_rows": 0,
+    "invalid_evidence_items": 0,
+    "unknown_evidence_ids": {},
+    "missing_initial_evidence_rows": 0,
+    "initial_evidence_mismatches": 0
+}

@@ -1,0 +1,73 @@
+{
+  "status": "completed",
+  "quick_mode": false,
+  "selected_candidate": "hybrid_evidence_routed",
+  "source_partition": "previous_policy_check_validation",
+  "sampled_validation_rows": 240,
+  "explained_cases": 480,
+  "scenarios": [
+    "full_evidence",
+    "mixed_evidence"
+  ],
+  "group_perturbations": 5513,
+  "lr_logit_explained_cases": 390,
+  "deletion_checks": 1202,
+  "baseline_consistency_passed": true,
+  "training_performed": false,
+  "thresholds_modified": false,
+  "test_records_read": false,
+  "model_route_and_temperature_fixed_per_explanation": true,
+  "sample_seed": 1210,
+  "mask_seed": 12101,
+  "elapsed_seconds": 18.4,
+  "output_sha256": {
+    "case_summary.csv": "acbc65489825bfb5b7b071d8b1004c7e7e43c134af1bdc288fa154ca67155e76",
+    "evidence_contributions.csv": "ae9e12eddde798ca510a0ec81f4ffcf9a6486318d128c06a3a38fdc422b991a6",
+    "deletion_checks.csv": "5752d4fe31284d826955f56b54d7dcd86e4724c0d75b73e2dbb45f9457737019",
+    "lr_logit_contributions.csv": "2d232dcbbdb0aa8916fa4bf7f30b87736d4cd62aac6ca08eb177097b3782944d",
+    "local_explanations.jsonl": "e36febbfdf63b6bc4a4fedb7baf347abe069144e5c16d069a63040fb27da8957"
+  },
+  "provenance": {
+    "selected_candidate": "hybrid_evidence_routed",
+    "locked_policy_sha256": "27d6ff5d5973e37bd4c4384c75ac1d5e4f26c94bd96d02633a449cc9d946c95e",
+    "provisional_candidate_sha256": "4fafc40e0ebbca524c08e1a8bacad3a7225fc2456dc08bda3b4fc4fdf48a0b24",
+    "source_artifacts": {
+      "rf_weighted": {
+        "model_file": "random_forest_weighted.joblib",
+        "model_sha256": "8d456495fd7377fd0879ee2fbcbaa88abac910d1952c4f6c1aa73675e9f3b0bb",
+        "calibration_sha256": "c593ab6614cae07f71609d0c38e34d7bb3255ec0f2d765e01056d9f643b8ff55"
+      },
+      "rf_unweighted": {
+        "model_file": "random_forest_unweighted.joblib",
+        "model_sha256": "7f6fe18f1ff886b5d77fbc29481f0cd1fd06e5ee504db41f6d65e3be26c42c2e",
+        "calibration_sha256": "b0ad15febdc6d800aa3a5d9ddcd700f90e6ac5fc77850149683ca477df13981b"
+      },
+      "xgb_weighted": {
+        "model_file": "xgboost_weighted.ubj",
+        "model_sha256": "c4f6be0f975e78194ae5d9dd85feea706db96860d28307a1f6588201ce12b8d6",
+        "calibration_sha256": "25884480711c91aae27923f4a594ced98cb798168755e52f6d56a559dd3de592"
+      },
+      "xgb_unweighted": {
+        "model_file": "xgboost_unweighted.ubj",
+        "model_sha256": "9742fd0926fd54f0d56ad14ef9f3f73822ca90df8c74a542153a3a94794cb544",
+        "calibration_sha256": "ca1f3e41e74b86b207b3827271a07bd575e30e9bbb7a7e22d0ef6a8a27210fbe"
+      },
+      "lr_weighted": {
+        "model_file": "logistic_regression_weighted.joblib",
+        "model_sha256": "0a023f05b1161f11d4a97ae298db93717aaf01902fa9052ee210a5c45da78b54",
+        "calibration_sha256": "a95252a88de26ff4eb23ed5800693a350592cdd0baca44a5a5840a92394d9dec"
+      },
+      "lr_unweighted": {
+        "model_file": "logistic_regression_unweighted.joblib",
+        "model_sha256": "4f89a20a39fbebea328aad7cd6bc9dbe284b9a4cdb20650df5f9fa5444be2b90",
+        "calibration_sha256": "9948bc10eccb02cc72ae82fba5a5326dbe885f8fbbf2ec60888d099d44ed3280"
+      }
+    },
+    "feature_order_sha256": "7b096b57448b0b8abaebcd18a15c0fdd210bc248844c76faf494761383691191",
+    "disease_order_sha256": "af9094346cbba15369dfdeef921fe1751b89935eaf417dd6647113a0b76de547",
+    "test_mask_seed": 9129,
+    "selection_partition": "policy_development"
+  },
+  "clinical_use_permitted": false,
+  "limitation": "Explanation of a statistical model on an encoded input. Removing an evidence group is a mathematical perturbation that may create an implausible record. Scores, attributions and directions are not clinical evidence, causation, diagnosis, or treatment recommendations. Validation records are simulated and were used in prior model development. Explanations for abstained cases are offline research artifacts only."
+}

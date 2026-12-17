@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "validation_row_index": 0,
+  "encoder_token_parity": true,
+  "fictional_warning_checklist": true,
+  "research_status": "research_assessment_ready",
+  "recorded_evidence_groups": 20,
+  "candidates_exposed": 3,
+  "clinical_use_permitted": false,
+  "reserved_test_rows_read": false,
+  "history_written": false
+}

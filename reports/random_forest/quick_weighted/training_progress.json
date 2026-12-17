@@ -1,0 +1,14 @@
+[
+    {
+        "trees_completed": 5,
+        "elapsed_seconds": 0.4348258972167969
+    },
+    {
+        "trees_completed": 10,
+        "elapsed_seconds": 0.7764325141906738
+    },
+    {
+        "trees_completed": 15,
+        "elapsed_seconds": 1.1300182342529297
+    }
+]

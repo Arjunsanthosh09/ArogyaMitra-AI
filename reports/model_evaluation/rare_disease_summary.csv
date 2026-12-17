@@ -1,0 +1,7 @@
+model,rare_disease_count,rare_macro_f1,rare_macro_recall,minimum_rare_recall
+Logistic Regression Unweighted,2,1.0,1.0,1.0
+Logistic Regression Weighted,2,1.0,1.0,1.0
+Random Forest Unweighted,2,0.9901960784313726,0.9807692307692308,0.9615384615384616
+Random Forest Weighted,2,1.0,1.0,1.0
+XGBoost Unweighted,2,1.0,1.0,1.0
+XGBoost Weighted,2,1.0,1.0,1.0

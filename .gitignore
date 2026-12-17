@@ -45,3 +45,26 @@ logs/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Machine learning model files
+trained_models/*.joblib
+trained_models/*.pkl
+
+# Overlap-controlled datasets
+datasets/processed/overlap_controlled/*.npz
+datasets/processed/overlap_controlled/*.npy
+
+# Saved validation predictions
+reports/random_forest/**/*.npy
+
+# XGBoost trained models
+trained_models/*.ubj
+
+# XGBoost validation predictions
+reports/xgboost/**/*.npy
+
+# Logistic Regression model artifacts
+trained_models/logistic_regression_*.joblib
+
+# Logistic Regression validation arrays
+reports/logistic_regression/**/*.npy

@@ -1,0 +1,23 @@
+{
+  "phase": 16,
+  "evaluation_mode": "local_training_aggregates_mock_model",
+  "training_rows_in_statistics": 1025602,
+  "evidence_definitions": 223,
+  "lexical_concepts": 26,
+  "prior_question_matches": 20,
+  "concepts_with_mapping_suggestions": 24,
+  "remaining_unmatched_concepts": [
+    "sneezing",
+    "joint_pain"
+  ],
+  "synthetic_scenarios": 27,
+  "passed_scenarios": 27,
+  "failed_scenarios": 0,
+  "unexpected_model_calls_in_blocked_scenarios": 0,
+  "question_budget": 25,
+  "actual_models_loaded": false,
+  "patient_csvs_read": false,
+  "reserved_test_data_read": false,
+  "clinical_use_permitted": false,
+  "limitation": "Software fixtures and lexical search coverage only, not clinical performance or adaptive-policy accuracy."
+}

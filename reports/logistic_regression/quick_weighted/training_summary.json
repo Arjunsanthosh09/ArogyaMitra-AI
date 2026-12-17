@@ -1,0 +1,60 @@
+{
+    "project": "ArogyaMitra AI",
+    "dataset": "DDXPlus",
+    "model": "Logistic Regression",
+    "run_name": "quick_weighted",
+    "status": "completed",
+    "quick_mode": true,
+    "weighted": true,
+    "training_cases": 100000,
+    "validation_cases": 127977,
+    "feature_count": 990,
+    "disease_classes": 49,
+    "validation_dataset": "overlap_controlled",
+    "test_dataset_used": false,
+    "scaling_method": "age_only_no_centering",
+    "age_scale": 22.730709075927734,
+    "convergence": {
+        "converged": false,
+        "iterations_completed": 50,
+        "maximum_iterations": 50,
+        "warnings": [
+            "The max_iter was reached which means the coef_ did not converge"
+        ]
+    },
+    "training_time_seconds": 26.811564207077026,
+    "training_duration": "0m 26s",
+    "model_path": "D:\\Arogyamitra\\trained_models\\logistic_regression_quick_weighted.joblib",
+    "model_size_mib": 0.09502315521240234,
+    "python_version": "3.15.2",
+    "sklearn_version": "1.10.0",
+    "parameters": {
+        "solver": "saga",
+        "C": 1.0,
+        "tol": 0.001,
+        "max_iter": 50,
+        "fit_intercept": true,
+        "class_weight": "balanced",
+        "random_state": 42,
+        "verbose": 1,
+        "warm_start": false
+    },
+    "metrics": {
+        "accuracy": 0.9967337881025496,
+        "balanced_accuracy": 0.9959588782168011,
+        "macro_precision": 0.9970927016693657,
+        "macro_recall": 0.9959588782168011,
+        "macro_f1": 0.9963080232887265,
+        "weighted_precision": 0.9969966281766214,
+        "weighted_recall": 0.9967337881025496,
+        "weighted_f1": 0.9966892521265197,
+        "top_3_accuracy": 1.0,
+        "top_5_accuracy": 1.0,
+        "log_loss": 0.01309999544173479,
+        "correct_predictions": 127559,
+        "incorrect_predictions": 418,
+        "validation_cases": 127977,
+        "evaluation_time_seconds": 0.47719550132751465
+    },
+    "limitation": "Academic model trained on simulated patient cases. Not clinically validated. Probabilities are not calibrated."
+}

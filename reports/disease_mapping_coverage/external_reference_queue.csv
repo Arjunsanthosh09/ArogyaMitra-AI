@@ -1,0 +1,7 @@
+﻿condition,url,type,scope,in_local_corpus,local_document_ids,downloaded_by_this_phase,approved_for_patient_use,disposition
+Acute pulmonary edema,https://medlineplus.gov/ency/article/000140.htm,medical_encyclopedia,Related pulmonary edema reference; acute subtype needs review,False,[],False,False,reference_only_review_required
+Boerhaave,https://medlineplus.gov/ency/article/000231.htm,medical_encyclopedia,Broader esophageal perforation reference; verify spontaneous subtype,False,[],False,False,reference_only_review_required
+Epiglottitis,https://medlineplus.gov/ency/article/000605.htm,medical_encyclopedia,Condition-named reference candidate,False,[],False,False,reference_only_review_required
+Influenza,https://medlineplus.gov/flu.html,health_topic,Alternative disease name candidate,False,[],False,False,reference_only_review_required
+Larygospasm,https://www.ncbi.nlm.nih.gov/medgen/44071,terminology_reference,Corrected spelling and alternate terminology only; not a MedlinePlus topic document,False,[],False,False,reference_only_review_required
+Myocarditis,https://medlineplus.gov/ency/article/000149.htm,medical_encyclopedia,Condition-named reference candidate,False,[],False,False,reference_only_review_required

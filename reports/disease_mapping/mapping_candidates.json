@@ -1,0 +1,1567 @@
+{
+  "mapping_id": "20261217T011506Z_ba56ccd002",
+  "corpus_build_id": "20261216T170824Z_dc006bd4b5",
+  "terminology_sha256": "63afbc20f93021fe5551bfef8260e4ad5ba83f1e2627bab05b39980bdfd2682a",
+  "approved_for_patient_use": false,
+  "conditions": [
+    {
+      "condition": "Acute COPD exacerbation / infection",
+      "scope": "compound_or_uncertain",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 1,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Acute COPD exacerbation / infection",
+          "document_id": "medlineplus:27",
+          "title": "COPD",
+          "url": "https://medlineplus.gov/copd.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "0df105bb3f9b2f6b09148bb57681d98cab1379b3f6283404f9cea2c3ec5beff9",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "COPD",
+              "field": "title",
+              "term": "COPD",
+              "relationship": "broader_context",
+              "reference_url": "https://medlineplus.gov/copd.html",
+              "note": "General COPD topic does not establish an acute exacerbation or infection."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "31e03f13ae901ff9fae0044fc189bcbe677c3495e58cfb6f28a3b98d3a4bb339"
+        }
+      ]
+    },
+    {
+      "condition": "Acute dystonic reactions",
+      "scope": "condition_specific_review",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 1,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Acute dystonic reactions",
+          "document_id": "medlineplus:1252",
+          "title": "Dystonia",
+          "url": "https://medlineplus.gov/dystonia.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "b3a81cc1efb4f8719c7f074f9d86cae3cf25b298615bc5979ec4cd65a9922fa1",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Dystonia",
+              "field": "title",
+              "term": "Dystonia",
+              "relationship": "broader_context",
+              "reference_url": "https://medlineplus.gov/dystonia.html",
+              "note": "General dystonia is broader than an acute reaction."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "e967aa12b24d82c753ad95087bfa78b76b5ce1f56bf9a4e9c7575dc9c1b6d077"
+        }
+      ]
+    },
+    {
+      "condition": "Acute laryngitis",
+      "scope": "condition_specific_review",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 1,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Acute laryngitis",
+          "document_id": "medlineplus:1650",
+          "title": "Voice Disorders",
+          "url": "https://medlineplus.gov/voicedisorders.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "06086120e4d2773530428266f5e4074a50f8045a0d9be7f3ef45129aae9206ff",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Voice Disorders",
+              "field": "title",
+              "term": "Voice Disorders",
+              "relationship": "broader_context",
+              "reference_url": "https://medlineplus.gov/voicedisorders.html",
+              "note": "General voice disorders are not a laryngitis diagnosis."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "022118e5a270b7057e30afa77c7a9c8436956431cd9afd719ef9c29374e4fb74"
+        }
+      ]
+    },
+    {
+      "condition": "Acute otitis media",
+      "scope": "condition_specific_review",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 1,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Acute otitis media",
+          "document_id": "medlineplus:115",
+          "title": "Ear Infections",
+          "url": "https://medlineplus.gov/earinfections.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "329b2b701d2eb3570b508984f978cd20cdfa513aad368821fc7c62925ed664ce",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Ear Infections",
+              "field": "title",
+              "term": "Ear Infections",
+              "relationship": "broader_context",
+              "reference_url": "https://medlineplus.gov/earinfections.html",
+              "note": "General article does not establish acute middle-ear infection."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "c77231f225f617f984f707718ddb434b7b10f9416f247157a1f27378a729bfc7"
+        }
+      ]
+    },
+    {
+      "condition": "Acute pulmonary edema",
+      "scope": "condition_specific_review",
+      "status": "unmatched",
+      "specific_candidates": 0,
+      "context_candidates": 0,
+      "lexical_candidates": 0,
+      "candidates": []
+    },
+    {
+      "condition": "Acute rhinosinusitis",
+      "scope": "condition_specific_review",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 1,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Acute rhinosinusitis",
+          "document_id": "medlineplus:404",
+          "title": "Sinusitis",
+          "url": "https://medlineplus.gov/sinusitis.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "cfbdb5f2e5937421638032b78cddb7c31c254d0d855cbfff7760bb841719cfc0",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Sinusitis",
+              "field": "title",
+              "term": "Sinusitis",
+              "relationship": "broader_context",
+              "reference_url": "https://medlineplus.gov/sinusitis.html",
+              "note": "Acute duration and subtype require review."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "f7059bc1ee3cef684fce69db43c297b88fcba8d186d2ae3bc41729aa53ed8c75"
+        }
+      ]
+    },
+    {
+      "condition": "Allergic sinusitis",
+      "scope": "condition_specific_review",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 1,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Allergic sinusitis",
+          "document_id": "medlineplus:404",
+          "title": "Sinusitis",
+          "url": "https://medlineplus.gov/sinusitis.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "cfbdb5f2e5937421638032b78cddb7c31c254d0d855cbfff7760bb841719cfc0",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Sinusitis",
+              "field": "title",
+              "term": "Sinusitis",
+              "relationship": "broader_context",
+              "reference_url": "https://medlineplus.gov/sinusitis.html",
+              "note": "Allergic cause is not implied by the general topic."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "60e5babe0717de3d4baec05975753e0030f0c53aa79ec9f59884519bc378ad46"
+        }
+      ]
+    },
+    {
+      "condition": "Anaphylaxis",
+      "scope": "condition_specific_review",
+      "status": "specific_candidate_review",
+      "specific_candidates": 1,
+      "context_candidates": 0,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Anaphylaxis",
+          "document_id": "medlineplus:6257",
+          "title": "Anaphylaxis",
+          "url": "https://medlineplus.gov/anaphylaxis.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "4a98be1aa743c608e810a1dfd6de369bb90e213adcd993adb6f60be50fec37d5",
+          "tier": "specific_candidate",
+          "reasons": [
+            {
+              "kind": "direct_title",
+              "term": "Anaphylaxis",
+              "matched": "Anaphylaxis",
+              "field": "title",
+              "relationship": "specific_terminology_candidate"
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "b9c30813b1f9b13f4a282e13cc0b417139df13a4a47e9579402ca8e002956dad"
+        }
+      ]
+    },
+    {
+      "condition": "Anemia",
+      "scope": "condition_specific_review",
+      "status": "specific_candidate_review",
+      "specific_candidates": 1,
+      "context_candidates": 0,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Anemia",
+          "document_id": "medlineplus:139",
+          "title": "Anemia",
+          "url": "https://medlineplus.gov/anemia.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "bd89c6659efa90294bb0fee9af3754eea252ada31471bc48b04a2fbf6e435be4",
+          "tier": "specific_candidate",
+          "reasons": [
+            {
+              "kind": "direct_title",
+              "term": "Anemia",
+              "matched": "Anemia",
+              "field": "title",
+              "relationship": "specific_terminology_candidate"
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "e961d0fca192a68845b2a855419ac2a90e310082ff46c46892b283dc9e288545"
+        }
+      ]
+    },
+    {
+      "condition": "Atrial fibrillation",
+      "scope": "condition_specific_review",
+      "status": "specific_candidate_review",
+      "specific_candidates": 1,
+      "context_candidates": 0,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Atrial fibrillation",
+          "document_id": "medlineplus:4964",
+          "title": "Atrial Fibrillation",
+          "url": "https://medlineplus.gov/atrialfibrillation.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "228eab479c073be393b5cf319ce060dfe3f5eea25a03c4f0cceb445d33f08199",
+          "tier": "specific_candidate",
+          "reasons": [
+            {
+              "kind": "direct_title",
+              "term": "Atrial fibrillation",
+              "matched": "Atrial Fibrillation",
+              "field": "title",
+              "relationship": "specific_terminology_candidate"
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "819e49dd486f24662da6c07cfd818cdb8b658b98bab56e7df98b94d09da135d3"
+        }
+      ]
+    },
+    {
+      "condition": "Boerhaave",
+      "scope": "condition_specific_review",
+      "status": "unmatched",
+      "specific_candidates": 0,
+      "context_candidates": 0,
+      "lexical_candidates": 0,
+      "candidates": []
+    },
+    {
+      "condition": "Bronchiectasis",
+      "scope": "condition_specific_review",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 1,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Bronchiectasis",
+          "document_id": "medlineplus:5977",
+          "title": "Bronchial Disorders",
+          "url": "https://medlineplus.gov/bronchialdisorders.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "0c514343138f3da393fab83fd32e16e1aa6da260967105922a75858ede9206a8",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Bronchial Disorders",
+              "field": "title",
+              "term": "Bronchial Disorders",
+              "relationship": "broader_context",
+              "reference_url": "https://medlineplus.gov/bronchialdisorders.html",
+              "note": "General airway disorders topic; not equivalent."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "ab4f336962d594989d9b6ff70bb348e04c9adacefa2289bd5794ce04b09859d2"
+        }
+      ]
+    },
+    {
+      "condition": "Bronchiolitis",
+      "scope": "condition_specific_review",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 1,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Bronchiolitis",
+          "document_id": "medlineplus:5977",
+          "title": "Bronchial Disorders",
+          "url": "https://medlineplus.gov/bronchialdisorders.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "0c514343138f3da393fab83fd32e16e1aa6da260967105922a75858ede9206a8",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Bronchial Disorders",
+              "field": "title",
+              "term": "Bronchial Disorders",
+              "relationship": "broader_context",
+              "reference_url": "https://medlineplus.gov/bronchialdisorders.html",
+              "note": "General airway disorders topic; distinguish bronchiolitis from bronchitis."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "bd381114e4fa70bece2f114aacb302a9d525d947145d5062cd2813738481b3cf"
+        }
+      ]
+    },
+    {
+      "condition": "Bronchitis",
+      "scope": "condition_specific_review",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 2,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Bronchitis",
+          "document_id": "medlineplus:5755",
+          "title": "Acute Bronchitis",
+          "url": "https://medlineplus.gov/acutebronchitis.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "36088491f186f5ed2a88bb3cf54bbe438b87f15d7a588f1f46310abd7a5d45fb",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Acute Bronchitis",
+              "field": "title",
+              "term": "Acute Bronchitis",
+              "relationship": "related_context",
+              "reference_url": "https://medlineplus.gov/acutebronchitis.html",
+              "note": "The model label does not specify acute versus chronic bronchitis."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "42b004c904dc0585df91d5cb23cdbc9ec72b697a9b771a583f3f0809b856f7ae"
+        },
+        {
+          "condition": "Bronchitis",
+          "document_id": "medlineplus:5977",
+          "title": "Bronchial Disorders",
+          "url": "https://medlineplus.gov/bronchialdisorders.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "0c514343138f3da393fab83fd32e16e1aa6da260967105922a75858ede9206a8",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Bronchial Disorders",
+              "field": "title",
+              "term": "Bronchial Disorders",
+              "relationship": "broader_context",
+              "reference_url": "https://medlineplus.gov/bronchialdisorders.html",
+              "note": "Broad airway topic."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "af3a502655a652a9e546fa622dffeb560874bed412645c6f1a9fc756da8742cf"
+        }
+      ]
+    },
+    {
+      "condition": "Bronchospasm / acute asthma exacerbation",
+      "scope": "compound_or_uncertain",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 1,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Bronchospasm / acute asthma exacerbation",
+          "document_id": "medlineplus:2",
+          "title": "Asthma",
+          "url": "https://medlineplus.gov/asthma.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "f20b37ea2af51835c74bce6f7e100c4ef2aa93601956892c2784413f3c098420",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Asthma",
+              "field": "title",
+              "term": "Asthma",
+              "relationship": "broader_context",
+              "reference_url": "https://medlineplus.gov/asthma.html",
+              "note": "General asthma is not equivalent to the acute compound label."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "2a0606a342651352a5f3aa0d30e387eb9654ea505bd11f6ca8f0a28e5fb505bc"
+        }
+      ]
+    },
+    {
+      "condition": "Chagas",
+      "scope": "condition_specific_review",
+      "status": "specific_candidate_review",
+      "specific_candidates": 1,
+      "context_candidates": 0,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Chagas",
+          "document_id": "medlineplus:3660",
+          "title": "Chagas Disease",
+          "url": "https://medlineplus.gov/chagasdisease.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "578784b2f07e778c6f894863f48ab054d3d588edb6162caab17bd1d8f672c8a7",
+          "tier": "specific_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Chagas Disease",
+              "field": "title",
+              "term": "Chagas Disease",
+              "relationship": "specific_terminology_candidate",
+              "reference_url": "https://medlineplus.gov/chagasdisease.html",
+              "note": "Expanded disease name."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "744e302a9aef56fc1d2e5da0c12cdd6a1873eacfd8f446fa34d09c60ea5a85d8"
+        }
+      ]
+    },
+    {
+      "condition": "Chronic rhinosinusitis",
+      "scope": "condition_specific_review",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 1,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Chronic rhinosinusitis",
+          "document_id": "medlineplus:404",
+          "title": "Sinusitis",
+          "url": "https://medlineplus.gov/sinusitis.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "cfbdb5f2e5937421638032b78cddb7c31c254d0d855cbfff7760bb841719cfc0",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Sinusitis",
+              "field": "title",
+              "term": "Sinusitis",
+              "relationship": "broader_context",
+              "reference_url": "https://medlineplus.gov/sinusitis.html",
+              "note": "Chronic duration and subtype require review."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "941c2d36b1291362a25597e29f1088ad38057a393a3fac2327356f5c2488ed1e"
+        }
+      ]
+    },
+    {
+      "condition": "Cluster headache",
+      "scope": "condition_specific_review",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 1,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Cluster headache",
+          "document_id": "medlineplus:273",
+          "title": "Headache",
+          "url": "https://medlineplus.gov/headache.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "faf3c96b39f39c5d414bd0d2a954601f6055db79532b26133b4651420dd7ea9e",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Headache",
+              "field": "title",
+              "term": "Headache",
+              "relationship": "broader_context",
+              "reference_url": "https://medlineplus.gov/ency/article/000786.htm",
+              "note": "A general headache topic does not identify the cluster subtype."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "53f491ce379eddf46fe4306a08476b5787c4ed38b1acf833b3bf8302f247e968"
+        }
+      ]
+    },
+    {
+      "condition": "Croup",
+      "scope": "condition_specific_review",
+      "status": "specific_candidate_review",
+      "specific_candidates": 1,
+      "context_candidates": 0,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Croup",
+          "document_id": "medlineplus:6292",
+          "title": "Croup",
+          "url": "https://medlineplus.gov/croup.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "4e7da19c72ccb0a4dd62c2819a77ce33c0808648b56a7d007ef643b7463eb246",
+          "tier": "specific_candidate",
+          "reasons": [
+            {
+              "kind": "direct_title",
+              "term": "Croup",
+              "matched": "Croup",
+              "field": "title",
+              "relationship": "specific_terminology_candidate"
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "20b3c568ee4b9619996834144a8126d5bc2d5c3d1057ddd51d91fc90a353cca5"
+        }
+      ]
+    },
+    {
+      "condition": "Ebola",
+      "scope": "condition_specific_review",
+      "status": "specific_candidate_review",
+      "specific_candidates": 1,
+      "context_candidates": 0,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Ebola",
+          "document_id": "medlineplus:6202",
+          "title": "Ebola",
+          "url": "https://medlineplus.gov/ebola.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "3fc957523632e53a3058b8fb5e37904a05d97b494abaf16ecbe1d03cb54b8460",
+          "tier": "specific_candidate",
+          "reasons": [
+            {
+              "kind": "direct_title",
+              "term": "Ebola",
+              "matched": "Ebola",
+              "field": "title",
+              "relationship": "specific_terminology_candidate"
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "97247d299ee1e24c9ef5956d31e6c84d988bd2e21cdf47b64af96ce51a84da0d"
+        }
+      ]
+    },
+    {
+      "condition": "Epiglottitis",
+      "scope": "condition_specific_review",
+      "status": "unmatched",
+      "specific_candidates": 0,
+      "context_candidates": 0,
+      "lexical_candidates": 0,
+      "candidates": []
+    },
+    {
+      "condition": "GERD",
+      "scope": "condition_specific_review",
+      "status": "specific_candidate_review",
+      "specific_candidates": 1,
+      "context_candidates": 0,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "GERD",
+          "document_id": "medlineplus:512",
+          "title": "GERD",
+          "url": "https://medlineplus.gov/gerd.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "3050db15f62f71f4c5f26e47c22c64af0ddc8297dc83a4cf6507003b06365d8f",
+          "tier": "specific_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Gastroesophageal reflux disease",
+              "field": "alias",
+              "term": "Gastroesophageal reflux disease",
+              "relationship": "specific_terminology_candidate",
+              "reference_url": "https://medlineplus.gov/gerd.html",
+              "note": "Expanded abbreviation; avoid conflating isolated heartburn with GERD."
+            },
+            {
+              "kind": "direct_title",
+              "term": "GERD",
+              "matched": "GERD",
+              "field": "title",
+              "relationship": "specific_terminology_candidate"
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "ae7c74cb41cc2c2c933f5c4fb68cc269e917495bf0bba2a51d3fa5b0645516be"
+        }
+      ]
+    },
+    {
+      "condition": "Guillain-Barré syndrome",
+      "scope": "condition_specific_review",
+      "status": "specific_candidate_review",
+      "specific_candidates": 1,
+      "context_candidates": 0,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Guillain-Barré syndrome",
+          "document_id": "medlineplus:1234",
+          "title": "Guillain-Barre Syndrome",
+          "url": "https://medlineplus.gov/guillainbarresyndrome.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "ce28d7554adc92360b7f918959ecdfbbf1122f4922468aa00995304ce34483f0",
+          "tier": "specific_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Guillain-Barre Syndrome",
+              "field": "title",
+              "term": "Guillain-Barre syndrome",
+              "relationship": "specific_terminology_candidate",
+              "reference_url": "https://medlineplus.gov/guillainbarresyndrome.html",
+              "note": "Accent spelling variant of the named syndrome."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "3d82a59ce06d137f53e4f14598914ef9667cfd5f53fe4295be65df1448f18b3e"
+        }
+      ]
+    },
+    {
+      "condition": "HIV (initial infection)",
+      "scope": "condition_specific_review",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 1,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "HIV (initial infection)",
+          "document_id": "medlineplus:1",
+          "title": "HIV",
+          "url": "https://medlineplus.gov/hiv.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "906c9ed7b75d10e85a0a737435307b75ac9763a5fb6365af65f0d762cbb6c49e",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "HIV",
+              "field": "title",
+              "term": "HIV",
+              "relationship": "broader_context",
+              "reference_url": "https://medlineplus.gov/ency/article/003538.htm",
+              "note": "Do not infer the initial infection stage from a general HIV article."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "897fdbf84a46f50c0d1508e3c6eba43f8f293ebf88bfbe2dc329c0b8145d1500"
+        }
+      ]
+    },
+    {
+      "condition": "Influenza",
+      "scope": "condition_specific_review",
+      "status": "unmatched",
+      "specific_candidates": 0,
+      "context_candidates": 0,
+      "lexical_candidates": 0,
+      "candidates": []
+    },
+    {
+      "condition": "Inguinal hernia",
+      "scope": "condition_specific_review",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 1,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Inguinal hernia",
+          "document_id": "medlineplus:283",
+          "title": "Hernia",
+          "url": "https://medlineplus.gov/hernia.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "b255ec380b2056b10ba5293f6add9bb9cddbdd35f9347cfe7cb1c70c56e0a979",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Hernia",
+              "field": "title",
+              "term": "Hernia",
+              "relationship": "broader_context",
+              "reference_url": "https://medlineplus.gov/hernia.html",
+              "note": "General hernia article does not establish inguinal subtype."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "e1f3fab5c3a582e9c6863092c6f67a165750857da70ee8a711da866736543ad1"
+        }
+      ]
+    },
+    {
+      "condition": "Larygospasm",
+      "scope": "condition_specific_review",
+      "status": "unmatched",
+      "specific_candidates": 0,
+      "context_candidates": 0,
+      "lexical_candidates": 0,
+      "candidates": []
+    },
+    {
+      "condition": "Localized edema",
+      "scope": "condition_specific_review",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 1,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Localized edema",
+          "document_id": "medlineplus:1229",
+          "title": "Edema",
+          "url": "https://medlineplus.gov/edema.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "cbd67d037e792ce00ae7b505539156d49fd8189a761bdffcec3e90ccc5676480",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Edema",
+              "field": "title",
+              "term": "Edema",
+              "relationship": "broader_context",
+              "reference_url": "https://medlineplus.gov/edema.html",
+              "note": "General edema does not specify location or underlying cause."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "61d88a2fefc2cd37d32ab79af1007d8f48f89b38aa8717d0b93f19d884adb977"
+        }
+      ]
+    },
+    {
+      "condition": "Myasthenia gravis",
+      "scope": "condition_specific_review",
+      "status": "specific_candidate_review",
+      "specific_candidates": 1,
+      "context_candidates": 0,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Myasthenia gravis",
+          "document_id": "medlineplus:336",
+          "title": "Myasthenia Gravis",
+          "url": "https://medlineplus.gov/myastheniagravis.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "0bdcd0851c98ff2e9d99b7425af66f952f71c33eb919dfd7d88c311fe2444acd",
+          "tier": "specific_candidate",
+          "reasons": [
+            {
+              "kind": "direct_title",
+              "term": "Myasthenia gravis",
+              "matched": "Myasthenia Gravis",
+              "field": "title",
+              "relationship": "specific_terminology_candidate"
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "487f5e423ecb543a84642691816c07bc1d461a073c8e620d4d8ca7494fe5d343"
+        }
+      ]
+    },
+    {
+      "condition": "Myocarditis",
+      "scope": "condition_specific_review",
+      "status": "unmatched",
+      "specific_candidates": 0,
+      "context_candidates": 0,
+      "lexical_candidates": 0,
+      "candidates": []
+    },
+    {
+      "condition": "Pancreatic neoplasm",
+      "scope": "condition_specific_review",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 1,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Pancreatic neoplasm",
+          "document_id": "medlineplus:469",
+          "title": "Pancreatic Cancer",
+          "url": "https://medlineplus.gov/pancreaticcancer.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "eec3032b90ccc31bfe3de64b6df7303d047ebf974fca5a3ad1d430b6195a17bc",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Pancreatic Cancer",
+              "field": "title",
+              "term": "Pancreatic Cancer",
+              "relationship": "related_context",
+              "reference_url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/neoplasm",
+              "note": "Neoplasm may be benign or malignant; do not infer cancer."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "a97126c20d9fa0566683956084089c3df68cb276f12575e0f715fbfd21234c46"
+        }
+      ]
+    },
+    {
+      "condition": "Panic attack",
+      "scope": "condition_specific_review",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 1,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Panic attack",
+          "document_id": "medlineplus:601",
+          "title": "Panic Disorder",
+          "url": "https://medlineplus.gov/panicdisorder.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "7377411a9e77edee619c80b278296fa5ee6cb9e7edc35405e7721e6cb6002c0d",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Panic Disorder",
+              "field": "title",
+              "term": "Panic Disorder",
+              "relationship": "related_context",
+              "reference_url": "https://medlineplus.gov/panicdisorder.html",
+              "note": "A panic attack alone does not establish panic disorder."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "359bc07528beb1c3302645d825b3519cf7f9450fb552ee5ee377ae781acd4294"
+        }
+      ]
+    },
+    {
+      "condition": "Pericarditis",
+      "scope": "condition_specific_review",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 1,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Pericarditis",
+          "document_id": "medlineplus:5664",
+          "title": "Pericardial Disorders",
+          "url": "https://medlineplus.gov/pericardialdisorders.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "7f9365532dfae6a4a21904a4c0fdb693ea8cd7b3272208a0f1cb9078284c56f7",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Pericardial Disorders",
+              "field": "title",
+              "term": "Pericardial Disorders",
+              "relationship": "broader_context",
+              "reference_url": "https://medlineplus.gov/pericardialdisorders.html",
+              "note": "Broader category containing multiple conditions."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "5e87923ac71fcce32d6587e8fbe9e69113cf19a22d91ba7c08373e58e1d22cf0"
+        }
+      ]
+    },
+    {
+      "condition": "Pneumonia",
+      "scope": "condition_specific_review",
+      "status": "specific_candidate_review",
+      "specific_candidates": 1,
+      "context_candidates": 0,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Pneumonia",
+          "document_id": "medlineplus:363",
+          "title": "Pneumonia",
+          "url": "https://medlineplus.gov/pneumonia.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "04676cf9db1b8545dd4f8b50c5e691b7dfb6fae1f0d86d553766cfa7115804f0",
+          "tier": "specific_candidate",
+          "reasons": [
+            {
+              "kind": "direct_title",
+              "term": "Pneumonia",
+              "matched": "Pneumonia",
+              "field": "title",
+              "relationship": "specific_terminology_candidate"
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "6c2259878df80a307b616adb8e1e8c780a42a376f0ab9d4fbd6f4660ade39b77"
+        }
+      ]
+    },
+    {
+      "condition": "Possible NSTEMI / STEMI",
+      "scope": "compound_or_uncertain",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 1,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Possible NSTEMI / STEMI",
+          "document_id": "medlineplus:5",
+          "title": "Heart Attack",
+          "url": "https://medlineplus.gov/heartattack.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "5bff54468ed9503a76df2c7bfe5774a28afa97d9a87cddea451f45908ff2b15a",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Myocardial infarction",
+              "field": "alias",
+              "term": "Myocardial infarction",
+              "relationship": "broader_context",
+              "reference_url": "https://medlineplus.gov/heartattack.html",
+              "note": "General MI topic does not distinguish NSTEMI and STEMI."
+            },
+            {
+              "kind": "curated_term_match",
+              "matched": "Heart Attack",
+              "field": "title",
+              "term": "Heart Attack",
+              "relationship": "broader_context",
+              "reference_url": "https://medlineplus.gov/heartattack.html",
+              "note": "A possible compound label is not a confirmed myocardial infarction."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "cab39be46db9a677ff478f83c902c6c0f7c54f345c9f9659af9b9b79ae2f33f1"
+        }
+      ]
+    },
+    {
+      "condition": "PSVT",
+      "scope": "condition_specific_review",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 1,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "PSVT",
+          "document_id": "medlineplus:147",
+          "title": "Arrhythmia",
+          "url": "https://medlineplus.gov/arrhythmia.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "ba6ae3a4d9ae66e4631c7486ff3cb3285cc002390cb57ef680f6a0e6899f9a3f",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Arrhythmia",
+              "field": "title",
+              "term": "Arrhythmia",
+              "relationship": "broader_context",
+              "reference_url": "https://medlineplus.gov/arrhythmia.html",
+              "note": "General rhythm disorder category, not equivalent."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "e915369808e51047d3c3bf70285c937c253dadff1f0f9875b7b70d5698055101"
+        }
+      ]
+    },
+    {
+      "condition": "Pulmonary embolism",
+      "scope": "condition_specific_review",
+      "status": "specific_candidate_review",
+      "specific_candidates": 1,
+      "context_candidates": 0,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Pulmonary embolism",
+          "document_id": "medlineplus:377",
+          "title": "Pulmonary Embolism",
+          "url": "https://medlineplus.gov/pulmonaryembolism.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "6a043401addff5f8a8912c8a75f2bca17de24eadbb4e840ee5d0e83de2096b33",
+          "tier": "specific_candidate",
+          "reasons": [
+            {
+              "kind": "direct_title",
+              "term": "Pulmonary embolism",
+              "matched": "Pulmonary Embolism",
+              "field": "title",
+              "relationship": "specific_terminology_candidate"
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "3d0f2e11894f69917e05dc5be01d4258b24399f633a3b7cfbdefd635524a6129"
+        }
+      ]
+    },
+    {
+      "condition": "Pulmonary neoplasm",
+      "scope": "condition_specific_review",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 1,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Pulmonary neoplasm",
+          "document_id": "medlineplus:86",
+          "title": "Lung Cancer",
+          "url": "https://medlineplus.gov/lungcancer.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "d6f61c873b44fa912db62facf07eae41aec1e9a10df2ac711e8212c380516975",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Lung Cancer",
+              "field": "title",
+              "term": "Lung Cancer",
+              "relationship": "related_context",
+              "reference_url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/neoplasm",
+              "note": "Neoplasm may be benign or malignant; do not infer cancer."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "6dced0b5a5f1a7a86eb078e25d1117fd25a269428ed73c5d43d2545e04615371"
+        }
+      ]
+    },
+    {
+      "condition": "Sarcoidosis",
+      "scope": "condition_specific_review",
+      "status": "specific_candidate_review",
+      "specific_candidates": 1,
+      "context_candidates": 0,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Sarcoidosis",
+          "document_id": "medlineplus:389",
+          "title": "Sarcoidosis",
+          "url": "https://medlineplus.gov/sarcoidosis.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "9fffbf485c050bdcbab45658031231c0218058ee127e3e80a0a703ca7f59216a",
+          "tier": "specific_candidate",
+          "reasons": [
+            {
+              "kind": "direct_title",
+              "term": "Sarcoidosis",
+              "matched": "Sarcoidosis",
+              "field": "title",
+              "relationship": "specific_terminology_candidate"
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "4cd80274c8e3195f558e0b34650b3f40a040cd9388b48bc010c406ba84b77dee"
+        }
+      ]
+    },
+    {
+      "condition": "Scombroid food poisoning",
+      "scope": "condition_specific_review",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 1,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Scombroid food poisoning",
+          "document_id": "medlineplus:254",
+          "title": "Foodborne Illness",
+          "url": "https://medlineplus.gov/foodborneillness.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "638f8772f7c7bc76c700a658fc94f83ba2c71e381c2e392fb94ecd36214817ec",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Foodborne Illness",
+              "field": "title",
+              "term": "Foodborne Illness",
+              "relationship": "broader_context",
+              "reference_url": "https://medlineplus.gov/foodborneillness.html",
+              "note": "General foodborne illness is broader than scombroid poisoning."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "bdc91e48297e766c88f07ea4d0890d52e123ec0d9a0feab46adad4702adc59c2"
+        }
+      ]
+    },
+    {
+      "condition": "SLE",
+      "scope": "condition_specific_review",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 1,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "SLE",
+          "document_id": "medlineplus:82",
+          "title": "Lupus",
+          "url": "https://medlineplus.gov/lupus.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "6522f7a0d2e95452deb77a4dd5977dc36893aec682d512ad45877d4ae9d70e61",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Systemic lupus erythematosus",
+              "field": "alias",
+              "term": "Systemic lupus erythematosus",
+              "relationship": "specific_terminology_candidate",
+              "reference_url": "https://medlineplus.gov/lupus.html",
+              "note": "Expanded abbreviation; other lupus forms should not be treated as identical."
+            },
+            {
+              "kind": "direct_alias",
+              "term": "SLE",
+              "matched": "SLE",
+              "field": "alias",
+              "relationship": "specific_terminology_candidate"
+            },
+            {
+              "kind": "curated_term_match",
+              "matched": "Lupus",
+              "field": "title",
+              "term": "Lupus",
+              "relationship": "broader_context",
+              "reference_url": "https://medlineplus.gov/lupus.html",
+              "note": "General lupus education may cover multiple forms; preserve the systemic subtype."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "0926c193665167df3c4a03de2405d25e35e9227e7ad99a56cb6121e4cc7161c2"
+        }
+      ]
+    },
+    {
+      "condition": "Spontaneous pneumothorax",
+      "scope": "condition_specific_review",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 1,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Spontaneous pneumothorax",
+          "document_id": "medlineplus:6143",
+          "title": "Collapsed Lung",
+          "url": "https://medlineplus.gov/collapsedlung.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "04a80bc9ae37d6b6d28f40941bca3a8bf7b2b3d9a03337d28b9829e47be913fe",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Collapsed Lung",
+              "field": "title",
+              "term": "Collapsed Lung",
+              "relationship": "broader_context",
+              "reference_url": "https://medlineplus.gov/collapsedlung.html",
+              "note": "Topic also covers other collapse mechanisms; not equivalent."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "fc936abe3116e6d7a18c0a0b02d76e85219beee844a447474fbdeced7b6a452d"
+        }
+      ]
+    },
+    {
+      "condition": "Spontaneous rib fracture",
+      "scope": "condition_specific_review",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 1,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Spontaneous rib fracture",
+          "document_id": "medlineplus:257",
+          "title": "Fractures",
+          "url": "https://medlineplus.gov/fractures.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "27b1d273bd099b9edce7b2d7ac86a5a7ab60f3a1691330395eee5fea701fd55c",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Fractures",
+              "field": "title",
+              "term": "Fractures",
+              "relationship": "broader_context",
+              "reference_url": "https://medlineplus.gov/fractures.html",
+              "note": "General fracture topic is not specific to site or spontaneous origin."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "f6950447690d7868a01486125a36b36bbe8b328f2fc906387eb27559578676bc"
+        }
+      ]
+    },
+    {
+      "condition": "Stable angina",
+      "scope": "condition_specific_review",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 1,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Stable angina",
+          "document_id": "medlineplus:142",
+          "title": "Angina",
+          "url": "https://medlineplus.gov/angina.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "457f6bfdb82aa2bc0f6e8a193aa3403b9a668d7fab19a7eaac57c8f3854efbf8",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Angina",
+              "field": "title",
+              "term": "Angina",
+              "relationship": "broader_context",
+              "reference_url": "https://medlineplus.gov/angina.html",
+              "note": "General topic does not establish stable subtype."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "f220b0354f884a81d978bce483b9f2a36689c61193b6e462b43c9ad3a4436296"
+        }
+      ]
+    },
+    {
+      "condition": "Tuberculosis",
+      "scope": "condition_specific_review",
+      "status": "specific_candidate_review",
+      "specific_candidates": 1,
+      "context_candidates": 0,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Tuberculosis",
+          "document_id": "medlineplus:41",
+          "title": "Tuberculosis",
+          "url": "https://medlineplus.gov/tuberculosis.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "a5d80b88be0443c82c02dc346eb08abad315ab66f373803d7ee4af4a6b7856b5",
+          "tier": "specific_candidate",
+          "reasons": [
+            {
+              "kind": "direct_title",
+              "term": "Tuberculosis",
+              "matched": "Tuberculosis",
+              "field": "title",
+              "relationship": "specific_terminology_candidate"
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "5fc9875c519d049891e73391bbfbe34481ee63e35bff7b58cdc332621b8d8245"
+        }
+      ]
+    },
+    {
+      "condition": "Unstable angina",
+      "scope": "condition_specific_review",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 1,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Unstable angina",
+          "document_id": "medlineplus:142",
+          "title": "Angina",
+          "url": "https://medlineplus.gov/angina.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "457f6bfdb82aa2bc0f6e8a193aa3403b9a668d7fab19a7eaac57c8f3854efbf8",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Angina",
+              "field": "title",
+              "term": "Angina",
+              "relationship": "broader_context",
+              "reference_url": "https://medlineplus.gov/angina.html",
+              "note": "General topic does not establish unstable subtype; do not substitute stable angina."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "9a2b99d760282ab32c75550b3aff4b950e59348026c6cc34422bedc7bf7f2a29"
+        }
+      ]
+    },
+    {
+      "condition": "URTI",
+      "scope": "condition_specific_review",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 1,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "URTI",
+          "document_id": "medlineplus:196",
+          "title": "Common Cold",
+          "url": "https://medlineplus.gov/commoncold.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "7af0f4c79ea7361684679b09be109c2003489a5d2af0454ea78719147bdce9ea",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Common Cold",
+              "field": "title",
+              "term": "Common Cold",
+              "relationship": "related_context",
+              "reference_url": "https://medlineplus.gov/commoncold.html",
+              "note": "A cold is only one cause/type of upper respiratory infection."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "86e354dcda06e4b6b1a3d52731f5e0132181b3c865755fe43f38b8345dbf0141"
+        }
+      ]
+    },
+    {
+      "condition": "Viral pharyngitis",
+      "scope": "condition_specific_review",
+      "status": "context_only_review",
+      "specific_candidates": 0,
+      "context_candidates": 1,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Viral pharyngitis",
+          "document_id": "medlineplus:4748",
+          "title": "Sore Throat",
+          "url": "https://medlineplus.gov/sorethroat.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "ce636c79be495cdcb103977977d24d080454b9e41b19834ded9c59a5e9255c0f",
+          "tier": "context_candidate",
+          "reasons": [
+            {
+              "kind": "curated_term_match",
+              "matched": "Pharyngitis",
+              "field": "alias",
+              "term": "Pharyngitis",
+              "relationship": "broader_context",
+              "reference_url": "https://medlineplus.gov/ency/article/001392.htm",
+              "note": "General pharyngitis does not determine viral cause."
+            },
+            {
+              "kind": "curated_term_match",
+              "matched": "Sore Throat",
+              "field": "title",
+              "term": "Sore Throat",
+              "relationship": "broader_context",
+              "reference_url": "https://medlineplus.gov/sorethroat.html",
+              "note": "Symptom topic is not a viral etiology diagnosis."
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "e437518b016bd1066c6f371a42edf15e8cb06adb0c8e81b8b41e1c60df3a8568"
+        }
+      ]
+    },
+    {
+      "condition": "Whooping cough",
+      "scope": "condition_specific_review",
+      "status": "specific_candidate_review",
+      "specific_candidates": 1,
+      "context_candidates": 0,
+      "lexical_candidates": 0,
+      "candidates": [
+        {
+          "condition": "Whooping cough",
+          "document_id": "medlineplus:461",
+          "title": "Whooping Cough",
+          "url": "https://medlineplus.gov/whoopingcough.html",
+          "source": "medlineplus",
+          "source_attribution": "MedlinePlus, National Library of Medicine",
+          "text_sha256": "f6ecc851561355dba8aefe0b89826aa6bf5960194398de6e49b66848c0d2cd1f",
+          "tier": "specific_candidate",
+          "reasons": [
+            {
+              "kind": "direct_title",
+              "term": "Whooping cough",
+              "matched": "Whooping Cough",
+              "field": "title",
+              "relationship": "specific_terminology_candidate"
+            }
+          ],
+          "clinical_equivalence_verified": false,
+          "approved_for_patient_use": false,
+          "candidate_id": "f88148fa8479c5a38a3f451f158429562fd4a7aaa96d4c44eba5aa0e8e7cf191"
+        }
+      ]
+    }
+  ]
+}

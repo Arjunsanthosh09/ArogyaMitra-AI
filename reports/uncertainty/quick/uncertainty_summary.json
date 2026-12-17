@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "quick_mode": true,
+  "training_performed": false,
+  "test_dataset_used": false,
+  "selected_candidate": "hybrid_evidence_routed",
+  "selection_partition": "policy_development",
+  "split": {
+    "calibration_fit_cases": 76785,
+    "policy_development_cases": 3000,
+    "policy_check_cases": 2000,
+    "shared_exact_signatures": 0,
+    "development_seed": 1298,
+    "development_mask_seed": 1398,
+    "check_mask_seed": 1498,
+    "one_budget_per_case": true
+  },
+  "candidate_count": 7,
+  "target_empirical_development_risk": 0.02,
+  "flagged_check_buckets": [],
+  "selected_research_policy_has_coverage": true,
+  "locked_policy_sha256": "f3ed08fff676f61ae44bcc273e9e04b23d68f2cdd8db278ec26a5a412c21e074",
+  "elapsed_seconds": 10.52,
+  "limitation": "Research on simulated DDXPlus validation records previously used in model development. No clinical safety, diagnostic probability, OOD detection, or emergency clearance is established. Do not use for patient decisions.",
+  "note": "Check partition is retrospective: prior Phase 12.7 assessment metrics included these cases. One simulated budget per row; no actual patient IDs. No clinical thresholds selected."
+}

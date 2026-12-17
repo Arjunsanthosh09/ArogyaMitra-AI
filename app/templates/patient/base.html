@@ -92,7 +92,7 @@
 
             </a>
 
-
+            
             <!-- Emergency Contacts -->
 
             <a href="{{ url_for('emergency_contacts.index') }}"
@@ -122,6 +122,17 @@
 
             </a>
 
+            <a href="{{ url_for('research_assessment.index') }}"
+   class="sidebar-link
+   {% if request.blueprint == 'research_assessment' %}
+       active
+   {% endif %}">
+
+    <i data-lucide="brain-circuit"></i>
+
+    AI Symptom Checker
+
+</a>
 
             <!-- Upcoming Modules -->
 
@@ -131,7 +142,6 @@
 
             {% set menu_items = [
 
-                ("brain-circuit", "AI Symptom Checker"),
 
                 ("message-circle", "Medical AI Chatbot"),
 
@@ -164,6 +174,7 @@
                     {{ label }}
 
                 </button>
+                
 
             {% endfor %}
 

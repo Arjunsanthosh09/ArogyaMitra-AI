@@ -1,0 +1,23 @@
+{
+  "phase": 15,
+  "metadata_mode": "local_locked_metadata",
+  "evidence_definitions": 223,
+  "lexical_concepts": 26,
+  "concepts_with_question_matches": 20,
+  "concepts_without_question_matches": [
+    "headache",
+    "sneezing",
+    "abdominal_pain",
+    "back_pain",
+    "ear_pain",
+    "joint_pain"
+  ],
+  "synthetic_lexical_cases": 28,
+  "passed_cases": 28,
+  "failed_cases": 0,
+  "patient_records_read": false,
+  "model_loaded": false,
+  "reserved_test_data_read": false,
+  "clinical_use_permitted": false,
+  "limitation": "Lexical fixture checks and question-search coverage, not medical NLP accuracy or clinical validation."
+}

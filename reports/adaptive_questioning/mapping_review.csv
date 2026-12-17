@@ -1,0 +1,55 @@
+﻿concept,evidence_id,question,match,option_labels,confirmed
+headache,E_55,Do you feel pain somewhere?,pain_location_option,back of head | top of the head | forehead | temple(R) | temple(L),False
+headache,E_57,Does the pain radiate to another location?,pain_location_option,back of head | top of the head | forehead | temple(R) | temple(L),False
+fever,E_91,Do you have a fever (either felt or measured with a thermometer)?,related_question,,False
+cough,E_201,Do you have a cough?,direct_question,,False
+cough,E_112,Do you wheeze while inhaling or is your breathing noisy after coughing spells?,related_question,,False
+cough,E_166,Did you vomit after coughing?,related_question,,False
+cough,E_202,Does the person have a whooping cough?,related_question,,False
+cough,E_203,Do you have intense coughing fits?,related_question,,False
+cough,E_221,"Are the symptoms or pain increased with coughing, with an effort like lifting a weight or from forcing a bowel movement?",related_question,,False
+cough,E_45,Have you been coughing up blood?,related_question,,False
+cough,E_77,Do you have a cough that produces colored or more abundant sputum than usual?,related_question,,False
+sore_throat,E_97,Do you have a sore throat?,direct_question,,False
+runny_nose,E_181,Do you have nasal congestion or a clear runny nose?,related_question,,False
+runny_nose,E_182,Do you have greenish or yellowish nasal discharge?,related_question,,False
+nasal_congestion,E_181,Do you have nasal congestion or a clear runny nose?,related_question,,False
+sneezing,,,,,False
+breathing_difficulty,E_66,Are you experiencing shortness of breath or difficulty breathing in a significant way?,related_question,,False
+breathing_difficulty,E_67,Do you have bouts of choking or shortness of breath that wake you up at night?,related_question,,False
+chest_pain,E_14,Do you have chest pain even at rest?,related_question,,False
+nausea,E_148,Are you feeling nauseous or do you feel like vomiting?,related_question,,False
+vomiting,E_148,Are you feeling nauseous or do you feel like vomiting?,related_question,,False
+vomiting,E_166,Did you vomit after coughing?,related_question,,False
+vomiting,E_211,Have you vomited several times or have you made several efforts to vomit?,related_question,,False
+abdominal_pain,E_55,Do you feel pain somewhere?,pain_location_option,belly,False
+abdominal_pain,E_57,Does the pain radiate to another location?,pain_location_option,belly,False
+diarrhea,E_51,Have you had diarrhea or an increase in stool frequency?,related_question,,False
+dizziness,E_76,Do you feel slightly dizzy or lightheaded?,related_question,,False
+dizziness,E_82,Do you feel lightheaded and dizzy or do you feel like you are about to faint?,related_question,,False
+fatigue,E_175,"Have you noticed any new fatigue, generalized and vague discomfort, diffuse (widespread) muscle aches or a change in your general well-being related to your consultation today?",related_question,,False
+fatigue,E_88,Do you feel so tired that you are unable to do your usual activities or are you stuck in your bed all day long?,related_question,,False
+fatigue,E_90,Do your symptoms of muscle weakness increase with fatigue and/or stress?,related_question,,False
+rash,E_130,What color is the rash?,related_question,,False
+rash,E_132,Is the rash swollen?,related_question,,False
+rash,E_134,How intense is the pain caused by the rash?,related_question,,False
+itching,E_136,How severe is the itching?,related_question,,False
+itching,E_169,Is your nose or the back of your throat itchy?,related_question,,False
+itching,E_170,Do you have severe itching in one or both eyes?,related_question,,False
+swelling,E_132,Is the rash swollen?,related_question,,False
+swelling,E_151,Do you have swelling in one or more areas of your body?,related_question,,False
+swelling,E_152,Where is the swelling located?,related_question,,False
+swelling,E_30,Do you feel your abdomen is bloated or distended (swollen due to pressure from inside)?,related_question,,False
+swelling,E_9,Do you have swollen or painful lymph nodes?,related_question,,False
+palpitations,E_155,"Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations?",related_question,,False
+back_pain,E_55,Do you feel pain somewhere?,pain_location_option,back of head | back of the neck,False
+back_pain,E_57,Does the pain radiate to another location?,pain_location_option,back of head | back of the neck,False
+ear_pain,E_55,Do you feel pain somewhere?,pain_location_option,ear(R) | ear(L),False
+ear_pain,E_57,Does the pain radiate to another location?,pain_location_option,ear(R) | ear(L),False
+chills,E_94,Have you had chills or shivers?,related_question,,False
+fainting,E_43,Have you lost consciousness associated with violent and sustained muscle contractions or had an absence episode?,related_question,,False
+fainting,E_82,Do you feel lightheaded and dizzy or do you feel like you are about to faint?,related_question,,False
+wheezing,E_112,Do you wheeze while inhaling or is your breathing noisy after coughing spells?,related_question,,False
+wheezing,E_214,Have you noticed a wheezing sound when you exhale?,related_question,,False
+difficulty_swallowing,E_65,"Do you have difficulty swallowing, or have a feeling of discomfort/blockage when swallowing?",related_question,,False
+joint_pain,,,,,False

@@ -1,0 +1,14 @@
+{
+  "method": "exact canonical CSR full encoded feature signature; pathology excluded",
+  "original_test_rows": 134529,
+  "test_unique_full_signatures": 134259,
+  "test_duplicate_rows_beyond_unique_signatures": 270,
+  "train_matched_unique_signatures": 4820,
+  "test_rows_matching_train": 4901,
+  "validation_matched_unique_signatures": 502,
+  "test_rows_matching_validation": 509,
+  "test_rows_matching_both": 140,
+  "excluded_test_rows": 5270,
+  "overlap_controlled_test_rows": 129259,
+  "within_test_duplicates": "retained; patient IDs unavailable"
+}

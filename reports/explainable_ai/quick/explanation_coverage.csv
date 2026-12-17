@@ -1,0 +1,9 @@
+scenario,source_model,evidence_bucket,explained_cases,accepted_research_cases,mean_score
+full_evidence,lr_unweighted,10_14,4,4,0.9468673461736017
+full_evidence,lr_unweighted,15_plus,19,19,0.9996664740090601
+full_evidence,lr_unweighted,5_9,1,1,0.9999974602377741
+mixed_evidence,lr_unweighted,10_14,3,2,0.8566363966730245
+mixed_evidence,lr_unweighted,15_plus,6,6,0.9998839149506104
+mixed_evidence,lr_unweighted,5_9,6,3,0.7422118804336303
+mixed_evidence,xgb_unweighted,3_4,3,0,0.5308360719069697
+mixed_evidence,xgb_weighted,1_2,6,0,0.19013922169621286

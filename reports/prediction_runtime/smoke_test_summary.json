@@ -1,0 +1,93 @@
+{
+  "status": "completed",
+  "simulated_validation_row_index": 0,
+  "encoder_parity": true,
+  "cached_models": 6,
+  "simulated_prediction": {
+    "status": "research_rule_satisfied",
+    "clinical_use_permitted": false,
+    "research_only": true,
+    "emergency_screening_performed": false,
+    "limitation": "Academic simulated-input research only. The model covers 49 fixed conditions; scores are not clinically calibrated disease probabilities. No diagnosis, medical advice, emergency screening, or validated unknown-condition detection is provided.",
+    "evidence_groups": 20,
+    "evidence_bucket": "15_plus",
+    "research_candidates": [
+      {
+        "condition": "Anemia",
+        "model_score": 0.9999999995462556
+      },
+      {
+        "condition": "PSVT",
+        "model_score": 3.530565356111217e-10
+      },
+      {
+        "condition": "Chagas",
+        "model_score": 4.838097018291359e-11
+      }
+    ],
+    "source_model": "lr_unweighted",
+    "model_confidence": 0.9999999995462554,
+    "normalized_entropy": 2.732974557086862e-09,
+    "probability_margin": 0.9999999991931988,
+    "agreement_votes": 6,
+    "message": "Model output for a simulated case only; not a confirmed diagnosis.",
+    "explanation": {
+      "status": "available_research_only",
+      "method": "fixed_route_group_removal",
+      "effects": [
+        {
+          "evidence_group": "Do you have a poor diet?",
+          "score_delta": 4.616259596801342e-09,
+          "direction": "no_measurable_change"
+        },
+        {
+          "evidence_group": "Do you feel pain somewhere?",
+          "score_delta": 4.51756998476327e-09,
+          "direction": "no_measurable_change"
+        },
+        {
+          "evidence_group": "Do you have chronic kidney failure?",
+          "score_delta": 3.470655984827431e-09,
+          "direction": "no_measurable_change"
+        },
+        {
+          "evidence_group": "Have you ever had a diagnosis of anemia?",
+          "score_delta": 3.364486689250157e-09,
+          "direction": "no_measurable_change"
+        },
+        {
+          "evidence_group": "Is your skin much paler than usual?",
+          "score_delta": 3.172294316122759e-09,
+          "direction": "no_measurable_change"
+        },
+        {
+          "evidence_group": "Do you have any family members who have been diagnosed with anemia?",
+          "score_delta": 3.1652579446372897e-09,
+          "direction": "no_measurable_change"
+        },
+        {
+          "evidence_group": "Is your BMI less than 18.5, or are you underweight?",
+          "score_delta": 3.0815627827252e-09,
+          "direction": "no_measurable_change"
+        },
+        {
+          "evidence_group": "Are you taking any new oral anticoagulants ((NOACs)?",
+          "score_delta": 3.053245434259111e-09,
+          "direction": "no_measurable_change"
+        }
+      ],
+      "text": [
+        "Removing recorded group 'Do you have a poor diet?' did not materially change this model score.",
+        "Removing recorded group 'Do you feel pain somewhere?' did not materially change this model score.",
+        "Removing recorded group 'Do you have chronic kidney failure?' did not materially change this model score.",
+        "Removing recorded group 'Have you ever had a diagnosis of anemia?' did not materially change this model score."
+      ],
+      "limitation": "Explanation of a statistical model on an encoded input. Removing an evidence group is a mathematical perturbation that may create an implausible record. Scores, attributions and directions are not clinical evidence, causation, diagnosis, or treatment recommendations."
+    }
+  },
+  "low_evidence_check": "insufficient_evidence",
+  "unsupported_token_check": "unsupported_input",
+  "nonresearch_block_check": "unsupported_input",
+  "test_records_read": false,
+  "clinical_use_permitted": false
+}

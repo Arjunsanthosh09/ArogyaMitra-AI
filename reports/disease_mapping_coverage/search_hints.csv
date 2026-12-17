@@ -1,0 +1,44 @@
+﻿condition,document_id,title,url,exact_name_hits,summary_phrase_hits,lexical_score,already_mapped,disposition
+Acute laryngitis,medlineplus:5755,Acute Bronchitis,https://medlineplus.gov/acutebronchitis.html,[],[],0.604167,False,search_hint_not_mapping
+Acute otitis media,medlineplus:115,Ear Infections,https://medlineplus.gov/earinfections.html,[],[],0.753333,True,search_hint_not_mapping
+Acute pulmonary edema,medlineplus:3623,Emphysema,https://medlineplus.gov/emphysema.html,[],[],0.651961,False,search_hint_not_mapping
+Acute pulmonary edema,medlineplus:377,Pulmonary Embolism,https://medlineplus.gov/pulmonaryembolism.html,[],[],0.589394,False,search_hint_not_mapping
+Allergic sinusitis,medlineplus:404,Sinusitis,https://medlineplus.gov/sinusitis.html,[],[],0.608333,True,search_hint_not_mapping
+Boerhaave,medlineplus:1084,Behcet's Syndrome,https://medlineplus.gov/behcetssyndrome.html,[],[],0.702027,False,search_hint_not_mapping
+Boerhaave,medlineplus:381,Raynaud Phenomenon,https://medlineplus.gov/raynaudphenomenon.html,[],[],0.653947,False,search_hint_not_mapping
+Boerhaave,medlineplus:1605,Mitral Valve Prolapse,https://medlineplus.gov/mitralvalveprolapse.html,[],[],0.631757,False,search_hint_not_mapping
+Boerhaave,medlineplus:918,Sjögren's Disease,https://medlineplus.gov/sjogrensdisease.html,[],[],0.585526,False,search_hint_not_mapping
+Bronchiectasis,medlineplus:5977,Bronchial Disorders,https://medlineplus.gov/bronchialdisorders.html,[],"[""Bronchiectasis""]",0.393939,True,search_hint_not_mapping
+Bronchiolitis,medlineplus:5977,Bronchial Disorders,https://medlineplus.gov/bronchialdisorders.html,[],"[""Bronchiolitis""]",0.40625,True,search_hint_not_mapping
+Bronchiolitis,medlineplus:3101,Respiratory Syncytial Virus Infections,https://medlineplus.gov/respiratorysyncytialvirusinfections.html,[],"[""Bronchiolitis""]",0.1625,False,search_hint_not_mapping
+Bronchitis,medlineplus:5755,Acute Bronchitis,https://medlineplus.gov/acutebronchitis.html,[],"[""Bronchitis""]",0.675,True,search_hint_not_mapping
+Bronchitis,medlineplus:1608,Chronic Bronchitis,https://medlineplus.gov/chronicbronchitis.html,[],"[""Bronchitis""]",0.639286,False,search_hint_not_mapping
+Bronchitis,medlineplus:5977,Bronchial Disorders,https://medlineplus.gov/bronchialdisorders.html,[],"[""Bronchitis""]",0.403448,True,search_hint_not_mapping
+Bronchitis,medlineplus:6290,E-Cigarettes,https://medlineplus.gov/ecigarettes.html,[],"[""Bronchitis""]",0.293548,False,search_hint_not_mapping
+Bronchitis,medlineplus:222,Antibiotics,https://medlineplus.gov/antibiotics.html,[],"[""Bronchitis""]",0.247619,False,search_hint_not_mapping
+Bronchospasm / acute asthma exacerbation,medlineplus:2,Asthma,https://medlineplus.gov/asthma.html,[],"[""Asthma attack""]",0.585526,True,search_hint_not_mapping
+Bronchospasm / acute asthma exacerbation,medlineplus:1507,Asthma in Children,https://medlineplus.gov/asthmainchildren.html,[],"[""Asthma attack""]",0.422984,False,search_hint_not_mapping
+Bronchospasm / acute asthma exacerbation,medlineplus:5334,Oxygen Therapy,https://medlineplus.gov/oxygentherapy.html,[],"[""Asthma attack""]",0.192593,False,search_hint_not_mapping
+Bronchospasm / acute asthma exacerbation,medlineplus:5,Heart Attack,https://medlineplus.gov/heartattack.html,[],[],0.584667,False,search_hint_not_mapping
+Cluster headache,medlineplus:273,Headache,https://medlineplus.gov/headache.html,[],[],0.608333,True,search_hint_not_mapping
+Influenza,medlineplus:4198,Bird Flu,https://medlineplus.gov/birdflu.html,[],"[""Influenza""]",0.6625,False,search_hint_not_mapping
+Influenza,medlineplus:6236,Flu Shot,https://medlineplus.gov/flushot.html,[],"[""Influenza""]",0.529545,False,search_hint_not_mapping
+Influenza,medlineplus:5188,H1N1 Flu (Swine Flu),https://medlineplus.gov/h1n1fluswineflu.html,[],"[""Influenza""]",0.5,False,search_hint_not_mapping
+Influenza,medlineplus:484,Lung Diseases,https://medlineplus.gov/lungdiseases.html,[],"[""Influenza""]",0.236364,False,search_hint_not_mapping
+Inguinal hernia,medlineplus:4370,Hiatal Hernia,https://medlineplus.gov/hiatalhernia.html,[],[],0.580952,False,search_hint_not_mapping
+Myocarditis,medlineplus:82,Lupus,https://medlineplus.gov/lupus.html,[],"[""Myocarditis""]",0.216667,False,search_hint_not_mapping
+Pancreatic neoplasm,medlineplus:110,Pancreatic Diseases,https://medlineplus.gov/pancreaticdiseases.html,[],[],0.595614,False,search_hint_not_mapping
+Pancreatic neoplasm,medlineplus:469,Pancreatic Cancer,https://medlineplus.gov/pancreaticcancer.html,[],[],0.586111,True,search_hint_not_mapping
+Panic attack,medlineplus:601,Panic Disorder,https://medlineplus.gov/panicdisorder.html,[],"[""Panic attack""]",0.416667,True,search_hint_not_mapping
+Panic attack,medlineplus:8,Stroke,https://medlineplus.gov/stroke.html,[],[],0.604167,False,search_hint_not_mapping
+Pericarditis,medlineplus:5664,Pericardial Disorders,https://medlineplus.gov/pericardialdisorders.html,[],"[""Pericarditis""]",0.433333,True,search_hint_not_mapping
+Pericarditis,medlineplus:6452,Heart Health Tests,https://medlineplus.gov/hearthealthtests.html,[],"[""Pericarditis""]",0.288889,False,search_hint_not_mapping
+Pericarditis,medlineplus:82,Lupus,https://medlineplus.gov/lupus.html,[],"[""Pericarditis""]",0.208,False,search_hint_not_mapping
+Pulmonary neoplasm,medlineplus:377,Pulmonary Embolism,https://medlineplus.gov/pulmonaryembolism.html,[],[],0.658333,False,search_hint_not_mapping
+Scombroid food poisoning,medlineplus:254,Foodborne Illness,https://medlineplus.gov/foodborneillness.html,[],[],0.712281,True,search_hint_not_mapping
+Scombroid food poisoning,medlineplus:177,Carbon Monoxide Poisoning,https://medlineplus.gov/carbonmonoxidepoisoning.html,[],[],0.619892,False,search_hint_not_mapping
+Scombroid food poisoning,medlineplus:364,Poisoning,https://medlineplus.gov/poisoning.html,[],[],0.592857,False,search_hint_not_mapping
+SLE,medlineplus:82,Lupus,https://medlineplus.gov/lupus.html,"[""SLE"",""Systemic lupus erythematosus""]","[""Systemic lupus erythematosus""]",1.0,True,search_hint_not_mapping
+Stable angina,medlineplus:142,Angina,https://medlineplus.gov/angina.html,[],"[""Stable angina""]",0.585526,True,search_hint_not_mapping
+Unstable angina,medlineplus:142,Angina,https://medlineplus.gov/angina.html,[],"[""Unstable angina""]",0.546429,True,search_hint_not_mapping
+Viral pharyngitis,medlineplus:4748,Sore Throat,https://medlineplus.gov/sorethroat.html,[],[],0.685714,True,search_hint_not_mapping

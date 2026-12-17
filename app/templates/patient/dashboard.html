@@ -185,10 +185,6 @@ Patient Dashboard
 
         {% set services = [
 
-            ("brain-circuit",
-             "AI Symptom Checker",
-             "Explore possible health conditions."),
-
             ("message-circle",
              "Medical AI Chatbot",
              "Access healthcare information."),
@@ -248,7 +244,26 @@ Patient Dashboard
             </button>
 
         {% endfor %}
+    <a href="{{ url_for('research_assessment.index') }}"
+   class="service-card">
 
+    <span class="service-icon">
+
+        <i data-lucide="brain-circuit"></i>
+
+    </span>
+
+    <h3>AI Symptom Checker</h3>
+
+    <p>
+        Explore simulated health scenarios with
+        intelligent follow-up questions,
+        research predictions and explainable AI.
+    </p>
+
+    <small>Available</small>
+
+</a>
     </div>
 
 </section>

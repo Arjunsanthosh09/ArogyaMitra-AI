@@ -1,0 +1,121 @@
+model,short_name,algorithm,variant,experiment,experiment_label,experiment_type,experiment_value,trial,seed,disease,class_id,precision,recall,f1_score,top_3_recall,top_5_recall,validation_support,training_support,rare_class
+Random Forest Weighted,RF Weighted,random_forest,weighted,full_100,100%,percentage,1.0,1,42,Bronchiolitis,12,1.0,1.0,1.0,1.0,1.0,1,261,True
+Random Forest Weighted,RF Weighted,random_forest,weighted,full_100,100%,percentage,1.0,1,42,Ebola,19,1.0,1.0,1.0,1.0,1.0,4,718,True
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,full_100,100%,percentage,1.0,1,42,Bronchiolitis,12,1.0,1.0,1.0,1.0,1.0,1,261,True
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,full_100,100%,percentage,1.0,1,42,Ebola,19,1.0,1.0,1.0,1.0,1.0,4,718,True
+XGBoost Weighted,XGB Weighted,xgboost,weighted,full_100,100%,percentage,1.0,1,42,Bronchiolitis,12,1.0,1.0,1.0,1.0,1.0,1,261,True
+XGBoost Weighted,XGB Weighted,xgboost,weighted,full_100,100%,percentage,1.0,1,42,Ebola,19,1.0,1.0,1.0,1.0,1.0,4,718,True
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,full_100,100%,percentage,1.0,1,42,Bronchiolitis,12,1.0,1.0,1.0,1.0,1.0,1,261,True
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,full_100,100%,percentage,1.0,1,42,Ebola,19,1.0,1.0,1.0,1.0,1.0,4,718,True
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,full_100,100%,percentage,1.0,1,42,Bronchiolitis,12,1.0,1.0,1.0,1.0,1.0,1,261,True
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,full_100,100%,percentage,1.0,1,42,Ebola,19,1.0,1.0,1.0,1.0,1.0,4,718,True
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,full_100,100%,percentage,1.0,1,42,Bronchiolitis,12,1.0,1.0,1.0,1.0,1.0,1,261,True
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,full_100,100%,percentage,1.0,1,42,Ebola,19,1.0,1.0,1.0,1.0,1.0,4,718,True
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_75,75%,percentage,0.75,1,42,Bronchiolitis,12,0.3333333333333333,1.0,0.5,1.0,1.0,1,261,True
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_75,75%,percentage,0.75,1,42,Ebola,19,0.8,1.0,0.8888888888888888,1.0,1.0,4,718,True
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_75,75%,percentage,0.75,1,42,Bronchiolitis,12,1.0,1.0,1.0,1.0,1.0,1,261,True
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_75,75%,percentage,0.75,1,42,Ebola,19,1.0,1.0,1.0,1.0,1.0,4,718,True
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_75,75%,percentage,0.75,1,42,Bronchiolitis,12,0.5,1.0,0.6666666666666666,1.0,1.0,1,261,True
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_75,75%,percentage,0.75,1,42,Ebola,19,0.5,0.5,0.5,1.0,1.0,4,718,True
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_75,75%,percentage,0.75,1,42,Bronchiolitis,12,0.5,1.0,0.6666666666666666,1.0,1.0,1,261,True
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_75,75%,percentage,0.75,1,42,Ebola,19,0.5,0.5,0.5,1.0,1.0,4,718,True
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_75,75%,percentage,0.75,1,42,Bronchiolitis,12,1.0,1.0,1.0,1.0,1.0,1,261,True
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_75,75%,percentage,0.75,1,42,Ebola,19,1.0,1.0,1.0,1.0,1.0,4,718,True
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_75,75%,percentage,0.75,1,42,Bronchiolitis,12,1.0,1.0,1.0,1.0,1.0,1,261,True
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_75,75%,percentage,0.75,1,42,Ebola,19,1.0,1.0,1.0,1.0,1.0,4,718,True
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_50,50%,percentage,0.5,1,42,Bronchiolitis,12,0.029411764705882353,1.0,0.05714285714285714,1.0,1.0,1,261,True
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_50,50%,percentage,0.5,1,42,Ebola,19,0.034482758620689655,1.0,0.06666666666666667,1.0,1.0,4,718,True
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_50,50%,percentage,0.5,1,42,Bronchiolitis,12,1.0,1.0,1.0,1.0,1.0,1,261,True
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_50,50%,percentage,0.5,1,42,Ebola,19,0.5,0.75,0.6,0.75,0.75,4,718,True
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_50,50%,percentage,0.5,1,42,Bronchiolitis,12,0.14285714285714285,1.0,0.25,1.0,1.0,1,261,True
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_50,50%,percentage,0.5,1,42,Ebola,19,0.2857142857142857,0.5,0.36363636363636365,1.0,1.0,4,718,True
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_50,50%,percentage,0.5,1,42,Bronchiolitis,12,0.5,1.0,0.6666666666666666,1.0,1.0,1,261,True
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_50,50%,percentage,0.5,1,42,Ebola,19,0.2857142857142857,0.5,0.36363636363636365,1.0,1.0,4,718,True
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_50,50%,percentage,0.5,1,42,Bronchiolitis,12,0.25,1.0,0.4,1.0,1.0,1,261,True
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_50,50%,percentage,0.5,1,42,Ebola,19,0.5714285714285714,1.0,0.7272727272727273,1.0,1.0,4,718,True
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_50,50%,percentage,0.5,1,42,Bronchiolitis,12,1.0,1.0,1.0,1.0,1.0,1,261,True
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_50,50%,percentage,0.5,1,42,Ebola,19,0.8,1.0,0.8888888888888888,1.0,1.0,4,718,True
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_25,25%,percentage,0.25,1,42,Bronchiolitis,12,0.043478260869565216,1.0,0.08333333333333333,1.0,1.0,1,261,True
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_25,25%,percentage,0.25,1,42,Ebola,19,0.00823045267489712,1.0,0.0163265306122449,1.0,1.0,4,718,True
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_25,25%,percentage,0.25,1,42,Bronchiolitis,12,0.0,0.0,0.0,0.0,0.0,1,261,True
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_25,25%,percentage,0.25,1,42,Ebola,19,0.0196078431372549,0.25,0.03636363636363636,0.25,0.5,4,718,True
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_25,25%,percentage,0.25,1,42,Bronchiolitis,12,0.09090909090909091,1.0,0.16666666666666666,1.0,1.0,1,261,True
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_25,25%,percentage,0.25,1,42,Ebola,19,0.2,0.5,0.2857142857142857,1.0,1.0,4,718,True
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_25,25%,percentage,0.25,1,42,Bronchiolitis,12,0.2,1.0,0.3333333333333333,1.0,1.0,1,261,True
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_25,25%,percentage,0.25,1,42,Ebola,19,0.2857142857142857,0.5,0.36363636363636365,0.5,0.5,4,718,True
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_25,25%,percentage,0.25,1,42,Bronchiolitis,12,0.1111111111111111,1.0,0.2,1.0,1.0,1,261,True
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_25,25%,percentage,0.25,1,42,Ebola,19,0.05263157894736842,1.0,0.1,1.0,1.0,4,718,True
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_25,25%,percentage,0.25,1,42,Bronchiolitis,12,0.25,1.0,0.4,1.0,1.0,1,261,True
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_25,25%,percentage,0.25,1,42,Ebola,19,0.0273972602739726,0.5,0.05194805194805195,1.0,1.0,4,718,True
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_10,10%,percentage,0.1,1,42,Bronchiolitis,12,0.0,0.0,0.0,1.0,1.0,1,261,True
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_10,10%,percentage,0.1,1,42,Ebola,19,0.0040650406504065045,0.5,0.008064516129032258,1.0,1.0,4,718,True
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_10,10%,percentage,0.1,1,42,Bronchiolitis,12,0.0,0.0,0.0,0.0,0.0,1,261,True
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_10,10%,percentage,0.1,1,42,Ebola,19,0.0,0.0,0.0,0.0,0.0,4,718,True
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_10,10%,percentage,0.1,1,42,Bronchiolitis,12,0.0,0.0,0.0,1.0,1.0,1,261,True
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_10,10%,percentage,0.1,1,42,Ebola,19,0.0,0.0,0.0,1.0,1.0,4,718,True
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_10,10%,percentage,0.1,1,42,Bronchiolitis,12,0.16666666666666666,1.0,0.2857142857142857,1.0,1.0,1,261,True
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_10,10%,percentage,0.1,1,42,Ebola,19,0.0,0.0,0.0,0.0,0.0,4,718,True
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_10,10%,percentage,0.1,1,42,Bronchiolitis,12,0.03571428571428571,1.0,0.06896551724137931,1.0,1.0,1,261,True
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_10,10%,percentage,0.1,1,42,Ebola,19,0.007168458781362007,0.5,0.014134275618374558,1.0,1.0,4,718,True
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_10,10%,percentage,0.1,1,42,Bronchiolitis,12,0.0,0.0,0.0,0.0,1.0,1,261,True
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_10,10%,percentage,0.1,1,42,Ebola,19,0.005208333333333333,0.5,0.010309278350515464,0.5,0.75,4,718,True
+Random Forest Weighted,RF Weighted,random_forest,weighted,initial_only,1 group,count,1.0,1,42,Bronchiolitis,12,0.0,0.0,0.0,1.0,1.0,1,261,True
+Random Forest Weighted,RF Weighted,random_forest,weighted,initial_only,1 group,count,1.0,1,42,Ebola,19,0.005235602094240838,0.5,0.010362694300518135,1.0,1.0,4,718,True
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,initial_only,1 group,count,1.0,1,42,Bronchiolitis,12,0.0,0.0,0.0,0.0,0.0,1,261,True
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,initial_only,1 group,count,1.0,1,42,Ebola,19,0.0,0.0,0.0,0.0,0.0,4,718,True
+XGBoost Weighted,XGB Weighted,xgboost,weighted,initial_only,1 group,count,1.0,1,42,Bronchiolitis,12,0.0,0.0,0.0,1.0,1.0,1,261,True
+XGBoost Weighted,XGB Weighted,xgboost,weighted,initial_only,1 group,count,1.0,1,42,Ebola,19,0.0,0.0,0.0,1.0,1.0,4,718,True
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,initial_only,1 group,count,1.0,1,42,Bronchiolitis,12,0.2,1.0,0.3333333333333333,1.0,1.0,1,261,True
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,initial_only,1 group,count,1.0,1,42,Ebola,19,0.0,0.0,0.0,0.0,0.0,4,718,True
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,initial_only,1 group,count,1.0,1,42,Bronchiolitis,12,0.03571428571428571,1.0,0.06896551724137931,1.0,1.0,1,261,True
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,initial_only,1 group,count,1.0,1,42,Ebola,19,0.00558659217877095,0.5,0.011049723756906077,1.0,1.0,4,718,True
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,initial_only,1 group,count,1.0,1,42,Bronchiolitis,12,0.0,0.0,0.0,0.0,1.0,1,261,True
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,initial_only,1 group,count,1.0,1,42,Ebola,19,0.004273504273504274,0.5,0.00847457627118644,0.5,0.75,4,718,True
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_2,2 groups,count,2.0,1,42,Bronchiolitis,12,0.02702702702702703,1.0,0.05263157894736842,1.0,1.0,1,261,True
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_2,2 groups,count,2.0,1,42,Ebola,19,0.007905138339920948,1.0,0.01568627450980392,1.0,1.0,4,718,True
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_2,2 groups,count,2.0,1,42,Bronchiolitis,12,0.0,0.0,0.0,0.0,0.0,1,261,True
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_2,2 groups,count,2.0,1,42,Ebola,19,0.017857142857142856,0.25,0.03333333333333333,0.25,0.5,4,718,True
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_2,2 groups,count,2.0,1,42,Bronchiolitis,12,0.07692307692307693,1.0,0.14285714285714285,1.0,1.0,1,261,True
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_2,2 groups,count,2.0,1,42,Ebola,19,0.05263157894736842,0.25,0.08695652173913043,0.75,1.0,4,718,True
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_2,2 groups,count,2.0,1,42,Bronchiolitis,12,0.14285714285714285,1.0,0.25,1.0,1.0,1,261,True
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_2,2 groups,count,2.0,1,42,Ebola,19,0.5,0.25,0.3333333333333333,0.25,0.25,4,718,True
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_2,2 groups,count,2.0,1,42,Bronchiolitis,12,0.043478260869565216,1.0,0.08333333333333333,1.0,1.0,1,261,True
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_2,2 groups,count,2.0,1,42,Ebola,19,0.013289036544850499,1.0,0.02622950819672131,1.0,1.0,4,718,True
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_2,2 groups,count,2.0,1,42,Bronchiolitis,12,0.08333333333333333,1.0,0.15384615384615385,1.0,1.0,1,261,True
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_2,2 groups,count,2.0,1,42,Ebola,19,0.007263922518159807,0.75,0.014388489208633094,1.0,1.0,4,718,True
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_3,3 groups,count,3.0,1,42,Bronchiolitis,12,0.043478260869565216,1.0,0.08333333333333333,1.0,1.0,1,261,True
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_3,3 groups,count,3.0,1,42,Ebola,19,0.006700167504187605,1.0,0.013311148086522463,1.0,1.0,4,718,True
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_3,3 groups,count,3.0,1,42,Bronchiolitis,12,0.0,0.0,0.0,0.0,0.0,1,261,True
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_3,3 groups,count,3.0,1,42,Ebola,19,0.01282051282051282,0.25,0.024390243902439025,0.25,0.5,4,718,True
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_3,3 groups,count,3.0,1,42,Bronchiolitis,12,0.1111111111111111,1.0,0.2,1.0,1.0,1,261,True
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_3,3 groups,count,3.0,1,42,Ebola,19,0.16666666666666666,0.5,0.25,1.0,1.0,4,718,True
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_3,3 groups,count,3.0,1,42,Bronchiolitis,12,0.3333333333333333,1.0,0.5,1.0,1.0,1,261,True
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_3,3 groups,count,3.0,1,42,Ebola,19,0.4,0.5,0.4444444444444444,0.5,0.5,4,718,True
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_3,3 groups,count,3.0,1,42,Bronchiolitis,12,0.07142857142857142,1.0,0.13333333333333333,1.0,1.0,1,261,True
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_3,3 groups,count,3.0,1,42,Ebola,19,0.01932367149758454,1.0,0.037914691943127965,1.0,1.0,4,718,True
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_3,3 groups,count,3.0,1,42,Bronchiolitis,12,0.2,1.0,0.3333333333333333,1.0,1.0,1,261,True
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_3,3 groups,count,3.0,1,42,Ebola,19,0.012145748987854251,0.75,0.02390438247011952,1.0,1.0,4,718,True
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_5,5 groups,count,5.0,1,42,Bronchiolitis,12,0.03571428571428571,1.0,0.06896551724137931,1.0,1.0,1,261,True
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_5,5 groups,count,5.0,1,42,Ebola,19,0.009345794392523364,1.0,0.018518518518518517,1.0,1.0,4,718,True
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_5,5 groups,count,5.0,1,42,Bronchiolitis,12,0.16666666666666666,1.0,0.2857142857142857,1.0,1.0,1,261,True
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_5,5 groups,count,5.0,1,42,Ebola,19,0.07547169811320754,1.0,0.14035087719298245,1.0,1.0,4,718,True
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_5,5 groups,count,5.0,1,42,Bronchiolitis,12,0.1,1.0,0.18181818181818182,1.0,1.0,1,261,True
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_5,5 groups,count,5.0,1,42,Ebola,19,0.2222222222222222,0.5,0.3076923076923077,1.0,1.0,4,718,True
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_5,5 groups,count,5.0,1,42,Bronchiolitis,12,0.3333333333333333,1.0,0.5,1.0,1.0,1,261,True
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_5,5 groups,count,5.0,1,42,Ebola,19,0.2857142857142857,0.5,0.36363636363636365,1.0,1.0,4,718,True
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_5,5 groups,count,5.0,1,42,Bronchiolitis,12,0.1,1.0,0.18181818181818182,1.0,1.0,1,261,True
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_5,5 groups,count,5.0,1,42,Ebola,19,0.05128205128205128,1.0,0.0975609756097561,1.0,1.0,4,718,True
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_5,5 groups,count,5.0,1,42,Bronchiolitis,12,0.25,1.0,0.4,1.0,1.0,1,261,True
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_5,5 groups,count,5.0,1,42,Ebola,19,0.056338028169014086,1.0,0.10666666666666667,1.0,1.0,4,718,True
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_10,10 groups,count,10.0,1,42,Bronchiolitis,12,0.058823529411764705,1.0,0.1111111111111111,1.0,1.0,1,261,True
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_10,10 groups,count,10.0,1,42,Ebola,19,0.07692307692307693,1.0,0.14285714285714285,1.0,1.0,4,718,True
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_10,10 groups,count,10.0,1,42,Bronchiolitis,12,1.0,1.0,1.0,1.0,1.0,1,261,True
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_10,10 groups,count,10.0,1,42,Ebola,19,0.8,1.0,0.8888888888888888,1.0,1.0,4,718,True
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_10,10 groups,count,10.0,1,42,Bronchiolitis,12,0.5,1.0,0.6666666666666666,1.0,1.0,1,261,True
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_10,10 groups,count,10.0,1,42,Ebola,19,0.5,1.0,0.6666666666666666,1.0,1.0,4,718,True
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_10,10 groups,count,10.0,1,42,Bronchiolitis,12,0.5,1.0,0.6666666666666666,1.0,1.0,1,261,True
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_10,10 groups,count,10.0,1,42,Ebola,19,0.5,1.0,0.6666666666666666,1.0,1.0,4,718,True
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_10,10 groups,count,10.0,1,42,Bronchiolitis,12,0.25,1.0,0.4,1.0,1.0,1,261,True
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_10,10 groups,count,10.0,1,42,Ebola,19,0.4,1.0,0.5714285714285714,1.0,1.0,4,718,True
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_10,10 groups,count,10.0,1,42,Bronchiolitis,12,1.0,1.0,1.0,1.0,1.0,1,261,True
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_10,10 groups,count,10.0,1,42,Ebola,19,0.5714285714285714,1.0,0.7272727272727273,1.0,1.0,4,718,True

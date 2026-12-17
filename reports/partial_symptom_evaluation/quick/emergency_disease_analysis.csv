@@ -1,0 +1,421 @@
+model,short_name,algorithm,variant,experiment,experiment_label,experiment_type,experiment_value,trial,seed,disease,support,top_1_recall,top_3_recall,top_5_recall,missed_cases,outside_monitored_class_predictions,high_confidence_misses
+Random Forest Weighted,RF Weighted,random_forest,weighted,full_100,100%,percentage,1.0,1,42,Anaphylaxis,147,1.0,1.0,1.0,0,0,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,full_100,100%,percentage,1.0,1,42,Epiglottitis,88,1.0,1.0,1.0,0,0,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,full_100,100%,percentage,1.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,full_100,100%,percentage,1.0,1,42,Possible NSTEMI / STEMI,115,1.0,1.0,1.0,0,0,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,full_100,100%,percentage,1.0,1,42,Pulmonary embolism,146,1.0,1.0,1.0,0,0,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,full_100,100%,percentage,1.0,1,42,Spontaneous pneumothorax,55,1.0,1.0,1.0,0,0,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,full_100,100%,percentage,1.0,1,42,Unstable angina,107,0.9719626168224299,1.0,1.0,3,3,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,full_100,100%,percentage,1.0,1,42,Anaphylaxis,147,1.0,1.0,1.0,0,0,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,full_100,100%,percentage,1.0,1,42,Epiglottitis,88,1.0,1.0,1.0,0,0,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,full_100,100%,percentage,1.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,full_100,100%,percentage,1.0,1,42,Possible NSTEMI / STEMI,115,1.0,1.0,1.0,0,0,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,full_100,100%,percentage,1.0,1,42,Pulmonary embolism,146,1.0,1.0,1.0,0,0,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,full_100,100%,percentage,1.0,1,42,Spontaneous pneumothorax,55,1.0,1.0,1.0,0,0,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,full_100,100%,percentage,1.0,1,42,Unstable angina,107,0.9719626168224299,1.0,1.0,3,3,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,full_100,100%,percentage,1.0,1,42,Anaphylaxis,147,1.0,1.0,1.0,0,0,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,full_100,100%,percentage,1.0,1,42,Epiglottitis,88,1.0,1.0,1.0,0,0,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,full_100,100%,percentage,1.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,full_100,100%,percentage,1.0,1,42,Possible NSTEMI / STEMI,115,1.0,1.0,1.0,0,0,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,full_100,100%,percentage,1.0,1,42,Pulmonary embolism,146,1.0,1.0,1.0,0,0,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,full_100,100%,percentage,1.0,1,42,Spontaneous pneumothorax,55,1.0,1.0,1.0,0,0,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,full_100,100%,percentage,1.0,1,42,Unstable angina,107,0.9906542056074766,1.0,1.0,1,1,1
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,full_100,100%,percentage,1.0,1,42,Anaphylaxis,147,1.0,1.0,1.0,0,0,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,full_100,100%,percentage,1.0,1,42,Epiglottitis,88,1.0,1.0,1.0,0,0,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,full_100,100%,percentage,1.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,full_100,100%,percentage,1.0,1,42,Possible NSTEMI / STEMI,115,1.0,1.0,1.0,0,0,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,full_100,100%,percentage,1.0,1,42,Pulmonary embolism,146,1.0,1.0,1.0,0,0,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,full_100,100%,percentage,1.0,1,42,Spontaneous pneumothorax,55,1.0,1.0,1.0,0,0,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,full_100,100%,percentage,1.0,1,42,Unstable angina,107,0.9906542056074766,1.0,1.0,1,1,1
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,full_100,100%,percentage,1.0,1,42,Anaphylaxis,147,1.0,1.0,1.0,0,0,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,full_100,100%,percentage,1.0,1,42,Epiglottitis,88,1.0,1.0,1.0,0,0,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,full_100,100%,percentage,1.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,full_100,100%,percentage,1.0,1,42,Possible NSTEMI / STEMI,115,1.0,1.0,1.0,0,0,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,full_100,100%,percentage,1.0,1,42,Pulmonary embolism,146,1.0,1.0,1.0,0,0,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,full_100,100%,percentage,1.0,1,42,Spontaneous pneumothorax,55,1.0,1.0,1.0,0,0,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,full_100,100%,percentage,1.0,1,42,Unstable angina,107,0.9906542056074766,1.0,1.0,1,1,1
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,full_100,100%,percentage,1.0,1,42,Anaphylaxis,147,1.0,1.0,1.0,0,0,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,full_100,100%,percentage,1.0,1,42,Epiglottitis,88,1.0,1.0,1.0,0,0,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,full_100,100%,percentage,1.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,full_100,100%,percentage,1.0,1,42,Possible NSTEMI / STEMI,115,1.0,1.0,1.0,0,0,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,full_100,100%,percentage,1.0,1,42,Pulmonary embolism,146,1.0,1.0,1.0,0,0,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,full_100,100%,percentage,1.0,1,42,Spontaneous pneumothorax,55,1.0,1.0,1.0,0,0,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,full_100,100%,percentage,1.0,1,42,Unstable angina,107,0.9906542056074766,1.0,1.0,1,1,1
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_75,75%,percentage,0.75,1,42,Anaphylaxis,147,1.0,1.0,1.0,0,0,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_75,75%,percentage,0.75,1,42,Epiglottitis,88,1.0,1.0,1.0,0,0,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_75,75%,percentage,0.75,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_75,75%,percentage,0.75,1,42,Possible NSTEMI / STEMI,115,1.0,1.0,1.0,0,0,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_75,75%,percentage,0.75,1,42,Pulmonary embolism,146,0.9931506849315068,1.0,1.0,1,1,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_75,75%,percentage,0.75,1,42,Spontaneous pneumothorax,55,0.9818181818181818,1.0,1.0,1,1,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_75,75%,percentage,0.75,1,42,Unstable angina,107,0.8691588785046729,1.0,1.0,14,14,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_75,75%,percentage,0.75,1,42,Anaphylaxis,147,1.0,1.0,1.0,0,0,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_75,75%,percentage,0.75,1,42,Epiglottitis,88,1.0,1.0,1.0,0,0,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_75,75%,percentage,0.75,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_75,75%,percentage,0.75,1,42,Possible NSTEMI / STEMI,115,1.0,1.0,1.0,0,0,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_75,75%,percentage,0.75,1,42,Pulmonary embolism,146,1.0,1.0,1.0,0,0,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_75,75%,percentage,0.75,1,42,Spontaneous pneumothorax,55,0.9636363636363636,0.9818181818181818,0.9818181818181818,2,2,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_75,75%,percentage,0.75,1,42,Unstable angina,107,0.9065420560747663,1.0,1.0,10,8,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_75,75%,percentage,0.75,1,42,Anaphylaxis,147,0.8639455782312925,0.9863945578231292,0.9931972789115646,20,16,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_75,75%,percentage,0.75,1,42,Epiglottitis,88,0.9659090909090909,1.0,1.0,3,1,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_75,75%,percentage,0.75,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_75,75%,percentage,0.75,1,42,Possible NSTEMI / STEMI,115,0.991304347826087,1.0,1.0,1,0,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_75,75%,percentage,0.75,1,42,Pulmonary embolism,146,1.0,1.0,1.0,0,0,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_75,75%,percentage,0.75,1,42,Spontaneous pneumothorax,55,0.9818181818181818,1.0,1.0,1,1,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_75,75%,percentage,0.75,1,42,Unstable angina,107,0.9439252336448598,1.0,1.0,6,6,3
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_75,75%,percentage,0.75,1,42,Anaphylaxis,147,0.8639455782312925,0.9863945578231292,0.9931972789115646,20,13,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_75,75%,percentage,0.75,1,42,Epiglottitis,88,0.9772727272727273,0.9886363636363636,1.0,2,1,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_75,75%,percentage,0.75,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_75,75%,percentage,0.75,1,42,Possible NSTEMI / STEMI,115,1.0,1.0,1.0,0,0,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_75,75%,percentage,0.75,1,42,Pulmonary embolism,146,1.0,1.0,1.0,0,0,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_75,75%,percentage,0.75,1,42,Spontaneous pneumothorax,55,0.9818181818181818,1.0,1.0,1,1,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_75,75%,percentage,0.75,1,42,Unstable angina,107,0.9532710280373832,1.0,1.0,5,5,3
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_75,75%,percentage,0.75,1,42,Anaphylaxis,147,1.0,1.0,1.0,0,0,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_75,75%,percentage,0.75,1,42,Epiglottitis,88,1.0,1.0,1.0,0,0,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_75,75%,percentage,0.75,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_75,75%,percentage,0.75,1,42,Possible NSTEMI / STEMI,115,0.991304347826087,1.0,1.0,1,0,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_75,75%,percentage,0.75,1,42,Pulmonary embolism,146,1.0,1.0,1.0,0,0,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_75,75%,percentage,0.75,1,42,Spontaneous pneumothorax,55,1.0,1.0,1.0,0,0,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_75,75%,percentage,0.75,1,42,Unstable angina,107,0.9439252336448598,1.0,1.0,6,5,4
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_75,75%,percentage,0.75,1,42,Anaphylaxis,147,1.0,1.0,1.0,0,0,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_75,75%,percentage,0.75,1,42,Epiglottitis,88,1.0,1.0,1.0,0,0,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_75,75%,percentage,0.75,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_75,75%,percentage,0.75,1,42,Possible NSTEMI / STEMI,115,1.0,1.0,1.0,0,0,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_75,75%,percentage,0.75,1,42,Pulmonary embolism,146,1.0,1.0,1.0,0,0,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_75,75%,percentage,0.75,1,42,Spontaneous pneumothorax,55,1.0,1.0,1.0,0,0,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_75,75%,percentage,0.75,1,42,Unstable angina,107,0.9439252336448598,1.0,1.0,6,5,5
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_50,50%,percentage,0.5,1,42,Anaphylaxis,147,0.5102040816326531,0.891156462585034,0.9591836734693877,72,60,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_50,50%,percentage,0.5,1,42,Epiglottitis,88,0.75,0.9318181818181818,0.9659090909090909,22,19,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_50,50%,percentage,0.5,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_50,50%,percentage,0.5,1,42,Possible NSTEMI / STEMI,115,0.7739130434782608,0.9391304347826087,1.0,26,24,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_50,50%,percentage,0.5,1,42,Pulmonary embolism,146,0.9726027397260274,0.9863013698630136,1.0,4,3,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_50,50%,percentage,0.5,1,42,Spontaneous pneumothorax,55,0.7636363636363637,0.8363636363636363,0.8909090909090909,13,11,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_50,50%,percentage,0.5,1,42,Unstable angina,107,0.3925233644859813,0.8785046728971962,0.9719626168224299,65,64,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_50,50%,percentage,0.5,1,42,Anaphylaxis,147,0.8163265306122449,1.0,1.0,27,26,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_50,50%,percentage,0.5,1,42,Epiglottitis,88,0.7386363636363636,0.9318181818181818,0.9772727272727273,23,21,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_50,50%,percentage,0.5,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_50,50%,percentage,0.5,1,42,Possible NSTEMI / STEMI,115,0.8260869565217391,0.9217391304347826,0.9652173913043478,20,18,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_50,50%,percentage,0.5,1,42,Pulmonary embolism,146,0.9863013698630136,0.9863013698630136,1.0,2,2,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_50,50%,percentage,0.5,1,42,Spontaneous pneumothorax,55,0.5636363636363636,0.7454545454545455,0.8181818181818182,24,19,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_50,50%,percentage,0.5,1,42,Unstable angina,107,0.5794392523364486,0.9345794392523364,0.9532710280373832,45,44,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_50,50%,percentage,0.5,1,42,Anaphylaxis,147,0.5918367346938775,0.9183673469387755,0.9455782312925171,60,43,12
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_50,50%,percentage,0.5,1,42,Epiglottitis,88,0.7727272727272727,0.9431818181818182,0.9659090909090909,20,10,8
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_50,50%,percentage,0.5,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_50,50%,percentage,0.5,1,42,Possible NSTEMI / STEMI,115,0.8521739130434782,0.991304347826087,0.991304347826087,17,12,3
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_50,50%,percentage,0.5,1,42,Pulmonary embolism,146,0.958904109589041,0.9931506849315068,0.9931506849315068,6,6,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_50,50%,percentage,0.5,1,42,Spontaneous pneumothorax,55,0.8727272727272727,0.9818181818181818,0.9818181818181818,7,4,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_50,50%,percentage,0.5,1,42,Unstable angina,107,0.8037383177570093,0.9906542056074766,0.9906542056074766,21,21,11
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_50,50%,percentage,0.5,1,42,Anaphylaxis,147,0.6054421768707483,0.891156462585034,0.9455782312925171,58,39,12
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_50,50%,percentage,0.5,1,42,Epiglottitis,88,0.7613636363636364,0.9659090909090909,0.9659090909090909,21,12,9
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_50,50%,percentage,0.5,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_50,50%,percentage,0.5,1,42,Possible NSTEMI / STEMI,115,0.8434782608695652,0.9652173913043478,0.991304347826087,18,15,1
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_50,50%,percentage,0.5,1,42,Pulmonary embolism,146,0.958904109589041,0.9863013698630136,0.9931506849315068,6,6,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_50,50%,percentage,0.5,1,42,Spontaneous pneumothorax,55,0.8181818181818182,0.9818181818181818,0.9818181818181818,10,6,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_50,50%,percentage,0.5,1,42,Unstable angina,107,0.822429906542056,0.9906542056074766,0.9906542056074766,19,19,10
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_50,50%,percentage,0.5,1,42,Anaphylaxis,147,0.8707482993197279,0.9931972789115646,1.0,19,9,2
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_50,50%,percentage,0.5,1,42,Epiglottitis,88,0.8522727272727273,1.0,1.0,13,5,1
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_50,50%,percentage,0.5,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_50,50%,percentage,0.5,1,42,Possible NSTEMI / STEMI,115,0.9217391304347826,1.0,1.0,9,4,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_50,50%,percentage,0.5,1,42,Pulmonary embolism,146,0.9794520547945206,0.9931506849315068,1.0,3,2,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_50,50%,percentage,0.5,1,42,Spontaneous pneumothorax,55,0.9818181818181818,1.0,1.0,1,1,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_50,50%,percentage,0.5,1,42,Unstable angina,107,0.822429906542056,1.0,1.0,19,19,7
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_50,50%,percentage,0.5,1,42,Anaphylaxis,147,0.9523809523809523,1.0,1.0,7,5,2
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_50,50%,percentage,0.5,1,42,Epiglottitis,88,0.8977272727272727,1.0,1.0,9,5,2
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_50,50%,percentage,0.5,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_50,50%,percentage,0.5,1,42,Possible NSTEMI / STEMI,115,0.9478260869565217,0.991304347826087,1.0,6,2,3
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_50,50%,percentage,0.5,1,42,Pulmonary embolism,146,1.0,1.0,1.0,0,0,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_50,50%,percentage,0.5,1,42,Spontaneous pneumothorax,55,0.9636363636363636,1.0,1.0,2,2,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_50,50%,percentage,0.5,1,42,Unstable angina,107,0.8130841121495327,1.0,1.0,20,19,7
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_25,25%,percentage,0.25,1,42,Anaphylaxis,147,0.04081632653061224,0.20408163265306123,0.2789115646258503,141,100,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_25,25%,percentage,0.25,1,42,Epiglottitis,88,0.10227272727272728,0.3181818181818182,0.3977272727272727,79,62,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_25,25%,percentage,0.25,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_25,25%,percentage,0.25,1,42,Possible NSTEMI / STEMI,115,0.19130434782608696,0.3565217391304348,0.41739130434782606,93,67,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_25,25%,percentage,0.25,1,42,Pulmonary embolism,146,0.5753424657534246,0.6986301369863014,0.7534246575342466,62,42,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_25,25%,percentage,0.25,1,42,Spontaneous pneumothorax,55,0.09090909090909091,0.18181818181818182,0.23636363636363636,50,31,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_25,25%,percentage,0.25,1,42,Unstable angina,107,0.07476635514018691,0.1588785046728972,0.21495327102803738,99,83,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_25,25%,percentage,0.25,1,42,Anaphylaxis,147,0.272108843537415,0.6190476190476191,0.7142857142857143,107,90,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_25,25%,percentage,0.25,1,42,Epiglottitis,88,0.18181818181818182,0.19318181818181818,0.26136363636363635,72,62,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_25,25%,percentage,0.25,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_25,25%,percentage,0.25,1,42,Possible NSTEMI / STEMI,115,0.2608695652173913,0.391304347826087,0.46956521739130436,85,68,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_25,25%,percentage,0.25,1,42,Pulmonary embolism,146,0.6986301369863014,0.7808219178082192,0.815068493150685,44,43,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_25,25%,percentage,0.25,1,42,Spontaneous pneumothorax,55,0.01818181818181818,0.07272727272727272,0.14545454545454545,54,43,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_25,25%,percentage,0.25,1,42,Unstable angina,107,0.11214953271028037,0.22429906542056074,0.35514018691588783,95,88,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_25,25%,percentage,0.25,1,42,Anaphylaxis,147,0.29931972789115646,0.7074829931972789,0.7414965986394558,103,73,28
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_25,25%,percentage,0.25,1,42,Epiglottitis,88,0.4090909090909091,0.8409090909090909,0.8863636363636364,52,37,22
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_25,25%,percentage,0.25,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_25,25%,percentage,0.25,1,42,Possible NSTEMI / STEMI,115,0.4434782608695652,0.7391304347826086,0.808695652173913,64,48,6
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_25,25%,percentage,0.25,1,42,Pulmonary embolism,146,0.5753424657534246,0.7945205479452054,0.821917808219178,62,59,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_25,25%,percentage,0.25,1,42,Spontaneous pneumothorax,55,0.4,0.5818181818181818,0.6363636363636364,33,17,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_25,25%,percentage,0.25,1,42,Unstable angina,107,0.5700934579439252,0.8411214953271028,0.8598130841121495,46,40,7
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_25,25%,percentage,0.25,1,42,Anaphylaxis,147,0.30612244897959184,0.6530612244897959,0.7278911564625851,102,71,23
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_25,25%,percentage,0.25,1,42,Epiglottitis,88,0.48863636363636365,0.8522727272727273,0.8636363636363636,45,32,21
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_25,25%,percentage,0.25,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_25,25%,percentage,0.25,1,42,Possible NSTEMI / STEMI,115,0.4782608695652174,0.7217391304347827,0.8,60,45,2
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_25,25%,percentage,0.25,1,42,Pulmonary embolism,146,0.684931506849315,0.7876712328767124,0.8082191780821918,46,46,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_25,25%,percentage,0.25,1,42,Spontaneous pneumothorax,55,0.2909090909090909,0.5272727272727272,0.6545454545454545,39,19,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_25,25%,percentage,0.25,1,42,Unstable angina,107,0.5514018691588785,0.8130841121495327,0.8598130841121495,48,40,6
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_25,25%,percentage,0.25,1,42,Anaphylaxis,147,0.41496598639455784,0.7278911564625851,0.8027210884353742,86,53,14
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_25,25%,percentage,0.25,1,42,Epiglottitis,88,0.42045454545454547,0.7045454545454546,0.7954545454545454,51,37,6
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_25,25%,percentage,0.25,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_25,25%,percentage,0.25,1,42,Possible NSTEMI / STEMI,115,0.5304347826086957,0.7913043478260869,0.8260869565217391,54,32,3
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_25,25%,percentage,0.25,1,42,Pulmonary embolism,146,0.6643835616438356,0.7876712328767124,0.8287671232876712,49,41,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_25,25%,percentage,0.25,1,42,Spontaneous pneumothorax,55,0.509090909090909,0.7636363636363637,0.7818181818181819,27,14,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_25,25%,percentage,0.25,1,42,Unstable angina,107,0.5887850467289719,0.8037383177570093,0.822429906542056,44,38,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_25,25%,percentage,0.25,1,42,Anaphylaxis,147,0.5510204081632653,0.8163265306122449,0.8503401360544217,66,44,16
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_25,25%,percentage,0.25,1,42,Epiglottitis,88,0.48863636363636365,0.7727272727272727,0.875,45,34,8
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_25,25%,percentage,0.25,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_25,25%,percentage,0.25,1,42,Possible NSTEMI / STEMI,115,0.5739130434782609,0.808695652173913,0.8695652173913043,49,28,3
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_25,25%,percentage,0.25,1,42,Pulmonary embolism,146,0.7945205479452054,0.8767123287671232,0.8972602739726028,30,26,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_25,25%,percentage,0.25,1,42,Spontaneous pneumothorax,55,0.509090909090909,0.7818181818181819,0.8181818181818182,27,16,2
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_25,25%,percentage,0.25,1,42,Unstable angina,107,0.5981308411214953,0.7757009345794392,0.8504672897196262,43,37,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_10,10%,percentage,0.1,1,42,Anaphylaxis,147,0.0,0.0,0.0,147,88,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_10,10%,percentage,0.1,1,42,Epiglottitis,88,0.011363636363636364,0.022727272727272728,0.045454545454545456,87,66,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_10,10%,percentage,0.1,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_10,10%,percentage,0.1,1,42,Possible NSTEMI / STEMI,115,0.0,0.008695652173913044,0.02608695652173913,115,74,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_10,10%,percentage,0.1,1,42,Pulmonary embolism,146,0.02054794520547945,0.11643835616438356,0.1643835616438356,143,55,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_10,10%,percentage,0.1,1,42,Spontaneous pneumothorax,55,0.03636363636363636,0.03636363636363636,0.03636363636363636,53,27,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,partial_10,10%,percentage,0.1,1,42,Unstable angina,107,0.0,0.0,0.0,107,71,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_10,10%,percentage,0.1,1,42,Anaphylaxis,147,0.034013605442176874,0.1292517006802721,0.24489795918367346,142,113,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_10,10%,percentage,0.1,1,42,Epiglottitis,88,0.06818181818181818,0.06818181818181818,0.06818181818181818,82,74,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_10,10%,percentage,0.1,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_10,10%,percentage,0.1,1,42,Possible NSTEMI / STEMI,115,0.0,0.008695652173913044,0.06956521739130435,115,112,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_10,10%,percentage,0.1,1,42,Pulmonary embolism,146,0.15753424657534246,0.21232876712328766,0.3493150684931507,123,120,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_10,10%,percentage,0.1,1,42,Spontaneous pneumothorax,55,0.0,0.0,0.0,55,50,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,partial_10,10%,percentage,0.1,1,42,Unstable angina,107,0.009345794392523364,0.009345794392523364,0.009345794392523364,106,102,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_10,10%,percentage,0.1,1,42,Anaphylaxis,147,0.19727891156462585,0.3741496598639456,0.3877551020408163,118,77,24
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_10,10%,percentage,0.1,1,42,Epiglottitis,88,0.2159090909090909,0.5568181818181818,0.6022727272727273,69,52,19
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_10,10%,percentage,0.1,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_10,10%,percentage,0.1,1,42,Possible NSTEMI / STEMI,115,0.17391304347826086,0.4,0.41739130434782606,95,54,2
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_10,10%,percentage,0.1,1,42,Pulmonary embolism,146,0.3150684931506849,0.3972602739726027,0.4041095890410959,100,78,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_10,10%,percentage,0.1,1,42,Spontaneous pneumothorax,55,0.10909090909090909,0.2727272727272727,0.38181818181818183,49,26,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,partial_10,10%,percentage,0.1,1,42,Unstable angina,107,0.3644859813084112,0.5046728971962616,0.5327102803738317,68,43,3
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_10,10%,percentage,0.1,1,42,Anaphylaxis,147,0.19727891156462585,0.3333333333333333,0.3877551020408163,118,96,24
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_10,10%,percentage,0.1,1,42,Epiglottitis,88,0.2840909090909091,0.5340909090909091,0.5909090909090909,63,54,22
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_10,10%,percentage,0.1,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_10,10%,percentage,0.1,1,42,Possible NSTEMI / STEMI,115,0.20869565217391303,0.3217391304347826,0.40869565217391307,91,85,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_10,10%,percentage,0.1,1,42,Pulmonary embolism,146,0.3219178082191781,0.3972602739726027,0.4041095890410959,99,99,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_10,10%,percentage,0.1,1,42,Spontaneous pneumothorax,55,0.07272727272727272,0.2,0.38181818181818183,51,35,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,partial_10,10%,percentage,0.1,1,42,Unstable angina,107,0.35514018691588783,0.48598130841121495,0.5700934579439252,69,64,1
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_10,10%,percentage,0.1,1,42,Anaphylaxis,147,0.10204081632653061,0.25170068027210885,0.3197278911564626,132,75,20
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_10,10%,percentage,0.1,1,42,Epiglottitis,88,0.10227272727272728,0.3181818181818182,0.3977272727272727,79,61,9
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_10,10%,percentage,0.1,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_10,10%,percentage,0.1,1,42,Possible NSTEMI / STEMI,115,0.2,0.34782608695652173,0.40869565217391307,92,56,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_10,10%,percentage,0.1,1,42,Pulmonary embolism,146,0.18493150684931506,0.273972602739726,0.3356164383561644,119,59,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_10,10%,percentage,0.1,1,42,Spontaneous pneumothorax,55,0.12727272727272726,0.41818181818181815,0.5272727272727272,48,25,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,partial_10,10%,percentage,0.1,1,42,Unstable angina,107,0.42990654205607476,0.5233644859813084,0.5327102803738317,61,46,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_10,10%,percentage,0.1,1,42,Anaphylaxis,147,0.1360544217687075,0.3129251700680272,0.38095238095238093,127,95,22
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_10,10%,percentage,0.1,1,42,Epiglottitis,88,0.11363636363636363,0.3977272727272727,0.4659090909090909,78,67,11
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_10,10%,percentage,0.1,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_10,10%,percentage,0.1,1,42,Possible NSTEMI / STEMI,115,0.23478260869565218,0.43478260869565216,0.45217391304347826,88,71,2
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_10,10%,percentage,0.1,1,42,Pulmonary embolism,146,0.3150684931506849,0.4178082191780822,0.4794520547945205,100,92,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_10,10%,percentage,0.1,1,42,Spontaneous pneumothorax,55,0.10909090909090909,0.4727272727272727,0.6181818181818182,49,33,1
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,partial_10,10%,percentage,0.1,1,42,Unstable angina,107,0.411214953271028,0.5420560747663551,0.5514018691588785,63,61,1
+Random Forest Weighted,RF Weighted,random_forest,weighted,initial_only,1 group,count,1.0,1,42,Anaphylaxis,147,0.0,0.0,0.0,147,43,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,initial_only,1 group,count,1.0,1,42,Epiglottitis,88,0.0,0.0,0.0,88,51,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,initial_only,1 group,count,1.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,initial_only,1 group,count,1.0,1,42,Possible NSTEMI / STEMI,115,0.0,0.0,0.0,115,59,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,initial_only,1 group,count,1.0,1,42,Pulmonary embolism,146,0.0,0.0,0.0,146,35,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,initial_only,1 group,count,1.0,1,42,Spontaneous pneumothorax,55,0.0,0.0,0.0,55,21,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,initial_only,1 group,count,1.0,1,42,Unstable angina,107,0.0,0.0,0.0,107,50,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,initial_only,1 group,count,1.0,1,42,Anaphylaxis,147,0.0,0.0,0.08163265306122448,147,133,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,initial_only,1 group,count,1.0,1,42,Epiglottitis,88,0.0,0.0,0.0,88,82,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,initial_only,1 group,count,1.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,initial_only,1 group,count,1.0,1,42,Possible NSTEMI / STEMI,115,0.0,0.0,0.0,115,115,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,initial_only,1 group,count,1.0,1,42,Pulmonary embolism,146,0.0,0.0,0.2054794520547945,146,146,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,initial_only,1 group,count,1.0,1,42,Spontaneous pneumothorax,55,0.0,0.0,0.0,55,55,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,initial_only,1 group,count,1.0,1,42,Unstable angina,107,0.0,0.0,0.0,107,107,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,initial_only,1 group,count,1.0,1,42,Anaphylaxis,147,0.08163265306122448,0.08163265306122448,0.08163265306122448,135,58,14
+XGBoost Weighted,XGB Weighted,xgboost,weighted,initial_only,1 group,count,1.0,1,42,Epiglottitis,88,0.13636363636363635,0.4090909090909091,0.48863636363636365,76,55,24
+XGBoost Weighted,XGB Weighted,xgboost,weighted,initial_only,1 group,count,1.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,initial_only,1 group,count,1.0,1,42,Possible NSTEMI / STEMI,115,0.0,0.1565217391304348,0.1565217391304348,115,43,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,initial_only,1 group,count,1.0,1,42,Pulmonary embolism,146,0.0,0.0,0.0,146,94,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,initial_only,1 group,count,1.0,1,42,Spontaneous pneumothorax,55,0.0,0.0,0.18181818181818182,55,30,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,initial_only,1 group,count,1.0,1,42,Unstable angina,107,0.2803738317757009,0.2803738317757009,0.2803738317757009,77,27,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,initial_only,1 group,count,1.0,1,42,Anaphylaxis,147,0.08163265306122448,0.08163265306122448,0.08163265306122448,135,121,14
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,initial_only,1 group,count,1.0,1,42,Epiglottitis,88,0.23863636363636365,0.4090909090909091,0.4431818181818182,67,61,25
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,initial_only,1 group,count,1.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,initial_only,1 group,count,1.0,1,42,Possible NSTEMI / STEMI,115,0.0,0.0,0.1565217391304348,115,115,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,initial_only,1 group,count,1.0,1,42,Pulmonary embolism,146,0.0,0.0,0.0,146,146,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,initial_only,1 group,count,1.0,1,42,Spontaneous pneumothorax,55,0.0,0.0,0.18181818181818182,55,43,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,initial_only,1 group,count,1.0,1,42,Unstable angina,107,0.2803738317757009,0.2803738317757009,0.2897196261682243,77,77,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,initial_only,1 group,count,1.0,1,42,Anaphylaxis,147,0.0,0.0,0.013605442176870748,147,54,14
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,initial_only,1 group,count,1.0,1,42,Epiglottitis,88,0.022727272727272728,0.18181818181818182,0.19318181818181818,86,56,6
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,initial_only,1 group,count,1.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,initial_only,1 group,count,1.0,1,42,Possible NSTEMI / STEMI,115,0.0,0.034782608695652174,0.05217391304347826,115,53,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,initial_only,1 group,count,1.0,1,42,Pulmonary embolism,146,0.0273972602739726,0.0410958904109589,0.0547945205479452,142,45,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,initial_only,1 group,count,1.0,1,42,Spontaneous pneumothorax,55,0.07272727272727272,0.18181818181818182,0.21818181818181817,51,24,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,initial_only,1 group,count,1.0,1,42,Unstable angina,107,0.32710280373831774,0.35514018691588783,0.35514018691588783,72,43,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,initial_only,1 group,count,1.0,1,42,Anaphylaxis,147,0.0,0.0,0.034013605442176874,147,126,14
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,initial_only,1 group,count,1.0,1,42,Epiglottitis,88,0.022727272727272728,0.2159090909090909,0.23863636363636365,86,80,6
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,initial_only,1 group,count,1.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,initial_only,1 group,count,1.0,1,42,Possible NSTEMI / STEMI,115,0.034782608695652174,0.09565217391304348,0.13043478260869565,111,101,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,initial_only,1 group,count,1.0,1,42,Pulmonary embolism,146,0.04794520547945205,0.0547945205479452,0.0821917808219178,139,129,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,initial_only,1 group,count,1.0,1,42,Spontaneous pneumothorax,55,0.07272727272727272,0.18181818181818182,0.21818181818181817,51,40,2
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,initial_only,1 group,count,1.0,1,42,Unstable angina,107,0.3177570093457944,0.35514018691588783,0.35514018691588783,73,73,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_2,2 groups,count,2.0,1,42,Anaphylaxis,147,0.0,0.0,0.0,147,74,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_2,2 groups,count,2.0,1,42,Epiglottitis,88,0.011363636363636364,0.022727272727272728,0.045454545454545456,87,66,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_2,2 groups,count,2.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_2,2 groups,count,2.0,1,42,Possible NSTEMI / STEMI,115,0.0,0.008695652173913044,0.02608695652173913,115,75,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_2,2 groups,count,2.0,1,42,Pulmonary embolism,146,0.02054794520547945,0.11643835616438356,0.1643835616438356,143,55,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_2,2 groups,count,2.0,1,42,Spontaneous pneumothorax,55,0.03636363636363636,0.03636363636363636,0.03636363636363636,53,27,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_2,2 groups,count,2.0,1,42,Unstable angina,107,0.0,0.0,0.0,107,69,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_2,2 groups,count,2.0,1,42,Anaphylaxis,147,0.013605442176870748,0.05442176870748299,0.14285714285714285,145,125,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_2,2 groups,count,2.0,1,42,Epiglottitis,88,0.06818181818181818,0.06818181818181818,0.06818181818181818,82,74,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_2,2 groups,count,2.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_2,2 groups,count,2.0,1,42,Possible NSTEMI / STEMI,115,0.0,0.008695652173913044,0.05217391304347826,115,112,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_2,2 groups,count,2.0,1,42,Pulmonary embolism,146,0.15753424657534246,0.21232876712328766,0.3493150684931507,123,120,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_2,2 groups,count,2.0,1,42,Spontaneous pneumothorax,55,0.0,0.0,0.0,55,50,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_2,2 groups,count,2.0,1,42,Unstable angina,107,0.009345794392523364,0.009345794392523364,0.009345794392523364,106,102,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_2,2 groups,count,2.0,1,42,Anaphylaxis,147,0.14965986394557823,0.22448979591836735,0.23129251700680273,125,70,20
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_2,2 groups,count,2.0,1,42,Epiglottitis,88,0.2159090909090909,0.5568181818181818,0.6022727272727273,69,52,19
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_2,2 groups,count,2.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_2,2 groups,count,2.0,1,42,Possible NSTEMI / STEMI,115,0.1565217391304348,0.3739130434782609,0.391304347826087,97,56,2
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_2,2 groups,count,2.0,1,42,Pulmonary embolism,146,0.3150684931506849,0.3972602739726027,0.4041095890410959,100,78,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_2,2 groups,count,2.0,1,42,Spontaneous pneumothorax,55,0.10909090909090909,0.2727272727272727,0.38181818181818183,49,26,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_2,2 groups,count,2.0,1,42,Unstable angina,107,0.34579439252336447,0.48598130841121495,0.5046728971962616,70,44,3
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_2,2 groups,count,2.0,1,42,Anaphylaxis,147,0.14285714285714285,0.20408163265306123,0.23129251700680273,126,107,20
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_2,2 groups,count,2.0,1,42,Epiglottitis,88,0.2840909090909091,0.5340909090909091,0.5909090909090909,63,54,22
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_2,2 groups,count,2.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_2,2 groups,count,2.0,1,42,Possible NSTEMI / STEMI,115,0.19130434782608696,0.2782608695652174,0.391304347826087,93,87,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_2,2 groups,count,2.0,1,42,Pulmonary embolism,146,0.3219178082191781,0.3972602739726027,0.4041095890410959,99,99,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_2,2 groups,count,2.0,1,42,Spontaneous pneumothorax,55,0.07272727272727272,0.2,0.38181818181818183,51,35,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_2,2 groups,count,2.0,1,42,Unstable angina,107,0.34579439252336447,0.4766355140186916,0.5420560747663551,70,66,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_2,2 groups,count,2.0,1,42,Anaphylaxis,147,0.034013605442176874,0.10204081632653061,0.1564625850340136,142,71,18
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_2,2 groups,count,2.0,1,42,Epiglottitis,88,0.10227272727272728,0.3181818181818182,0.3977272727272727,79,61,9
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_2,2 groups,count,2.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_2,2 groups,count,2.0,1,42,Possible NSTEMI / STEMI,115,0.19130434782608696,0.33043478260869563,0.3826086956521739,93,58,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_2,2 groups,count,2.0,1,42,Pulmonary embolism,146,0.18493150684931506,0.273972602739726,0.3356164383561644,119,59,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_2,2 groups,count,2.0,1,42,Spontaneous pneumothorax,55,0.12727272727272726,0.41818181818181815,0.5272727272727272,48,25,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_2,2 groups,count,2.0,1,42,Unstable angina,107,0.4205607476635514,0.5046728971962616,0.5046728971962616,62,44,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_2,2 groups,count,2.0,1,42,Anaphylaxis,147,0.08843537414965986,0.1564625850340136,0.1836734693877551,134,104,18
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_2,2 groups,count,2.0,1,42,Epiglottitis,88,0.11363636363636363,0.3977272727272727,0.4659090909090909,78,67,11
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_2,2 groups,count,2.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_2,2 groups,count,2.0,1,42,Possible NSTEMI / STEMI,115,0.21739130434782608,0.41739130434782606,0.43478260869565216,90,74,2
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_2,2 groups,count,2.0,1,42,Pulmonary embolism,146,0.3150684931506849,0.4178082191780822,0.4794520547945205,100,92,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_2,2 groups,count,2.0,1,42,Spontaneous pneumothorax,55,0.10909090909090909,0.4727272727272727,0.6181818181818182,49,33,1
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_2,2 groups,count,2.0,1,42,Unstable angina,107,0.40186915887850466,0.5233644859813084,0.5233644859813084,64,62,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_3,3 groups,count,3.0,1,42,Anaphylaxis,147,0.0,0.0,0.0,147,89,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_3,3 groups,count,3.0,1,42,Epiglottitis,88,0.022727272727272728,0.125,0.17045454545454544,86,67,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_3,3 groups,count,3.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_3,3 groups,count,3.0,1,42,Possible NSTEMI / STEMI,115,0.02608695652173913,0.09565217391304348,0.11304347826086956,112,82,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_3,3 groups,count,3.0,1,42,Pulmonary embolism,146,0.22602739726027396,0.3082191780821918,0.4246575342465753,113,60,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_3,3 groups,count,3.0,1,42,Spontaneous pneumothorax,55,0.03636363636363636,0.09090909090909091,0.10909090909090909,53,31,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_3,3 groups,count,3.0,1,42,Unstable angina,107,0.0,0.009345794392523364,0.009345794392523364,107,78,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_3,3 groups,count,3.0,1,42,Anaphylaxis,147,0.034013605442176874,0.1292517006802721,0.24489795918367346,142,113,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_3,3 groups,count,3.0,1,42,Epiglottitis,88,0.10227272727272728,0.10227272727272728,0.10227272727272728,79,67,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_3,3 groups,count,3.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_3,3 groups,count,3.0,1,42,Possible NSTEMI / STEMI,115,0.05217391304347826,0.12173913043478261,0.2,109,102,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_3,3 groups,count,3.0,1,42,Pulmonary embolism,146,0.3972602739726027,0.547945205479452,0.6301369863013698,88,87,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_3,3 groups,count,3.0,1,42,Spontaneous pneumothorax,55,0.0,0.0,0.01818181818181818,55,45,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_3,3 groups,count,3.0,1,42,Unstable angina,107,0.018691588785046728,0.06542056074766354,0.14018691588785046,105,97,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_3,3 groups,count,3.0,1,42,Anaphylaxis,147,0.19727891156462585,0.3741496598639456,0.3877551020408163,118,77,24
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_3,3 groups,count,3.0,1,42,Epiglottitis,88,0.26136363636363635,0.7386363636363636,0.7613636363636364,65,48,22
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_3,3 groups,count,3.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_3,3 groups,count,3.0,1,42,Possible NSTEMI / STEMI,115,0.2782608695652174,0.5652173913043478,0.6260869565217392,83,66,4
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_3,3 groups,count,3.0,1,42,Pulmonary embolism,146,0.4452054794520548,0.6027397260273972,0.6232876712328768,81,74,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_3,3 groups,count,3.0,1,42,Spontaneous pneumothorax,55,0.2545454545454545,0.43636363636363634,0.5636363636363636,41,27,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_3,3 groups,count,3.0,1,42,Unstable angina,107,0.45794392523364486,0.616822429906542,0.6635514018691588,58,44,3
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_3,3 groups,count,3.0,1,42,Anaphylaxis,147,0.19727891156462585,0.3333333333333333,0.3877551020408163,118,96,24
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_3,3 groups,count,3.0,1,42,Epiglottitis,88,0.3181818181818182,0.75,0.7613636363636364,60,45,27
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_3,3 groups,count,3.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_3,3 groups,count,3.0,1,42,Possible NSTEMI / STEMI,115,0.34782608695652173,0.5304347826086957,0.6,75,66,1
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_3,3 groups,count,3.0,1,42,Pulmonary embolism,146,0.4794520547945205,0.5821917808219178,0.6164383561643836,76,75,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_3,3 groups,count,3.0,1,42,Spontaneous pneumothorax,55,0.16363636363636364,0.38181818181818183,0.5818181818181818,46,26,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_3,3 groups,count,3.0,1,42,Unstable angina,107,0.42990654205607476,0.5981308411214953,0.6822429906542056,61,54,4
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_3,3 groups,count,3.0,1,42,Anaphylaxis,147,0.10204081632653061,0.25170068027210885,0.3197278911564626,132,75,20
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_3,3 groups,count,3.0,1,42,Epiglottitis,88,0.22727272727272727,0.5454545454545454,0.7045454545454546,68,52,11
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_3,3 groups,count,3.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_3,3 groups,count,3.0,1,42,Possible NSTEMI / STEMI,115,0.3217391304347826,0.5826086956521739,0.6347826086956522,78,50,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_3,3 groups,count,3.0,1,42,Pulmonary embolism,146,0.3767123287671233,0.541095890410959,0.5684931506849316,91,69,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_3,3 groups,count,3.0,1,42,Spontaneous pneumothorax,55,0.2727272727272727,0.6545454545454545,0.6909090909090909,40,23,1
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_3,3 groups,count,3.0,1,42,Unstable angina,107,0.48598130841121495,0.6635514018691588,0.6915887850467289,55,39,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_3,3 groups,count,3.0,1,42,Anaphylaxis,147,0.1360544217687075,0.3129251700680272,0.38095238095238093,127,95,22
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_3,3 groups,count,3.0,1,42,Epiglottitis,88,0.29545454545454547,0.5681818181818182,0.7045454545454546,62,48,14
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_3,3 groups,count,3.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_3,3 groups,count,3.0,1,42,Possible NSTEMI / STEMI,115,0.3652173913043478,0.6260869565217392,0.6695652173913044,73,54,2
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_3,3 groups,count,3.0,1,42,Pulmonary embolism,146,0.5753424657534246,0.7054794520547946,0.7534246575342466,62,59,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_3,3 groups,count,3.0,1,42,Spontaneous pneumothorax,55,0.32727272727272727,0.6909090909090909,0.7454545454545455,37,27,2
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_3,3 groups,count,3.0,1,42,Unstable angina,107,0.48598130841121495,0.6448598130841121,0.6915887850467289,55,49,1
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_5,5 groups,count,5.0,1,42,Anaphylaxis,147,0.006802721088435374,0.061224489795918366,0.08843537414965986,146,105,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_5,5 groups,count,5.0,1,42,Epiglottitis,88,0.1590909090909091,0.4772727272727273,0.5681818181818182,74,61,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_5,5 groups,count,5.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_5,5 groups,count,5.0,1,42,Possible NSTEMI / STEMI,115,0.19130434782608696,0.4,0.48695652173913045,93,69,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_5,5 groups,count,5.0,1,42,Pulmonary embolism,146,0.7123287671232876,0.8082191780821918,0.8424657534246576,42,32,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_5,5 groups,count,5.0,1,42,Spontaneous pneumothorax,55,0.32727272727272727,0.5272727272727272,0.6,37,26,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_5,5 groups,count,5.0,1,42,Unstable angina,107,0.056074766355140186,0.14018691588785046,0.22429906542056074,101,84,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_5,5 groups,count,5.0,1,42,Anaphylaxis,147,0.17006802721088435,0.4013605442176871,0.4965986394557823,122,94,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_5,5 groups,count,5.0,1,42,Epiglottitis,88,0.26136363636363635,0.3522727272727273,0.45454545454545453,65,55,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_5,5 groups,count,5.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_5,5 groups,count,5.0,1,42,Possible NSTEMI / STEMI,115,0.30434782608695654,0.43478260869565216,0.5304347826086957,80,62,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_5,5 groups,count,5.0,1,42,Pulmonary embolism,146,0.8013698630136986,0.863013698630137,0.8904109589041096,29,27,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_5,5 groups,count,5.0,1,42,Spontaneous pneumothorax,55,0.12727272727272726,0.2909090909090909,0.36363636363636365,48,38,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_5,5 groups,count,5.0,1,42,Unstable angina,107,0.09345794392523364,0.205607476635514,0.3644859813084112,97,88,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_5,5 groups,count,5.0,1,42,Anaphylaxis,147,0.23129251700680273,0.5918367346938775,0.6122448979591837,113,86,29
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_5,5 groups,count,5.0,1,42,Epiglottitis,88,0.48863636363636365,0.875,0.9204545454545454,45,31,18
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_5,5 groups,count,5.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_5,5 groups,count,5.0,1,42,Possible NSTEMI / STEMI,115,0.48695652173913045,0.7478260869565218,0.8173913043478261,59,43,5
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_5,5 groups,count,5.0,1,42,Pulmonary embolism,146,0.7123287671232876,0.8767123287671232,0.8972602739726028,42,41,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_5,5 groups,count,5.0,1,42,Spontaneous pneumothorax,55,0.6727272727272727,0.8181818181818182,0.8727272727272727,18,12,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_5,5 groups,count,5.0,1,42,Unstable angina,107,0.5607476635514018,0.8598130841121495,0.8785046728971962,47,40,9
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_5,5 groups,count,5.0,1,42,Anaphylaxis,147,0.24489795918367346,0.5170068027210885,0.5986394557823129,111,85,26
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_5,5 groups,count,5.0,1,42,Epiglottitis,88,0.5568181818181818,0.8863636363636364,0.8977272727272727,39,28,18
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_5,5 groups,count,5.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_5,5 groups,count,5.0,1,42,Possible NSTEMI / STEMI,115,0.5130434782608696,0.7217391304347827,0.8,56,41,2
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_5,5 groups,count,5.0,1,42,Pulmonary embolism,146,0.8013698630136986,0.8698630136986302,0.8767123287671232,29,29,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_5,5 groups,count,5.0,1,42,Spontaneous pneumothorax,55,0.5272727272727272,0.7636363636363637,0.8545454545454545,26,13,1
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_5,5 groups,count,5.0,1,42,Unstable angina,107,0.5514018691588785,0.8317757009345794,0.8785046728971962,48,39,6
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_5,5 groups,count,5.0,1,42,Anaphylaxis,147,0.2789115646258503,0.5238095238095238,0.6054421768707483,106,67,17
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_5,5 groups,count,5.0,1,42,Epiglottitis,88,0.5113636363636364,0.7840909090909091,0.8636363636363636,43,29,3
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_5,5 groups,count,5.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_5,5 groups,count,5.0,1,42,Possible NSTEMI / STEMI,115,0.5652173913043478,0.8,0.8608695652173913,50,29,3
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_5,5 groups,count,5.0,1,42,Pulmonary embolism,146,0.773972602739726,0.8698630136986302,0.8904109589041096,33,27,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_5,5 groups,count,5.0,1,42,Spontaneous pneumothorax,55,0.7272727272727273,0.9454545454545454,0.9454545454545454,15,7,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_5,5 groups,count,5.0,1,42,Unstable angina,107,0.5794392523364486,0.8130841121495327,0.8504672897196262,45,37,1
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_5,5 groups,count,5.0,1,42,Anaphylaxis,147,0.3673469387755102,0.6122448979591837,0.7074829931972789,93,66,22
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_5,5 groups,count,5.0,1,42,Epiglottitis,88,0.5795454545454546,0.8409090909090909,0.9090909090909091,37,27,3
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_5,5 groups,count,5.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_5,5 groups,count,5.0,1,42,Possible NSTEMI / STEMI,115,0.6,0.8521739130434782,0.8956521739130435,46,27,2
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_5,5 groups,count,5.0,1,42,Pulmonary embolism,146,0.8972602739726028,0.9315068493150684,0.9383561643835616,15,11,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_5,5 groups,count,5.0,1,42,Spontaneous pneumothorax,55,0.8545454545454545,0.9454545454545454,0.9454545454545454,8,6,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_5,5 groups,count,5.0,1,42,Unstable angina,107,0.5981308411214953,0.8037383177570093,0.8785046728971962,43,34,1
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_10,10 groups,count,10.0,1,42,Anaphylaxis,147,0.23809523809523808,0.6326530612244898,0.8095238095238095,112,81,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_10,10 groups,count,10.0,1,42,Epiglottitis,88,0.9090909090909091,0.9659090909090909,0.9886363636363636,8,7,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_10,10 groups,count,10.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_10,10 groups,count,10.0,1,42,Possible NSTEMI / STEMI,115,0.8,0.9652173913043478,1.0,23,21,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_10,10 groups,count,10.0,1,42,Pulmonary embolism,146,0.9931506849315068,1.0,1.0,1,1,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_10,10 groups,count,10.0,1,42,Spontaneous pneumothorax,55,0.9636363636363636,1.0,1.0,2,2,0
+Random Forest Weighted,RF Weighted,random_forest,weighted,count_10,10 groups,count,10.0,1,42,Unstable angina,107,0.4485981308411215,0.897196261682243,0.9813084112149533,59,58,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_10,10 groups,count,10.0,1,42,Anaphylaxis,147,0.6122448979591837,0.9455782312925171,0.9863945578231292,57,54,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_10,10 groups,count,10.0,1,42,Epiglottitis,88,0.875,0.9772727272727273,1.0,11,11,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_10,10 groups,count,10.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_10,10 groups,count,10.0,1,42,Possible NSTEMI / STEMI,115,0.8521739130434782,0.9391304347826087,0.9739130434782609,17,15,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_10,10 groups,count,10.0,1,42,Pulmonary embolism,146,1.0,1.0,1.0,0,0,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_10,10 groups,count,10.0,1,42,Spontaneous pneumothorax,55,0.9818181818181818,1.0,1.0,1,1,0
+Random Forest Unweighted,RF Unweighted,random_forest,unweighted,count_10,10 groups,count,10.0,1,42,Unstable angina,107,0.6261682242990654,0.9252336448598131,0.9626168224299065,40,38,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_10,10 groups,count,10.0,1,42,Anaphylaxis,147,0.43537414965986393,0.8639455782312925,0.891156462585034,83,54,20
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_10,10 groups,count,10.0,1,42,Epiglottitis,88,0.8863636363636364,0.9886363636363636,0.9886363636363636,10,4,4
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_10,10 groups,count,10.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_10,10 groups,count,10.0,1,42,Possible NSTEMI / STEMI,115,0.8782608695652174,1.0,1.0,14,11,3
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_10,10 groups,count,10.0,1,42,Pulmonary embolism,146,0.9863013698630136,1.0,1.0,2,2,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_10,10 groups,count,10.0,1,42,Spontaneous pneumothorax,55,0.9818181818181818,1.0,1.0,1,1,0
+XGBoost Weighted,XGB Weighted,xgboost,weighted,count_10,10 groups,count,10.0,1,42,Unstable angina,107,0.8411214953271028,1.0,1.0,17,17,11
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_10,10 groups,count,10.0,1,42,Anaphylaxis,147,0.46258503401360546,0.8027210884353742,0.891156462585034,79,50,19
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_10,10 groups,count,10.0,1,42,Epiglottitis,88,0.9090909090909091,0.9886363636363636,0.9886363636363636,8,3,1
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_10,10 groups,count,10.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_10,10 groups,count,10.0,1,42,Possible NSTEMI / STEMI,115,0.8608695652173913,0.9739130434782609,1.0,16,15,1
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_10,10 groups,count,10.0,1,42,Pulmonary embolism,146,0.9863013698630136,1.0,1.0,2,2,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_10,10 groups,count,10.0,1,42,Spontaneous pneumothorax,55,0.9818181818181818,1.0,1.0,1,1,0
+XGBoost Unweighted,XGB Unweighted,xgboost,unweighted,count_10,10 groups,count,10.0,1,42,Unstable angina,107,0.8598130841121495,1.0,1.0,15,15,11
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_10,10 groups,count,10.0,1,42,Anaphylaxis,147,0.7687074829931972,0.9727891156462585,0.9863945578231292,34,18,9
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_10,10 groups,count,10.0,1,42,Epiglottitis,88,0.9659090909090909,1.0,1.0,3,2,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_10,10 groups,count,10.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_10,10 groups,count,10.0,1,42,Possible NSTEMI / STEMI,115,0.9565217391304348,1.0,1.0,5,3,1
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_10,10 groups,count,10.0,1,42,Pulmonary embolism,146,1.0,1.0,1.0,0,0,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_10,10 groups,count,10.0,1,42,Spontaneous pneumothorax,55,1.0,1.0,1.0,0,0,0
+Logistic Regression Weighted,LR Weighted,logistic_regression,weighted,count_10,10 groups,count,10.0,1,42,Unstable angina,107,0.8411214953271028,1.0,1.0,17,16,7
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_10,10 groups,count,10.0,1,42,Anaphylaxis,147,0.8299319727891157,0.9795918367346939,0.9931972789115646,25,16,9
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_10,10 groups,count,10.0,1,42,Epiglottitis,88,0.9886363636363636,1.0,1.0,1,0,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_10,10 groups,count,10.0,1,42,Larygospasm,8,1.0,1.0,1.0,0,0,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_10,10 groups,count,10.0,1,42,Possible NSTEMI / STEMI,115,0.9652173913043478,1.0,1.0,4,2,3
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_10,10 groups,count,10.0,1,42,Pulmonary embolism,146,1.0,1.0,1.0,0,0,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_10,10 groups,count,10.0,1,42,Spontaneous pneumothorax,55,1.0,1.0,1.0,0,0,0
+Logistic Regression Unweighted,LR Unweighted,logistic_regression,unweighted,count_10,10 groups,count,10.0,1,42,Unstable angina,107,0.8411214953271028,0.9906542056074766,1.0,17,16,8

@@ -1,0 +1,262 @@
+{% extends "patient/base.html" %}
+{% block title %}AI Symptom Checker | ArogyaMitra AI{% endblock %}
+{% block page_title %}AI Symptom Checker{% endblock %}
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/research_assessment.css') }}">
+{% endblock %}
+
+{% macro icon(name) %}<i data-lucide="{{ name }}" aria-hidden="true"></i>{% endmacro %}
+{% macro fields(version) %}
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+<input type="hidden" name="version" value="{{ version }}">
+{% endmacro %}
+{% macro progress_line(progress) %}
+  {% set p=progress or {} %}
+  <div class="ra-meter-label"><span>Questions confirmed</span><strong>{{ p.get('answered_questions', 0) }} / 25</strong></div>
+  <progress class="ra-meter" value="{{ p.get('answered_questions', 0) }}" max="25" aria-label="Question budget used"></progress>
+  <p class="ra-muted">{{ p.get('recorded_evidence_groups', 0) }} recorded evidence groups. This is a research input count, not a medical assessment score.</p>
+{% endmacro %}
+
+{% block content %}
+<div class="ra">
+  {% if page == "error" %}
+    <section class="ra-panel ra-error" role="alert">
+      <div class="ra-icon">{{ icon('alert-circle') }}</div>
+      <h1>Assessment unavailable</h1>
+      <p>{{ error }}</p>
+      <a class="ra-btn ra-primary" href="{{ url_for('research_assessment.index') }}">Return to assessment history</a>
+    </section>
+  {% elif page == "home" %}
+    <section class="ra-hero">
+      <div>
+        <span class="ra-eyebrow">{{ icon('flask-conical') }} Academic demonstration</span>
+        <h1>Understand a simulated<br class="ra-desktop-break"> symptom scenario.</h1>
+        <p>Enter a fictional case, confirm symptoms through guided questions, and explore the research model's results.</p>
+        <a class="ra-btn ra-white" href="#new-assessment">Start an assessment {{ icon('arrow-right') }}</a>
+      </div>
+      <div class="ra-hero-mark" aria-hidden="true">{{ icon('heart-pulse') }}</div>
+    </section>
+    <div class="ra-notice">
+      {{ icon('shield-alert') }}
+      <div><strong>Simulation only — never enter real patient data.</strong><p>{{ disclaimer }}</p></div>
+    </div>
+    {% if not available %}
+      <div class="ra-notice ra-warning">{{ icon('alert-circle') }}<div><strong>Research service unavailable</strong><p>Verify your Phase 13–16 setup, then restart Flask.</p></div></div>
+    {% endif %}
+    <div class="ra-layout ra-home-grid">
+      <section class="ra-panel" id="new-assessment">
+        <div class="ra-panel-heading"><div class="ra-icon">{{ icon('clipboard-plus') }}</div><div><h2>New simulated assessment</h2><p>Use a fictional adult scenario.</p></div></div>
+        <form method="post" action="{{ url_for('research_assessment.new') }}" class="ra-form">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+          <div class="ra-form-grid">
+            <label>Simulated age<input type="number" name="age" min="18" max="109" required placeholder="e.g. 35"></label>
+            <label>Dataset sex category<select name="sex" required><option value="" selected disabled>Choose category</option><option value="F">F — female</option><option value="M">M — male</option></select></label>
+          </div>
+          <label>Fictional symptom description<textarea name="symptoms" rows="5" maxlength="2000" placeholder="Example: I have had a fever and cough for two days."></textarea></label>
+          <p class="ra-muted">Optional. English and a limited Malayalam vocabulary are supported. Do not include names, contacts, medical records, or actual symptoms. The draft text is stored in MySQL until the case ends or is deleted.</p>
+          <label class="ra-consent"><input type="checkbox" name="simulated_consent" value="yes" required><span>I confirm this is a fictional simulated case, not a real patient. I understand the demo record will be stored in my account.</span></label>
+          <button type="submit" class="ra-btn ra-primary ra-full" {% if not available %}disabled{% endif %}>Begin warning checklist {{ icon('arrow-right') }}</button>
+        </form>
+      </section>
+      <aside class="ra-panel ra-side">
+        <h2>How it works</h2>
+        <ol class="ra-flow">
+          <li><span class="ra-step-dot">{{ icon('shield-check') }}</span><div><strong>Warning checklist</strong><p>Explicitly answer the configured safety questions.</p></div></li>
+          <li><span class="ra-step-dot">{{ icon('scan-text') }}</span><div><strong>Review mentions</strong><p>Check recognized text; suggestions are not evidence.</p></div></li>
+          <li><span class="ra-step-dot">{{ icon('messages-square') }}</span><div><strong>Confirm answers</strong><p>Follow-up questions adapt to the recorded choices.</p></div></li>
+          <li><span class="ra-step-dot">{{ icon('clipboard-check') }}</span><div><strong>Research result</strong><p>Explore supported candidates or an abstention.</p></div></li>
+        </ol>
+        <div class="ra-note">{{ icon('lock-keyhole') }}<span>Results are private to the signed-in account. You can delete saved cases.</span></div>
+      </aside>
+    </div>
+    <section class="ra-panel ra-history">
+      <div class="ra-panel-heading"><div class="ra-icon">{{ icon('history') }}</div><div><h2>Your simulated assessments</h2><p>Up to 50 recent cases; separate from medical history.</p></div></div>
+      {% if history %}
+        <div class="ra-table-scroll"><table class="ra-table"><thead><tr><th scope="col">Reference</th><th scope="col">Updated</th><th scope="col">Status</th><th scope="col"><span class="ra-sr">Open</span></th></tr></thead>
+          <tbody>{% for row in history %}<tr><td class="ra-ref">{{ row.case_id[:10]|upper }}</td><td>{{ row.updated_at }}</td><td><span class="ra-status ra-status-{{ row.stage }}">{{ stage_labels.get(row.stage,'Unknown') }}</span></td><td><a class="ra-text-link" href="{{ url_for('research_assessment.case',case_id=row.case_id) }}">Open {{ icon('arrow-right') }}</a></td></tr>{% endfor %}</tbody></table></div>
+      {% else %}<div class="ra-empty">{{ icon('clipboard-list') }}<h3>No saved assessments yet</h3><p>Start a fictional case to see the record here.</p></div>{% endif %}
+    </section>
+  {% else %}
+    <div class="ra-topbar">
+      <a class="ra-text-link" href="{{ url_for('research_assessment.index') }}">{{ icon('arrow-left') }} Assessment history</a>
+      <span class="ra-case-id">Case {{ record.case_id[:10]|upper }}</span>
+    </div>
+    <div class="ra-notice">
+      {{ icon('flask-conical') }}<div><strong>Simulated case only</strong><p>{{ disclaimer }}</p></div>
+    </div>
+    {% if not terminal %}
+      <nav class="ra-steps" aria-label="Assessment progress">
+        {% for key,label in [('screening','Warning checklist'),('review','Review mentions'),('question','Follow-up questions'),('result','Research result')] %}
+          <div class="ra-step {% if state.stage==key %}ra-current{% endif %}" {% if state.stage==key %}aria-current="step"{% endif %}>
+            <span>{{ loop.index }}</span><strong>{{ label }}</strong>
+          </div>
+        {% endfor %}
+      </nav>
+    {% endif %}
+    {% if state.get('notice') %}<div class="ra-notice ra-warning" role="status">{{ icon('info') }}<div>{{ state.notice }}</div></div>{% endif %}
+    <div class="ra-layout">
+      <div class="ra-main">
+      {% if state.stage == "screening" %}
+        <section class="ra-panel">
+          <div class="ra-panel-heading"><div class="ra-icon">{{ icon('shield-check') }}</div><div><h1>Warning checklist</h1><p>For the fictional case, answer each question explicitly. A reported warning stops prediction. Missing or unknown answers also block prediction.</p></div></div>
+          {% if warning_questions %}
+            <form method="post" action="{{ url_for('research_assessment.screen',case_id=record.case_id) }}">
+              {{ fields(record.version) }}
+              <div class="ra-checklist">
+                {% for q in warning_questions %}
+                  <fieldset class="ra-question">
+                    <legend>{{ q.label }}</legend><p>{{ q.question }}</p>
+                    <div class="ra-choice-row">
+                      {% for value,label in [('yes','Yes'),('no','No'),('unknown','Unknown')] %}
+                        <label class="ra-choice"><input type="radio" name="flag__{{ q.id }}" value="{{ value }}" {% if state.emergency_answers.get(q.id)==value %}checked{% endif %}><span>{{ label }}</span></label>
+                      {% endfor %}
+                    </div>
+                  </fieldset>
+                {% endfor %}
+              </div>
+              <button type="submit" class="ra-btn ra-primary ra-full">Submit warning checklist {{ icon('arrow-right') }}</button>
+              <p class="ra-muted">No answer is preselected. Even all No answers do not rule out an emergency.</p>
+            </form>
+          {% else %}<div class="ra-notice ra-warning">Warning checklist unavailable. No prediction is permitted.</div>{% endif %}
+        </section>
+      {% elif state.stage == "review" %}
+        <section class="ra-panel">
+          <div class="ra-panel-heading"><div class="ra-icon">{{ icon('scan-text') }}</div><div><h1>Review extracted mentions</h1><p>Text matches are only suggestions and may be incorrect. Confirm the actual questions in the next step.</p></div></div>
+          {% set review=state.get('review') or {} %}
+          {% if review.get('findings') %}
+            <div class="ra-review-list">
+            {% for finding in review.findings %}
+              <article class="ra-review-item"><div class="ra-row"><h3>{{ finding.label }}</h3><span class="ra-status">{{ context_labels.get(finding.context,'Uncertain') }}</span></div>
+                {% if finding.candidates %}
+                  <p class="ra-muted">{{ finding.candidate_count }} possible question matches. None confirmed.</p>
+                  <details><summary>Inspect question suggestions</summary><ul class="ra-review-options">
+                    {% for match in finding.candidates %}
+                      {% set q=catalog.get(match.id,{}) %}<li><strong>{{ q.get('question',match.id) }}</strong>
+                      {% if match.option_suggestions %}<div class="ra-muted">Possible location labels: {% for o in match.option_suggestions[:8] %}{{ o.label }}{% if not loop.last %}, {% endif %}{% endfor %}</div>{% endif %}
+                      <small>{{ match.match|replace('_',' ') }} — requires explicit confirmation</small></li>
+                    {% endfor %}
+                  </ul></details>
+                {% else %}<p class="ra-muted">No supported question match. This mention will not become model evidence.</p>{% endif %}
+              </article>
+            {% endfor %}</div>
+          {% else %}<div class="ra-empty">{{ icon('scan-text') }}<h3>No supported text mentions</h3><p>You may continue with structured research questions. This is not evidence of absent symptoms.</p></div>{% endif %}
+          {% if review.get('duration_mentions') %}<div class="ra-note">{{ icon('clock') }}<span>Duration phrases: {{ review.duration_mentions|join(', ') }}. Not automatically encoded.</span></div>{% endif %}
+          {% if review.get('spelling_suggestions') %}<div class="ra-note">{{ icon('spell-check') }}<span>Possible spellings: {% for s in review.spelling_suggestions %}{{ s.typed }} → {{ s.suggested_phrase }}{% if not loop.last %}; {% endif %}{% endfor %}. Not confirmed.</span></div>{% endif %}
+          <form method="post" action="{{ url_for('research_assessment.review',case_id=record.case_id) }}" class="ra-form">
+            {{ fields(record.version) }}
+            <label class="ra-consent"><input type="checkbox" name="reviewed" value="yes" required><span>I reviewed these suggestions. I understand that only explicit questionnaire answers are recorded as evidence.</span></label>
+            <button type="submit" class="ra-btn ra-primary ra-full">Continue to questions {{ icon('arrow-right') }}</button>
+          </form>
+        </section>
+      {% elif state.stage=="question" %}
+        {% set q=state.next_question %}
+        <section class="ra-panel ra-question-panel">
+          <div class="ra-panel-heading"><div class="ra-icon">{{ icon('messages-square') }}</div><div><h1>Follow-up question</h1><p>Answer for the fictional scenario.</p></div></div>
+          {% if q %}
+            <div class="ra-question-content">
+              <span class="ra-eyebrow ra-teal">Question {{ (state.progress or {}).get('answered_questions',0)+1 }}</span>
+              <h2>{{ q.question }}</h2>
+              <p class="ra-muted">{{ 'Select all applicable dataset choices, or Unknown.' if q.type=='M' else 'Select one answer. Choose Unknown if the scenario does not specify it.' }}</p>
+              <form method="post" action="{{ url_for('research_assessment.answer',case_id=record.case_id) }}">
+                {{ fields(record.version) }}
+                <input type="hidden" name="question_id" value="{{ q.id }}">
+                <fieldset class="ra-answer-set"><legend class="ra-sr">Answer choices</legend>
+                  {% if q.type=='B' %}
+                    {% for value,label in [('yes','Yes'),('no','No'),('unknown','Unknown')] %}
+                      <label class="ra-answer"><input type="radio" name="answer" value="{{ value }}" required><span>{{ label }}</span></label>
+                    {% endfor %}
+                  {% else %}
+                    {% for option in q.options %}
+                      <label class="ra-answer"><input type="{{ 'checkbox' if q.type=='M' else 'radio' }}" name="answer" value="{{ option.value }}" {% if q.type=='C' %}required{% endif %}><span>{{ option.label }}{% if option.is_default %}<small>Dataset default option; not selected automatically</small>{% endif %}</span></label>
+                    {% endfor %}
+                    <label class="ra-answer"><input type="{{ 'checkbox' if q.type=='M' else 'radio' }}" name="answer" value="unknown" {% if q.type=='C' %}required{% endif %}><span>Unknown</span></label>
+                  {% endif %}
+                </fieldset>
+                <button class="ra-btn ra-primary ra-full" type="submit">Confirm answer {{ icon('arrow-right') }}</button>
+              </form>
+            </div>
+            <div class="ra-question-footer">
+              <span>{{ icon('brain-circuit') }} Research question ranking</span>
+              <form method="post" action="{{ url_for('research_assessment.finish',case_id=record.case_id) }}">{{ fields(record.version) }}<button type="submit" class="ra-link-button">Finish now</button></form>
+            </div>
+          {% else %}<p>No question available. Reopen this case or start a new simulated assessment.</p>{% endif %}
+        </section>
+        <section class="ra-panel">
+          <h2>Confirmed answers</h2>
+          {% if state.evidence_answers %}
+          <details><summary>{{ state.evidence_answers|length }} confirmed questions</summary>
+            <ul class="ra-review-options">
+            {% for id,answer in state.evidence_answers.items() %}
+              {% set item=catalog.get(id,{}) %}
+              <li><strong>{{ item.get('question',id) }}</strong><div class="ra-muted">
+              {% if answer is string and answer in ('yes','no','unknown') %}{{ answer|capitalize }}
+              {% else %}
+                {% for o in item.get('options',[]) %}{% if (answer is string and o.value==answer) or (answer is not string and o.value in answer) %}{{ o.label }}; {% endif %}{% endfor %}
+              {% endif %}
+              </div></li>
+            {% endfor %}</ul>
+          </details>{% else %}<p class="ra-muted">No answers have been confirmed yet.</p>{% endif %}
+        </section>
+      {% elif state.stage=="result" and state.result.prediction %}
+        {% set p=state.result.prediction %}
+        <section class="ra-panel">
+          <div class="ra-panel-heading"><div class="ra-icon">{{ icon('chart-no-axes-combined') }}</div><div><h1>Research model results</h1><p>The locked research acceptance rule was satisfied for this simulated input. This is not a diagnosis.</p></div></div>
+          <div class="ra-result-banner"><span>{{ icon('brain-circuit') }} Highest model score</span><h2>{{ p.candidates[0].condition }}</h2><strong>{{ '%.2f'|format(p.candidates[0].score*100) }}%</strong><p>Model score only — not clinical disease probability or individual accuracy.</p></div>
+          <h2>Research condition candidates</h2>
+          <div class="ra-candidates">
+          {% for c in p.candidates %}<article><div class="ra-row"><strong>{{ c.condition }}</strong><span>{{ '%.2f'|format(c.score*100) }}%</span></div><progress value="{{ c.score }}" max="1" aria-label="Research model score"></progress></article>{% endfor %}
+          </div>
+          <div class="ra-metrics">
+            <div><small>Source model</small><strong>{{ p.source_model|replace('_',' ') or 'Not available' }}</strong></div>
+            <div><small>Model agreement</small><strong>{{ p.agreement_votes if p.agreement_votes is not none else '—' }} / 6</strong></div>
+            <div><small>Acceptance-rule confidence</small><strong>{{ ('%.2f'|format(p.confidence*100) ~ '%') if p.confidence is not none else '—' }}</strong></div>
+          </div>
+        </section>
+        <section class="ra-panel">
+          <div class="ra-panel-heading"><div class="ra-icon">{{ icon('scan-search') }}</div><div><h2>Explainable AI</h2><p>Non-causal changes in model score when recorded evidence groups were removed.</p></div></div>
+          {% if p.effects %}{% for e in p.effects %}
+            <div class="ra-effect"><span>{{ e.label }}</span><strong>{{ '%+.3f'|format(e.delta*100) }} pp</strong></div>
+          {% endfor %}{% else %}<p class="ra-muted">No local explanation available for this result.</p>{% endif %}
+          <p class="ra-muted">These effects are not proof of medical causes or evidence of a confirmed condition.</p>
+        </section>
+        <section class="ra-panel"><h2>Care information</h2><p>This research prototype does not prescribe remedies, medicines, or personalized care. Medical knowledge retrieval is planned for Phase 18.</p><p>For real symptoms, consult a qualified healthcare professional; do not rely on these model scores.</p></section>
+      {% elif terminal %}
+        <section class="ra-panel {% if state.stage=='blocked' %}ra-danger{% else %}ra-inconclusive{% endif %}">
+          <div class="ra-icon">{{ icon('siren' if state.stage=='blocked' else 'info') }}</div>
+          <h1>{{ 'Emergency warning reported' if state.stage=='blocked' else 'No supported research result' if state.stage=='abstained' else 'Research service unavailable' }}</h1>
+          <p>{{ state.result.message }}</p>
+          {% for label in state.result.warning_labels %}<div class="ra-warning-item">{{ icon('alert-triangle') }} {{ label }}</div>{% endfor %}
+          {% if state.result.action %}<p>{{ state.result.action }}</p>{% endif %}
+          {% if state.stage=='blocked' %}<a class="ra-btn ra-danger-button" href="tel:112">{{ icon('phone-call') }} Real emergency in India: 112</a>{% endif %}
+          <p class="ra-muted">No candidate disease, confidence score, or personalized care recommendation is returned for this outcome.</p>
+        </section>
+      {% endif %}
+      </div>
+      <aside class="ra-side">
+        <section class="ra-panel">
+          <h2>Assessment summary</h2>
+          <div class="ra-summary-row"><span>Case type</span><strong>Simulated</strong></div>
+          <div class="ra-summary-row"><span>Age</span><strong>{{ state.age }}</strong></div>
+          <div class="ra-summary-row"><span>Dataset sex category</span><strong>{{ state.sex }}</strong></div>
+          <div class="ra-summary-row"><span>Status</span><span class="ra-status ra-status-{{ state.stage }}">{{ stage_labels.get(state.stage) }}</span></div>
+          {{ progress_line(state.get('progress')) }}
+          {% if not terminal and state.stage in ('review','question') %}
+            <div class="ra-note">{{ icon('shield-check') }}<span>No configured warning reported in the limited checklist. This is not medical clearance.</span></div>
+            <form method="post" action="{{ url_for('research_assessment.recheck',case_id=record.case_id) }}">{{ fields(record.version) }}<button class="ra-btn ra-outline ra-full" type="submit">Recheck warning checklist</button></form>
+          {% endif %}
+          {% if terminal %}
+            <a class="ra-btn ra-primary ra-full" href="{{ url_for('research_assessment.report',case_id=record.case_id) }}">{{ icon('download') }} Download research PDF</a>
+            <p class="ra-muted">Only a limited summary remains; draft text and questionnaire answers were removed from this completed case.</p>
+          {% endif %}
+        </section>
+        <section class="ra-panel">
+          <h2>Manage record</h2>
+          <details class="ra-delete"><summary>{{ icon('trash-2') }} Delete assessment</summary><form method="post" action="{{ url_for('research_assessment.delete',case_id=record.case_id) }}" class="ra-form">{{ fields(record.version) }}
+            <label class="ra-consent"><input type="checkbox" name="confirm_delete" value="yes" required><span>Permanently delete this simulated case.</span></label>
+            <button class="ra-btn ra-danger-button ra-full" type="submit">Delete assessment</button></form></details>
+        </section>
+      </aside>
+    </div>
+  {% endif %}
+</div>
+{% endblock %}

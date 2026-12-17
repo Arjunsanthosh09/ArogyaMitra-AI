@@ -1,0 +1,981 @@
+disease,feature,coefficient,direction
+Acute COPD exacerbation / infection,E_214__PRESENT,1.7156823873519897,positive
+Acute COPD exacerbation / infection,E_125__PRESENT,1.6631927490234375,positive
+Acute COPD exacerbation / infection,E_123__PRESENT,1.4827224016189575,positive
+Acute COPD exacerbation / infection,E_72__PRESENT,1.4003007411956787,positive
+Acute COPD exacerbation / infection,E_79__PRESENT,1.3808974027633667,positive
+Acute COPD exacerbation / infection,E_77__PRESENT,1.27775239944458,positive
+Acute COPD exacerbation / infection,E_200__PRESENT,1.2164249420166016,positive
+Acute COPD exacerbation / infection,E_31__PRESENT,1.176408290863037,positive
+Acute COPD exacerbation / infection,E_198__PRESENT,1.1583672761917114,positive
+Acute COPD exacerbation / infection,E_199__PRESENT,1.0988280773162842,positive
+Acute COPD exacerbation / infection,E_124__PRESENT,-0.5249057412147522,negative
+Acute COPD exacerbation / infection,E_58__OBSERVED,-0.4983028769493103,negative
+Acute COPD exacerbation / infection,E_59__OBSERVED,-0.4983028769493103,negative
+Acute COPD exacerbation / infection,E_55__OBSERVED,-0.4983028769493103,negative
+Acute COPD exacerbation / infection,E_54__OBSERVED,-0.4983028769493103,negative
+Acute COPD exacerbation / infection,E_57__OBSERVED,-0.4983028769493103,negative
+Acute COPD exacerbation / infection,E_56__OBSERVED,-0.4983028769493103,negative
+Acute COPD exacerbation / infection,E_53__PRESENT,-0.47524163126945496,negative
+Acute COPD exacerbation / infection,E_57__VALUE__V_123,-0.3634556531906128,negative
+Acute COPD exacerbation / infection,E_194__PRESENT,-0.3378458321094513,negative
+Acute dystonic reactions,E_62__PRESENT,1.7194063663482666,positive
+Acute dystonic reactions,E_15__PRESENT,1.7139054536819458,positive
+Acute dystonic reactions,E_147__PRESENT,1.6055781841278076,positive
+Acute dystonic reactions,E_192__PRESENT,1.5790631771087646,positive
+Acute dystonic reactions,E_193__PRESENT,1.5763866901397705,positive
+Acute dystonic reactions,E_168__PRESENT,1.5286115407943726,positive
+Acute dystonic reactions,E_205__PRESENT,1.5179935693740845,positive
+Acute dystonic reactions,E_128__PRESENT,1.3873544931411743,positive
+Acute dystonic reactions,E_180__PRESENT,1.322357177734375,positive
+Acute dystonic reactions,E_172__PRESENT,1.191987156867981,positive
+Acute dystonic reactions,E_201__PRESENT,-0.5599229335784912,negative
+Acute dystonic reactions,E_58__OBSERVED,-0.42568811774253845,negative
+Acute dystonic reactions,E_59__OBSERVED,-0.42568811774253845,negative
+Acute dystonic reactions,E_55__OBSERVED,-0.42568811774253845,negative
+Acute dystonic reactions,E_54__OBSERVED,-0.42568811774253845,negative
+Acute dystonic reactions,E_56__OBSERVED,-0.42568811774253845,negative
+Acute dystonic reactions,E_57__OBSERVED,-0.42568811774253845,negative
+Acute dystonic reactions,E_53__PRESENT,-0.4035392999649048,negative
+Acute dystonic reactions,E_124__PRESENT,-0.3626612424850464,negative
+Acute dystonic reactions,E_194__PRESENT,-0.3164474666118622,negative
+Acute laryngitis,E_212__PRESENT,2.55277419090271,positive
+Acute laryngitis,E_116__PRESENT,1.891008734703064,positive
+Acute laryngitis,E_55__VALUE__V_174,1.2698955535888672,positive
+Acute laryngitis,E_55__VALUE__V_163,1.1797335147857666,positive
+Acute laryngitis,E_54__VALUE__V_181,0.9421765208244324,positive
+Acute laryngitis,E_55__VALUE__V_137,0.8674761056900024,positive
+Acute laryngitis,E_55__VALUE__V_21,0.8539080619812012,positive
+Acute laryngitis,E_48__PRESENT,0.8392103314399719,positive
+Acute laryngitis,E_55__VALUE__V_20,0.8241132497787476,positive
+Acute laryngitis,E_49__PRESENT,0.7845355272293091,positive
+Acute laryngitis,E_181__PRESENT,-1.3970012664794922,negative
+Acute laryngitis,E_41__PRESENT,-1.2482554912567139,negative
+Acute laryngitis,E_45__PRESENT,-0.9778184294700623,negative
+Acute laryngitis,E_227__PRESENT,-0.8862575888633728,negative
+Acute laryngitis,E_66__PRESENT,-0.875605046749115,negative
+Acute laryngitis,E_54__VALUE__V_192,-0.5852150321006775,negative
+Acute laryngitis,E_54__VALUE__V_179,-0.538494348526001,negative
+Acute laryngitis,E_56__VALUE__8,-0.5144354104995728,negative
+Acute laryngitis,E_56__VALUE__9,-0.5113171935081482,negative
+Acute laryngitis,E_58__VALUE__9,-0.44724810123443604,negative
+Acute otitis media,E_55__VALUE__V_129,2.041532278060913,positive
+Acute otitis media,E_55__VALUE__V_130,2.013298749923706,positive
+Acute otitis media,E_1__PRESENT,1.2364262342453003,positive
+Acute otitis media,E_114__PRESENT,1.2331312894821167,positive
+Acute otitis media,E_54__VALUE__V_192,1.1666576862335205,positive
+Acute otitis media,E_54__VALUE__V_161,1.045883297920227,positive
+Acute otitis media,E_209__PRESENT,0.9887173771858215,positive
+Acute otitis media,E_181__PRESENT,0.8645252585411072,positive
+Acute otitis media,E_57__VALUE__V_123,0.8265751600265503,positive
+Acute otitis media,E_91__PRESENT,0.7019190192222595,positive
+Acute otitis media,E_66__PRESENT,-0.9742255806922913,negative
+Acute otitis media,E_79__PRESENT,-0.713483452796936,negative
+Acute otitis media,E_54__VALUE__V_181,-0.522391676902771,negative
+Acute otitis media,E_54__VALUE__V_179,-0.4962828457355499,negative
+Acute otitis media,E_55__VALUE__V_148,-0.4078886806964874,negative
+Acute otitis media,E_55__VALUE__V_89,-0.39009860157966614,negative
+Acute otitis media,E_55__VALUE__V_29,-0.3428111672401428,negative
+Acute otitis media,E_55__VALUE__V_101,-0.3392013609409332,negative
+Acute otitis media,E_55__VALUE__V_159,-0.32979080080986023,negative
+Acute otitis media,E_48__PRESENT,-0.31876420974731445,negative
+Acute pulmonary edema,E_151__PRESENT,0.9269393086433411,positive
+Acute pulmonary edema,E_152__OBSERVED,0.8928061127662659,positive
+Acute pulmonary edema,E_106__PRESENT,0.8834151029586792,positive
+Acute pulmonary edema,E_5__PRESENT,0.8254929780960083,positive
+Acute pulmonary edema,E_152__VALUE__V_172,0.777313768863678,positive
+Acute pulmonary edema,E_67__PRESENT,0.7662480473518372,positive
+Acute pulmonary edema,E_8__PRESENT,0.7239086031913757,positive
+Acute pulmonary edema,E_152__VALUE__V_120,0.7037612199783325,positive
+Acute pulmonary edema,E_175__PRESENT,0.699721097946167,positive
+Acute pulmonary edema,E_217__PRESENT,0.6938688158988953,positive
+Acute pulmonary edema,E_57__VALUE__V_123,-0.5383492708206177,negative
+Acute pulmonary edema,E_79__PRESENT,-0.3081861436367035,negative
+Acute pulmonary edema,E_201__PRESENT,-0.2911290228366852,negative
+Acute pulmonary edema,E_54__VALUE__V_192,-0.2706221044063568,negative
+Acute pulmonary edema,E_54__VALUE__V_179,-0.25283193588256836,negative
+Acute pulmonary edema,E_204__OBSERVED,-0.24928484857082367,negative
+Acute pulmonary edema,E_91__PRESENT,-0.1890428364276886,negative
+Acute pulmonary edema,E_70__PRESENT,-0.18651558458805084,negative
+Acute pulmonary edema,E_204__VALUE__V_10,-0.18178224563598633,negative
+Acute pulmonary edema,E_69__PRESENT,-0.1785060167312622,negative
+Acute rhinosinusitis,E_209__PRESENT,2.5545172691345215,positive
+Acute rhinosinusitis,E_91__PRESENT,1.982863426208496,positive
+Acute rhinosinusitis,E_56__VALUE__7,1.5164884328842163,positive
+Acute rhinosinusitis,E_59__VALUE__6,1.460221290588379,positive
+Acute rhinosinusitis,E_56__VALUE__8,1.4360874891281128,positive
+Acute rhinosinusitis,E_59__VALUE__5,1.174051284790039,positive
+Acute rhinosinusitis,E_57__VALUE__V_89,0.9692586064338684,positive
+Acute rhinosinusitis,E_182__PRESENT,0.9182879328727722,positive
+Acute rhinosinusitis,E_120__PRESENT,0.8915602564811707,positive
+Acute rhinosinusitis,E_57__VALUE__V_25,0.8814897537231445,positive
+Acute rhinosinusitis,E_55__VALUE__V_166,-1.4825867414474487,negative
+Acute rhinosinusitis,E_56__VALUE__1,-1.4429429769515991,negative
+Acute rhinosinusitis,E_55__VALUE__V_167,-1.0473169088363647,negative
+Acute rhinosinusitis,E_57__VALUE__V_123,-0.7257682085037231,negative
+Acute rhinosinusitis,E_59__VALUE__2,-0.5751931667327881,negative
+Acute rhinosinusitis,E_66__PRESENT,-0.5363815426826477,negative
+Acute rhinosinusitis,E_59__VALUE__3,-0.5213388800621033,negative
+Acute rhinosinusitis,E_59__VALUE__0,-0.48173585534095764,negative
+Acute rhinosinusitis,E_54__VALUE__V_161,-0.3545362949371338,negative
+Acute rhinosinusitis,E_59__VALUE__1,-0.3281860053539276,negative
+Allergic sinusitis,E_181__PRESENT,2.279423713684082,positive
+Allergic sinusitis,E_169__PRESENT,2.1666619777679443,positive
+Allergic sinusitis,E_170__PRESENT,1.9309773445129395,positive
+Allergic sinusitis,E_86__PRESENT,1.6134108304977417,positive
+Allergic sinusitis,E_226__PRESENT,1.4111262559890747,positive
+Allergic sinusitis,E_207__PRESENT,1.3275797367095947,positive
+Allergic sinusitis,E_124__PRESENT,1.2789788246154785,positive
+Allergic sinusitis,E_87__PRESENT,1.027849555015564,positive
+Allergic sinusitis,AGE,0.6924512386322021,positive
+Allergic sinusitis,E_201__PRESENT,0.683661162853241,positive
+Allergic sinusitis,E_66__PRESENT,-1.0796630382537842,negative
+Allergic sinusitis,E_58__OBSERVED,-0.46883487701416016,negative
+Allergic sinusitis,E_54__OBSERVED,-0.46883487701416016,negative
+Allergic sinusitis,E_55__OBSERVED,-0.46883487701416016,negative
+Allergic sinusitis,E_57__OBSERVED,-0.46883487701416016,negative
+Allergic sinusitis,E_56__OBSERVED,-0.46883487701416016,negative
+Allergic sinusitis,E_59__OBSERVED,-0.46883487701416016,negative
+Allergic sinusitis,E_53__PRESENT,-0.45505404472351074,negative
+Allergic sinusitis,E_214__PRESENT,-0.42784813046455383,negative
+Allergic sinusitis,E_116__PRESENT,-0.37073224782943726,negative
+Anaphylaxis,E_151__PRESENT,0.7840728759765625,positive
+Anaphylaxis,E_152__OBSERVED,0.7839453816413879,positive
+Anaphylaxis,E_12__PRESENT,0.6503291130065918,positive
+Anaphylaxis,E_42__PRESENT,0.6464040279388428,positive
+Anaphylaxis,E_130__VALUE__V_156,0.5875405669212341,positive
+Anaphylaxis,E_152__VALUE__V_109,0.5777713060379028,positive
+Anaphylaxis,E_152__VALUE__V_89,0.5740426182746887,positive
+Anaphylaxis,E_152__VALUE__V_108,0.5603362917900085,positive
+Anaphylaxis,E_152__VALUE__V_122,0.5484785437583923,positive
+Anaphylaxis,E_133__VALUE__V_30,0.5151664614677429,positive
+Anaphylaxis,AGE,-0.40215805172920227,negative
+Anaphylaxis,E_204__OBSERVED,-0.34849461913108826,negative
+Anaphylaxis,E_204__VALUE__V_10,-0.28201887011528015,negative
+Anaphylaxis,E_201__PRESENT,-0.2791721522808075,negative
+Anaphylaxis,E_54__VALUE__V_161,-0.24620209634304047,negative
+Anaphylaxis,E_79__PRESENT,-0.24271000921726227,negative
+Anaphylaxis,SEX_M,-0.20424868166446686,negative
+Anaphylaxis,E_91__PRESENT,-0.20253808796405792,negative
+Anaphylaxis,E_92__PRESENT,-0.20114991068840027,negative
+Anaphylaxis,E_187__PRESENT,-0.1973201483488083,negative
+Anemia,E_146__PRESENT,1.1209862232208252,positive
+Anemia,E_24__PRESENT,1.0731481313705444,positive
+Anemia,E_208__PRESENT,1.0281490087509155,positive
+Anemia,E_113__PRESENT,1.0009490251541138,positive
+Anemia,E_26__PRESENT,0.9967547059059143,positive
+Anemia,E_7__PRESENT,0.9785979390144348,positive
+Anemia,E_88__PRESENT,0.8444976210594177,positive
+Anemia,E_179__PRESENT,0.8297189474105835,positive
+Anemia,E_154__PRESENT,0.8194286823272705,positive
+Anemia,E_140__PRESENT,0.8146495223045349,positive
+Anemia,E_204__VALUE__V_10,-0.563523530960083,negative
+Anemia,E_201__PRESENT,-0.40000683069229126,negative
+Anemia,E_54__VALUE__V_192,-0.33589455485343933,negative
+Anemia,E_79__PRESENT,-0.31900784373283386,negative
+Anemia,E_91__PRESENT,-0.31701505184173584,negative
+Anemia,E_54__VALUE__V_179,-0.2818625569343567,negative
+Anemia,E_155__PRESENT,-0.2773670256137848,negative
+Anemia,E_181__PRESENT,-0.23979251086711884,negative
+Anemia,E_152__OBSERVED,-0.20568664371967316,negative
+Anemia,E_54__VALUE__V_181,-0.2000882625579834,negative
+Atrial fibrillation,E_164__PRESENT,1.5209896564483643,positive
+Atrial fibrillation,E_22__PRESENT,1.4127345085144043,positive
+Atrial fibrillation,E_31__PRESENT,1.4098769426345825,positive
+Atrial fibrillation,E_19__PRESENT,1.3602890968322754,positive
+Atrial fibrillation,E_76__PRESENT,1.3539084196090698,positive
+Atrial fibrillation,E_104__PRESENT,1.3311212062835693,positive
+Atrial fibrillation,E_155__PRESENT,1.3245874643325806,positive
+Atrial fibrillation,E_105__PRESENT,1.2696664333343506,positive
+Atrial fibrillation,E_139__PRESENT,1.2330931425094604,positive
+Atrial fibrillation,E_70__PRESENT,1.0375908613204956,positive
+Atrial fibrillation,E_201__PRESENT,-0.4892980754375458,negative
+Atrial fibrillation,E_54__OBSERVED,-0.4609808027744293,negative
+Atrial fibrillation,E_59__OBSERVED,-0.4609808027744293,negative
+Atrial fibrillation,E_58__OBSERVED,-0.4609808027744293,negative
+Atrial fibrillation,E_56__OBSERVED,-0.4609808027744293,negative
+Atrial fibrillation,E_55__OBSERVED,-0.4609808027744293,negative
+Atrial fibrillation,E_57__OBSERVED,-0.4609808027744293,negative
+Atrial fibrillation,E_53__PRESENT,-0.4397047162055969,negative
+Atrial fibrillation,E_124__PRESENT,-0.28424566984176636,negative
+Atrial fibrillation,E_57__VALUE__V_123,-0.2813628315925598,negative
+Boerhaave,E_211__PRESENT,1.1975196599960327,positive
+Boerhaave,E_57__VALUE__V_127,1.0138983726501465,positive
+Boerhaave,E_148__PRESENT,1.0032740831375122,positive
+Boerhaave,E_210__PRESENT,0.956632673740387,positive
+Boerhaave,E_57__VALUE__V_128,0.9526644945144653,positive
+Boerhaave,E_54__VALUE__V_193,0.9377117156982422,positive
+Boerhaave,E_54__VALUE__V_71,0.9154177904129028,positive
+Boerhaave,E_54__VALUE__V_191,0.8957329988479614,positive
+Boerhaave,E_54__VALUE__V_112,0.870738685131073,positive
+Boerhaave,E_55__VALUE__V_187,0.8644035458564758,positive
+Boerhaave,E_57__VALUE__V_123,-0.6507955193519592,negative
+Boerhaave,E_201__PRESENT,-0.43495944142341614,negative
+Boerhaave,E_79__PRESENT,-0.40307679772377014,negative
+Boerhaave,E_54__VALUE__V_192,-0.3735152781009674,negative
+Boerhaave,E_54__VALUE__V_161,-0.33688804507255554,negative
+Boerhaave,E_55__VALUE__V_159,-0.32944855093955994,negative
+Boerhaave,E_55__VALUE__V_160,-0.3159894645214081,negative
+Boerhaave,E_55__VALUE__V_55,-0.24970796704292297,negative
+Boerhaave,E_124__PRESENT,-0.24359330534934998,negative
+Boerhaave,E_55__VALUE__V_56,-0.23528926074504852,negative
+Bronchiectasis,E_77__PRESENT,1.997618556022644,positive
+Bronchiectasis,E_18__PRESENT,1.8995311260223389,positive
+Bronchiectasis,E_227__PRESENT,1.7353097200393677,positive
+Bronchiectasis,E_47__PRESENT,1.6953321695327759,positive
+Bronchiectasis,E_20__PRESENT,1.6045222282409668,positive
+Bronchiectasis,E_118__PRESENT,1.5191221237182617,positive
+Bronchiectasis,E_123__PRESENT,1.36753511428833,positive
+Bronchiectasis,E_45__PRESENT,1.2219661474227905,positive
+Bronchiectasis,E_124__PRESENT,1.045780897140503,positive
+Bronchiectasis,E_201__PRESENT,0.7876923680305481,positive
+Bronchiectasis,E_79__PRESENT,-0.540672242641449,negative
+Bronchiectasis,E_214__PRESENT,-0.48264604806900024,negative
+Bronchiectasis,E_57__OBSERVED,-0.4585712254047394,negative
+Bronchiectasis,E_58__OBSERVED,-0.4585712254047394,negative
+Bronchiectasis,E_54__OBSERVED,-0.4585712254047394,negative
+Bronchiectasis,E_55__OBSERVED,-0.4585712254047394,negative
+Bronchiectasis,E_56__OBSERVED,-0.4585712254047394,negative
+Bronchiectasis,E_59__OBSERVED,-0.4585712254047394,negative
+Bronchiectasis,E_53__PRESENT,-0.4353354871273041,negative
+Bronchiectasis,E_125__PRESENT,-0.4226430654525757,negative
+Bronchiolitis,E_181__PRESENT,1.8810948133468628,positive
+Bronchiolitis,E_91__PRESENT,1.821760654449463,positive
+Bronchiolitis,E_23__PRESENT,1.8006961345672607,positive
+Bronchiolitis,E_32__PRESENT,1.7850465774536133,positive
+Bronchiolitis,E_66__PRESENT,1.3553072214126587,positive
+Bronchiolitis,E_183__PRESENT,1.1307448148727417,positive
+Bronchiolitis,E_201__PRESENT,1.1248785257339478,positive
+Bronchiolitis,E_48__PRESENT,1.0898089408874512,positive
+Bronchiolitis,E_142__PRESENT,1.0364675521850586,positive
+Bronchiolitis,E_209__PRESENT,0.9449203014373779,positive
+Bronchiolitis,AGE,-1.4263741970062256,negative
+Bronchiolitis,E_194__PRESENT,-0.461256206035614,negative
+Bronchiolitis,E_4__PRESENT,-0.46073880791664124,negative
+Bronchiolitis,E_190__PRESENT,-0.35706791281700134,negative
+Bronchiolitis,E_55__OBSERVED,-0.33493664860725403,negative
+Bronchiolitis,E_59__OBSERVED,-0.33493664860725403,negative
+Bronchiolitis,E_54__OBSERVED,-0.33493664860725403,negative
+Bronchiolitis,E_58__OBSERVED,-0.33493664860725403,negative
+Bronchiolitis,E_57__OBSERVED,-0.33493664860725403,negative
+Bronchiolitis,E_56__OBSERVED,-0.33493664860725403,negative
+Bronchitis,E_123__PRESENT,1.6753437519073486,positive
+Bronchitis,E_77__PRESENT,1.6138241291046143,positive
+Bronchitis,E_54__VALUE__V_181,1.3147435188293457,positive
+Bronchitis,E_219__PRESENT,1.2675389051437378,positive
+Bronchitis,E_214__PRESENT,1.2012825012207031,positive
+Bronchitis,E_201__PRESENT,1.1165472269058228,positive
+Bronchitis,E_97__PRESENT,1.0087275505065918,positive
+Bronchitis,E_55__VALUE__V_170,0.8218769431114197,positive
+Bronchitis,E_209__PRESENT,0.8145961761474609,positive
+Bronchitis,E_55__VALUE__V_148,0.8050236701965332,positive
+Bronchitis,E_54__VALUE__V_179,-0.7230467200279236,negative
+Bronchitis,E_54__VALUE__V_192,-0.5140817165374756,negative
+Bronchitis,E_48__PRESENT,-0.3833542466163635,negative
+Bronchitis,E_220__PRESENT,-0.34211868047714233,negative
+Bronchitis,E_204__OBSERVED,-0.34055593609809875,negative
+Bronchitis,E_49__PRESENT,-0.3397042155265808,negative
+Bronchitis,E_45__PRESENT,-0.33868128061294556,negative
+Bronchitis,E_56__VALUE__7,-0.3358614146709442,negative
+Bronchitis,E_124__PRESENT,-0.33319830894470215,negative
+Bronchitis,E_56__VALUE__6,-0.3267647325992584,negative
+Bronchospasm / acute asthma exacerbation,E_214__PRESENT,1.764657735824585,positive
+Bronchospasm / acute asthma exacerbation,E_46__PRESENT,1.620285153388977,positive
+Bronchospasm / acute asthma exacerbation,E_119__PRESENT,1.5958338975906372,positive
+Bronchospasm / acute asthma exacerbation,E_124__PRESENT,1.555536150932312,positive
+Bronchospasm / acute asthma exacerbation,E_101__PRESENT,1.5377788543701172,positive
+Bronchospasm / acute asthma exacerbation,E_116__PRESENT,1.430252194404602,positive
+Bronchospasm / acute asthma exacerbation,E_226__PRESENT,1.2594648599624634,positive
+Bronchospasm / acute asthma exacerbation,E_87__PRESENT,1.1785006523132324,positive
+Bronchospasm / acute asthma exacerbation,E_222__PRESENT,1.139431118965149,positive
+Bronchospasm / acute asthma exacerbation,E_207__PRESENT,1.0737642049789429,positive
+Bronchospasm / acute asthma exacerbation,E_181__PRESENT,-0.5398056507110596,negative
+Bronchospasm / acute asthma exacerbation,E_54__OBSERVED,-0.3924267590045929,negative
+Bronchospasm / acute asthma exacerbation,E_58__OBSERVED,-0.3924267590045929,negative
+Bronchospasm / acute asthma exacerbation,E_55__OBSERVED,-0.3924267590045929,negative
+Bronchospasm / acute asthma exacerbation,E_56__OBSERVED,-0.3924267590045929,negative
+Bronchospasm / acute asthma exacerbation,E_59__OBSERVED,-0.3924267590045929,negative
+Bronchospasm / acute asthma exacerbation,E_57__OBSERVED,-0.3924267590045929,negative
+Bronchospasm / acute asthma exacerbation,E_53__PRESENT,-0.3780587315559387,negative
+Bronchospasm / acute asthma exacerbation,E_194__PRESENT,-0.36811503767967224,negative
+Bronchospasm / acute asthma exacerbation,E_79__PRESENT,-0.35625848174095154,negative
+Chagas,E_152__VALUE__V_123,1.6146230697631836,positive
+Chagas,E_152__OBSERVED,1.482181191444397,positive
+Chagas,E_175__PRESENT,0.8821702003479004,positive
+Chagas,E_55__VALUE__V_38,0.8820783495903015,positive
+Chagas,E_174__PRESENT,0.8585124015808105,positive
+Chagas,E_55__VALUE__V_26,0.836270272731781,positive
+Chagas,E_51__PRESENT,0.8193963170051575,positive
+Chagas,E_54__VALUE__V_184,0.7591785788536072,positive
+Chagas,E_55__VALUE__V_124,0.7469171285629272,positive
+Chagas,E_54__VALUE__V_182,0.7238993644714355,positive
+Chagas,E_201__PRESENT,-0.4621014893054962,negative
+Chagas,E_79__PRESENT,-0.3484756648540497,negative
+Chagas,E_181__PRESENT,-0.3152906596660614,negative
+Chagas,E_54__VALUE__V_179,-0.3103770315647125,negative
+Chagas,E_204__VALUE__V_10,-0.20470476150512695,negative
+Chagas,E_55__VALUE__V_29,-0.20453397929668427,negative
+Chagas,E_155__PRESENT,-0.2037746012210846,negative
+Chagas,E_132__OBSERVED,-0.1907811015844345,negative
+Chagas,E_136__OBSERVED,-0.1907811015844345,negative
+Chagas,E_135__OBSERVED,-0.1907811015844345,negative
+Chronic rhinosinusitis,E_56__VALUE__1,1.527746319770813,positive
+Chronic rhinosinusitis,E_55__VALUE__V_166,1.493155598640442,positive
+Chronic rhinosinusitis,E_55__VALUE__V_108,1.1080329418182373,positive
+Chronic rhinosinusitis,E_55__VALUE__V_122,1.0594019889831543,positive
+Chronic rhinosinusitis,E_55__VALUE__V_167,1.0146207809448242,positive
+Chronic rhinosinusitis,E_55__VALUE__V_32,0.9996224641799927,positive
+Chronic rhinosinusitis,E_55__VALUE__V_109,0.9540292620658875,positive
+Chronic rhinosinusitis,E_226__PRESENT,0.8931623101234436,positive
+Chronic rhinosinusitis,E_120__PRESENT,0.8735913634300232,positive
+Chronic rhinosinusitis,E_121__PRESENT,0.792765736579895,positive
+Chronic rhinosinusitis,E_209__PRESENT,-2.555830478668213,negative
+Chronic rhinosinusitis,E_91__PRESENT,-2.3780293464660645,negative
+Chronic rhinosinusitis,E_56__VALUE__7,-1.667393445968628,negative
+Chronic rhinosinusitis,E_56__VALUE__8,-1.5633704662322998,negative
+Chronic rhinosinusitis,E_59__VALUE__6,-1.4057427644729614,negative
+Chronic rhinosinusitis,E_59__VALUE__5,-1.3329756259918213,negative
+Chronic rhinosinusitis,E_57__VALUE__V_123,-0.5656390190124512,negative
+Chronic rhinosinusitis,E_204__VALUE__V_10,-0.4917263388633728,negative
+Chronic rhinosinusitis,E_66__PRESENT,-0.4426140785217285,negative
+Chronic rhinosinusitis,E_204__OBSERVED,-0.32610976696014404,negative
+Cluster headache,E_25__PRESENT,1.2118799686431885,positive
+Cluster headache,E_55__VALUE__V_126,1.0971277952194214,positive
+Cluster headache,E_184__PRESENT,1.0759813785552979,positive
+Cluster headache,E_55__VALUE__V_125,1.0023407936096191,positive
+Cluster headache,E_55__VALUE__V_108,0.9858506917953491,positive
+Cluster headache,E_54__VALUE__V_112,0.9500436186790466,positive
+Cluster headache,E_55__VALUE__V_109,0.9400508999824524,positive
+Cluster headache,E_54__VALUE__V_191,0.9165164232254028,positive
+Cluster headache,E_54__VALUE__V_180,0.8774560689926147,positive
+Cluster headache,E_55__VALUE__V_89,0.8167921900749207,positive
+Cluster headache,E_66__PRESENT,-0.6377698183059692,negative
+Cluster headache,E_201__PRESENT,-0.5064228773117065,negative
+Cluster headache,E_79__PRESENT,-0.38150396943092346,negative
+Cluster headache,E_54__VALUE__V_161,-0.3768599331378937,negative
+Cluster headache,E_91__PRESENT,-0.3250354826450348,negative
+Cluster headache,E_124__PRESENT,-0.2543077766895294,negative
+Cluster headache,E_54__VALUE__V_181,-0.23864126205444336,negative
+Cluster headache,E_55__VALUE__V_29,-0.23189419507980347,negative
+Cluster headache,E_55__VALUE__V_101,-0.21505717933177948,negative
+Cluster headache,E_55__VALUE__V_159,-0.20437762141227722,negative
+Croup,E_4__PRESENT,2.5672106742858887,positive
+Croup,E_219__PRESENT,2.4453036785125732,positive
+Croup,E_202__PRESENT,2.332789659500122,positive
+Croup,E_194__PRESENT,1.983473539352417,positive
+Croup,E_190__PRESENT,1.8030062913894653,positive
+Croup,E_181__PRESENT,1.5054250955581665,positive
+Croup,E_204__VALUE__V_10,1.077121615409851,positive
+Croup,E_204__OBSERVED,1.0407553911209106,positive
+Croup,E_209__PRESENT,1.0149695873260498,positive
+Croup,E_91__PRESENT,0.9171531200408936,positive
+Croup,AGE,-1.049955129623413,negative
+Croup,E_201__PRESENT,-0.9206028580665588,negative
+Croup,E_142__PRESENT,-0.4596485495567322,negative
+Croup,E_124__PRESENT,-0.4186011552810669,negative
+Croup,E_23__PRESENT,-0.3733050525188446,negative
+Croup,E_32__PRESENT,-0.3631155490875244,negative
+Croup,E_58__OBSERVED,-0.36291468143463135,negative
+Croup,E_59__OBSERVED,-0.36291468143463135,negative
+Croup,E_57__OBSERVED,-0.36291468143463135,negative
+Croup,E_56__OBSERVED,-0.36291468143463135,negative
+Ebola,E_204__VALUE__V_1,2.058781623840332,positive
+Ebola,E_73__PRESENT,1.6933757066726685,positive
+Ebola,E_51__PRESENT,1.6457762718200684,positive
+Ebola,E_178__PRESENT,1.6366833448410034,positive
+Ebola,E_41__PRESENT,1.2791146039962769,positive
+Ebola,E_201__PRESENT,1.0558720827102661,positive
+Ebola,E_97__PRESENT,0.9703708291053772,positive
+Ebola,E_39__PRESENT,0.8981183767318726,positive
+Ebola,AGE,0.7039605975151062,positive
+Ebola,E_89__PRESENT,0.6795109510421753,positive
+Ebola,E_204__VALUE__V_10,-1.3353650569915771,negative
+Ebola,E_55__OBSERVED,-0.3989066779613495,negative
+Ebola,E_54__OBSERVED,-0.3989066779613495,negative
+Ebola,E_59__OBSERVED,-0.3989066779613495,negative
+Ebola,E_58__OBSERVED,-0.3989066779613495,negative
+Ebola,E_56__OBSERVED,-0.3989066779613495,negative
+Ebola,E_57__OBSERVED,-0.3989066779613495,negative
+Ebola,E_53__PRESENT,-0.38802531361579895,negative
+Ebola,E_57__VALUE__V_123,-0.28236010670661926,negative
+Ebola,E_124__PRESENT,-0.2674427926540375,negative
+Epiglottitis,E_65__PRESENT,1.0601900815963745,positive
+Epiglottitis,E_212__PRESENT,1.047574520111084,positive
+Epiglottitis,E_55__VALUE__V_26,1.0329710245132446,positive
+Epiglottitis,E_190__PRESENT,1.0076251029968262,positive
+Epiglottitis,E_194__PRESENT,0.9970954060554504,positive
+Epiglottitis,E_55__VALUE__V_148,0.9959840774536133,positive
+Epiglottitis,E_55__VALUE__V_21,0.9668763875961304,positive
+Epiglottitis,E_55__VALUE__V_20,0.9497842192649841,positive
+Epiglottitis,E_54__VALUE__V_179,0.9331045150756836,positive
+Epiglottitis,E_55__VALUE__V_137,0.9001498222351074,positive
+Epiglottitis,E_201__PRESENT,-0.48826903104782104,negative
+Epiglottitis,E_54__VALUE__V_161,-0.4623142182826996,negative
+Epiglottitis,AGE,-0.41576600074768066,negative
+Epiglottitis,E_79__PRESENT,-0.39368119835853577,negative
+Epiglottitis,E_54__VALUE__V_181,-0.3216778635978699,negative
+Epiglottitis,E_181__PRESENT,-0.3044102191925049,negative
+Epiglottitis,E_55__VALUE__V_29,-0.20983871817588806,negative
+Epiglottitis,E_55__VALUE__V_159,-0.20078761875629425,negative
+Epiglottitis,E_55__VALUE__V_101,-0.19287091493606567,negative
+Epiglottitis,E_55__VALUE__V_160,-0.1903851479291916,negative
+GERD,E_215__PRESENT,1.1812629699707031,positive
+GERD,E_173__PRESENT,1.104563593864441,positive
+GERD,E_98__PRESENT,1.0086735486984253,positive
+GERD,E_57__VALUE__V_101,0.9976897835731506,positive
+GERD,E_57__VALUE__V_29,0.9595217704772949,positive
+GERD,E_217__PRESENT,0.8944883942604065,positive
+GERD,E_54__VALUE__V_180,0.8504006266593933,positive
+GERD,E_54__VALUE__V_193,0.8225300312042236,positive
+GERD,E_124__PRESENT,0.8199933767318726,positive
+GERD,E_55__VALUE__V_197,0.8096956610679626,positive
+GERD,E_66__PRESENT,-0.7104211449623108,negative
+GERD,E_57__VALUE__V_123,-0.495411217212677,negative
+GERD,E_54__VALUE__V_192,-0.3351593315601349,negative
+GERD,E_91__PRESENT,-0.29580530524253845,negative
+GERD,E_181__PRESENT,-0.2749188542366028,negative
+GERD,E_55__VALUE__V_159,-0.23861992359161377,negative
+GERD,E_55__VALUE__V_160,-0.23119544982910156,negative
+GERD,E_57__VALUE__V_39,-0.22505280375480652,negative
+GERD,E_148__PRESENT,-0.22421157360076904,negative
+GERD,E_55__VALUE__V_55,-0.19848324358463287,negative
+Guillain-Barré syndrome,E_157__PRESENT,1.961613655090332,positive
+Guillain-Barré syndrome,E_0__PRESENT,1.8979774713516235,positive
+Guillain-Barré syndrome,E_83__PRESENT,1.8898522853851318,positive
+Guillain-Barré syndrome,E_84__PRESENT,1.880648136138916,positive
+Guillain-Barré syndrome,E_93__PRESENT,1.7274501323699951,positive
+Guillain-Barré syndrome,E_156__PRESENT,1.6561949253082275,positive
+Guillain-Barré syndrome,E_177__PRESENT,1.5515137910842896,positive
+Guillain-Barré syndrome,E_176__PRESENT,1.5103858709335327,positive
+Guillain-Barré syndrome,E_204__VALUE__V_10,0.8649163842201233,positive
+Guillain-Barré syndrome,E_204__OBSERVED,0.764658510684967,positive
+Guillain-Barré syndrome,E_201__PRESENT,-0.666126012802124,negative
+Guillain-Barré syndrome,E_58__OBSERVED,-0.4760780930519104,negative
+Guillain-Barré syndrome,E_55__OBSERVED,-0.4760780930519104,negative
+Guillain-Barré syndrome,E_54__OBSERVED,-0.4760780930519104,negative
+Guillain-Barré syndrome,E_59__OBSERVED,-0.4760780930519104,negative
+Guillain-Barré syndrome,E_56__OBSERVED,-0.4760780930519104,negative
+Guillain-Barré syndrome,E_57__OBSERVED,-0.4760780930519104,negative
+Guillain-Barré syndrome,E_53__PRESENT,-0.4574556052684784,negative
+Guillain-Barré syndrome,E_172__PRESENT,-0.45472511649131775,negative
+Guillain-Barré syndrome,E_124__PRESENT,-0.4315520226955414,negative
+HIV (initial infection),E_130__VALUE__V_138,0.866245687007904,positive
+HIV (initial infection),E_133__VALUE__V_110,0.7181209325790405,positive
+HIV (initial infection),E_133__VALUE__V_95,0.7083759903907776,positive
+HIV (initial infection),E_136__VALUE__0,0.6877304315567017,positive
+HIV (initial infection),E_133__VALUE__V_91,0.6844849586486816,positive
+HIV (initial infection),E_133__VALUE__V_96,0.6838305592536926,positive
+HIV (initial infection),E_133__VALUE__V_90,0.6832951307296753,positive
+HIV (initial infection),E_115__PRESENT,0.6449123620986938,positive
+HIV (initial infection),E_27__PRESENT,0.6419124007225037,positive
+HIV (initial infection),E_189__PRESENT,0.6339330673217773,positive
+HIV (initial infection),E_66__PRESENT,-0.42674314975738525,negative
+HIV (initial infection),AGE,-0.38933515548706055,negative
+HIV (initial infection),E_201__PRESENT,-0.3861635625362396,negative
+HIV (initial infection),E_79__PRESENT,-0.33542361855506897,negative
+HIV (initial infection),E_204__OBSERVED,-0.29259878396987915,negative
+HIV (initial infection),E_204__VALUE__V_10,-0.26482266187667847,negative
+HIV (initial infection),E_54__VALUE__V_183,-0.2452639490365982,negative
+HIV (initial infection),E_181__PRESENT,-0.2407541573047638,negative
+HIV (initial infection),E_130__VALUE__V_156,-0.22711899876594543,negative
+HIV (initial infection),E_54__VALUE__V_192,-0.22633755207061768,negative
+Influenza,E_55__VALUE__V_53,0.8178747296333313,positive
+Influenza,E_130__VALUE__V_156,0.7585800290107727,positive
+Influenza,E_88__PRESENT,0.7418472766876221,positive
+Influenza,E_55__VALUE__V_54,0.7311766743659973,positive
+Influenza,E_94__PRESENT,0.7017675638198853,positive
+Influenza,E_54__VALUE__V_198,0.6980811953544617,positive
+Influenza,E_55__VALUE__V_89,0.6784104108810425,positive
+Influenza,E_55__VALUE__V_26,0.6679741740226746,positive
+Influenza,E_161__PRESENT,0.6583237648010254,positive
+Influenza,E_54__VALUE__V_183,0.6507576704025269,positive
+Influenza,E_66__PRESENT,-0.5555992126464844,negative
+Influenza,AGE,-0.42227911949157715,negative
+Influenza,E_204__OBSERVED,-0.33781421184539795,negative
+Influenza,E_54__VALUE__V_192,-0.3187290132045746,negative
+Influenza,E_130__VALUE__V_138,-0.28515785932540894,negative
+Influenza,E_148__PRESENT,-0.26580101251602173,negative
+Influenza,E_204__VALUE__V_10,-0.25334110856056213,negative
+Influenza,E_51__PRESENT,-0.2486688494682312,negative
+Influenza,E_54__VALUE__V_179,-0.21966247260570526,negative
+Influenza,E_54__VALUE__V_154,-0.20232795178890228,negative
+Inguinal hernia,E_54__VALUE__V_183,1.1145648956298828,positive
+Inguinal hernia,E_136__VALUE__0,0.8252681493759155,positive
+Inguinal hernia,E_55__VALUE__V_99,0.8044600486755371,positive
+Inguinal hernia,E_130__VALUE__V_138,0.7884413599967957,positive
+Inguinal hernia,E_55__VALUE__V_88,0.7594714760780334,positive
+Inguinal hernia,E_203__PRESENT,0.7514471411705017,positive
+Inguinal hernia,E_55__VALUE__V_87,0.7365561723709106,positive
+Inguinal hernia,E_221__PRESENT,0.7331334948539734,positive
+Inguinal hernia,E_160__PRESENT,0.7287887334823608,positive
+Inguinal hernia,E_30__PRESENT,0.7211631536483765,positive
+Inguinal hernia,E_66__PRESENT,-0.5435547232627869,negative
+Inguinal hernia,E_54__VALUE__V_161,-0.4399169981479645,negative
+Inguinal hernia,E_201__PRESENT,-0.3628138303756714,negative
+Inguinal hernia,E_79__PRESENT,-0.35659119486808777,negative
+Inguinal hernia,E_54__VALUE__V_192,-0.3350060284137726,negative
+Inguinal hernia,E_91__PRESENT,-0.2980617582798004,negative
+Inguinal hernia,AGE,-0.27967414259910583,negative
+Inguinal hernia,E_204__OBSERVED,-0.21318340301513672,negative
+Inguinal hernia,E_148__PRESENT,-0.21066446602344513,negative
+Inguinal hernia,E_130__VALUE__V_156,-0.20655730366706848,negative
+Larygospasm,E_194__PRESENT,3.9897239208221436,positive
+Larygospasm,E_125__PRESENT,1.5135328769683838,positive
+Larygospasm,E_116__PRESENT,1.4851620197296143,positive
+Larygospasm,E_222__PRESENT,1.4259883165359497,positive
+Larygospasm,E_79__PRESENT,1.3227282762527466,positive
+Larygospasm,E_124__PRESENT,1.0948820114135742,positive
+Larygospasm,E_204__OBSERVED,0.9702708721160889,positive
+Larygospasm,E_204__VALUE__V_10,0.852784276008606,positive
+Larygospasm,AGE,0.7954387664794922,positive
+Larygospasm,SEX_M,0.5125371217727661,positive
+Larygospasm,E_66__PRESENT,-1.3362013101577759,negative
+Larygospasm,E_201__PRESENT,-0.9102771282196045,negative
+Larygospasm,E_181__PRESENT,-0.5862012505531311,negative
+Larygospasm,E_55__OBSERVED,-0.5132260918617249,negative
+Larygospasm,E_56__OBSERVED,-0.5132260918617249,negative
+Larygospasm,E_57__OBSERVED,-0.5132260918617249,negative
+Larygospasm,E_59__OBSERVED,-0.5132260918617249,negative
+Larygospasm,E_54__OBSERVED,-0.5132260918617249,negative
+Larygospasm,E_58__OBSERVED,-0.5132260918617249,negative
+Larygospasm,E_219__PRESENT,-0.502794086933136,negative
+Localized edema,E_151__PRESENT,0.8642889261245728,positive
+Localized edema,E_152__OBSERVED,0.8204445242881775,positive
+Localized edema,E_152__VALUE__V_52,0.7402825355529785,positive
+Localized edema,E_152__VALUE__V_72,0.7273941040039062,positive
+Localized edema,E_152__VALUE__V_34,0.699908971786499,positive
+Localized edema,E_152__VALUE__V_51,0.6970188617706299,positive
+Localized edema,E_137__PRESENT,0.6598677039146423,positive
+Localized edema,E_152__VALUE__V_35,0.654309093952179,positive
+Localized edema,E_55__VALUE__V_51,0.6302310824394226,positive
+Localized edema,E_106__PRESENT,0.6212223172187805,positive
+Localized edema,E_66__PRESENT,-0.47028180956840515,negative
+Localized edema,E_201__PRESENT,-0.2974603772163391,negative
+Localized edema,AGE,-0.22639897465705872,negative
+Localized edema,E_79__PRESENT,-0.22399617731571198,negative
+Localized edema,E_91__PRESENT,-0.2147865742444992,negative
+Localized edema,E_54__VALUE__V_179,-0.18898716568946838,negative
+Localized edema,E_181__PRESENT,-0.18266808986663818,negative
+Localized edema,E_204__OBSERVED,-0.16691575944423676,negative
+Localized edema,E_55__VALUE__V_29,-0.14492277801036835,negative
+Localized edema,E_55__VALUE__V_159,-0.13683493435382843,negative
+Myasthenia gravis,E_65__PRESENT,2.044842004776001,positive
+Myasthenia gravis,E_52__PRESENT,1.99876868724823,positive
+Myasthenia gravis,E_63__PRESENT,1.8911912441253662,positive
+Myasthenia gravis,E_172__PRESENT,1.7342467308044434,positive
+Myasthenia gravis,E_38__PRESENT,1.7206497192382812,positive
+Myasthenia gravis,E_28__PRESENT,1.4992120265960693,positive
+Myasthenia gravis,E_84__PRESENT,1.4210402965545654,positive
+Myasthenia gravis,E_90__PRESENT,1.2059826850891113,positive
+Myasthenia gravis,E_176__PRESENT,1.1654486656188965,positive
+Myasthenia gravis,E_66__PRESENT,0.7852498292922974,positive
+Myasthenia gravis,E_201__PRESENT,-0.5412685871124268,negative
+Myasthenia gravis,E_55__OBSERVED,-0.4033396244049072,negative
+Myasthenia gravis,E_58__OBSERVED,-0.4033396244049072,negative
+Myasthenia gravis,E_54__OBSERVED,-0.4033396244049072,negative
+Myasthenia gravis,E_59__OBSERVED,-0.4033396244049072,negative
+Myasthenia gravis,E_57__OBSERVED,-0.4033396244049072,negative
+Myasthenia gravis,E_56__OBSERVED,-0.4033396244049072,negative
+Myasthenia gravis,E_53__PRESENT,-0.3896014988422394,negative
+Myasthenia gravis,E_124__PRESENT,-0.3320750594139099,negative
+Myasthenia gravis,E_57__VALUE__V_123,-0.2783440351486206,negative
+Myocarditis,E_64__PRESENT,1.6343547105789185,positive
+Myocarditis,E_0__PRESENT,1.4404667615890503,positive
+Myocarditis,E_175__PRESENT,1.402755618095398,positive
+Myocarditis,E_217__PRESENT,1.2909024953842163,positive
+Myocarditis,E_57__VALUE__V_123,1.2783493995666504,positive
+Myocarditis,E_218__PRESENT,1.2117670774459839,positive
+Myocarditis,E_54__VALUE__V_179,1.065194010734558,positive
+Myocarditis,E_55__VALUE__V_55,0.9457407593727112,positive
+Myocarditis,E_155__PRESENT,0.9266144037246704,positive
+Myocarditis,E_55__VALUE__V_56,0.8978271484375,positive
+Myocarditis,E_220__PRESENT,-0.8691221475601196,negative
+Myocarditis,E_79__PRESENT,-0.8311992287635803,negative
+Myocarditis,E_54__VALUE__V_192,-0.8050544261932373,negative
+Myocarditis,E_201__PRESENT,-0.7381020188331604,negative
+Myocarditis,E_3__PRESENT,-0.5101983547210693,negative
+Myocarditis,E_55__VALUE__V_197,-0.48299458622932434,negative
+Myocarditis,E_123__PRESENT,-0.4712289273738861,negative
+Myocarditis,E_91__PRESENT,-0.44310319423675537,negative
+Myocarditis,E_57__VALUE__V_39,-0.43007320165634155,negative
+Myocarditis,E_57__VALUE__V_171,-0.3910299837589264,negative
+PSVT,E_155__PRESENT,2.016428232192993,positive
+PSVT,E_76__PRESENT,1.4092614650726318,positive
+PSVT,E_62__PRESENT,1.396782636642456,positive
+PSVT,E_16__PRESENT,1.3581287860870361,positive
+PSVT,E_60__PRESENT,1.3215627670288086,positive
+PSVT,E_82__PRESENT,1.2978934049606323,positive
+PSVT,E_213__PRESENT,1.2503619194030762,positive
+PSVT,E_35__PRESENT,1.1382378339767456,positive
+PSVT,E_57__VALUE__V_123,0.7243118286132812,positive
+PSVT,E_55__VALUE__V_25,0.4353274703025818,positive
+PSVT,E_54__VALUE__V_161,-0.5890192985534668,negative
+PSVT,E_201__PRESENT,-0.5631483197212219,negative
+PSVT,E_79__PRESENT,-0.4716765284538269,negative
+PSVT,E_91__PRESENT,-0.4125123918056488,negative
+PSVT,E_55__VALUE__V_29,-0.3548319637775421,negative
+PSVT,E_55__VALUE__V_159,-0.3407295048236847,negative
+PSVT,E_181__PRESENT,-0.3400142192840576,negative
+PSVT,E_55__VALUE__V_55,-0.3221368193626404,negative
+PSVT,E_217__PRESENT,-0.3185114860534668,negative
+PSVT,E_55__VALUE__V_56,-0.3164089024066925,negative
+Pancreatic neoplasm,E_188__PRESENT,1.041991949081421,positive
+Pancreatic neoplasm,E_223__PRESENT,0.9844912886619568,positive
+Pancreatic neoplasm,E_54__VALUE__V_182,0.8354036211967468,positive
+Pancreatic neoplasm,E_6__PRESENT,0.8262335658073425,positive
+Pancreatic neoplasm,E_130__VALUE__V_107,0.8028362989425659,positive
+Pancreatic neoplasm,E_133__VALUE__V_197,0.8017150163650513,positive
+Pancreatic neoplasm,E_55__VALUE__V_104,0.7420733571052551,positive
+Pancreatic neoplasm,E_162__PRESENT,0.6710464954376221,positive
+Pancreatic neoplasm,E_134__OBSERVED,0.6682242751121521,positive
+Pancreatic neoplasm,E_89__PRESENT,0.6644555330276489,positive
+Pancreatic neoplasm,E_66__PRESENT,-0.6721077561378479,negative
+Pancreatic neoplasm,E_54__VALUE__V_192,-0.4016852378845215,negative
+Pancreatic neoplasm,E_57__VALUE__V_123,-0.36157506704330444,negative
+Pancreatic neoplasm,E_91__PRESENT,-0.3065743148326874,negative
+Pancreatic neoplasm,E_204__OBSERVED,-0.2983018755912781,negative
+Pancreatic neoplasm,E_54__VALUE__V_183,-0.27812910079956055,negative
+Pancreatic neoplasm,E_130__VALUE__V_156,-0.24975842237472534,negative
+Pancreatic neoplasm,E_54__VALUE__V_181,-0.23262430727481842,negative
+Pancreatic neoplasm,E_54__VALUE__V_179,-0.22161716222763062,negative
+Pancreatic neoplasm,E_204__VALUE__V_10,-0.21883754432201385,negative
+Panic attack,E_157__PRESENT,1.07582688331604,positive
+Panic attack,E_80__PRESENT,0.941150426864624,positive
+Panic attack,E_111__PRESENT,0.9099344611167908,positive
+Panic attack,E_81__PRESENT,0.9040395617485046,positive
+Panic attack,E_54__VALUE__V_182,0.8788034319877625,positive
+Panic attack,E_171__PRESENT,0.8643674850463867,positive
+Panic attack,E_185__PRESENT,0.8395441770553589,positive
+Panic attack,E_138__PRESENT,0.816089391708374,positive
+Panic attack,E_16__PRESENT,0.7780564427375793,positive
+Panic attack,E_82__PRESENT,0.7751583456993103,positive
+Panic attack,E_201__PRESENT,-0.3662380278110504,negative
+Panic attack,E_54__VALUE__V_179,-0.3335362672805786,negative
+Panic attack,E_54__VALUE__V_161,-0.3097987771034241,negative
+Panic attack,E_79__PRESENT,-0.28715911507606506,negative
+Panic attack,E_91__PRESENT,-0.24836896359920502,negative
+Panic attack,E_204__OBSERVED,-0.22319121658802032,negative
+Panic attack,E_181__PRESENT,-0.2089129388332367,negative
+Panic attack,E_54__VALUE__V_181,-0.1741841584444046,negative
+Panic attack,E_55__VALUE__V_89,-0.16609793901443481,negative
+Panic attack,E_54__VALUE__V_154,-0.14031194150447845,negative
+Pericarditis,E_3__PRESENT,1.8132721185684204,positive
+Pericarditis,E_0__PRESENT,1.2275797128677368,positive
+Pericarditis,E_57__VALUE__V_171,1.2048221826553345,positive
+Pericarditis,E_57__VALUE__V_39,1.201046109199524,positive
+Pericarditis,E_217__PRESENT,1.1681407690048218,positive
+Pericarditis,E_57__VALUE__V_170,1.100651741027832,positive
+Pericarditis,E_54__VALUE__V_192,1.0370310544967651,positive
+Pericarditis,E_220__PRESENT,0.9874491095542908,positive
+Pericarditis,E_54__VALUE__V_179,0.9173945188522339,positive
+Pericarditis,E_155__PRESENT,0.8614271879196167,positive
+Pericarditis,E_57__VALUE__V_123,-0.9536789655685425,negative
+Pericarditis,E_55__VALUE__V_55,-0.5766065716743469,negative
+Pericarditis,E_55__VALUE__V_56,-0.5741166472434998,negative
+Pericarditis,E_201__PRESENT,-0.5096843838691711,negative
+Pericarditis,E_54__VALUE__V_161,-0.49507561326026917,negative
+Pericarditis,E_79__PRESENT,-0.4609532654285431,negative
+Pericarditis,E_218__PRESENT,-0.4204164147377014,negative
+Pericarditis,E_78__PRESENT,-0.37958407402038574,negative
+Pericarditis,E_54__VALUE__V_191,-0.31097912788391113,negative
+Pericarditis,E_54__VALUE__V_71,-0.28817877173423767,negative
+Pneumonia,E_131__VALUE__V_12,0.8907658457756042,positive
+Pneumonia,E_135__VALUE__V_10,0.8370116949081421,positive
+Pneumonia,E_130__VALUE__V_156,0.7315874695777893,positive
+Pneumonia,E_77__PRESENT,0.6650848388671875,positive
+Pneumonia,E_118__PRESENT,0.6313048005104065,positive
+Pneumonia,E_106__PRESENT,0.6250333189964294,positive
+Pneumonia,E_129__PRESENT,0.6060117483139038,positive
+Pneumonia,E_95__PRESENT,0.6021085977554321,positive
+Pneumonia,E_134__OBSERVED,0.5941413640975952,positive
+Pneumonia,E_123__PRESENT,0.5727722644805908,positive
+Pneumonia,AGE,-0.44104084372520447,negative
+Pneumonia,E_204__OBSERVED,-0.35473504662513733,negative
+Pneumonia,E_131__VALUE__V_10,-0.33574730157852173,negative
+Pneumonia,E_54__VALUE__V_161,-0.31670889258384705,negative
+Pneumonia,E_204__VALUE__V_10,-0.28771430253982544,negative
+Pneumonia,E_135__VALUE__V_12,-0.28195634484291077,negative
+Pneumonia,SEX_F,-0.19288420677185059,negative
+Pneumonia,SEX_M,-0.17691239714622498,negative
+Pneumonia,E_54__VALUE__V_183,-0.15880414843559265,negative
+Pneumonia,E_55__VALUE__V_89,-0.1577511578798294,negative
+Possible NSTEMI / STEMI,E_54__VALUE__V_196,1.5065627098083496,positive
+Possible NSTEMI / STEMI,E_54__VALUE__V_193,1.4785794019699097,positive
+Possible NSTEMI / STEMI,E_108__PRESENT,1.413580060005188,positive
+Possible NSTEMI / STEMI,E_2__PRESENT,1.283589243888855,positive
+Possible NSTEMI / STEMI,E_161__PRESENT,1.190474033355713,positive
+Possible NSTEMI / STEMI,E_54__VALUE__V_192,1.1834033727645874,positive
+Possible NSTEMI / STEMI,E_191__PRESENT,1.0609347820281982,positive
+Possible NSTEMI / STEMI,E_50__PRESENT,0.9863709807395935,positive
+Possible NSTEMI / STEMI,E_148__PRESENT,0.8395885229110718,positive
+Possible NSTEMI / STEMI,E_71__PRESENT,0.6922231912612915,positive
+Possible NSTEMI / STEMI,E_218__PRESENT,-1.0061461925506592,negative
+Possible NSTEMI / STEMI,E_54__VALUE__V_198,-0.9160577058792114,negative
+Possible NSTEMI / STEMI,E_78__PRESENT,-0.8500698208808899,negative
+Possible NSTEMI / STEMI,E_143__PRESENT,-0.7083572149276733,negative
+Possible NSTEMI / STEMI,E_57__VALUE__V_123,-0.4633393883705139,negative
+Possible NSTEMI / STEMI,E_13__PRESENT,-0.33552587032318115,negative
+Possible NSTEMI / STEMI,E_14__PRESENT,-0.3278365135192871,negative
+Possible NSTEMI / STEMI,E_59__VALUE__3,-0.31620028614997864,negative
+Possible NSTEMI / STEMI,E_56__VALUE__4,-0.3139512240886688,negative
+Possible NSTEMI / STEMI,E_201__PRESENT,-0.31219398975372314,negative
+Pulmonary embolism,E_196__PRESENT,1.0184636116027832,positive
+Pulmonary embolism,E_152__OBSERVED,0.9867032170295715,positive
+Pulmonary embolism,E_151__PRESENT,0.8246645927429199,positive
+Pulmonary embolism,E_57__VALUE__V_55,0.7686641216278076,positive
+Pulmonary embolism,E_57__VALUE__V_56,0.7607372999191284,positive
+Pulmonary embolism,E_57__VALUE__V_170,0.7523110508918762,positive
+Pulmonary embolism,E_55__VALUE__V_127,0.7167769074440002,positive
+Pulmonary embolism,E_55__VALUE__V_128,0.7134343981742859,positive
+Pulmonary embolism,E_57__VALUE__V_128,0.711945116519928,positive
+Pulmonary embolism,E_57__VALUE__V_127,0.7107844352722168,positive
+Pulmonary embolism,E_204__VALUE__V_10,-0.6042510867118835,negative
+Pulmonary embolism,E_57__VALUE__V_123,-0.5354108810424805,negative
+Pulmonary embolism,E_201__PRESENT,-0.3329780399799347,negative
+Pulmonary embolism,E_79__PRESENT,-0.24408631026744843,negative
+Pulmonary embolism,E_91__PRESENT,-0.19139410555362701,negative
+Pulmonary embolism,E_55__VALUE__V_29,-0.17108318209648132,negative
+Pulmonary embolism,E_181__PRESENT,-0.15957897901535034,negative
+Pulmonary embolism,E_78__PRESENT,-0.1549409031867981,negative
+Pulmonary embolism,E_124__PRESENT,-0.13558563590049744,negative
+Pulmonary embolism,E_218__PRESENT,-0.13425885140895844,negative
+Pulmonary neoplasm,E_191__PRESENT,1.3730764389038086,positive
+Pulmonary neoplasm,E_45__PRESENT,1.3430672883987427,positive
+Pulmonary neoplasm,E_162__PRESENT,1.3362007141113281,positive
+Pulmonary neoplasm,E_222__PRESENT,1.2508529424667358,positive
+Pulmonary neoplasm,E_79__PRESENT,1.1184983253479004,positive
+Pulmonary neoplasm,E_224__PRESENT,1.1118426322937012,positive
+Pulmonary neoplasm,E_55__VALUE__V_170,0.9844133257865906,positive
+Pulmonary neoplasm,E_89__PRESENT,0.9399567246437073,positive
+Pulmonary neoplasm,E_161__PRESENT,0.9392288327217102,positive
+Pulmonary neoplasm,E_55__VALUE__V_171,0.8568490147590637,positive
+Pulmonary neoplasm,E_91__PRESENT,-0.4655906558036804,negative
+Pulmonary neoplasm,E_181__PRESENT,-0.3861713111400604,negative
+Pulmonary neoplasm,E_54__VALUE__V_192,-0.35802599787712097,negative
+Pulmonary neoplasm,E_204__OBSERVED,-0.3458484411239624,negative
+Pulmonary neoplasm,E_54__VALUE__V_181,-0.33764442801475525,negative
+Pulmonary neoplasm,E_55__VALUE__V_29,-0.3166939914226532,negative
+Pulmonary neoplasm,E_55__VALUE__V_159,-0.31089839339256287,negative
+Pulmonary neoplasm,E_55__VALUE__V_55,-0.307330846786499,negative
+Pulmonary neoplasm,E_55__VALUE__V_101,-0.2930477261543274,negative
+Pulmonary neoplasm,E_55__VALUE__V_160,-0.28918009996414185,negative
+SLE,E_130__VALUE__V_157,0.9276711344718933,positive
+SLE,E_55__VALUE__V_35,0.7503042221069336,positive
+SLE,E_206__PRESENT,0.7330570220947266,positive
+SLE,E_55__VALUE__V_194,0.7035970091819763,positive
+SLE,E_55__VALUE__V_195,0.6993618011474609,positive
+SLE,E_102__PRESENT,0.6931270956993103,positive
+SLE,E_3__PRESENT,0.6472325921058655,positive
+SLE,E_131__VALUE__V_10,0.6395862102508545,positive
+SLE,E_55__VALUE__V_26,0.6302149891853333,positive
+SLE,E_55__VALUE__V_34,0.6220324039459229,positive
+SLE,E_134__OBSERVED,-0.6152244210243225,negative
+SLE,E_201__PRESENT,-0.3727377653121948,negative
+SLE,AGE,-0.3242431581020355,negative
+SLE,E_134__VALUE__0,-0.28057655692100525,negative
+SLE,E_91__PRESENT,-0.27366283535957336,negative
+SLE,E_204__VALUE__V_10,-0.25264281034469604,negative
+SLE,E_70__PRESENT,-0.24811714887619019,negative
+SLE,E_204__OBSERVED,-0.23317654430866241,negative
+SLE,E_181__PRESENT,-0.20436909794807434,negative
+SLE,E_54__VALUE__V_179,-0.19764959812164307,negative
+Sarcoidosis,E_134__VALUE__0,0.8301601409912109,positive
+Sarcoidosis,E_9__PRESENT,0.8252623677253723,positive
+Sarcoidosis,E_55__VALUE__V_63,0.734277606010437,positive
+Sarcoidosis,E_55__VALUE__V_67,0.7182809710502625,positive
+Sarcoidosis,E_43__PRESENT,0.7083006501197815,positive
+Sarcoidosis,E_74__PRESENT,0.7066596150398254,positive
+Sarcoidosis,E_54__VALUE__V_181,0.7028180956840515,positive
+Sarcoidosis,E_133__VALUE__V_123,0.7020832300186157,positive
+Sarcoidosis,E_130__VALUE__V_11,0.7020832300186157,positive
+Sarcoidosis,E_55__VALUE__V_68,0.6982418298721313,positive
+Sarcoidosis,E_79__PRESENT,-0.4309460520744324,negative
+Sarcoidosis,E_201__PRESENT,-0.4215473532676697,negative
+Sarcoidosis,AGE,-0.36629316210746765,negative
+Sarcoidosis,E_54__VALUE__V_183,-0.3249436616897583,negative
+Sarcoidosis,E_204__OBSERVED,-0.30738207697868347,negative
+Sarcoidosis,E_91__PRESENT,-0.2644241750240326,negative
+Sarcoidosis,E_89__PRESENT,-0.2632352113723755,negative
+Sarcoidosis,E_129__PRESENT,-0.25734421610832214,negative
+Sarcoidosis,E_204__VALUE__V_10,-0.23730134963989258,negative
+Sarcoidosis,E_135__VALUE__V_12,-0.22883427143096924,negative
+Scombroid food poisoning,E_92__PRESENT,1.0014381408691406,positive
+Scombroid food poisoning,E_187__PRESENT,0.9792342782020569,positive
+Scombroid food poisoning,E_130__VALUE__V_156,0.8318890929222107,positive
+Scombroid food poisoning,E_135__VALUE__V_12,0.7501105666160583,positive
+Scombroid food poisoning,E_129__PRESENT,0.7320062518119812,positive
+Scombroid food poisoning,E_134__OBSERVED,0.7211921215057373,positive
+Scombroid food poisoning,E_131__VALUE__V_10,0.7141329050064087,positive
+Scombroid food poisoning,E_130__OBSERVED,0.6960890293121338,positive
+Scombroid food poisoning,E_131__OBSERVED,0.6960890293121338,positive
+Scombroid food poisoning,E_135__OBSERVED,0.6960890293121338,positive
+Scombroid food poisoning,E_58__OBSERVED,-0.5218755602836609,negative
+Scombroid food poisoning,E_59__OBSERVED,-0.5218755602836609,negative
+Scombroid food poisoning,E_54__OBSERVED,-0.5218755602836609,negative
+Scombroid food poisoning,E_57__OBSERVED,-0.5218755602836609,negative
+Scombroid food poisoning,E_56__OBSERVED,-0.5218755602836609,negative
+Scombroid food poisoning,E_55__OBSERVED,-0.5218755602836609,negative
+Scombroid food poisoning,E_53__PRESENT,-0.5203973054885864,negative
+Scombroid food poisoning,E_57__VALUE__V_123,-0.45213785767555237,negative
+Scombroid food poisoning,E_201__PRESENT,-0.2685723900794983,negative
+Scombroid food poisoning,E_152__OBSERVED,-0.19176356494426727,negative
+Spontaneous pneumothorax,E_21__PRESENT,1.681382417678833,positive
+Spontaneous pneumothorax,E_220__PRESENT,1.6049201488494873,positive
+Spontaneous pneumothorax,E_165__PRESENT,1.3273062705993652,positive
+Spontaneous pneumothorax,E_54__VALUE__V_191,1.242607593536377,positive
+Spontaneous pneumothorax,E_54__VALUE__V_71,1.1780498027801514,positive
+Spontaneous pneumothorax,E_79__PRESENT,1.1274645328521729,positive
+Spontaneous pneumothorax,E_123__PRESENT,1.0689144134521484,positive
+Spontaneous pneumothorax,E_14__PRESENT,1.0587550401687622,positive
+Spontaneous pneumothorax,E_218__PRESENT,0.9190757274627686,positive
+Spontaneous pneumothorax,E_57__VALUE__V_123,0.8797461986541748,positive
+Spontaneous pneumothorax,E_201__PRESENT,-0.6296927332878113,negative
+Spontaneous pneumothorax,E_54__VALUE__V_161,-0.5334445238113403,negative
+Spontaneous pneumothorax,E_54__VALUE__V_192,-0.5244905352592468,negative
+Spontaneous pneumothorax,E_78__PRESENT,-0.38763365149497986,negative
+Spontaneous pneumothorax,E_155__PRESENT,-0.3519057631492615,negative
+Spontaneous pneumothorax,E_0__PRESENT,-0.3501214385032654,negative
+Spontaneous pneumothorax,E_217__PRESENT,-0.31934770941734314,negative
+Spontaneous pneumothorax,E_91__PRESENT,-0.2979061007499695,negative
+Spontaneous pneumothorax,E_54__VALUE__V_112,-0.288775771856308,negative
+Spontaneous pneumothorax,E_55__VALUE__V_197,-0.27820315957069397,negative
+Spontaneous rib fracture,E_216__PRESENT,1.6582529544830322,positive
+Spontaneous rib fracture,E_203__PRESENT,1.2446768283843994,positive
+Spontaneous rib fracture,E_220__PRESENT,1.1881023645401,positive
+Spontaneous rib fracture,E_37__PRESENT,1.0586634874343872,positive
+Spontaneous rib fracture,E_153__PRESENT,1.0575553178787231,positive
+Spontaneous rib fracture,E_54__VALUE__V_112,0.9636939167976379,positive
+Spontaneous rib fracture,E_54__VALUE__V_71,0.943671464920044,positive
+Spontaneous rib fracture,E_55__VALUE__V_171,0.8922585844993591,positive
+Spontaneous rib fracture,E_55__VALUE__V_170,0.8865484595298767,positive
+Spontaneous rib fracture,E_57__VALUE__V_171,0.8251770734786987,positive
+Spontaneous rib fracture,E_57__VALUE__V_123,-0.538503110408783,negative
+Spontaneous rib fracture,E_79__PRESENT,-0.4093324542045593,negative
+Spontaneous rib fracture,E_54__VALUE__V_161,-0.3326210379600525,negative
+Spontaneous rib fracture,E_91__PRESENT,-0.24904747307300568,negative
+Spontaneous rib fracture,E_181__PRESENT,-0.233232319355011,negative
+Spontaneous rib fracture,E_55__VALUE__V_197,-0.22467170655727386,negative
+Spontaneous rib fracture,E_152__OBSERVED,-0.22310587763786316,negative
+Spontaneous rib fracture,E_66__PRESENT,-0.22121410071849823,negative
+Spontaneous rib fracture,E_204__OBSERVED,-0.21929025650024414,negative
+Spontaneous rib fracture,E_57__VALUE__V_39,-0.2190190702676773,negative
+Stable angina,E_218__PRESENT,1.0688940286636353,positive
+Stable angina,E_143__PRESENT,1.0127723217010498,positive
+Stable angina,E_54__VALUE__V_198,0.8674944639205933,positive
+Stable angina,E_56__VALUE__3,0.8320026993751526,positive
+Stable angina,E_225__PRESENT,0.8115845322608948,positive
+Stable angina,E_57__VALUE__V_194,0.7966670393943787,positive
+Stable angina,E_105__PRESENT,0.7456668615341187,positive
+Stable angina,E_57__VALUE__V_39,0.7324995398521423,positive
+Stable angina,E_78__PRESENT,0.7248432040214539,positive
+Stable angina,E_57__VALUE__V_33,0.648479700088501,positive
+Stable angina,E_13__PRESENT,-2.4554879665374756,negative
+Stable angina,E_148__PRESENT,-2.373539686203003,negative
+Stable angina,E_50__PRESENT,-2.3425843715667725,negative
+Stable angina,E_14__PRESENT,-2.3379948139190674,negative
+Stable angina,E_56__VALUE__10,-0.9954630732536316,negative
+Stable angina,E_54__VALUE__V_192,-0.6379141807556152,negative
+Stable angina,E_57__VALUE__V_123,-0.5941048264503479,negative
+Stable angina,E_54__VALUE__V_193,-0.5022539496421814,negative
+Stable angina,E_54__VALUE__V_196,-0.43969273567199707,negative
+Stable angina,E_2__PRESENT,-0.43305495381355286,negative
+Tuberculosis,E_201__PRESENT,1.9775242805480957,positive
+Tuberculosis,E_45__PRESENT,1.7094727754592896,positive
+Tuberculosis,E_69__PRESENT,1.6322904825210571,positive
+Tuberculosis,E_2__PRESENT,1.5179213285446167,positive
+Tuberculosis,E_208__PRESENT,1.4997450113296509,positive
+Tuberculosis,E_61__PRESENT,1.4106342792510986,positive
+Tuberculosis,E_44__PRESENT,1.3856959342956543,positive
+Tuberculosis,E_78__PRESENT,1.3736099004745483,positive
+Tuberculosis,E_162__PRESENT,1.3037265539169312,positive
+Tuberculosis,E_91__PRESENT,1.2094788551330566,positive
+Tuberculosis,E_124__PRESENT,-0.5541658401489258,negative
+Tuberculosis,E_58__OBSERVED,-0.506566047668457,negative
+Tuberculosis,E_54__OBSERVED,-0.506566047668457,negative
+Tuberculosis,E_59__OBSERVED,-0.506566047668457,negative
+Tuberculosis,E_57__OBSERVED,-0.506566047668457,negative
+Tuberculosis,E_56__OBSERVED,-0.506566047668457,negative
+Tuberculosis,E_55__OBSERVED,-0.506566047668457,negative
+Tuberculosis,E_181__PRESENT,-0.4898049235343933,negative
+Tuberculosis,E_53__PRESENT,-0.47912073135375977,negative
+Tuberculosis,E_57__VALUE__V_123,-0.3768087327480316,negative
+URTI,E_97__PRESENT,1.3289484977722168,positive
+URTI,E_48__PRESENT,1.1375442743301392,positive
+URTI,E_41__PRESENT,1.1102064847946167,positive
+URTI,E_222__PRESENT,1.107617974281311,positive
+URTI,E_50__PRESENT,1.0271726846694946,positive
+URTI,E_181__PRESENT,1.0168702602386475,positive
+URTI,E_54__VALUE__V_154,0.9994016289710999,positive
+URTI,E_49__PRESENT,0.973193883895874,positive
+URTI,E_144__PRESENT,0.9659371972084045,positive
+URTI,E_55__VALUE__V_109,0.8649749159812927,positive
+URTI,E_66__PRESENT,-0.749233067035675,negative
+URTI,E_54__VALUE__V_181,-0.4827846884727478,negative
+URTI,E_54__VALUE__V_192,-0.4566322863101959,negative
+URTI,E_55__VALUE__V_148,-0.33950260281562805,negative
+URTI,E_54__VALUE__V_179,-0.31910181045532227,negative
+URTI,E_136__OBSERVED,-0.25593098998069763,negative
+URTI,E_135__OBSERVED,-0.25593098998069763,negative
+URTI,E_133__OBSERVED,-0.25593098998069763,negative
+URTI,E_130__OBSERVED,-0.25593098998069763,negative
+URTI,E_131__OBSERVED,-0.25593098998069763,negative
+Unstable angina,E_13__PRESENT,3.291792631149292,positive
+Unstable angina,E_14__PRESENT,3.0674078464508057,positive
+Unstable angina,E_148__PRESENT,2.178727865219116,positive
+Unstable angina,E_50__PRESENT,2.0060436725616455,positive
+Unstable angina,E_54__VALUE__V_198,1.1914916038513184,positive
+Unstable angina,E_218__PRESENT,1.0061428546905518,positive
+Unstable angina,E_78__PRESENT,0.8396966457366943,positive
+Unstable angina,E_56__VALUE__10,0.8195474743843079,positive
+Unstable angina,E_143__PRESENT,0.8063462376594543,positive
+Unstable angina,E_225__PRESENT,0.7550040483474731,positive
+Unstable angina,E_56__VALUE__3,-0.7722691297531128,negative
+Unstable angina,E_54__VALUE__V_192,-0.6534030437469482,negative
+Unstable angina,E_54__VALUE__V_193,-0.5353518128395081,negative
+Unstable angina,E_54__VALUE__V_196,-0.5098230838775635,negative
+Unstable angina,E_108__PRESENT,-0.4839491546154022,negative
+Unstable angina,E_57__VALUE__V_123,-0.46580272912979126,negative
+Unstable angina,E_161__PRESENT,-0.4572097063064575,negative
+Unstable angina,E_2__PRESENT,-0.4410000145435333,negative
+Unstable angina,E_204__OBSERVED,-0.38472700119018555,negative
+Unstable angina,E_191__PRESENT,-0.3803410530090332,negative
+Viral pharyngitis,E_41__PRESENT,2.025477409362793,positive
+Viral pharyngitis,E_227__PRESENT,1.6558291912078857,positive
+Viral pharyngitis,E_45__PRESENT,1.4912083148956299,positive
+Viral pharyngitis,E_181__PRESENT,1.4247925281524658,positive
+Viral pharyngitis,E_55__VALUE__V_33,1.3772221803665161,positive
+Viral pharyngitis,E_55__VALUE__V_20,1.2768652439117432,positive
+Viral pharyngitis,E_54__VALUE__V_181,1.2402238845825195,positive
+Viral pharyngitis,E_55__VALUE__V_21,1.225976586341858,positive
+Viral pharyngitis,E_55__VALUE__V_148,1.1734983921051025,positive
+Viral pharyngitis,E_55__VALUE__V_137,1.1684447526931763,positive
+Viral pharyngitis,E_212__PRESENT,-1.376106858253479,negative
+Viral pharyngitis,E_116__PRESENT,-0.9200082421302795,negative
+Viral pharyngitis,E_66__PRESENT,-0.6452914476394653,negative
+Viral pharyngitis,E_55__VALUE__V_174,-0.5330600738525391,negative
+Viral pharyngitis,E_56__VALUE__2,-0.4757516086101532,negative
+Viral pharyngitis,E_58__VALUE__2,-0.46329545974731445,negative
+Viral pharyngitis,E_58__VALUE__3,-0.44369518756866455,negative
+Viral pharyngitis,E_56__VALUE__1,-0.411848783493042,negative
+Viral pharyngitis,E_54__VALUE__V_192,-0.3523429334163666,negative
+Viral pharyngitis,E_204__OBSERVED,-0.3082679808139801,negative
+Whooping cough,E_166__PRESENT,2.873263359069824,positive
+Whooping cough,E_209__PRESENT,2.459872007369995,positive
+Whooping cough,E_203__PRESENT,1.6381131410598755,positive
+Whooping cough,E_40__PRESENT,1.6020126342773438,positive
+Whooping cough,E_112__PRESENT,1.4559941291809082,positive
+Whooping cough,E_70__PRESENT,1.2097793817520142,positive
+Whooping cough,E_124__PRESENT,0.9491918087005615,positive
+Whooping cough,AGE,0.7909802198410034,positive
+Whooping cough,E_204__OBSERVED,0.7684053182601929,positive
+Whooping cough,E_204__VALUE__V_10,0.48525258898735046,positive
+Whooping cough,E_66__PRESENT,-0.8685886859893799,negative
+Whooping cough,E_201__PRESENT,-0.5737998485565186,negative
+Whooping cough,E_194__PRESENT,-0.45983484387397766,negative
+Whooping cough,E_55__OBSERVED,-0.44058555364608765,negative
+Whooping cough,E_59__OBSERVED,-0.44058555364608765,negative
+Whooping cough,E_58__OBSERVED,-0.44058555364608765,negative
+Whooping cough,E_54__OBSERVED,-0.44058555364608765,negative
+Whooping cough,E_56__OBSERVED,-0.44058555364608765,negative
+Whooping cough,E_57__OBSERVED,-0.44058555364608765,negative
+Whooping cough,E_53__PRESENT,-0.4240853488445282,negative

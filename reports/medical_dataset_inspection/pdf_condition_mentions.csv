@@ -1,0 +1,203 @@
+﻿condition,source,path,page,status,approved
+Anemia,icmr,datasets/icmr/cardiology/Atrial Fibrillation.pdf,1,literal_mention_only,False
+Atrial fibrillation,icmr,datasets/icmr/cardiology/Atrial Fibrillation.pdf,1,literal_mention_only,False
+Pericarditis,icmr,datasets/icmr/cardiology/Atrial Fibrillation.pdf,1,literal_mention_only,False
+Stable angina,icmr,datasets/icmr/cardiology/Cardiology (All).pdf,5,literal_mention_only,False
+Unstable angina,icmr,datasets/icmr/cardiology/Cardiology (All).pdf,5,literal_mention_only,False
+Anemia,icmr,datasets/icmr/cardiology/Cardiology (All).pdf,8,literal_mention_only,False
+Atrial fibrillation,icmr,datasets/icmr/cardiology/Cardiology (All).pdf,8,literal_mention_only,False
+Pericarditis,icmr,datasets/icmr/cardiology/Cardiology (All).pdf,8,literal_mention_only,False
+Anemia,icmr,datasets/icmr/cardiology/Cardiology (All).pdf,10,literal_mention_only,False
+Atrial fibrillation,icmr,datasets/icmr/cardiology/Cardiology (All).pdf,10,literal_mention_only,False
+Influenza,icmr,datasets/icmr/cardiology/Cardiology (All).pdf,10,literal_mention_only,False
+Pneumonia,icmr,datasets/icmr/cardiology/Cardiology (All).pdf,10,literal_mention_only,False
+Anemia,icmr,datasets/icmr/cardiology/Cardiology (All).pdf,11,literal_mention_only,False
+Stable angina,icmr,datasets/icmr/cardiology/Cardiology (All).pdf,11,literal_mention_only,False
+Stable angina,icmr,datasets/icmr/cardiology/Cardiology (All).pdf,12,literal_mention_only,False
+Unstable angina,icmr,datasets/icmr/cardiology/Cardiology (All).pdf,12,literal_mention_only,False
+Stable angina,icmr,datasets/icmr/cardiology/Cardiology (All).pdf,13,literal_mention_only,False
+Anemia,icmr,datasets/icmr/cardiology/Heart failure.pdf,1,literal_mention_only,False
+Atrial fibrillation,icmr,datasets/icmr/cardiology/Heart failure.pdf,1,literal_mention_only,False
+Influenza,icmr,datasets/icmr/cardiology/Heart failure.pdf,1,literal_mention_only,False
+Pneumonia,icmr,datasets/icmr/cardiology/Heart failure.pdf,1,literal_mention_only,False
+Stable angina,icmr,datasets/icmr/cardiology/NSTEMI.pdf,1,literal_mention_only,False
+Unstable angina,icmr,datasets/icmr/cardiology/NSTEMI.pdf,1,literal_mention_only,False
+Anemia,icmr,datasets/icmr/cardiology/Stable angina.pdf,1,literal_mention_only,False
+Stable angina,icmr,datasets/icmr/cardiology/Stable angina.pdf,1,literal_mention_only,False
+Stable angina,icmr,datasets/icmr/cardiology/STEMI.pdf,1,literal_mention_only,False
+Acute rhinosinusitis,icmr,datasets/icmr/volumes/stw_volume_1.pdf,7,literal_mention_only,False
+Chronic rhinosinusitis,icmr,datasets/icmr/volumes/stw_volume_1.pdf,7,literal_mention_only,False
+Pneumonia,icmr,datasets/icmr/volumes/stw_volume_1.pdf,7,literal_mention_only,False
+Stable angina,icmr,datasets/icmr/volumes/stw_volume_1.pdf,7,literal_mention_only,False
+Unstable angina,icmr,datasets/icmr/volumes/stw_volume_1.pdf,7,literal_mention_only,False
+Anemia,icmr,datasets/icmr/volumes/stw_volume_1.pdf,10,literal_mention_only,False
+Atrial fibrillation,icmr,datasets/icmr/volumes/stw_volume_1.pdf,10,literal_mention_only,False
+Pericarditis,icmr,datasets/icmr/volumes/stw_volume_1.pdf,10,literal_mention_only,False
+Anemia,icmr,datasets/icmr/volumes/stw_volume_1.pdf,12,literal_mention_only,False
+Atrial fibrillation,icmr,datasets/icmr/volumes/stw_volume_1.pdf,12,literal_mention_only,False
+Influenza,icmr,datasets/icmr/volumes/stw_volume_1.pdf,12,literal_mention_only,False
+Pneumonia,icmr,datasets/icmr/volumes/stw_volume_1.pdf,12,literal_mention_only,False
+Anemia,icmr,datasets/icmr/volumes/stw_volume_1.pdf,13,literal_mention_only,False
+Stable angina,icmr,datasets/icmr/volumes/stw_volume_1.pdf,13,literal_mention_only,False
+Stable angina,icmr,datasets/icmr/volumes/stw_volume_1.pdf,14,literal_mention_only,False
+Unstable angina,icmr,datasets/icmr/volumes/stw_volume_1.pdf,14,literal_mention_only,False
+Stable angina,icmr,datasets/icmr/volumes/stw_volume_1.pdf,15,literal_mention_only,False
+Acute rhinosinusitis,icmr,datasets/icmr/volumes/stw_volume_1.pdf,18,literal_mention_only,False
+Chronic rhinosinusitis,icmr,datasets/icmr/volumes/stw_volume_1.pdf,19,literal_mention_only,False
+URTI,icmr,datasets/icmr/volumes/stw_volume_1.pdf,20,literal_mention_only,False
+Acute otitis media,icmr,datasets/icmr/volumes/stw_volume_1.pdf,23,literal_mention_only,False
+Influenza,icmr,datasets/icmr/volumes/stw_volume_1.pdf,23,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_1.pdf,23,literal_mention_only,False
+Croup,icmr,datasets/icmr/volumes/stw_volume_1.pdf,24,literal_mention_only,False
+Epiglottitis,icmr,datasets/icmr/volumes/stw_volume_1.pdf,24,literal_mention_only,False
+GERD,icmr,datasets/icmr/volumes/stw_volume_1.pdf,24,literal_mention_only,False
+Viral pharyngitis,icmr,datasets/icmr/volumes/stw_volume_1.pdf,24,literal_mention_only,False
+Pericarditis,icmr,datasets/icmr/volumes/stw_volume_1.pdf,26,literal_mention_only,False
+Anemia,icmr,datasets/icmr/volumes/stw_volume_1.pdf,27,literal_mention_only,False
+Influenza,icmr,datasets/icmr/volumes/stw_volume_1.pdf,27,literal_mention_only,False
+Influenza,icmr,datasets/icmr/volumes/stw_volume_1.pdf,28,literal_mention_only,False
+Anaphylaxis,icmr,datasets/icmr/volumes/stw_volume_1.pdf,30,literal_mention_only,False
+Anemia,icmr,datasets/icmr/volumes/stw_volume_1.pdf,30,literal_mention_only,False
+Pericarditis,icmr,datasets/icmr/volumes/stw_volume_1.pdf,30,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_1.pdf,31,literal_mention_only,False
+Myasthenia gravis,icmr,datasets/icmr/volumes/stw_volume_1.pdf,33,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_1.pdf,33,literal_mention_only,False
+Cluster headache,icmr,datasets/icmr/volumes/stw_volume_1.pdf,36,literal_mention_only,False
+Pneumonia,icmr,datasets/icmr/volumes/stw_volume_1.pdf,38,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_1.pdf,40,literal_mention_only,False
+Anemia,icmr,datasets/icmr/volumes/stw_volume_1.pdf,43,literal_mention_only,False
+Anemia,icmr,datasets/icmr/volumes/stw_volume_1.pdf,44,literal_mention_only,False
+Anemia,icmr,datasets/icmr/volumes/stw_volume_1.pdf,45,literal_mention_only,False
+Pneumonia,icmr,datasets/icmr/volumes/stw_volume_1.pdf,47,literal_mention_only,False
+Pneumonia,icmr,datasets/icmr/volumes/stw_volume_1.pdf,48,literal_mention_only,False
+Anemia,icmr,datasets/icmr/volumes/stw_volume_1.pdf,49,literal_mention_only,False
+Croup,icmr,datasets/icmr/volumes/stw_volume_1.pdf,50,literal_mention_only,False
+Pneumonia,icmr,datasets/icmr/volumes/stw_volume_1.pdf,50,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_1.pdf,50,literal_mention_only,False
+URTI,icmr,datasets/icmr/volumes/stw_volume_1.pdf,50,literal_mention_only,False
+Pneumonia,icmr,datasets/icmr/volumes/stw_volume_1.pdf,51,literal_mention_only,False
+Anemia,icmr,datasets/icmr/volumes/stw_volume_1.pdf,52,literal_mention_only,False
+Pneumonia,icmr,datasets/icmr/volumes/stw_volume_1.pdf,52,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_1.pdf,52,literal_mention_only,False
+Bronchiolitis,icmr,datasets/icmr/volumes/stw_volume_1.pdf,53,literal_mention_only,False
+Influenza,icmr,datasets/icmr/volumes/stw_volume_1.pdf,53,literal_mention_only,False
+Pneumonia,icmr,datasets/icmr/volumes/stw_volume_1.pdf,53,literal_mention_only,False
+Anemia,icmr,datasets/icmr/volumes/stw_volume_1.pdf,58,literal_mention_only,False
+Anemia,icmr,datasets/icmr/volumes/stw_volume_1.pdf,62,literal_mention_only,False
+Bronchiectasis,icmr,datasets/icmr/volumes/stw_volume_1.pdf,64,literal_mention_only,False
+Bronchitis,icmr,datasets/icmr/volumes/stw_volume_1.pdf,64,literal_mention_only,False
+Pneumonia,icmr,datasets/icmr/volumes/stw_volume_1.pdf,64,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_1.pdf,66,literal_mention_only,False
+Bronchiolitis,icmr,datasets/icmr/volumes/stw_volume_1.pdf,67,literal_mention_only,False
+Influenza,icmr,datasets/icmr/volumes/stw_volume_1.pdf,67,literal_mention_only,False
+Pneumonia,icmr,datasets/icmr/volumes/stw_volume_1.pdf,67,literal_mention_only,False
+Pulmonary embolism,icmr,datasets/icmr/volumes/stw_volume_1.pdf,67,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_1.pdf,70,literal_mention_only,False
+Bronchitis,icmr,datasets/icmr/volumes/stw_volume_1.pdf,71,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_1.pdf,71,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_1.pdf,73,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_2.pdf,1,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_2.pdf,2,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_2.pdf,5,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_2.pdf,8,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_2.pdf,9,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_2.pdf,10,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_2.pdf,11,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_2.pdf,12,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_2.pdf,14,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_2.pdf,15,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_2.pdf,16,literal_mention_only,False
+Myocarditis,icmr,datasets/icmr/volumes/stw_volume_2.pdf,17,literal_mention_only,False
+Pericarditis,icmr,datasets/icmr/volumes/stw_volume_2.pdf,17,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_2.pdf,17,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_2.pdf,18,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_2.pdf,19,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_2.pdf,20,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_2.pdf,21,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_2.pdf,22,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_2.pdf,23,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_2.pdf,25,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_2.pdf,26,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_2.pdf,27,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_2.pdf,28,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_2.pdf,29,literal_mention_only,False
+Anemia,icmr,datasets/icmr/volumes/stw_volume_3.pdf,10,literal_mention_only,False
+SLE,icmr,datasets/icmr/volumes/stw_volume_3.pdf,10,literal_mention_only,False
+Anaphylaxis,icmr,datasets/icmr/volumes/stw_volume_3.pdf,12,literal_mention_only,False
+Anaphylaxis,icmr,datasets/icmr/volumes/stw_volume_3.pdf,13,literal_mention_only,False
+Myocarditis,icmr,datasets/icmr/volumes/stw_volume_3.pdf,13,literal_mention_only,False
+SLE,icmr,datasets/icmr/volumes/stw_volume_3.pdf,13,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_3.pdf,17,literal_mention_only,False
+Myocarditis,icmr,datasets/icmr/volumes/stw_volume_3.pdf,21,literal_mention_only,False
+Pneumonia,icmr,datasets/icmr/volumes/stw_volume_3.pdf,21,literal_mention_only,False
+Pneumonia,icmr,datasets/icmr/volumes/stw_volume_3.pdf,26,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_3.pdf,26,literal_mention_only,False
+Anemia,icmr,datasets/icmr/volumes/stw_volume_3.pdf,34,literal_mention_only,False
+Pneumonia,icmr,datasets/icmr/volumes/stw_volume_3.pdf,36,literal_mention_only,False
+Anemia,icmr,datasets/icmr/volumes/stw_volume_3.pdf,39,literal_mention_only,False
+Anemia,icmr,datasets/icmr/volumes/stw_volume_3.pdf,42,literal_mention_only,False
+Influenza,icmr,datasets/icmr/volumes/stw_volume_3.pdf,42,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_3.pdf,44,literal_mention_only,False
+Pneumonia,icmr,datasets/icmr/volumes/stw_volume_3.pdf,49,literal_mention_only,False
+Pneumonia,icmr,datasets/icmr/volumes/stw_volume_3.pdf,55,literal_mention_only,False
+Anemia,icmr,datasets/icmr/volumes/stw_volume_3.pdf,58,literal_mention_only,False
+Pneumonia,icmr,datasets/icmr/volumes/stw_volume_3.pdf,58,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_3.pdf,58,literal_mention_only,False
+Inguinal hernia,icmr,datasets/icmr/volumes/stw_volume_3.pdf,70,literal_mention_only,False
+Pneumonia,icmr,datasets/icmr/volumes/stw_volume_3.pdf,71,literal_mention_only,False
+Inguinal hernia,icmr,datasets/icmr/volumes/stw_volume_3.pdf,72,literal_mention_only,False
+Unstable angina,icmr,datasets/icmr/volumes/stw_volume_4.pdf,12,literal_mention_only,False
+Atrial fibrillation,icmr,datasets/icmr/volumes/stw_volume_4.pdf,13,literal_mention_only,False
+Stable angina,icmr,datasets/icmr/volumes/stw_volume_4.pdf,13,literal_mention_only,False
+Bronchiectasis,icmr,datasets/icmr/volumes/stw_volume_4.pdf,16,literal_mention_only,False
+Pneumonia,icmr,datasets/icmr/volumes/stw_volume_4.pdf,16,literal_mention_only,False
+Pulmonary embolism,icmr,datasets/icmr/volumes/stw_volume_4.pdf,16,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_4.pdf,17,literal_mention_only,False
+Pneumonia,icmr,datasets/icmr/volumes/stw_volume_4.pdf,21,literal_mention_only,False
+Anemia,icmr,datasets/icmr/volumes/stw_volume_4.pdf,22,literal_mention_only,False
+Tuberculosis,icmr,datasets/icmr/volumes/stw_volume_4.pdf,33,literal_mention_only,False
+Pneumonia,icmr,datasets/icmr/volumes/stw_volume_4.pdf,34,literal_mention_only,False
+Bronchiolitis,icmr,datasets/icmr/volumes/stw_volume_4.pdf,44,literal_mention_only,False
+Myocarditis,icmr,datasets/icmr/volumes/stw_volume_4.pdf,44,literal_mention_only,False
+Anemia,icmr,datasets/icmr/volumes/stw_volume_4.pdf,45,literal_mention_only,False
+Myocarditis,icmr,datasets/icmr/volumes/stw_volume_4.pdf,45,literal_mention_only,False
+Anemia,icmr,datasets/icmr/volumes/stw_volume_4.pdf,46,literal_mention_only,False
+Myocarditis,icmr,datasets/icmr/volumes/stw_volume_4.pdf,46,literal_mention_only,False
+Pneumonia,who,datasets/who/basic_emergency_care.pdf,11,literal_mention_only,False
+Anaphylaxis,who,datasets/who/basic_emergency_care.pdf,20,literal_mention_only,False
+Anaphylaxis,who,datasets/who/basic_emergency_care.pdf,26,literal_mention_only,False
+Anaphylaxis,who,datasets/who/basic_emergency_care.pdf,27,literal_mention_only,False
+Anaphylaxis,who,datasets/who/basic_emergency_care.pdf,30,literal_mention_only,False
+Anaphylaxis,who,datasets/who/basic_emergency_care.pdf,38,literal_mention_only,False
+Anaphylaxis,who,datasets/who/basic_emergency_care.pdf,52,literal_mention_only,False
+Pneumonia,who,datasets/who/basic_emergency_care.pdf,84,literal_mention_only,False
+Pulmonary embolism,who,datasets/who/basic_emergency_care.pdf,84,literal_mention_only,False
+Pneumonia,who,datasets/who/basic_emergency_care.pdf,85,literal_mention_only,False
+Anaphylaxis,who,datasets/who/basic_emergency_care.pdf,86,literal_mention_only,False
+Pneumonia,who,datasets/who/basic_emergency_care.pdf,88,literal_mention_only,False
+Pulmonary embolism,who,datasets/who/basic_emergency_care.pdf,88,literal_mention_only,False
+Tuberculosis,who,datasets/who/basic_emergency_care.pdf,89,literal_mention_only,False
+Pneumonia,who,datasets/who/basic_emergency_care.pdf,94,literal_mention_only,False
+Tuberculosis,who,datasets/who/basic_emergency_care.pdf,94,literal_mention_only,False
+Tuberculosis,who,datasets/who/basic_emergency_care.pdf,95,literal_mention_only,False
+Tuberculosis,who,datasets/who/basic_emergency_care.pdf,96,literal_mention_only,False
+Pneumonia,who,datasets/who/basic_emergency_care.pdf,98,literal_mention_only,False
+Pneumonia,who,datasets/who/basic_emergency_care.pdf,102,literal_mention_only,False
+Pneumonia,who,datasets/who/basic_emergency_care.pdf,109,literal_mention_only,False
+Tuberculosis,who,datasets/who/basic_emergency_care.pdf,114,literal_mention_only,False
+Pneumonia,who,datasets/who/basic_emergency_care.pdf,124,literal_mention_only,False
+Anaphylaxis,who,datasets/who/basic_emergency_care.pdf,132,literal_mention_only,False
+Tuberculosis,who,datasets/who/basic_emergency_care.pdf,133,literal_mention_only,False
+Pneumonia,who,datasets/who/basic_emergency_care.pdf,147,literal_mention_only,False
+Anaphylaxis,who,datasets/who/basic_emergency_care.pdf,202,literal_mention_only,False
+Anaphylaxis,who,datasets/who/basic_emergency_care.pdf,203,literal_mention_only,False
+Anaphylaxis,who,datasets/who/basic_emergency_care.pdf,206,literal_mention_only,False
+Anaphylaxis,who,datasets/who/basic_emergency_care.pdf,211,literal_mention_only,False
+Pneumonia,who,datasets/who/basic_emergency_care.pdf,219,literal_mention_only,False
+Pulmonary embolism,who,datasets/who/basic_emergency_care.pdf,219,literal_mention_only,False
+Tuberculosis,who,datasets/who/basic_emergency_care.pdf,219,literal_mention_only,False
+Anaphylaxis,who,datasets/who/basic_emergency_care.pdf,225,literal_mention_only,False
+Pneumonia,who,datasets/who/basic_emergency_care.pdf,229,literal_mention_only,False
+Tuberculosis,who,datasets/who/basic_emergency_care.pdf,229,literal_mention_only,False
+Anemia,who,datasets/who/basic_emergency_care.pdf,231,literal_mention_only,False
+Anaphylaxis,who,datasets/who/basic_emergency_care.pdf,235,literal_mention_only,False

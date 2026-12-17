@@ -1,0 +1,37 @@
+{
+    "train": {
+        "total_rows": 1025602,
+        "unique_feature_signatures": 995779,
+        "duplicate_labelled_rows": 29823,
+        "rows_conflicting_with_first_label": 0
+    },
+    "validation": {
+        "total_rows": 132448,
+        "unique_feature_signatures": 132232,
+        "duplicate_labelled_rows": 216,
+        "rows_conflicting_with_first_label": 0
+    },
+    "test": {
+        "total_rows": 134529,
+        "unique_feature_signatures": 134259,
+        "duplicate_labelled_rows": 270,
+        "rows_conflicting_with_first_label": 0
+    },
+    "cross_split_overlap": {
+        "train_vs_validation": {
+            "shared_feature_signatures": 4403,
+            "same_first_label": 4403,
+            "different_first_label": 0
+        },
+        "train_vs_test": {
+            "shared_feature_signatures": 4820,
+            "same_first_label": 4820,
+            "different_first_label": 0
+        },
+        "validation_vs_test": {
+            "shared_feature_signatures": 502,
+            "same_first_label": 502,
+            "different_first_label": 0
+        }
+    }
+}

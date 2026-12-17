@@ -1,0 +1,18 @@
+{
+  "project": "ArogyaMitra AI",
+  "phase": "14",
+  "evaluation": "synthetic_software_behavior_only",
+  "ruleset_version": "1.0.0",
+  "configured_rules": 13,
+  "total_fixtures": 75,
+  "passed_fixtures": 75,
+  "failed_fixtures": 0,
+  "fixture_pass_rate": 1.0,
+  "expected_blocked_fixtures": 72,
+  "unexpected_model_calls_in_blocked_fixtures": 0,
+  "actual_trained_models_loaded": false,
+  "ddxplus_records_read": false,
+  "reserved_test_data_read": false,
+  "clinical_use_permitted": false,
+  "limitation": "Synthetic software checks only; not clinical accuracy, sensitivity, specificity or validation."
+}

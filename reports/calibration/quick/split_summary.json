@@ -1,0 +1,12 @@
+{
+  "method": "GroupShuffleSplit by exact full encoded feature signature",
+  "requested_assessment_group_fraction": 0.4,
+  "fit_cases": 3000,
+  "assessment_cases": 2000,
+  "fit_unique_signatures": 3000,
+  "assessment_unique_signatures": 2000,
+  "shared_signatures": 0,
+  "seed": 42,
+  "quick": true,
+  "note": "No patient IDs available; similar/partial signatures may still overlap."
+}

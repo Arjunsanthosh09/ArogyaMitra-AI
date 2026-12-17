@@ -1,0 +1,69 @@
+{
+  "project": "ArogyaMitra AI",
+  "phase": "18.1",
+  "status": "inspection_completed",
+  "timestamp_utc": "2026-12-16T16:45:21.008402+00:00",
+  "condition_count": 49,
+  "condition_metadata_sha256": "56edf4682d8e86a4209fc3a33932e50ce03d1cc1fecc326c26d5ef8fa5c24890",
+  "locked_manifest_classes_verified": true,
+  "medlineplus_selection_reason": "single_unique_valid_snapshot",
+  "selected_medlineplus_snapshot": "datasets/medlineplus/mplus_topics_2026-12-10.xml",
+  "selected_medlineplus_sha256": "607dd31df92d9cb6642d0896d16577de0ed8baf54ee7f23170adc5f1b67f5752",
+  "selected_medlineplus_generation_date": "2026-12-10T02:30:05",
+  "xml_snapshots_inspected": 1,
+  "english_topics": 1017,
+  "eligible_english_topics": 1016,
+  "topic_language_counts": {
+    "observed": 2033,
+    "english": 1017,
+    "spanish": 1016
+  },
+  "condition_mapping_status_counts": {
+    "no_candidate_found": 6,
+    "lexical_suggestions_review": 29,
+    "exact_candidate_review": 14
+  },
+  "conditions_with_any_candidate": 43,
+  "approved_condition_mappings": 0,
+  "clinical_accuracy_measured": false,
+  "patient_care_content_approved": false,
+  "pdf_files_inspected": 13,
+  "pdf_page_status_counts": {
+    "text_present_unverified": 456,
+    "no_extractable_text": 8,
+    "sparse_or_corrupt_text": 44
+  },
+  "pdf_literal_mention_count": 202,
+  "source_inventory_status_counts": {
+    "inspected": 14
+  },
+  "source_status_counts": {
+    "medlineplus": {
+      "inspected": 1
+    },
+    "icmr": {
+      "inspected": 12
+    },
+    "who": {
+      "inspected": 1
+    }
+  },
+  "warnings": [
+    "MedlinePlus: some English topics were excluded due to structural or text-quality issues",
+    "Some PDF pages need OCR or extraction review before indexing"
+  ],
+  "source_references": {
+    "medlineplus": "https://medlineplus.gov/xml.html",
+    "medlineplus_terms": "https://medlineplus.gov/about/using/usingcontent/",
+    "icmr": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "who": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured"
+  },
+  "attribution": "Source: MedlinePlus, National Library of Medicine",
+  "limitations": [
+    "Exact title or alias matches are review candidates, not validated clinical equivalence.",
+    "Lexical similarity and PDF text mentions do not establish disease identity, treatment coverage or urgency.",
+    "PDF flowcharts, tables and scanned pages require manual layout/OCR review; no OCR was performed.",
+    "File names, hashes and in-file URLs do not authenticate source provenance or license.",
+    "No source text, treatment recommendation or patient data was exported; no model or database was changed."
+  ]
+}

@@ -1,0 +1,716 @@
+case_id,scenario,source_model,evidence_bucket,research_accepted,component_label,component,raw_logit_gap_contribution,absolute_contribution
+full_evidence-0001,full_evidence,lr_unweighted,15_plus,True,Do you have a poor diet?,group:191,2.709388390183449,2.709388390183449
+full_evidence-0001,full_evidence,lr_unweighted,15_plus,True,Do you have chronic kidney failure?,group:17,2.4174497723579407,2.4174497723579407
+full_evidence-0001,full_evidence,lr_unweighted,15_plus,True,Do you have any family members who have been diagnosed with anemia?,group:145,2.2480625212192535,2.2480625212192535
+full_evidence-0001,full_evidence,lr_unweighted,15_plus,True,Do you feel slightly dizzy or lightheaded?,group:198,2.2469742000102997,2.2469742000102997
+full_evidence-0001,full_evidence,lr_unweighted,15_plus,True,Is your skin much paler than usual?,group:60,2.204577125608921,2.204577125608921
+full_evidence-0001,full_evidence,lr_unweighted,15_plus,True,"Is your BMI less than 18.5, or are you underweight?",group:120,2.200144574046135,2.200144574046135
+full_evidence-0001,full_evidence,lr_unweighted,15_plus,True,Do you feel so tired that you are unable to do your usual activities or are you stuck in your bed all day long?,group:210,2.009074568748474,2.009074568748474
+full_evidence-0001,full_evidence,lr_unweighted,15_plus,True,Have you recently had stools that were black (like coal)?,group:45,1.756822019815445,1.756822019815445
+full_evidence-0001,full_evidence,lr_unweighted,15_plus,True,Do you think you are pregnant or are you currently pregnant?,group:74,1.0177311450242996,1.0177311450242996
+full_evidence-0001,full_evidence,lr_unweighted,15_plus,True,How fast did the pain appear?,group:180,0.43606196343898773,0.43606196343898773
+full_evidence-0001,full_evidence,lr_unweighted,15_plus,True,Have you traveled out of the country in the last 4 weeks?,group:116,0.385974011849612,0.385974011849612
+full_evidence-0001,full_evidence,lr_unweighted,15_plus,True,demographic:AGE,demographic:AGE,-0.34234604334355545,0.34234604334355545
+full_evidence-0001,full_evidence,lr_unweighted,15_plus,True,Does the pain radiate to another location?,group:178,0.33697202801704407,0.33697202801704407
+full_evidence-0001,full_evidence,lr_unweighted,15_plus,True,How intense is the pain?,group:177,0.24312852323055267,0.24312852323055267
+full_evidence-0001,full_evidence,lr_unweighted,15_plus,True,Are you experiencing shortness of breath or difficulty breathing in a significant way?,group:188,0.12054041028022766,0.12054041028022766
+full_evidence-0001,full_evidence,lr_unweighted,15_plus,True,Characterize your pain:,group:175,0.11861017346382141,0.11861017346382141
+full_evidence-0001,full_evidence,lr_unweighted,15_plus,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,-0.06508129835128784,0.06508129835128784
+full_evidence-0001,full_evidence,lr_unweighted,15_plus,True,How precisely is the pain located?,group:179,-0.03682835400104523,0.03682835400104523
+full_evidence-0001,full_evidence,lr_unweighted,15_plus,True,Do you feel pain somewhere?,group:176,0.025341123342514038,0.025341123342514038
+full_evidence-0001,full_evidence,lr_unweighted,15_plus,True,demographic:SEX_F,demographic:SEX_F,-0.022432446479797363,0.022432446479797363
+full_evidence-0001,full_evidence,lr_unweighted,15_plus,True,Raw logit intercept gap,intercept,0.0016139406470756512,0.0016139406470756512
+full_evidence-0002,full_evidence,lr_unweighted,15_plus,True,How intense is the pain?,group:177,7.907146096229553,7.907146096229553
+full_evidence-0002,full_evidence,lr_unweighted,15_plus,True,Do you feel pain somewhere?,group:176,3.8236437514424324,3.8236437514424324
+full_evidence-0002,full_evidence,lr_unweighted,15_plus,True,Does the pain radiate to another location?,group:178,-3.0079643726348877,3.0079643726348877
+full_evidence-0002,full_evidence,lr_unweighted,15_plus,True,How fast did the pain appear?,group:180,1.6187735199928284,1.6187735199928284
+full_evidence-0002,full_evidence,lr_unweighted,15_plus,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,-1.4624782800674438,1.4624782800674438
+full_evidence-0002,full_evidence,lr_unweighted,15_plus,True,How precisely is the pain located?,group:179,-1.0833336748182774,1.0833336748182774
+full_evidence-0002,full_evidence,lr_unweighted,15_plus,True,Characterize your pain:,group:175,-0.836785078048706,0.836785078048706
+full_evidence-0002,full_evidence,lr_unweighted,15_plus,True,Do you have greenish or yellowish nasal discharge?,group:91,-0.7605800628662109,0.7605800628662109
+full_evidence-0002,full_evidence,lr_unweighted,15_plus,True,Have you traveled out of the country in the last 4 weeks?,group:116,-0.6903039515018463,0.6903039515018463
+full_evidence-0002,full_evidence,lr_unweighted,15_plus,True,Have you lost your sense of smell?,group:6,0.3809823989868164,0.3809823989868164
+full_evidence-0002,full_evidence,lr_unweighted,15_plus,True,demographic:SEX_F,demographic:SEX_F,-0.19897545874118805,0.19897545874118805
+full_evidence-0002,full_evidence,lr_unweighted,15_plus,True,Do you have a cough?,group:113,0.16782689094543457,0.16782689094543457
+full_evidence-0002,full_evidence,lr_unweighted,15_plus,True,Do you have nasal congestion or a clear runny nose?,group:90,0.1502324491739273,0.1502324491739273
+full_evidence-0002,full_evidence,lr_unweighted,15_plus,True,Do you have asthma or have you ever had to use a bronchodilator in the past?,group:27,0.07577598094940186,0.07577598094940186
+full_evidence-0002,full_evidence,lr_unweighted,15_plus,True,Have you ever had pneumonia?,group:21,-0.07408881187438965,0.07408881187438965
+full_evidence-0002,full_evidence,lr_unweighted,15_plus,True,Have you ever been diagnosed with gastroesophageal reflux?,group:28,-0.07079696655273438,0.07079696655273438
+full_evidence-0002,full_evidence,lr_unweighted,15_plus,True,Are you more likely to develop common allergies than the general population?,group:140,0.06815814971923828,0.06815814971923828
+full_evidence-0002,full_evidence,lr_unweighted,15_plus,True,Do you have polyps in your nose?,group:24,-0.045363426208496094,0.045363426208496094
+full_evidence-0002,full_evidence,lr_unweighted,15_plus,True,demographic:AGE,demographic:AGE,0.03858605570989937,0.03858605570989937
+full_evidence-0002,full_evidence,lr_unweighted,15_plus,True,Do you smoke cigarettes?,group:201,0.03159606456756592,0.03159606456756592
+full_evidence-0002,full_evidence,lr_unweighted,15_plus,True,Raw logit intercept gap,intercept,-0.0025797339621931314,0.0025797339621931314
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,Where is the affected region located?,group:37,4.8454672284424305,4.8454672284424305
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,Do your lesions peel off?,group:35,3.5327194184064865,3.5327194184064865
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,Is the lesion (or are the lesions) larger than 1cm?,group:39,3.5151429772377014,3.5151429772377014
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,What color is the rash?,group:34,3.2919448912143707,3.2919448912143707
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,Do you feel pain somewhere?,group:176,-2.960789628326893,2.960789628326893
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,Do you have a chronic obstructive pulmonary disease (COPD)?,group:26,-2.231542229652405,2.231542229652405
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,Characterize your pain:,group:175,1.9723681136965752,1.9723681136965752
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,How severe is the itching?,group:40,1.945342592895031,1.945342592895031
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,How intense is the pain caused by the rash?,group:38,1.8960931599140167,1.8960931599140167
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,Is the rash swollen?,group:36,1.8127719201147556,1.8127719201147556
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,Have you been coughing up blood?,group:165,1.7972933650016785,1.7972933650016785
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,Do you have pain that is increased when you breathe in deeply?,group:134,1.7759565711021423,1.7759565711021423
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,How intense is the pain?,group:177,-1.7719483152031898,1.7719483152031898
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,Are your vaccinations up to date?,group:121,-1.5880788564682007,1.5880788564682007
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,"Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for?",group:32,1.583128809928894,1.583128809928894
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,Have you ever had a stroke?,group:10,1.5574944764375687,1.5574944764375687
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,Do you have a cough?,group:113,-1.4681622982025146,1.4681622982025146
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,Have you had chills or shivers?,group:217,1.406821459531784,1.406821459531784
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,Does the pain radiate to another location?,group:178,-1.386946864426136,1.386946864426136
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,Have you ever had pneumonia?,group:21,1.3661775588989258,1.3661775588989258
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,Do you have Parkinson’s disease?,group:218,1.187891736626625,1.187891736626625
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,Do you drink alcohol excessively or do you have an addiction to alcohol?,group:200,1.0802094340324402,1.0802094340324402
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,Do you have nasal congestion or a clear runny nose?,group:90,-0.8634353876113892,0.8634353876113892
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,How fast did the pain appear?,group:180,-0.7666832664981484,0.7666832664981484
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,How precisely is the pain located?,group:179,-0.6955548003315926,0.6955548003315926
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,Do you have a fever (either felt or measured with a thermometer)?,group:214,-0.6647120714187622,0.6647120714187622
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,-0.4259033501148224,0.4259033501148224
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,demographic:AGE,demographic:AGE,-0.37756150679941314,0.37756150679941314
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,Have you traveled out of the country in the last 4 weeks?,group:116,-0.14069798588752747,0.14069798588752747
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,demographic:SEX_F,demographic:SEX_F,0.11906605958938599,0.11906605958938599
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,Are you experiencing shortness of breath or difficulty breathing in a significant way?,group:188,0.00701633095741272,0.00701633095741272
+full_evidence-0003,full_evidence,lr_unweighted,15_plus,True,Raw logit intercept gap,intercept,0.006193134700879455,0.006193134700879455
+full_evidence-0004,full_evidence,lr_unweighted,15_plus,True,How intense is the pain?,group:177,8.847427010536194,8.847427010536194
+full_evidence-0004,full_evidence,lr_unweighted,15_plus,True,How fast did the pain appear?,group:180,7.404135823249817,7.404135823249817
+full_evidence-0004,full_evidence,lr_unweighted,15_plus,True,Do you feel pain somewhere?,group:176,-5.2222995236516,5.2222995236516
+full_evidence-0004,full_evidence,lr_unweighted,15_plus,True,Does the pain radiate to another location?,group:178,3.416786789894104,3.416786789894104
+full_evidence-0004,full_evidence,lr_unweighted,15_plus,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,1.4624782800674438,1.4624782800674438
+full_evidence-0004,full_evidence,lr_unweighted,15_plus,True,How precisely is the pain located?,group:179,1.2368484735488892,1.2368484735488892
+full_evidence-0004,full_evidence,lr_unweighted,15_plus,True,Characterize your pain:,group:175,0.8422812819480896,0.8422812819480896
+full_evidence-0004,full_evidence,lr_unweighted,15_plus,True,Do you have greenish or yellowish nasal discharge?,group:91,0.7605800628662109,0.7605800628662109
+full_evidence-0004,full_evidence,lr_unweighted,15_plus,True,Have you traveled out of the country in the last 4 weeks?,group:116,0.55031618475914,0.55031618475914
+full_evidence-0004,full_evidence,lr_unweighted,15_plus,True,Have you lost your sense of smell?,group:6,-0.3809823989868164,0.3809823989868164
+full_evidence-0004,full_evidence,lr_unweighted,15_plus,True,Do you have a cough?,group:113,-0.16782689094543457,0.16782689094543457
+full_evidence-0004,full_evidence,lr_unweighted,15_plus,True,Do you have nasal congestion or a clear runny nose?,group:90,-0.1502324491739273,0.1502324491739273
+full_evidence-0004,full_evidence,lr_unweighted,15_plus,True,demographic:SEX_M,demographic:SEX_M,0.13687783479690552,0.13687783479690552
+full_evidence-0004,full_evidence,lr_unweighted,15_plus,True,demographic:AGE,demographic:AGE,-0.11937560352563992,0.11937560352563992
+full_evidence-0004,full_evidence,lr_unweighted,15_plus,True,Do you have a deviated nasal septum?,group:25,-0.076851487159729,0.076851487159729
+full_evidence-0004,full_evidence,lr_unweighted,15_plus,True,Do you have asthma or have you ever had to use a bronchodilator in the past?,group:27,-0.07577598094940186,0.07577598094940186
+full_evidence-0004,full_evidence,lr_unweighted,15_plus,True,Are you more likely to develop common allergies than the general population?,group:140,-0.06815814971923828,0.06815814971923828
+full_evidence-0004,full_evidence,lr_unweighted,15_plus,True,Do you have polyps in your nose?,group:24,0.045363426208496094,0.045363426208496094
+full_evidence-0004,full_evidence,lr_unweighted,15_plus,True,Do you smoke cigarettes?,group:201,-0.03159606456756592,0.03159606456756592
+full_evidence-0004,full_evidence,lr_unweighted,15_plus,True,Have you had a cold in the last 2 weeks?,group:20,-0.009747147560119629,0.009747147560119629
+full_evidence-0004,full_evidence,lr_unweighted,15_plus,True,Raw logit intercept gap,intercept,0.0025797339621931314,0.0025797339621931314
+full_evidence-0005,full_evidence,lr_unweighted,10_14,True,Characterize your pain:,group:175,5.023572534322739,5.023572534322739
+full_evidence-0005,full_evidence,lr_unweighted,10_14,True,Do you have pain that is increased when you breathe in deeply?,group:134,4.00384384393692,4.00384384393692
+full_evidence-0005,full_evidence,lr_unweighted,10_14,True,Have you ever had a spontaneous pneumothorax?,group:122,3.482790395617485,3.482790395617485
+full_evidence-0005,full_evidence,lr_unweighted,10_14,True,Do you have symptoms that are increased with physical exertion but alleviated with rest?,group:131,2.466389834880829,2.466389834880829
+full_evidence-0005,full_evidence,lr_unweighted,10_14,True,Do you feel pain somewhere?,group:176,-1.340190589427948,1.340190589427948
+full_evidence-0005,full_evidence,lr_unweighted,10_14,True,How intense is the pain?,group:177,1.2558649182319641,1.2558649182319641
+full_evidence-0005,full_evidence,lr_unweighted,10_14,True,Do you have a chronic obstructive pulmonary disease (COPD)?,group:26,-1.109739065170288,1.109739065170288
+full_evidence-0005,full_evidence,lr_unweighted,10_14,True,Do you smoke cigarettes?,group:201,1.0229783654212952,1.0229783654212952
+full_evidence-0005,full_evidence,lr_unweighted,10_14,True,Are you experiencing shortness of breath or difficulty breathing in a significant way?,group:188,-0.8154363632202148,0.8154363632202148
+full_evidence-0005,full_evidence,lr_unweighted,10_14,True,Have you traveled out of the country in the last 4 weeks?,group:116,0.7113969996571541,0.7113969996571541
+full_evidence-0005,full_evidence,lr_unweighted,10_14,True,Does the pain radiate to another location?,group:178,-0.3127119541168213,0.3127119541168213
+full_evidence-0005,full_evidence,lr_unweighted,10_14,True,demographic:SEX_M,demographic:SEX_M,0.2385186329483986,0.2385186329483986
+full_evidence-0005,full_evidence,lr_unweighted,10_14,True,How fast did the pain appear?,group:180,-0.15093502402305603,0.15093502402305603
+full_evidence-0005,full_evidence,lr_unweighted,10_14,True,demographic:AGE,demographic:AGE,0.09907185939017893,0.09907185939017893
+full_evidence-0005,full_evidence,lr_unweighted,10_14,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,-0.03662693500518799,0.03662693500518799
+full_evidence-0005,full_evidence,lr_unweighted,10_14,True,How precisely is the pain located?,group:179,0.0023309290409088135,0.0023309290409088135
+full_evidence-0005,full_evidence,lr_unweighted,10_14,True,Raw logit intercept gap,intercept,0.00872820959193632,0.00872820959193632
+full_evidence-0006,full_evidence,lr_unweighted,15_plus,True,Do you feel pain somewhere?,group:176,4.670379877090454,4.670379877090454
+full_evidence-0006,full_evidence,lr_unweighted,15_plus,True,How intense is the pain?,group:177,3.4917645156383514,3.4917645156383514
+full_evidence-0006,full_evidence,lr_unweighted,15_plus,True,Do you have diffuse (widespread) muscle pain?,group:49,2.8294448852539062,2.8294448852539062
+full_evidence-0006,full_evidence,lr_unweighted,15_plus,True,Have you had significantly increased sweating?,group:171,2.7533491253852844,2.7533491253852844
+full_evidence-0006,full_evidence,lr_unweighted,15_plus,True,Do you have a cough that produces colored or more abundant sputum than usual?,group:199,2.110592842102051,2.110592842102051
+full_evidence-0006,full_evidence,lr_unweighted,15_plus,True,Characterize your pain:,group:175,2.035565674304962,2.035565674304962
+full_evidence-0006,full_evidence,lr_unweighted,15_plus,True,Do you have a fever (either felt or measured with a thermometer)?,group:214,1.7348046004772186,1.7348046004772186
+full_evidence-0006,full_evidence,lr_unweighted,15_plus,True,Have you been in contact with a person with similar symptoms in the past 2 weeks?,group:161,-1.4281036853790283,1.4281036853790283
+full_evidence-0006,full_evidence,lr_unweighted,15_plus,True,How precisely is the pain located?,group:179,0.9699949771165848,0.9699949771165848
+full_evidence-0006,full_evidence,lr_unweighted,15_plus,True,Do you have nasal congestion or a clear runny nose?,group:90,-0.7886855602264404,0.7886855602264404
+full_evidence-0006,full_evidence,lr_unweighted,15_plus,True,Do you live with 4 or more people?,group:168,0.668887734413147,0.668887734413147
+full_evidence-0006,full_evidence,lr_unweighted,15_plus,True,Does the pain radiate to another location?,group:178,0.5283416509628296,0.5283416509628296
+full_evidence-0006,full_evidence,lr_unweighted,15_plus,True,How fast did the pain appear?,group:180,0.4072811231017113,0.4072811231017113
+full_evidence-0006,full_evidence,lr_unweighted,15_plus,True,Have you traveled out of the country in the last 4 weeks?,group:116,0.26796281337738037,0.26796281337738037
+full_evidence-0006,full_evidence,lr_unweighted,15_plus,True,Do you smoke cigarettes?,group:201,-0.22359490394592285,0.22359490394592285
+full_evidence-0006,full_evidence,lr_unweighted,15_plus,True,Do you attend or work in a daycare?,group:169,0.18571686744689941,0.18571686744689941
+full_evidence-0006,full_evidence,lr_unweighted,15_plus,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,0.13735362887382507,0.13735362887382507
+full_evidence-0006,full_evidence,lr_unweighted,15_plus,True,demographic:AGE,demographic:AGE,0.02714362043141172,0.02714362043141172
+full_evidence-0006,full_evidence,lr_unweighted,15_plus,True,demographic:SEX_F,demographic:SEX_F,-0.0017724931240081787,0.0017724931240081787
+full_evidence-0006,full_evidence,lr_unweighted,15_plus,True,Raw logit intercept gap,intercept,0.001699699554592371,0.001699699554592371
+full_evidence-0007,full_evidence,lr_unweighted,15_plus,True,Where is the swelling located?,group:58,7.869586639106274,7.869586639106274
+full_evidence-0007,full_evidence,lr_unweighted,15_plus,True,Have you had significantly increased sweating?,group:171,-3.368531286716461,3.368531286716461
+full_evidence-0007,full_evidence,lr_unweighted,15_plus,True,How intense is the pain?,group:177,3.0509783811867237,3.0509783811867237
+full_evidence-0007,full_evidence,lr_unweighted,15_plus,True,Do you have swelling in one or more areas of your body?,group:57,1.9883765876293182,1.9883765876293182
+full_evidence-0007,full_evidence,lr_unweighted,15_plus,True,Have you ever had fluid in your lungs?,group:170,1.783172070980072,1.783172070980072
+full_evidence-0007,full_evidence,lr_unweighted,15_plus,True,Do you feel pain somewhere?,group:176,1.7603855920024216,1.7603855920024216
+full_evidence-0007,full_evidence,lr_unweighted,15_plus,True,Do you have heart failure?,group:9,1.6217144876718521,1.6217144876718521
+full_evidence-0007,full_evidence,lr_unweighted,15_plus,True,Do you have bouts of choking or shortness of breath that wake you up at night?,group:189,1.5367183089256287,1.5367183089256287
+full_evidence-0007,full_evidence,lr_unweighted,15_plus,True,Are your symptoms worse when lying down and alleviated while sitting up?,group:130,1.5362811535596848,1.5362811535596848
+full_evidence-0007,full_evidence,lr_unweighted,15_plus,True,Do you have symptoms that are increased with physical exertion but alleviated with rest?,group:131,-1.2568615674972534,1.2568615674972534
+full_evidence-0007,full_evidence,lr_unweighted,15_plus,True,Do you currently undergo dialysis?,group:202,1.2495005950331688,1.2495005950331688
+full_evidence-0007,full_evidence,lr_unweighted,15_plus,True,Have you traveled out of the country in the last 4 weeks?,group:116,0.8328195214271545,0.8328195214271545
+full_evidence-0007,full_evidence,lr_unweighted,15_plus,True,demographic:AGE,demographic:AGE,0.7192840725581799,0.7192840725581799
+full_evidence-0007,full_evidence,lr_unweighted,15_plus,True,Does the pain radiate to another location?,group:178,-0.5176720544695854,0.5176720544695854
+full_evidence-0007,full_evidence,lr_unweighted,15_plus,True,How fast did the pain appear?,group:180,0.45406557992100716,0.45406557992100716
+full_evidence-0007,full_evidence,lr_unweighted,15_plus,True,How precisely is the pain located?,group:179,0.3825540542602539,0.3825540542602539
+full_evidence-0007,full_evidence,lr_unweighted,15_plus,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,0.3611447364091873,0.3611447364091873
+full_evidence-0007,full_evidence,lr_unweighted,15_plus,True,Characterize your pain:,group:175,0.05694301426410675,0.05694301426410675
+full_evidence-0007,full_evidence,lr_unweighted,15_plus,True,Have you ever had a heart attack or do you have angina (chest pain)?,group:8,-0.02461707592010498,0.02461707592010498
+full_evidence-0007,full_evidence,lr_unweighted,15_plus,True,demographic:SEX_F,demographic:SEX_F,0.002728402614593506,0.002728402614593506
+full_evidence-0007,full_evidence,lr_unweighted,15_plus,True,Raw logit intercept gap,intercept,0.0029695399571210146,0.0029695399571210146
+full_evidence-0008,full_evidence,lr_unweighted,15_plus,True,Where is the swelling located?,group:58,4.051393583416939,4.051393583416939
+full_evidence-0008,full_evidence,lr_unweighted,15_plus,True,Do you feel pain somewhere?,group:176,3.4077398255467415,3.4077398255467415
+full_evidence-0008,full_evidence,lr_unweighted,15_plus,True,Do you have a known kidney problem resulting in an inability to retain proteins?,group:107,1.6572237089276314,1.6572237089276314
+full_evidence-0008,full_evidence,lr_unweighted,15_plus,True,Does the pain radiate to another location?,group:178,1.6196984350681305,1.6196984350681305
+full_evidence-0008,full_evidence,lr_unweighted,15_plus,True,Are you currently taking or have you recently taken anti-inflammatory drugs (NSAIDs)?,group:2,1.2696317210793495,1.2696317210793495
+full_evidence-0008,full_evidence,lr_unweighted,15_plus,True,Have you ever had deep vein thrombosis (DVT)?,group:12,1.2535588294267654,1.2535588294267654
+full_evidence-0008,full_evidence,lr_unweighted,15_plus,True,Have you ever been diagnosed with obstructive sleep apnea (OSA)?,group:95,1.0286453664302826,1.0286453664302826
+full_evidence-0008,full_evidence,lr_unweighted,15_plus,True,Have you ever had surgery to remove lymph nodes?,group:41,0.9897993057966232,0.9897993057966232
+full_evidence-0008,full_evidence,lr_unweighted,15_plus,True,Have you gained weight recently?,group:219,0.965987466275692,0.965987466275692
+full_evidence-0008,full_evidence,lr_unweighted,15_plus,True,Do you have a known issue with one of your heart valves?,group:133,0.9314795583486557,0.9314795583486557
+full_evidence-0008,full_evidence,lr_unweighted,15_plus,True,demographic:AGE,demographic:AGE,-0.522424193964012,0.522424193964012
+full_evidence-0008,full_evidence,lr_unweighted,15_plus,True,How fast did the pain appear?,group:180,0.3781639486551285,0.3781639486551285
+full_evidence-0008,full_evidence,lr_unweighted,15_plus,True,Do you have heart failure?,group:9,-0.21241462230682373,0.21241462230682373
+full_evidence-0008,full_evidence,lr_unweighted,15_plus,True,How precisely is the pain located?,group:179,-0.21154838055372238,0.21154838055372238
+full_evidence-0008,full_evidence,lr_unweighted,15_plus,True,demographic:SEX_M,demographic:SEX_M,0.2016996666789055,0.2016996666789055
+full_evidence-0008,full_evidence,lr_unweighted,15_plus,True,Do you have swelling in one or more areas of your body?,group:57,-0.19092583656311035,0.19092583656311035
+full_evidence-0008,full_evidence,lr_unweighted,15_plus,True,Characterize your pain:,group:175,0.1292097270488739,0.1292097270488739
+full_evidence-0008,full_evidence,lr_unweighted,15_plus,True,How intense is the pain?,group:177,0.1159229688346386,0.1159229688346386
+full_evidence-0008,full_evidence,lr_unweighted,15_plus,True,Have you traveled out of the country in the last 4 weeks?,group:116,-0.05373689532279968,0.05373689532279968
+full_evidence-0008,full_evidence,lr_unweighted,15_plus,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,0.010821118950843811,0.010821118950843811
+full_evidence-0008,full_evidence,lr_unweighted,15_plus,True,Raw logit intercept gap,intercept,0.0029753805429209024,0.0029753805429209024
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,Do your lesions peel off?,group:35,3.5327194184064865,3.5327194184064865
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,Is the lesion (or are the lesions) larger than 1cm?,group:39,3.5151429772377014,3.5151429772377014
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,What color is the rash?,group:34,3.2919448912143707,3.2919448912143707
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,Characterize your pain:,group:175,3.2212023064494133,3.2212023064494133
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,Do you feel pain somewhere?,group:176,-2.652538950322196,2.652538950322196
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,Where is the affected region located?,group:37,2.421098809922114,2.421098809922114
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,Do you have a chronic obstructive pulmonary disease (COPD)?,group:26,-2.231542229652405,2.231542229652405
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,Is the rash swollen?,group:36,2.154896631836891,2.154896631836891
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,Do you have a cough that produces colored or more abundant sputum than usual?,group:199,-2.0306133031845093,2.0306133031845093
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,Are your symptoms more prominent at night?,group:132,-1.906609296798706,1.906609296798706
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,Have you been coughing up blood?,group:165,1.7972933650016785,1.7972933650016785
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,How severe is the itching?,group:40,1.728660449385643,1.728660449385643
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,Have you recently had a loss of appetite or do you get full more quickly then usually?,group:68,1.6725544929504395,1.6725544929504395
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,How intense is the pain caused by the rash?,group:38,1.6488594133406878,1.6488594133406878
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,Are your vaccinations up to date?,group:121,-1.5880788564682007,1.5880788564682007
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,"Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for?",group:32,1.583128809928894,1.583128809928894
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,Do you have a cough?,group:113,-1.4681622982025146,1.4681622982025146
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,Have you had chills or shivers?,group:217,1.406821459531784,1.406821459531784
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,Does the pain radiate to another location?,group:178,-1.386946864426136,1.386946864426136
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,Do you have asthma or have you ever had to use a bronchodilator in the past?,group:27,1.3829521536827087,1.3829521536827087
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,Have you ever had pneumonia?,group:21,1.3661775588989258,1.3661775588989258
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,"Is your BMI less than 18.5, or are you underweight?",group:120,1.2263243198394775,1.2263243198394775
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,Do you have Parkinson’s disease?,group:218,1.187891736626625,1.187891736626625
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,Do you drink alcohol excessively or do you have an addiction to alcohol?,group:200,1.0802094340324402,1.0802094340324402
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,Do you have heart failure?,group:9,1.0429962426424026,1.0429962426424026
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,How fast did the pain appear?,group:180,-1.0036197155714035,1.0036197155714035
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,How intense is the pain?,group:177,-0.7962424717843533,0.7962424717843533
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,How precisely is the pain located?,group:179,-0.6792392022907734,0.6792392022907734
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,-0.4259033501148224,0.4259033501148224
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,demographic:AGE,demographic:AGE,-0.20975639477020458,0.20975639477020458
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,Have you traveled out of the country in the last 4 weeks?,group:116,-0.14069798588752747,0.14069798588752747
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,demographic:SEX_M,demographic:SEX_M,-0.06956535577774048,0.06956535577774048
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,Are you experiencing shortness of breath or difficulty breathing in a significant way?,group:188,0.00701633095741272,0.00701633095741272
+full_evidence-0009,full_evidence,lr_unweighted,15_plus,True,Raw logit intercept gap,intercept,0.006193134700879455,0.006193134700879455
+full_evidence-0010,full_evidence,lr_unweighted,15_plus,True,Characterize your pain:,group:175,17.70954044163227,17.70954044163227
+full_evidence-0010,full_evidence,lr_unweighted,15_plus,True,Do you have a problem with poor circulation?,group:11,6.334468245506287,6.334468245506287
+full_evidence-0010,full_evidence,lr_unweighted,15_plus,True,Are you a former smoker?,group:101,5.752773642539978,5.752773642539978
+full_evidence-0010,full_evidence,lr_unweighted,15_plus,True,Have you recently had a loss of appetite or do you get full more quickly then usually?,group:68,4.779271483421326,4.779271483421326
+full_evidence-0010,full_evidence,lr_unweighted,15_plus,True,Are you infected with the human immunodeficiency virus (HIV)?,group:110,4.770120978355408,4.770120978355408
+full_evidence-0010,full_evidence,lr_unweighted,15_plus,True,Are you feeling nauseous or do you feel like vomiting?,group:53,-1.7084121704101562,1.7084121704101562
+full_evidence-0010,full_evidence,lr_unweighted,15_plus,True,Does the pain radiate to another location?,group:178,-1.1486992686986923,1.1486992686986923
+full_evidence-0010,full_evidence,lr_unweighted,15_plus,True,Have you had significantly increased sweating?,group:171,-1.0050032138824463,1.0050032138824463
+full_evidence-0010,full_evidence,lr_unweighted,15_plus,True,Have you traveled out of the country in the last 4 weeks?,group:116,0.5958442389965057,0.5958442389965057
+full_evidence-0010,full_evidence,lr_unweighted,15_plus,True,Have you ever had a heart attack or do you have angina (chest pain)?,group:8,-0.459044873714447,0.459044873714447
+full_evidence-0010,full_evidence,lr_unweighted,15_plus,True,demographic:AGE,demographic:AGE,0.4379090577181266,0.4379090577181266
+full_evidence-0010,full_evidence,lr_unweighted,15_plus,True,How intense is the pain?,group:177,-0.37532777339220047,0.37532777339220047
+full_evidence-0010,full_evidence,lr_unweighted,15_plus,True,Do you have high cholesterol or do you take medications to treat high cholesterol?,group:193,0.3472151756286621,0.3472151756286621
+full_evidence-0010,full_evidence,lr_unweighted,15_plus,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,0.2747635692358017,0.2747635692358017
+full_evidence-0010,full_evidence,lr_unweighted,15_plus,True,Do you have high blood pressure or do you take medications to treat high blood pressure?,group:7,-0.27274149656295776,0.27274149656295776
+full_evidence-0010,full_evidence,lr_unweighted,15_plus,True,Do you smoke cigarettes?,group:201,0.2601137161254883,0.2601137161254883
+full_evidence-0010,full_evidence,lr_unweighted,15_plus,True,How precisely is the pain located?,group:179,0.242440864443779,0.242440864443779
+full_evidence-0010,full_evidence,lr_unweighted,15_plus,True,Do you have diabetes?,group:190,0.14271068572998047,0.14271068572998047
+full_evidence-0010,full_evidence,lr_unweighted,15_plus,True,demographic:SEX_M,demographic:SEX_M,-0.050242066383361816,0.050242066383361816
+full_evidence-0010,full_evidence,lr_unweighted,15_plus,True,Do you constantly feel fatigued or do you have non-restful sleep?,group:211,0.0385669469833374,0.0385669469833374
+full_evidence-0010,full_evidence,lr_unweighted,15_plus,True,How fast did the pain appear?,group:180,0.023770611733198166,0.023770611733198166
+full_evidence-0010,full_evidence,lr_unweighted,15_plus,True,Do you feel pain somewhere?,group:176,-0.012506529688835144,0.012506529688835144
+full_evidence-0010,full_evidence,lr_unweighted,15_plus,True,Are you significantly overweight compared to people of the same height as you?,group:192,-0.008048534393310547,0.008048534393310547
+full_evidence-0010,full_evidence,lr_unweighted,15_plus,True,Raw logit intercept gap,intercept,0.0017086495645344257,0.0017086495645344257
+full_evidence-0011,full_evidence,lr_unweighted,5_9,True,Do you drink alcohol excessively or do you have an addiction to alcohol?,group:200,3.3740054965019226,3.3740054965019226
+full_evidence-0011,full_evidence,lr_unweighted,5_9,True,Have you had an involuntary weight loss over the last 3 months?,group:69,3.3660640716552734,3.3660640716552734
+full_evidence-0011,full_evidence,lr_unweighted,5_9,True,Do you take corticosteroids?,group:164,3.354993462562561,3.354993462562561
+full_evidence-0011,full_evidence,lr_unweighted,5_9,True,Do you have a fever (either felt or measured with a thermometer)?,group:214,3.1713393330574036,3.1713393330574036
+full_evidence-0011,full_evidence,lr_unweighted,5_9,True,Do you have a cough?,group:113,1.958827257156372,1.958827257156372
+full_evidence-0011,full_evidence,lr_unweighted,5_9,True,Are you experiencing shortness of breath or difficulty breathing in a significant way?,group:188,-0.8848969340324402,0.8848969340324402
+full_evidence-0011,full_evidence,lr_unweighted,5_9,True,Have you been coughing up blood?,group:165,0.725233793258667,0.725233793258667
+full_evidence-0011,full_evidence,lr_unweighted,5_9,True,Have you traveled out of the country in the last 4 weeks?,group:116,0.2611972689628601,0.2611972689628601
+full_evidence-0011,full_evidence,lr_unweighted,5_9,True,demographic:SEX_F,demographic:SEX_F,-0.07927840948104858,0.07927840948104858
+full_evidence-0011,full_evidence,lr_unweighted,5_9,True,demographic:AGE,demographic:AGE,-0.005537061336013949,0.005537061336013949
+full_evidence-0011,full_evidence,lr_unweighted,5_9,True,Raw logit intercept gap,intercept,0.004236931912600994,0.004236931912600994
+full_evidence-0012,full_evidence,lr_unweighted,15_plus,True,Do you feel pain somewhere?,group:176,6.434210896492004,6.434210896492004
+full_evidence-0012,full_evidence,lr_unweighted,15_plus,True,Characterize your pain:,group:175,2.587465301156044,2.587465301156044
+full_evidence-0012,full_evidence,lr_unweighted,15_plus,True,How intense is the pain caused by the rash?,group:38,1.7798663899302483,1.7798663899302483
+full_evidence-0012,full_evidence,lr_unweighted,15_plus,True,Have you lost consciousness associated with violent and sustained muscle contractions or had an absence episode?,group:163,1.5162689536809921,1.5162689536809921
+full_evidence-0012,full_evidence,lr_unweighted,15_plus,True,Have you had any vaginal discharge?,group:70,1.4234014004468918,1.4234014004468918
+full_evidence-0012,full_evidence,lr_unweighted,15_plus,True,Have you noticed a diffuse (widespread) redness in one or both eyes?,group:196,1.4086745977401733,1.4086745977401733
+full_evidence-0012,full_evidence,lr_unweighted,15_plus,True,Are you experiencing shortness of breath or difficulty breathing in a significant way?,group:188,1.2047869563102722,1.2047869563102722
+full_evidence-0012,full_evidence,lr_unweighted,15_plus,True,Is the rash swollen?,group:36,1.0634062327444553,1.0634062327444553
+full_evidence-0012,full_evidence,lr_unweighted,15_plus,True,Is the lesion (or are the lesions) larger than 1cm?,group:39,1.0603301376104355,1.0603301376104355
+full_evidence-0012,full_evidence,lr_unweighted,15_plus,True,What color is the rash?,group:34,1.0505084991455078,1.0505084991455078
+full_evidence-0012,full_evidence,lr_unweighted,15_plus,True,Where is the affected region located?,group:37,1.0505084991455078,1.0505084991455078
+full_evidence-0012,full_evidence,lr_unweighted,15_plus,True,demographic:AGE,demographic:AGE,-0.8347391746303856,0.8347391746303856
+full_evidence-0012,full_evidence,lr_unweighted,15_plus,True,How precisely is the pain located?,group:179,-0.7428074777126312,0.7428074777126312
+full_evidence-0012,full_evidence,lr_unweighted,15_plus,True,How intense is the pain?,group:177,-0.6666743755340576,0.6666743755340576
+full_evidence-0012,full_evidence,lr_unweighted,15_plus,True,How severe is the itching?,group:40,-0.5602477192878723,0.5602477192878723
+full_evidence-0012,full_evidence,lr_unweighted,15_plus,True,demographic:SEX_F,demographic:SEX_F,-0.549456849694252,0.549456849694252
+full_evidence-0012,full_evidence,lr_unweighted,15_plus,True,Does the pain radiate to another location?,group:178,-0.5367612540721893,0.5367612540721893
+full_evidence-0012,full_evidence,lr_unweighted,15_plus,True,Have you traveled out of the country in the last 4 weeks?,group:116,-0.44243356585502625,0.44243356585502625
+full_evidence-0012,full_evidence,lr_unweighted,15_plus,True,Do your lesions peel off?,group:35,-0.40489399433135986,0.40489399433135986
+full_evidence-0012,full_evidence,lr_unweighted,15_plus,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,-0.3264782540500164,0.3264782540500164
+full_evidence-0012,full_evidence,lr_unweighted,15_plus,True,How fast did the pain appear?,group:180,-0.009901657700538635,0.009901657700538635
+full_evidence-0012,full_evidence,lr_unweighted,15_plus,True,Raw logit intercept gap,intercept,0.0028542629443109035,0.0028542629443109035
+full_evidence-0013,full_evidence,lr_unweighted,10_14,True,Does the pain radiate to another location?,group:178,3.9353538155555725,3.9353538155555725
+full_evidence-0013,full_evidence,lr_unweighted,10_14,True,Have you vomited several times or have you made several efforts to vomit?,group:124,2.7668620347976685,2.7668620347976685
+full_evidence-0013,full_evidence,lr_unweighted,10_14,True,Characterize your pain:,group:175,2.4598953425884247,2.4598953425884247
+full_evidence-0013,full_evidence,lr_unweighted,10_14,True,Are you feeling nauseous or do you feel like vomiting?,group:53,1.8959667384624481,1.8959667384624481
+full_evidence-0013,full_evidence,lr_unweighted,10_14,True,Have you recently thrown up blood or something resembling coffee beans?,group:123,1.5118471384048462,1.5118471384048462
+full_evidence-0013,full_evidence,lr_unweighted,10_14,True,Do you feel pain somewhere?,group:176,0.631583034992218,0.631583034992218
+full_evidence-0013,full_evidence,lr_unweighted,10_14,True,How intense is the pain?,group:177,0.514376237988472,0.514376237988472
+full_evidence-0013,full_evidence,lr_unweighted,10_14,True,Have you traveled out of the country in the last 4 weeks?,group:116,0.3814830705523491,0.3814830705523491
+full_evidence-0013,full_evidence,lr_unweighted,10_14,True,Do you drink alcohol excessively or do you have an addiction to alcohol?,group:200,0.35152530670166016,0.35152530670166016
+full_evidence-0013,full_evidence,lr_unweighted,10_14,True,How fast did the pain appear?,group:180,-0.2896103113889694,0.2896103113889694
+full_evidence-0013,full_evidence,lr_unweighted,10_14,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,0.24571368098258972,0.24571368098258972
+full_evidence-0013,full_evidence,lr_unweighted,10_14,True,How precisely is the pain located?,group:179,-0.06385501846671104,0.06385501846671104
+full_evidence-0013,full_evidence,lr_unweighted,10_14,True,demographic:SEX_M,demographic:SEX_M,-0.0325607992708683,0.0325607992708683
+full_evidence-0013,full_evidence,lr_unweighted,10_14,True,demographic:AGE,demographic:AGE,0.004515366606888449,0.004515366606888449
+full_evidence-0013,full_evidence,lr_unweighted,10_14,True,Raw logit intercept gap,intercept,-0.010902213398367167,0.010902213398367167
+full_evidence-0014,full_evidence,lr_unweighted,15_plus,True,Do you feel pain somewhere?,group:176,7.3017831817269325,7.3017831817269325
+full_evidence-0014,full_evidence,lr_unweighted,15_plus,True,How intense is the pain caused by the rash?,group:38,2.573358403518796,2.573358403518796
+full_evidence-0014,full_evidence,lr_unweighted,15_plus,True,Characterize your pain:,group:175,2.2088547497987747,2.2088547497987747
+full_evidence-0014,full_evidence,lr_unweighted,15_plus,True,Do you have intense coughing fits?,group:115,1.8291453495621681,1.8291453495621681
+full_evidence-0014,full_evidence,lr_unweighted,15_plus,True,"Are the symptoms or pain increased with coughing, with an effort like lifting a weight or from forcing a bowel movement?",group:135,1.7294483855366707,1.7294483855366707
+full_evidence-0014,full_evidence,lr_unweighted,15_plus,True,What color is the rash?,group:34,1.6091051548719406,1.6091051548719406
+full_evidence-0014,full_evidence,lr_unweighted,15_plus,True,Were you born prematurely or did you suffer any complication at birth?,group:67,1.562093272805214,1.562093272805214
+full_evidence-0014,full_evidence,lr_unweighted,15_plus,True,Where is the affected region located?,group:37,1.43125319480896,1.43125319480896
+full_evidence-0014,full_evidence,lr_unweighted,15_plus,True,Do you feel your abdomen is bloated or distended (swollen due to pressure from inside)?,group:150,1.2668479233980179,1.2668479233980179
+full_evidence-0014,full_evidence,lr_unweighted,15_plus,True,How severe is the itching?,group:40,1.254656970500946,1.254656970500946
+full_evidence-0014,full_evidence,lr_unweighted,15_plus,True,demographic:SEX_M,demographic:SEX_M,-0.4698696583509445,0.4698696583509445
+full_evidence-0014,full_evidence,lr_unweighted,15_plus,True,How intense is the pain?,group:177,0.4545581638813019,0.4545581638813019
+full_evidence-0014,full_evidence,lr_unweighted,15_plus,True,Is the lesion (or are the lesions) larger than 1cm?,group:39,-0.2596755027770996,0.2596755027770996
+full_evidence-0014,full_evidence,lr_unweighted,15_plus,True,demographic:AGE,demographic:AGE,-0.19536632006251864,0.19536632006251864
+full_evidence-0014,full_evidence,lr_unweighted,15_plus,True,Do your lesions peel off?,group:35,-0.18291068077087402,0.18291068077087402
+full_evidence-0014,full_evidence,lr_unweighted,15_plus,True,"Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for?",group:32,-0.17194217443466187,0.17194217443466187
+full_evidence-0014,full_evidence,lr_unweighted,15_plus,True,Is the rash swollen?,group:36,0.10055263340473175,0.10055263340473175
+full_evidence-0014,full_evidence,lr_unweighted,15_plus,True,Have you traveled out of the country in the last 4 weeks?,group:116,-0.07341212034225464,0.07341212034225464
+full_evidence-0014,full_evidence,lr_unweighted,15_plus,True,Does the pain radiate to another location?,group:178,0.0437709242105484,0.0437709242105484
+full_evidence-0014,full_evidence,lr_unweighted,15_plus,True,How precisely is the pain located?,group:179,-0.042170509696006775,0.042170509696006775
+full_evidence-0014,full_evidence,lr_unweighted,15_plus,True,How fast did the pain appear?,group:180,-0.04004542529582977,0.04004542529582977
+full_evidence-0014,full_evidence,lr_unweighted,15_plus,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,-0.003570467233657837,0.003570467233657837
+full_evidence-0014,full_evidence,lr_unweighted,15_plus,True,Raw logit intercept gap,intercept,-0.006235742708668113,0.006235742708668113
+full_evidence-0015,full_evidence,lr_unweighted,15_plus,True,Does the pain radiate to another location?,group:178,4.98315554857254,4.98315554857254
+full_evidence-0015,full_evidence,lr_unweighted,15_plus,True,Are your symptoms worse when lying down and alleviated while sitting up?,group:130,2.871511161327362,2.871511161327362
+full_evidence-0015,full_evidence,lr_unweighted,15_plus,True,Characterize your pain:,group:175,2.694191813468933,2.694191813468933
+full_evidence-0015,full_evidence,lr_unweighted,15_plus,True,Do you have symptoms that get worse after eating?,group:128,2.677794396877289,2.677794396877289
+full_evidence-0015,full_evidence,lr_unweighted,15_plus,True,Do you have a hiatal hernia?,group:221,2.4155784249305725,2.4155784249305725
+full_evidence-0015,full_evidence,lr_unweighted,15_plus,True,Are you significantly overweight compared to people of the same height as you?,group:192,1.9987926483154297,1.9987926483154297
+full_evidence-0015,full_evidence,lr_unweighted,15_plus,True,Do you have a cough?,group:113,1.9622811079025269,1.9622811079025269
+full_evidence-0015,full_evidence,lr_unweighted,15_plus,True,Do you have asthma or have you ever had to use a bronchodilator in the past?,group:27,1.9149853587150574,1.9149853587150574
+full_evidence-0015,full_evidence,lr_unweighted,15_plus,True,Do you smoke cigarettes?,group:201,1.8835934400558472,1.8835934400558472
+full_evidence-0015,full_evidence,lr_unweighted,15_plus,True,Do you think you are pregnant or are you currently pregnant?,group:74,1.363704189658165,1.363704189658165
+full_evidence-0015,full_evidence,lr_unweighted,15_plus,True,How fast did the pain appear?,group:180,0.8507480025291443,0.8507480025291443
+full_evidence-0015,full_evidence,lr_unweighted,15_plus,True,Do you feel pain somewhere?,group:176,0.5383213758468628,0.5383213758468628
+full_evidence-0015,full_evidence,lr_unweighted,15_plus,True,Have you traveled out of the country in the last 4 weeks?,group:116,-0.3814830705523491,0.3814830705523491
+full_evidence-0015,full_evidence,lr_unweighted,15_plus,True,Do you drink alcohol excessively or do you have an addiction to alcohol?,group:200,-0.35152530670166016,0.35152530670166016
+full_evidence-0015,full_evidence,lr_unweighted,15_plus,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,-0.24571368098258972,0.24571368098258972
+full_evidence-0015,full_evidence,lr_unweighted,15_plus,True,demographic:SEX_F,demographic:SEX_F,-0.10240158624947071,0.10240158624947071
+full_evidence-0015,full_evidence,lr_unweighted,15_plus,True,How intense is the pain?,group:177,0.07977166771888733,0.07977166771888733
+full_evidence-0015,full_evidence,lr_unweighted,15_plus,True,How precisely is the pain located?,group:179,-0.06465485692024231,0.06465485692024231
+full_evidence-0015,full_evidence,lr_unweighted,15_plus,True,demographic:AGE,demographic:AGE,-0.008857064941757642,0.008857064941757642
+full_evidence-0015,full_evidence,lr_unweighted,15_plus,True,Raw logit intercept gap,intercept,0.010902213398367167,0.010902213398367167
+full_evidence-0016,full_evidence,lr_unweighted,15_plus,True,Where is the swelling located?,group:58,9.543443441390991,9.543443441390991
+full_evidence-0016,full_evidence,lr_unweighted,15_plus,True,How intense is the pain?,group:177,-3.492543589323759,3.492543589323759
+full_evidence-0016,full_evidence,lr_unweighted,15_plus,True,Do you feel pain somewhere?,group:176,2.5320184230804443,2.5320184230804443
+full_evidence-0016,full_evidence,lr_unweighted,15_plus,True,Do you have swelling in one or more areas of your body?,group:57,2.059733033180237,2.059733033180237
+full_evidence-0016,full_evidence,lr_unweighted,15_plus,True,Have you ever had fluid in your lungs?,group:170,1.793187454342842,1.793187454342842
+full_evidence-0016,full_evidence,lr_unweighted,15_plus,True,Do you have heart failure?,group:9,1.6897822469472885,1.6897822469472885
+full_evidence-0016,full_evidence,lr_unweighted,15_plus,True,"Have you noticed any new fatigue, generalized and vague discomfort, diffuse (widespread) muscle aches or a change in your general well-being related to your consultation today?",group:83,1.6773835271596909,1.6773835271596909
+full_evidence-0016,full_evidence,lr_unweighted,15_plus,True,Are your symptoms worse when lying down and alleviated while sitting up?,group:130,1.6054075062274933,1.6054075062274933
+full_evidence-0016,full_evidence,lr_unweighted,15_plus,True,Do you currently undergo dialysis?,group:202,1.2669027149677277,1.2669027149677277
+full_evidence-0016,full_evidence,lr_unweighted,15_plus,True,Characterize your pain:,group:175,0.8540647625923157,0.8540647625923157
+full_evidence-0016,full_evidence,lr_unweighted,15_plus,True,demographic:AGE,demographic:AGE,0.8328943741629118,0.8328943741629118
+full_evidence-0016,full_evidence,lr_unweighted,15_plus,True,How fast did the pain appear?,group:180,-0.7889337614178658,0.7889337614178658
+full_evidence-0016,full_evidence,lr_unweighted,15_plus,True,Have you traveled out of the country in the last 4 weeks?,group:116,-0.7102843299508095,0.7102843299508095
+full_evidence-0016,full_evidence,lr_unweighted,15_plus,True,Do you have symptoms that are increased with physical exertion but alleviated with rest?,group:131,-0.6323739290237427,0.6323739290237427
+full_evidence-0016,full_evidence,lr_unweighted,15_plus,True,Does the pain radiate to another location?,group:178,0.5474226176738739,0.5474226176738739
+full_evidence-0016,full_evidence,lr_unweighted,15_plus,True,demographic:SEX_F,demographic:SEX_F,-0.4492156356573105,0.4492156356573105
+full_evidence-0016,full_evidence,lr_unweighted,15_plus,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,-0.3115564286708832,0.3115564286708832
+full_evidence-0016,full_evidence,lr_unweighted,15_plus,True,How precisely is the pain located?,group:179,-0.3099995106458664,0.3099995106458664
+full_evidence-0016,full_evidence,lr_unweighted,15_plus,True,Do you have high blood pressure or do you take medications to treat high blood pressure?,group:7,-0.09592545032501221,0.09592545032501221
+full_evidence-0016,full_evidence,lr_unweighted,15_plus,True,Have you ever had a heart attack or do you have angina (chest pain)?,group:8,0.01004016399383545,0.01004016399383545
+full_evidence-0016,full_evidence,lr_unweighted,15_plus,True,Raw logit intercept gap,intercept,-0.004037365550175309,0.004037365550175309
+full_evidence-0017,full_evidence,lr_unweighted,15_plus,True,Do you feel pain somewhere?,group:176,2.793474093079567,2.793474093079567
+full_evidence-0017,full_evidence,lr_unweighted,15_plus,True,Do you have a poor diet?,group:191,2.6443570777773857,2.6443570777773857
+full_evidence-0017,full_evidence,lr_unweighted,15_plus,True,Have you ever had a diagnosis of anemia?,group:143,2.341433010995388,2.341433010995388
+full_evidence-0017,full_evidence,lr_unweighted,15_plus,True,Are you taking any new oral anticoagulants ((NOACs)?,group:51,2.211427688598633,2.211427688598633
+full_evidence-0017,full_evidence,lr_unweighted,15_plus,True,Do you have any family members who have been diagnosed with anemia?,group:145,2.203042693436146,2.203042693436146
+full_evidence-0017,full_evidence,lr_unweighted,15_plus,True,Is your skin much paler than usual?,group:60,2.1466605216264725,2.1466605216264725
+full_evidence-0017,full_evidence,lr_unweighted,15_plus,True,demographic:AGE,demographic:AGE,-2.0746124105461448,2.0746124105461448
+full_evidence-0017,full_evidence,lr_unweighted,15_plus,True,Have you noticed light red blood or blood clots in your stool?,group:87,1.7338446490466595,1.7338446490466595
+full_evidence-0017,full_evidence,lr_unweighted,15_plus,True,Characterize your pain:,group:175,1.4055613279342651,1.4055613279342651
+full_evidence-0017,full_evidence,lr_unweighted,15_plus,True,Are you experiencing shortness of breath or difficulty breathing in a significant way?,group:188,-0.466858446598053,0.466858446598053
+full_evidence-0017,full_evidence,lr_unweighted,15_plus,True,How intense is the pain?,group:177,0.42658596858382225,0.42658596858382225
+full_evidence-0017,full_evidence,lr_unweighted,15_plus,True,demographic:SEX_M,demographic:SEX_M,0.4083852469921112,0.4083852469921112
+full_evidence-0017,full_evidence,lr_unweighted,15_plus,True,Have you traveled out of the country in the last 4 weeks?,group:116,-0.2772912532091141,0.2772912532091141
+full_evidence-0017,full_evidence,lr_unweighted,15_plus,True,Do you constantly feel fatigued or do you have non-restful sleep?,group:211,-0.2614617347717285,0.2614617347717285
+full_evidence-0017,full_evidence,lr_unweighted,15_plus,True,How fast did the pain appear?,group:180,0.1729898750782013,0.1729898750782013
+full_evidence-0017,full_evidence,lr_unweighted,15_plus,True,Does the pain radiate to another location?,group:178,0.14075976610183716,0.14075976610183716
+full_evidence-0017,full_evidence,lr_unweighted,15_plus,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,0.08415371179580688,0.08415371179580688
+full_evidence-0017,full_evidence,lr_unweighted,15_plus,True,How precisely is the pain located?,group:179,0.08187244832515717,0.08187244832515717
+full_evidence-0017,full_evidence,lr_unweighted,15_plus,True,Raw logit intercept gap,intercept,0.0028891966212540865,0.0028891966212540865
+full_evidence-0018,full_evidence,lr_unweighted,15_plus,True,Are there members of your family who have been diagnosed with pancreatic cancer?,group:137,2.201742187142372,2.201742187142372
+full_evidence-0018,full_evidence,lr_unweighted,15_plus,True,What color is the rash?,group:34,2.1411472260951996,2.1411472260951996
+full_evidence-0018,full_evidence,lr_unweighted,15_plus,True,Where is the affected region located?,group:37,2.1410988569259644,2.1410988569259644
+full_evidence-0018,full_evidence,lr_unweighted,15_plus,True,Do you have pale stools and dark urine?,group:97,1.9836009368300438,1.9836009368300438
+full_evidence-0018,full_evidence,lr_unweighted,15_plus,True,Do you feel pain somewhere?,group:176,1.811329111456871,1.811329111456871
+full_evidence-0018,full_evidence,lr_unweighted,15_plus,True,Do you constantly feel fatigued or do you have non-restful sleep?,group:211,1.7998943030834198,1.7998943030834198
+full_evidence-0018,full_evidence,lr_unweighted,15_plus,True,Are you significantly overweight compared to people of the same height as you?,group:192,1.3091434240341187,1.3091434240341187
+full_evidence-0018,full_evidence,lr_unweighted,15_plus,True,Do you have diabetes?,group:190,1.1484305113554,1.1484305113554
+full_evidence-0018,full_evidence,lr_unweighted,15_plus,True,Does the pain radiate to another location?,group:178,1.0628869384527206,1.0628869384527206
+full_evidence-0018,full_evidence,lr_unweighted,15_plus,True,How severe is the itching?,group:40,0.785408865660429,0.785408865660429
+full_evidence-0018,full_evidence,lr_unweighted,15_plus,True,Do your lesions peel off?,group:35,0.7804082036018372,0.7804082036018372
+full_evidence-0018,full_evidence,lr_unweighted,15_plus,True,How fast did the pain appear?,group:180,0.6236023157835007,0.6236023157835007
+full_evidence-0018,full_evidence,lr_unweighted,15_plus,True,Is the rash swollen?,group:36,0.5801910236477852,0.5801910236477852
+full_evidence-0018,full_evidence,lr_unweighted,15_plus,True,How intense is the pain caused by the rash?,group:38,0.5624978840351105,0.5624978840351105
+full_evidence-0018,full_evidence,lr_unweighted,15_plus,True,demographic:SEX_F,demographic:SEX_F,0.5575037938542664,0.5575037938542664
+full_evidence-0018,full_evidence,lr_unweighted,15_plus,True,Characterize your pain:,group:175,0.5095745176076889,0.5095745176076889
+full_evidence-0018,full_evidence,lr_unweighted,15_plus,True,demographic:AGE,demographic:AGE,0.275172400185113,0.275172400185113
+full_evidence-0018,full_evidence,lr_unweighted,15_plus,True,Is the lesion (or are the lesions) larger than 1cm?,group:39,0.27284300327301025,0.27284300327301025
+full_evidence-0018,full_evidence,lr_unweighted,15_plus,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,-0.27145448327064514,0.27145448327064514
+full_evidence-0018,full_evidence,lr_unweighted,15_plus,True,Have you had diarrhea or an increase in stool frequency?,group:172,-0.18657934665679932,0.18657934665679932
+full_evidence-0018,full_evidence,lr_unweighted,15_plus,True,"Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for?",group:32,-0.14346081018447876,0.14346081018447876
+full_evidence-0018,full_evidence,lr_unweighted,15_plus,True,Have you traveled out of the country in the last 4 weeks?,group:116,0.12747982144355774,0.12747982144355774
+full_evidence-0018,full_evidence,lr_unweighted,15_plus,True,How intense is the pain?,group:177,0.09691374376416206,0.09691374376416206
+full_evidence-0018,full_evidence,lr_unweighted,15_plus,True,How precisely is the pain located?,group:179,0.08752806484699249,0.08752806484699249
+full_evidence-0018,full_evidence,lr_unweighted,15_plus,True,Are you feeling nauseous or do you feel like vomiting?,group:53,-0.0026738643646240234,0.0026738643646240234
+full_evidence-0018,full_evidence,lr_unweighted,15_plus,True,Raw logit intercept gap,intercept,0.005883679026737809,0.005883679026737809
+full_evidence-0019,full_evidence,lr_unweighted,10_14,True,Do you feel pain somewhere?,group:176,1.5568581819534302,1.5568581819534302
+full_evidence-0019,full_evidence,lr_unweighted,10_14,True,Do you have a cough?,group:113,0.6784655451774597,0.6784655451774597
+full_evidence-0019,full_evidence,lr_unweighted,10_14,True,Have you traveled out of the country in the last 4 weeks?,group:116,-0.5457477569580078,0.5457477569580078
+full_evidence-0019,full_evidence,lr_unweighted,10_14,True,Characterize your pain:,group:175,0.4607592821121216,0.4607592821121216
+full_evidence-0019,full_evidence,lr_unweighted,10_14,True,Do you attend or work in a daycare?,group:169,0.39812588691711426,0.39812588691711426
+full_evidence-0019,full_evidence,lr_unweighted,10_14,True,How fast did the pain appear?,group:180,-0.3683468773961067,0.3683468773961067
+full_evidence-0019,full_evidence,lr_unweighted,10_14,True,Does the pain radiate to another location?,group:178,-0.3035571575164795,0.3035571575164795
+full_evidence-0019,full_evidence,lr_unweighted,10_14,True,How intense is the pain?,group:177,-0.20778310298919678,0.20778310298919678
+full_evidence-0019,full_evidence,lr_unweighted,10_14,True,demographic:SEX_F,demographic:SEX_F,-0.19776080548763275,0.19776080548763275
+full_evidence-0019,full_evidence,lr_unweighted,10_14,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,-0.15024229884147644,0.15024229884147644
+full_evidence-0019,full_evidence,lr_unweighted,10_14,True,How precisely is the pain located?,group:179,0.09868741035461426,0.09868741035461426
+full_evidence-0019,full_evidence,lr_unweighted,10_14,True,demographic:AGE,demographic:AGE,0.055427052166081126,0.055427052166081126
+full_evidence-0019,full_evidence,lr_unweighted,10_14,True,Do you live with 4 or more people?,group:168,-0.04725027084350586,0.04725027084350586
+full_evidence-0019,full_evidence,lr_unweighted,10_14,True,Raw logit intercept gap,intercept,-0.0012530609965324402,0.0012530609965324402
+full_evidence-0020,full_evidence,lr_unweighted,15_plus,True,Where is the swelling located?,group:58,9.41942672431469,9.41942672431469
+full_evidence-0020,full_evidence,lr_unweighted,15_plus,True,Have you had significantly increased sweating?,group:171,-3.368531286716461,3.368531286716461
+full_evidence-0020,full_evidence,lr_unweighted,15_plus,True,Do you have swelling in one or more areas of your body?,group:57,1.9883765876293182,1.9883765876293182
+full_evidence-0020,full_evidence,lr_unweighted,15_plus,True,Characterize your pain:,group:175,1.9766764491796494,1.9766764491796494
+full_evidence-0020,full_evidence,lr_unweighted,15_plus,True,Have you ever had fluid in your lungs?,group:170,1.783172070980072,1.783172070980072
+full_evidence-0020,full_evidence,lr_unweighted,15_plus,True,Do you have heart failure?,group:9,1.6217144876718521,1.6217144876718521
+full_evidence-0020,full_evidence,lr_unweighted,15_plus,True,Do you have bouts of choking or shortness of breath that wake you up at night?,group:189,1.5367183089256287,1.5367183089256287
+full_evidence-0020,full_evidence,lr_unweighted,15_plus,True,Are your symptoms worse when lying down and alleviated while sitting up?,group:130,1.5362811535596848,1.5362811535596848
+full_evidence-0020,full_evidence,lr_unweighted,15_plus,True,Do you have symptoms that are increased with physical exertion but alleviated with rest?,group:131,-1.2568615674972534,1.2568615674972534
+full_evidence-0020,full_evidence,lr_unweighted,15_plus,True,Does the pain radiate to another location?,group:178,1.140176609158516,1.140176609158516
+full_evidence-0020,full_evidence,lr_unweighted,15_plus,True,Have you traveled out of the country in the last 4 weeks?,group:116,0.8328195214271545,0.8328195214271545
+full_evidence-0020,full_evidence,lr_unweighted,15_plus,True,How precisely is the pain located?,group:179,0.554910946637392,0.554910946637392
+full_evidence-0020,full_evidence,lr_unweighted,15_plus,True,How intense is the pain?,group:177,0.514908792451024,0.514908792451024
+full_evidence-0020,full_evidence,lr_unweighted,15_plus,True,demographic:AGE,demographic:AGE,0.4897253171790421,0.4897253171790421
+full_evidence-0020,full_evidence,lr_unweighted,15_plus,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,0.3611447364091873,0.3611447364091873
+full_evidence-0020,full_evidence,lr_unweighted,15_plus,True,Do you feel pain somewhere?,group:176,-0.31350110843777657,0.31350110843777657
+full_evidence-0020,full_evidence,lr_unweighted,15_plus,True,Do you have high blood pressure or do you take medications to treat high blood pressure?,group:7,-0.25106704235076904,0.25106704235076904
+full_evidence-0020,full_evidence,lr_unweighted,15_plus,True,Are you experiencing shortness of breath or difficulty breathing in a significant way?,group:188,-0.24850183725357056,0.24850183725357056
+full_evidence-0020,full_evidence,lr_unweighted,15_plus,True,How fast did the pain appear?,group:180,-0.24040265381336212,0.24040265381336212
+full_evidence-0020,full_evidence,lr_unweighted,15_plus,True,demographic:SEX_F,demographic:SEX_F,0.002728402614593506,0.002728402614593506
+full_evidence-0020,full_evidence,lr_unweighted,15_plus,True,Raw logit intercept gap,intercept,0.0029695399571210146,0.0029695399571210146
+full_evidence-0021,full_evidence,lr_unweighted,15_plus,True,Do you feel pain somewhere?,group:176,5.814200043678284,5.814200043678284
+full_evidence-0021,full_evidence,lr_unweighted,15_plus,True,Do you have a sore throat?,group:220,4.3620927929878235,4.3620927929878235
+full_evidence-0021,full_evidence,lr_unweighted,15_plus,True,Are you exposed to secondhand cigarette smoke on a daily basis?,group:136,3.181021571159363,3.181021571159363
+full_evidence-0021,full_evidence,lr_unweighted,15_plus,True,Characterize your pain:,group:175,3.1761937141418457,3.1761937141418457
+full_evidence-0021,full_evidence,lr_unweighted,15_plus,True,Have you had significantly increased sweating?,group:171,2.7533491253852844,2.7533491253852844
+full_evidence-0021,full_evidence,lr_unweighted,15_plus,True,Do you have a cough that produces colored or more abundant sputum than usual?,group:199,2.110592842102051,2.110592842102051
+full_evidence-0021,full_evidence,lr_unweighted,15_plus,True,Do you have a fever (either felt or measured with a thermometer)?,group:214,1.7348046004772186,1.7348046004772186
+full_evidence-0021,full_evidence,lr_unweighted,15_plus,True,Have you been in contact with a person with similar symptoms in the past 2 weeks?,group:161,-1.4281036853790283,1.4281036853790283
+full_evidence-0021,full_evidence,lr_unweighted,15_plus,True,Do you live with 4 or more people?,group:168,0.668887734413147,0.668887734413147
+full_evidence-0021,full_evidence,lr_unweighted,15_plus,True,Does the pain radiate to another location?,group:178,0.5283416509628296,0.5283416509628296
+full_evidence-0021,full_evidence,lr_unweighted,15_plus,True,Do you have a cough?,group:113,-0.4872908592224121,0.4872908592224121
+full_evidence-0021,full_evidence,lr_unweighted,15_plus,True,How fast did the pain appear?,group:180,0.29651014506816864,0.29651014506816864
+full_evidence-0021,full_evidence,lr_unweighted,15_plus,True,Have you traveled out of the country in the last 4 weeks?,group:116,0.2651369906961918,0.2651369906961918
+full_evidence-0021,full_evidence,lr_unweighted,15_plus,True,Do you smoke cigarettes?,group:201,-0.22359490394592285,0.22359490394592285
+full_evidence-0021,full_evidence,lr_unweighted,15_plus,True,Do you attend or work in a daycare?,group:169,0.18571686744689941,0.18571686744689941
+full_evidence-0021,full_evidence,lr_unweighted,15_plus,True,demographic:SEX_M,demographic:SEX_M,0.18461841344833374,0.18461841344833374
+full_evidence-0021,full_evidence,lr_unweighted,15_plus,True,demographic:AGE,demographic:AGE,0.15607581403493498,0.15607581403493498
+full_evidence-0021,full_evidence,lr_unweighted,15_plus,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,0.13735362887382507,0.13735362887382507
+full_evidence-0021,full_evidence,lr_unweighted,15_plus,True,How intense is the pain?,group:177,-0.09465844184160233,0.09465844184160233
+full_evidence-0021,full_evidence,lr_unweighted,15_plus,True,How precisely is the pain located?,group:179,0.025417938828468323,0.025417938828468323
+full_evidence-0021,full_evidence,lr_unweighted,15_plus,True,Raw logit intercept gap,intercept,0.001699699554592371,0.001699699554592371
+full_evidence-0022,full_evidence,lr_unweighted,10_14,True,Do you feel pain somewhere?,group:176,12.134386658668518,12.134386658668518
+full_evidence-0022,full_evidence,lr_unweighted,10_14,True,Characterize your pain:,group:175,5.319985449314117,5.319985449314117
+full_evidence-0022,full_evidence,lr_unweighted,10_14,True,Are you immunosuppressed?,group:141,5.112433075904846,5.112433075904846
+full_evidence-0022,full_evidence,lr_unweighted,10_14,True,Have you been coughing up blood?,group:165,4.897118270397186,4.897118270397186
+full_evidence-0022,full_evidence,lr_unweighted,10_14,True,Do you have a fever (either felt or measured with a thermometer)?,group:214,-1.7348046004772186,1.7348046004772186
+full_evidence-0022,full_evidence,lr_unweighted,10_14,True,Have you been in contact with a person with similar symptoms in the past 2 weeks?,group:161,1.4281036853790283,1.4281036853790283
+full_evidence-0022,full_evidence,lr_unweighted,10_14,True,Do you have nasal congestion or a clear runny nose?,group:90,0.7886855602264404,0.7886855602264404
+full_evidence-0022,full_evidence,lr_unweighted,10_14,True,How precisely is the pain located?,group:179,0.6999379396438599,0.6999379396438599
+full_evidence-0022,full_evidence,lr_unweighted,10_14,True,Does the pain radiate to another location?,group:178,-0.5283416509628296,0.5283416509628296
+full_evidence-0022,full_evidence,lr_unweighted,10_14,True,demographic:AGE,demographic:AGE,-0.4342979269025875,0.4342979269025875
+full_evidence-0022,full_evidence,lr_unweighted,10_14,True,How fast did the pain appear?,group:180,-0.4072811231017113,0.4072811231017113
+full_evidence-0022,full_evidence,lr_unweighted,10_14,True,Have you traveled out of the country in the last 4 weeks?,group:116,-0.26796281337738037,0.26796281337738037
+full_evidence-0022,full_evidence,lr_unweighted,10_14,True,Do you attend or work in a daycare?,group:169,-0.18571686744689941,0.18571686744689941
+full_evidence-0022,full_evidence,lr_unweighted,10_14,True,demographic:SEX_M,demographic:SEX_M,-0.18461841344833374,0.18461841344833374
+full_evidence-0022,full_evidence,lr_unweighted,10_14,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,-0.13735362887382507,0.13735362887382507
+full_evidence-0022,full_evidence,lr_unweighted,10_14,True,How intense is the pain?,group:177,-0.049188971519470215,0.049188971519470215
+full_evidence-0022,full_evidence,lr_unweighted,10_14,True,Raw logit intercept gap,intercept,-0.001699699554592371,0.001699699554592371
+full_evidence-0023,full_evidence,lr_unweighted,15_plus,True,Where is the swelling located?,group:58,4.12191391736269,4.12191391736269
+full_evidence-0023,full_evidence,lr_unweighted,15_plus,True,Does the pain radiate to another location?,group:178,3.8523193150758743,3.8523193150758743
+full_evidence-0023,full_evidence,lr_unweighted,15_plus,True,Have you had surgery within the last month?,group:106,2.3298967480659485,2.3298967480659485
+full_evidence-0023,full_evidence,lr_unweighted,15_plus,True,Have you ever had deep vein thrombosis (DVT)?,group:12,1.8205226808786392,1.8205226808786392
+full_evidence-0023,full_evidence,lr_unweighted,15_plus,True,Do you have swelling in one or more areas of your body?,group:57,1.801257535815239,1.801257535815239
+full_evidence-0023,full_evidence,lr_unweighted,15_plus,True,Characterize your pain:,group:175,1.7334908246994019,1.7334908246994019
+full_evidence-0023,full_evidence,lr_unweighted,15_plus,True,Did you lose consciousness?,group:65,1.6672279462218285,1.6672279462218285
+full_evidence-0023,full_evidence,lr_unweighted,15_plus,True,Have you been unable to move or get up for more than 3 consecutive days within the last 4 weeks?,group:14,1.657999962568283,1.657999962568283
+full_evidence-0023,full_evidence,lr_unweighted,15_plus,True,Have you traveled out of the country in the last 4 weeks?,group:116,1.0423788456246257,1.0423788456246257
+full_evidence-0023,full_evidence,lr_unweighted,15_plus,True,Do you have pain that is increased when you breathe in deeply?,group:134,-0.9320814609527588,0.9320814609527588
+full_evidence-0023,full_evidence,lr_unweighted,15_plus,True,Are you experiencing shortness of breath or difficulty breathing in a significant way?,group:188,0.41016775369644165,0.41016775369644165
+full_evidence-0023,full_evidence,lr_unweighted,15_plus,True,How intense is the pain?,group:177,0.3200899139046669,0.3200899139046669
+full_evidence-0023,full_evidence,lr_unweighted,15_plus,True,How precisely is the pain located?,group:179,0.24739618971943855,0.24739618971943855
+full_evidence-0023,full_evidence,lr_unweighted,15_plus,True,Do you feel pain somewhere?,group:176,0.14749227464199066,0.14749227464199066
+full_evidence-0023,full_evidence,lr_unweighted,15_plus,True,How fast did the pain appear?,group:180,0.09407112747430801,0.09407112747430801
+full_evidence-0023,full_evidence,lr_unweighted,15_plus,True,demographic:AGE,demographic:AGE,-0.08906308692782083,0.08906308692782083
+full_evidence-0023,full_evidence,lr_unweighted,15_plus,True,demographic:SEX_F,demographic:SEX_F,-0.07961489260196686,0.07961489260196686
+full_evidence-0023,full_evidence,lr_unweighted,15_plus,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,-0.04586440324783325,0.04586440324783325
+full_evidence-0023,full_evidence,lr_unweighted,15_plus,True,Raw logit intercept gap,intercept,0.0007889602857176214,0.0007889602857176214
+full_evidence-0024,full_evidence,lr_unweighted,15_plus,True,Do you feel anxious?,group:66,2.2874194979667664,2.2874194979667664
+full_evidence-0024,full_evidence,lr_unweighted,15_plus,True,Do you feel like you are dying or were you afraid that you were about do die?,group:15,2.131580501794815,2.131580501794815
+full_evidence-0024,full_evidence,lr_unweighted,15_plus,True,Do you suffer from chronic anxiety?,group:204,2.110579341650009,2.110579341650009
+full_evidence-0024,full_evidence,lr_unweighted,15_plus,True,Do you feel like you are detached from your own body or your surroundings?,group:79,2.098969839513302,2.098969839513302
+full_evidence-0024,full_evidence,lr_unweighted,15_plus,True,Have you ever been diagnosed with depression?,group:203,2.0162028297781944,2.0162028297781944
+full_evidence-0024,full_evidence,lr_unweighted,15_plus,True,"Have you recently had numbness, loss of sensation or tingling, in both arms and legs and around your mouth?",group:63,1.8706491142511368,1.8706491142511368
+full_evidence-0024,full_evidence,lr_unweighted,15_plus,True,Do you feel like you are (or were) choking or suffocating?,group:197,1.772894226014614,1.772894226014614
+full_evidence-0024,full_evidence,lr_unweighted,15_plus,True,Do you have asthma or have you ever had to use a bronchodilator in the past?,group:27,1.7195957899093628,1.7195957899093628
+full_evidence-0024,full_evidence,lr_unweighted,15_plus,True,Characterize your pain:,group:175,1.6492032408714294,1.6492032408714294
+full_evidence-0024,full_evidence,lr_unweighted,15_plus,True,Have you had significantly increased sweating?,group:171,1.6388591825962067,1.6388591825962067
+full_evidence-0024,full_evidence,lr_unweighted,15_plus,True,Do you suffer from fibromyalgia?,group:42,1.4830376133322716,1.4830376133322716
+full_evidence-0024,full_evidence,lr_unweighted,15_plus,True,Do any members of your immediate family have a psychiatric illness?,group:148,1.313019447028637,1.313019447028637
+full_evidence-0024,full_evidence,lr_unweighted,15_plus,True,Are you feeling nauseous or do you feel like vomiting?,group:53,1.2495145499706268,1.2495145499706268
+full_evidence-0024,full_evidence,lr_unweighted,15_plus,True,How fast did the pain appear?,group:180,1.233908386901021,1.233908386901021
+full_evidence-0024,full_evidence,lr_unweighted,15_plus,True,Does the pain radiate to another location?,group:178,-0.9155409336090088,0.9155409336090088
+full_evidence-0024,full_evidence,lr_unweighted,15_plus,True,Are you experiencing shortness of breath or difficulty breathing in a significant way?,group:188,-0.7873618602752686,0.7873618602752686
+full_evidence-0024,full_evidence,lr_unweighted,15_plus,True,Do you feel pain somewhere?,group:176,0.7124716192483902,0.7124716192483902
+full_evidence-0024,full_evidence,lr_unweighted,15_plus,True,How intense is the pain?,group:177,-0.523490309715271,0.523490309715271
+full_evidence-0024,full_evidence,lr_unweighted,15_plus,True,demographic:AGE,demographic:AGE,0.521259093949503,0.521259093949503
+full_evidence-0024,full_evidence,lr_unweighted,15_plus,True,How precisely is the pain located?,group:179,0.5060899257659912,0.5060899257659912
+full_evidence-0024,full_evidence,lr_unweighted,15_plus,True,demographic:SEX_M,demographic:SEX_M,0.35644495487213135,0.35644495487213135
+full_evidence-0024,full_evidence,lr_unweighted,15_plus,True,Have you traveled out of the country in the last 4 weeks?,group:116,-0.14438939094543457,0.14438939094543457
+full_evidence-0024,full_evidence,lr_unweighted,15_plus,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,0.04923418164253235,0.04923418164253235
+full_evidence-0024,full_evidence,lr_unweighted,15_plus,True,Raw logit intercept gap,intercept,0.0006263740360736847,0.0006263740360736847
+mixed_evidence-0003,mixed_evidence,lr_unweighted,10_14,False,Are your vaccinations up to date?,group:121,3.9503833055496216,3.9503833055496216
+mixed_evidence-0003,mixed_evidence,lr_unweighted,10_14,False,Do you have a fever (either felt or measured with a thermometer)?,group:214,3.290465831756592,3.290465831756592
+mixed_evidence-0003,mixed_evidence,lr_unweighted,10_14,False,How severe is the itching?,group:40,-1.5405292063951492,1.5405292063951492
+mixed_evidence-0003,mixed_evidence,lr_unweighted,10_14,False,Is the rash swollen?,group:36,-1.4383056573569775,1.4383056573569775
+mixed_evidence-0003,mixed_evidence,lr_unweighted,10_14,False,Have you ever had a stroke?,group:10,-1.3950480185449123,1.3950480185449123
+mixed_evidence-0003,mixed_evidence,lr_unweighted,10_14,False,Have you had chills or shivers?,group:217,-1.2336018271744251,1.2336018271744251
+mixed_evidence-0003,mixed_evidence,lr_unweighted,10_14,False,Do you have pain that is increased when you breathe in deeply?,group:134,-1.0982183665037155,1.0982183665037155
+mixed_evidence-0003,mixed_evidence,lr_unweighted,10_14,False,Have you ever had pneumonia?,group:21,0.4952778220176697,0.4952778220176697
+mixed_evidence-0003,mixed_evidence,lr_unweighted,10_14,False,How fast did the pain appear?,group:180,-0.44407765474170446,0.44407765474170446
+mixed_evidence-0003,mixed_evidence,lr_unweighted,10_14,False,demographic:SEX_F,demographic:SEX_F,0.14682097733020782,0.14682097733020782
+mixed_evidence-0003,mixed_evidence,lr_unweighted,10_14,False,Do you have nasal congestion or a clear runny nose?,group:90,-0.08895325660705566,0.08895325660705566
+mixed_evidence-0003,mixed_evidence,lr_unweighted,10_14,False,demographic:AGE,demographic:AGE,0.040760216432005336,0.040760216432005336
+mixed_evidence-0003,mixed_evidence,lr_unweighted,10_14,False,Raw logit intercept gap,intercept,0.000771951861679554,0.000771951861679554
+mixed_evidence-0005,mixed_evidence,lr_unweighted,5_9,False,demographic:AGE,demographic:AGE,2.091233539317841,2.091233539317841
+mixed_evidence-0005,mixed_evidence,lr_unweighted,5_9,False,Are you experiencing shortness of breath or difficulty breathing in a significant way?,group:188,-0.5020283460617065,0.5020283460617065
+mixed_evidence-0005,mixed_evidence,lr_unweighted,5_9,False,demographic:SEX_M,demographic:SEX_M,-0.1385016292333603,0.1385016292333603
+mixed_evidence-0005,mixed_evidence,lr_unweighted,5_9,False,"Do you have pain somewhere, related to your reason for consulting?",group:174,0.0909917950630188,0.0909917950630188
+mixed_evidence-0005,mixed_evidence,lr_unweighted,5_9,False,Do you have a chronic obstructive pulmonary disease (COPD)?,group:26,0.04001140594482422,0.04001140594482422
+mixed_evidence-0005,mixed_evidence,lr_unweighted,5_9,False,Do you have symptoms that are increased with physical exertion but alleviated with rest?,group:131,-0.01136353611946106,0.01136353611946106
+mixed_evidence-0005,mixed_evidence,lr_unweighted,5_9,False,Have you ever had a spontaneous pneumothorax?,group:122,-0.0036397427320480347,0.0036397427320480347
+mixed_evidence-0005,mixed_evidence,lr_unweighted,5_9,False,Raw logit intercept gap,intercept,-0.01329686283133924,0.01329686283133924
+mixed_evidence-0006,mixed_evidence,lr_unweighted,15_plus,True,Do you feel pain somewhere?,group:176,4.670379877090454,4.670379877090454
+mixed_evidence-0006,mixed_evidence,lr_unweighted,15_plus,True,How intense is the pain?,group:177,3.4917645156383514,3.4917645156383514
+mixed_evidence-0006,mixed_evidence,lr_unweighted,15_plus,True,Do you have diffuse (widespread) muscle pain?,group:49,2.8294448852539062,2.8294448852539062
+mixed_evidence-0006,mixed_evidence,lr_unweighted,15_plus,True,Have you had significantly increased sweating?,group:171,2.7533491253852844,2.7533491253852844
+mixed_evidence-0006,mixed_evidence,lr_unweighted,15_plus,True,Do you have a cough that produces colored or more abundant sputum than usual?,group:199,2.110592842102051,2.110592842102051
+mixed_evidence-0006,mixed_evidence,lr_unweighted,15_plus,True,Characterize your pain:,group:175,2.035565674304962,2.035565674304962
+mixed_evidence-0006,mixed_evidence,lr_unweighted,15_plus,True,Do you have a fever (either felt or measured with a thermometer)?,group:214,1.7348046004772186,1.7348046004772186
+mixed_evidence-0006,mixed_evidence,lr_unweighted,15_plus,True,Have you been in contact with a person with similar symptoms in the past 2 weeks?,group:161,-1.4281036853790283,1.4281036853790283
+mixed_evidence-0006,mixed_evidence,lr_unweighted,15_plus,True,How precisely is the pain located?,group:179,0.9699949771165848,0.9699949771165848
+mixed_evidence-0006,mixed_evidence,lr_unweighted,15_plus,True,Do you have nasal congestion or a clear runny nose?,group:90,-0.7886855602264404,0.7886855602264404
+mixed_evidence-0006,mixed_evidence,lr_unweighted,15_plus,True,Do you live with 4 or more people?,group:168,0.668887734413147,0.668887734413147
+mixed_evidence-0006,mixed_evidence,lr_unweighted,15_plus,True,Does the pain radiate to another location?,group:178,0.5283416509628296,0.5283416509628296
+mixed_evidence-0006,mixed_evidence,lr_unweighted,15_plus,True,How fast did the pain appear?,group:180,0.4072811231017113,0.4072811231017113
+mixed_evidence-0006,mixed_evidence,lr_unweighted,15_plus,True,Have you traveled out of the country in the last 4 weeks?,group:116,0.26796281337738037,0.26796281337738037
+mixed_evidence-0006,mixed_evidence,lr_unweighted,15_plus,True,Do you smoke cigarettes?,group:201,-0.22359490394592285,0.22359490394592285
+mixed_evidence-0006,mixed_evidence,lr_unweighted,15_plus,True,Do you attend or work in a daycare?,group:169,0.18571686744689941,0.18571686744689941
+mixed_evidence-0006,mixed_evidence,lr_unweighted,15_plus,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,0.13735362887382507,0.13735362887382507
+mixed_evidence-0006,mixed_evidence,lr_unweighted,15_plus,True,demographic:AGE,demographic:AGE,0.02714362043141172,0.02714362043141172
+mixed_evidence-0006,mixed_evidence,lr_unweighted,15_plus,True,demographic:SEX_F,demographic:SEX_F,-0.0017724931240081787,0.0017724931240081787
+mixed_evidence-0006,mixed_evidence,lr_unweighted,15_plus,True,Raw logit intercept gap,intercept,0.001699699554592371,0.001699699554592371
+mixed_evidence-0007,mixed_evidence,lr_unweighted,15_plus,True,Where is the swelling located?,group:58,7.869586639106274,7.869586639106274
+mixed_evidence-0007,mixed_evidence,lr_unweighted,15_plus,True,Have you had significantly increased sweating?,group:171,-3.368531286716461,3.368531286716461
+mixed_evidence-0007,mixed_evidence,lr_unweighted,15_plus,True,How intense is the pain?,group:177,3.0509783811867237,3.0509783811867237
+mixed_evidence-0007,mixed_evidence,lr_unweighted,15_plus,True,Do you have swelling in one or more areas of your body?,group:57,1.9883765876293182,1.9883765876293182
+mixed_evidence-0007,mixed_evidence,lr_unweighted,15_plus,True,Have you ever had fluid in your lungs?,group:170,1.783172070980072,1.783172070980072
+mixed_evidence-0007,mixed_evidence,lr_unweighted,15_plus,True,Do you feel pain somewhere?,group:176,1.7603855920024216,1.7603855920024216
+mixed_evidence-0007,mixed_evidence,lr_unweighted,15_plus,True,Do you have heart failure?,group:9,1.6217144876718521,1.6217144876718521
+mixed_evidence-0007,mixed_evidence,lr_unweighted,15_plus,True,Do you have bouts of choking or shortness of breath that wake you up at night?,group:189,1.5367183089256287,1.5367183089256287
+mixed_evidence-0007,mixed_evidence,lr_unweighted,15_plus,True,Are your symptoms worse when lying down and alleviated while sitting up?,group:130,1.5362811535596848,1.5362811535596848
+mixed_evidence-0007,mixed_evidence,lr_unweighted,15_plus,True,Do you have symptoms that are increased with physical exertion but alleviated with rest?,group:131,-1.2568615674972534,1.2568615674972534
+mixed_evidence-0007,mixed_evidence,lr_unweighted,15_plus,True,Do you currently undergo dialysis?,group:202,1.2495005950331688,1.2495005950331688
+mixed_evidence-0007,mixed_evidence,lr_unweighted,15_plus,True,Have you traveled out of the country in the last 4 weeks?,group:116,0.8328195214271545,0.8328195214271545
+mixed_evidence-0007,mixed_evidence,lr_unweighted,15_plus,True,demographic:AGE,demographic:AGE,0.7192840725581799,0.7192840725581799
+mixed_evidence-0007,mixed_evidence,lr_unweighted,15_plus,True,Does the pain radiate to another location?,group:178,-0.5176720544695854,0.5176720544695854
+mixed_evidence-0007,mixed_evidence,lr_unweighted,15_plus,True,How fast did the pain appear?,group:180,0.45406557992100716,0.45406557992100716
+mixed_evidence-0007,mixed_evidence,lr_unweighted,15_plus,True,How precisely is the pain located?,group:179,0.3825540542602539,0.3825540542602539
+mixed_evidence-0007,mixed_evidence,lr_unweighted,15_plus,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,0.3611447364091873,0.3611447364091873
+mixed_evidence-0007,mixed_evidence,lr_unweighted,15_plus,True,Characterize your pain:,group:175,0.05694301426410675,0.05694301426410675
+mixed_evidence-0007,mixed_evidence,lr_unweighted,15_plus,True,Have you ever had a heart attack or do you have angina (chest pain)?,group:8,-0.02461707592010498,0.02461707592010498
+mixed_evidence-0007,mixed_evidence,lr_unweighted,15_plus,True,demographic:SEX_F,demographic:SEX_F,0.002728402614593506,0.002728402614593506
+mixed_evidence-0007,mixed_evidence,lr_unweighted,15_plus,True,Raw logit intercept gap,intercept,0.0029695399571210146,0.0029695399571210146
+mixed_evidence-0008,mixed_evidence,lr_unweighted,5_9,False,Are you currently taking or have you recently taken anti-inflammatory drugs (NSAIDs)?,group:2,1.2389490641653538,1.2389490641653538
+mixed_evidence-0008,mixed_evidence,lr_unweighted,5_9,False,Have you gained weight recently?,group:219,0.9136719107627869,0.9136719107627869
+mixed_evidence-0008,mixed_evidence,lr_unweighted,5_9,False,demographic:AGE,demographic:AGE,-0.6702521019088508,0.6702521019088508
+mixed_evidence-0008,mixed_evidence,lr_unweighted,5_9,False,Have you ever had deep vein thrombosis (DVT)?,group:12,-0.637993574142456,0.637993574142456
+mixed_evidence-0008,mixed_evidence,lr_unweighted,5_9,False,"Do you have pain somewhere, related to your reason for consulting?",group:174,-0.1721123605966568,0.1721123605966568
+mixed_evidence-0008,mixed_evidence,lr_unweighted,5_9,False,demographic:SEX_M,demographic:SEX_M,0.04506375268101692,0.04506375268101692
+mixed_evidence-0008,mixed_evidence,lr_unweighted,5_9,False,Do you have swelling in one or more areas of your body?,group:57,0.0004799365997314453,0.0004799365997314453
+mixed_evidence-0008,mixed_evidence,lr_unweighted,5_9,False,Raw logit intercept gap,intercept,0.0001211354392580688,0.0001211354392580688
+mixed_evidence-0009,mixed_evidence,lr_unweighted,10_14,True,Do your lesions peel off?,group:35,3.5327194184064865,3.5327194184064865
+mixed_evidence-0009,mixed_evidence,lr_unweighted,10_14,True,Is the lesion (or are the lesions) larger than 1cm?,group:39,3.5151429772377014,3.5151429772377014
+mixed_evidence-0009,mixed_evidence,lr_unweighted,10_14,True,Do you feel pain somewhere?,group:176,-2.652538950322196,2.652538950322196
+mixed_evidence-0009,mixed_evidence,lr_unweighted,10_14,True,Is the rash swollen?,group:36,2.154896631836891,2.154896631836891
+mixed_evidence-0009,mixed_evidence,lr_unweighted,10_14,True,Do you have a cough that produces colored or more abundant sputum than usual?,group:199,-2.0306133031845093,2.0306133031845093
+mixed_evidence-0009,mixed_evidence,lr_unweighted,10_14,True,Are your symptoms more prominent at night?,group:132,-1.906609296798706,1.906609296798706
+mixed_evidence-0009,mixed_evidence,lr_unweighted,10_14,True,Have you been coughing up blood?,group:165,1.7972933650016785,1.7972933650016785
+mixed_evidence-0009,mixed_evidence,lr_unweighted,10_14,True,"Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for?",group:32,1.583128809928894,1.583128809928894
+mixed_evidence-0009,mixed_evidence,lr_unweighted,10_14,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,-0.4259033501148224,0.4259033501148224
+mixed_evidence-0009,mixed_evidence,lr_unweighted,10_14,True,demographic:AGE,demographic:AGE,-0.20975639477020458,0.20975639477020458
+mixed_evidence-0009,mixed_evidence,lr_unweighted,10_14,True,demographic:SEX_M,demographic:SEX_M,-0.06956535577774048,0.06956535577774048
+mixed_evidence-0009,mixed_evidence,lr_unweighted,10_14,True,Are you experiencing shortness of breath or difficulty breathing in a significant way?,group:188,0.00701633095741272,0.00701633095741272
+mixed_evidence-0009,mixed_evidence,lr_unweighted,10_14,True,Raw logit intercept gap,intercept,0.006193134700879455,0.006193134700879455
+mixed_evidence-0010,mixed_evidence,lr_unweighted,5_9,True,Do you have a problem with poor circulation?,group:11,6.334468245506287,6.334468245506287
+mixed_evidence-0010,mixed_evidence,lr_unweighted,5_9,True,Have you recently had a loss of appetite or do you get full more quickly then usually?,group:68,4.779271483421326,4.779271483421326
+mixed_evidence-0010,mixed_evidence,lr_unweighted,5_9,True,Are you feeling nauseous or do you feel like vomiting?,group:53,-1.7084121704101562,1.7084121704101562
+mixed_evidence-0010,mixed_evidence,lr_unweighted,5_9,True,Does the pain radiate to another location?,group:178,-1.1486992686986923,1.1486992686986923
+mixed_evidence-0010,mixed_evidence,lr_unweighted,5_9,True,Have you ever had a heart attack or do you have angina (chest pain)?,group:8,-0.459044873714447,0.459044873714447
+mixed_evidence-0010,mixed_evidence,lr_unweighted,5_9,True,demographic:AGE,demographic:AGE,0.4379090577181266,0.4379090577181266
+mixed_evidence-0010,mixed_evidence,lr_unweighted,5_9,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,0.2747635692358017,0.2747635692358017
+mixed_evidence-0010,mixed_evidence,lr_unweighted,5_9,True,How precisely is the pain located?,group:179,0.242440864443779,0.242440864443779
+mixed_evidence-0010,mixed_evidence,lr_unweighted,5_9,True,demographic:SEX_M,demographic:SEX_M,-0.050242066383361816,0.050242066383361816
+mixed_evidence-0010,mixed_evidence,lr_unweighted,5_9,True,Raw logit intercept gap,intercept,0.0017086495645344257,0.0017086495645344257
+mixed_evidence-0012,mixed_evidence,lr_unweighted,15_plus,True,Do you feel pain somewhere?,group:176,6.434210896492004,6.434210896492004
+mixed_evidence-0012,mixed_evidence,lr_unweighted,15_plus,True,Characterize your pain:,group:175,2.587465301156044,2.587465301156044
+mixed_evidence-0012,mixed_evidence,lr_unweighted,15_plus,True,How intense is the pain caused by the rash?,group:38,1.7798663899302483,1.7798663899302483
+mixed_evidence-0012,mixed_evidence,lr_unweighted,15_plus,True,Have you lost consciousness associated with violent and sustained muscle contractions or had an absence episode?,group:163,1.5162689536809921,1.5162689536809921
+mixed_evidence-0012,mixed_evidence,lr_unweighted,15_plus,True,Have you had any vaginal discharge?,group:70,1.4234014004468918,1.4234014004468918
+mixed_evidence-0012,mixed_evidence,lr_unweighted,15_plus,True,Have you noticed a diffuse (widespread) redness in one or both eyes?,group:196,1.4086745977401733,1.4086745977401733
+mixed_evidence-0012,mixed_evidence,lr_unweighted,15_plus,True,Are you experiencing shortness of breath or difficulty breathing in a significant way?,group:188,1.2047869563102722,1.2047869563102722
+mixed_evidence-0012,mixed_evidence,lr_unweighted,15_plus,True,Is the rash swollen?,group:36,1.0634062327444553,1.0634062327444553
+mixed_evidence-0012,mixed_evidence,lr_unweighted,15_plus,True,Is the lesion (or are the lesions) larger than 1cm?,group:39,1.0603301376104355,1.0603301376104355
+mixed_evidence-0012,mixed_evidence,lr_unweighted,15_plus,True,What color is the rash?,group:34,1.0505084991455078,1.0505084991455078
+mixed_evidence-0012,mixed_evidence,lr_unweighted,15_plus,True,Where is the affected region located?,group:37,1.0505084991455078,1.0505084991455078
+mixed_evidence-0012,mixed_evidence,lr_unweighted,15_plus,True,demographic:AGE,demographic:AGE,-0.8347391746303856,0.8347391746303856
+mixed_evidence-0012,mixed_evidence,lr_unweighted,15_plus,True,How precisely is the pain located?,group:179,-0.7428074777126312,0.7428074777126312
+mixed_evidence-0012,mixed_evidence,lr_unweighted,15_plus,True,How intense is the pain?,group:177,-0.6666743755340576,0.6666743755340576
+mixed_evidence-0012,mixed_evidence,lr_unweighted,15_plus,True,How severe is the itching?,group:40,-0.5602477192878723,0.5602477192878723
+mixed_evidence-0012,mixed_evidence,lr_unweighted,15_plus,True,demographic:SEX_F,demographic:SEX_F,-0.549456849694252,0.549456849694252
+mixed_evidence-0012,mixed_evidence,lr_unweighted,15_plus,True,Does the pain radiate to another location?,group:178,-0.5367612540721893,0.5367612540721893
+mixed_evidence-0012,mixed_evidence,lr_unweighted,15_plus,True,Have you traveled out of the country in the last 4 weeks?,group:116,-0.44243356585502625,0.44243356585502625
+mixed_evidence-0012,mixed_evidence,lr_unweighted,15_plus,True,Do your lesions peel off?,group:35,-0.40489399433135986,0.40489399433135986
+mixed_evidence-0012,mixed_evidence,lr_unweighted,15_plus,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,-0.3264782540500164,0.3264782540500164
+mixed_evidence-0012,mixed_evidence,lr_unweighted,15_plus,True,How fast did the pain appear?,group:180,-0.009901657700538635,0.009901657700538635
+mixed_evidence-0012,mixed_evidence,lr_unweighted,15_plus,True,Raw logit intercept gap,intercept,0.0028542629443109035,0.0028542629443109035
+mixed_evidence-0013,mixed_evidence,lr_unweighted,5_9,True,Do you feel pain somewhere?,group:176,2.958267964422703,2.958267964422703
+mixed_evidence-0013,mixed_evidence,lr_unweighted,5_9,True,Are you feeling nauseous or do you feel like vomiting?,group:53,-2.927111864089966,2.927111864089966
+mixed_evidence-0013,mixed_evidence,lr_unweighted,5_9,True,Have you vomited several times or have you made several efforts to vomit?,group:124,2.423693586140871,2.423693586140871
+mixed_evidence-0013,mixed_evidence,lr_unweighted,5_9,True,Have you recently thrown up blood or something resembling coffee beans?,group:123,2.2485988587141037,2.2485988587141037
+mixed_evidence-0013,mixed_evidence,lr_unweighted,5_9,True,Have you traveled out of the country in the last 4 weeks?,group:116,1.4880202785134315,1.4880202785134315
+mixed_evidence-0013,mixed_evidence,lr_unweighted,5_9,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,0.6068211942911148,0.6068211942911148
+mixed_evidence-0013,mixed_evidence,lr_unweighted,5_9,True,demographic:SEX_M,demographic:SEX_M,0.4777957387268543,0.4777957387268543
+mixed_evidence-0013,mixed_evidence,lr_unweighted,5_9,True,demographic:AGE,demographic:AGE,0.21267110328152938,0.21267110328152938
+mixed_evidence-0013,mixed_evidence,lr_unweighted,5_9,True,Do you drink alcohol excessively or do you have an addiction to alcohol?,group:200,0.022509336471557617,0.022509336471557617
+mixed_evidence-0013,mixed_evidence,lr_unweighted,5_9,True,Raw logit intercept gap,intercept,-0.0036625280044972897,0.0036625280044972897
+mixed_evidence-0014,mixed_evidence,lr_unweighted,15_plus,True,demographic:AGE,demographic:AGE,-5.909113274096441,5.909113274096441
+mixed_evidence-0014,mixed_evidence,lr_unweighted,15_plus,True,Have you traveled out of the country in the last 4 weeks?,group:116,-2.920926660299301,2.920926660299301
+mixed_evidence-0014,mixed_evidence,lr_unweighted,15_plus,True,What color is the rash?,group:34,2.7165055442601442,2.7165055442601442
+mixed_evidence-0014,mixed_evidence,lr_unweighted,15_plus,True,Where is the affected region located?,group:37,2.601184028200805,2.601184028200805
+mixed_evidence-0014,mixed_evidence,lr_unweighted,15_plus,True,Do your lesions peel off?,group:35,2.2768485248088837,2.2768485248088837
+mixed_evidence-0014,mixed_evidence,lr_unweighted,15_plus,True,Does the pain radiate to another location?,group:178,1.8344337940216064,1.8344337940216064
+mixed_evidence-0014,mixed_evidence,lr_unweighted,15_plus,True,"Are the symptoms or pain increased with coughing, with an effort like lifting a weight or from forcing a bowel movement?",group:135,1.681013947352767,1.681013947352767
+mixed_evidence-0014,mixed_evidence,lr_unweighted,15_plus,True,How intense is the pain caused by the rash?,group:38,1.5898519298061728,1.5898519298061728
+mixed_evidence-0014,mixed_evidence,lr_unweighted,15_plus,True,Were you born prematurely or did you suffer any complication at birth?,group:67,1.5234342403709888,1.5234342403709888
+mixed_evidence-0014,mixed_evidence,lr_unweighted,15_plus,True,Is the rash swollen?,group:36,1.4708127547055483,1.4708127547055483
+mixed_evidence-0014,mixed_evidence,lr_unweighted,15_plus,True,Do you feel your abdomen is bloated or distended (swollen due to pressure from inside)?,group:150,1.2320252638310194,1.2320252638310194
+mixed_evidence-0014,mixed_evidence,lr_unweighted,15_plus,True,How intense is the pain?,group:177,1.1437968648970127,1.1437968648970127
+mixed_evidence-0014,mixed_evidence,lr_unweighted,15_plus,True,demographic:SEX_M,demographic:SEX_M,-1.1181171536445618,1.1181171536445618
+mixed_evidence-0014,mixed_evidence,lr_unweighted,15_plus,True,"Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for?",group:32,1.0360108762979507,1.0360108762979507
+mixed_evidence-0014,mixed_evidence,lr_unweighted,15_plus,True,How precisely is the pain located?,group:179,0.9504169300198555,0.9504169300198555
+mixed_evidence-0014,mixed_evidence,lr_unweighted,15_plus,True,Do you have intense coughing fits?,group:115,-0.8385933637619019,0.8385933637619019
+mixed_evidence-0014,mixed_evidence,lr_unweighted,15_plus,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,0.811071366071701,0.811071366071701
+mixed_evidence-0014,mixed_evidence,lr_unweighted,15_plus,True,Raw logit intercept gap,intercept,-0.01722573721781373,0.01722573721781373
+mixed_evidence-0015,mixed_evidence,lr_unweighted,15_plus,True,Does the pain radiate to another location?,group:178,4.381053198128939,4.381053198128939
+mixed_evidence-0015,mixed_evidence,lr_unweighted,15_plus,True,Do you feel pain somewhere?,group:176,3.221474051475525,3.221474051475525
+mixed_evidence-0015,mixed_evidence,lr_unweighted,15_plus,True,Are your symptoms worse when lying down and alleviated while sitting up?,group:130,2.732885628938675,2.732885628938675
+mixed_evidence-0015,mixed_evidence,lr_unweighted,15_plus,True,Do you have symptoms that get worse after eating?,group:128,2.5156083665788174,2.5156083665788174
+mixed_evidence-0015,mixed_evidence,lr_unweighted,15_plus,True,Do you have a hiatal hernia?,group:221,2.30733485519886,2.30733485519886
+mixed_evidence-0015,mixed_evidence,lr_unweighted,15_plus,True,Do you have a cough?,group:113,1.8150163888931274,1.8150163888931274
+mixed_evidence-0015,mixed_evidence,lr_unweighted,15_plus,True,Do you have asthma or have you ever had to use a bronchodilator in the past?,group:27,1.7860448062419891,1.7860448062419891
+mixed_evidence-0015,mixed_evidence,lr_unweighted,15_plus,True,Do you think you are pregnant or are you currently pregnant?,group:74,1.1881746836006641,1.1881746836006641
+mixed_evidence-0015,mixed_evidence,lr_unweighted,15_plus,True,Are you significantly overweight compared to people of the same height as you?,group:192,0.7024207711219788,0.7024207711219788
+mixed_evidence-0015,mixed_evidence,lr_unweighted,15_plus,True,How fast did the pain appear?,group:180,0.5277477689087391,0.5277477689087391
+mixed_evidence-0015,mixed_evidence,lr_unweighted,15_plus,True,Do you smoke cigarettes?,group:201,0.5183348655700684,0.5183348655700684
+mixed_evidence-0015,mixed_evidence,lr_unweighted,15_plus,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,-0.3115936517715454,0.3115936517715454
+mixed_evidence-0015,mixed_evidence,lr_unweighted,15_plus,True,demographic:AGE,demographic:AGE,0.25247656368966176,0.25247656368966176
+mixed_evidence-0015,mixed_evidence,lr_unweighted,15_plus,True,demographic:SEX_F,demographic:SEX_F,-0.19632066786289215,0.19632066786289215
+mixed_evidence-0015,mixed_evidence,lr_unweighted,15_plus,True,Do you drink alcohol excessively or do you have an addiction to alcohol?,group:200,-0.17103123664855957,0.17103123664855957
+mixed_evidence-0015,mixed_evidence,lr_unweighted,15_plus,True,How intense is the pain?,group:177,-0.148509681224823,0.148509681224823
+mixed_evidence-0015,mixed_evidence,lr_unweighted,15_plus,True,Have you traveled out of the country in the last 4 weeks?,group:116,-0.12953080981969833,0.12953080981969833
+mixed_evidence-0015,mixed_evidence,lr_unweighted,15_plus,True,Raw logit intercept gap,intercept,0.00023277988657355309,0.00023277988657355309
+mixed_evidence-0016,mixed_evidence,lr_unweighted,10_14,True,Where is the swelling located?,group:58,6.021241679787636,6.021241679787636
+mixed_evidence-0016,mixed_evidence,lr_unweighted,10_14,True,Are your symptoms worse when lying down and alleviated while sitting up?,group:130,1.5663221627473831,1.5663221627473831
+mixed_evidence-0016,mixed_evidence,lr_unweighted,10_14,True,Have you ever had a heart attack or do you have angina (chest pain)?,group:8,1.4572423100471497,1.4572423100471497
+mixed_evidence-0016,mixed_evidence,lr_unweighted,10_14,True,Do you have symptoms that are increased with physical exertion but alleviated with rest?,group:131,1.4114779829978943,1.4114779829978943
+mixed_evidence-0016,mixed_evidence,lr_unweighted,10_14,True,Do you have high blood pressure or do you take medications to treat high blood pressure?,group:7,1.1203157156705856,1.1203157156705856
+mixed_evidence-0016,mixed_evidence,lr_unweighted,10_14,True,Characterize your pain:,group:175,1.0659409314393997,1.0659409314393997
+mixed_evidence-0016,mixed_evidence,lr_unweighted,10_14,True,demographic:AGE,demographic:AGE,-0.502614879005769,0.502614879005769
+mixed_evidence-0016,mixed_evidence,lr_unweighted,10_14,True,Do you feel pain somewhere?,group:176,-0.23666618764400482,0.23666618764400482
+mixed_evidence-0016,mixed_evidence,lr_unweighted,10_14,True,Do you have swelling in one or more areas of your body?,group:57,0.1914057731628418,0.1914057731628418
+mixed_evidence-0016,mixed_evidence,lr_unweighted,10_14,True,demographic:SEX_F,demographic:SEX_F,-0.18340858817100525,0.18340858817100525
+mixed_evidence-0016,mixed_evidence,lr_unweighted,10_14,True,How precisely is the pain located?,group:179,0.04560839757323265,0.04560839757323265
+mixed_evidence-0016,mixed_evidence,lr_unweighted,10_14,True,How fast did the pain appear?,group:180,-0.03433719277381897,0.03433719277381897
+mixed_evidence-0016,mixed_evidence,lr_unweighted,10_14,True,Raw logit intercept gap,intercept,-0.0028542451036628336,0.0028542451036628336
+mixed_evidence-0020,mixed_evidence,lr_unweighted,15_plus,True,Where is the swelling located?,group:58,9.41942672431469,9.41942672431469
+mixed_evidence-0020,mixed_evidence,lr_unweighted,15_plus,True,Have you had significantly increased sweating?,group:171,-3.368531286716461,3.368531286716461
+mixed_evidence-0020,mixed_evidence,lr_unweighted,15_plus,True,Do you have swelling in one or more areas of your body?,group:57,1.9883765876293182,1.9883765876293182
+mixed_evidence-0020,mixed_evidence,lr_unweighted,15_plus,True,Characterize your pain:,group:175,1.9766764491796494,1.9766764491796494
+mixed_evidence-0020,mixed_evidence,lr_unweighted,15_plus,True,Have you ever had fluid in your lungs?,group:170,1.783172070980072,1.783172070980072
+mixed_evidence-0020,mixed_evidence,lr_unweighted,15_plus,True,Do you have heart failure?,group:9,1.6217144876718521,1.6217144876718521
+mixed_evidence-0020,mixed_evidence,lr_unweighted,15_plus,True,Are your symptoms worse when lying down and alleviated while sitting up?,group:130,1.5362811535596848,1.5362811535596848
+mixed_evidence-0020,mixed_evidence,lr_unweighted,15_plus,True,Do you have symptoms that are increased with physical exertion but alleviated with rest?,group:131,-1.2568615674972534,1.2568615674972534
+mixed_evidence-0020,mixed_evidence,lr_unweighted,15_plus,True,Does the pain radiate to another location?,group:178,1.140176609158516,1.140176609158516
+mixed_evidence-0020,mixed_evidence,lr_unweighted,15_plus,True,How precisely is the pain located?,group:179,0.554910946637392,0.554910946637392
+mixed_evidence-0020,mixed_evidence,lr_unweighted,15_plus,True,How intense is the pain?,group:177,0.514908792451024,0.514908792451024
+mixed_evidence-0020,mixed_evidence,lr_unweighted,15_plus,True,demographic:AGE,demographic:AGE,0.4897253171790421,0.4897253171790421
+mixed_evidence-0020,mixed_evidence,lr_unweighted,15_plus,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,0.3611447364091873,0.3611447364091873
+mixed_evidence-0020,mixed_evidence,lr_unweighted,15_plus,True,Do you feel pain somewhere?,group:176,-0.31350110843777657,0.31350110843777657
+mixed_evidence-0020,mixed_evidence,lr_unweighted,15_plus,True,Do you have high blood pressure or do you take medications to treat high blood pressure?,group:7,-0.25106704235076904,0.25106704235076904
+mixed_evidence-0020,mixed_evidence,lr_unweighted,15_plus,True,Are you experiencing shortness of breath or difficulty breathing in a significant way?,group:188,-0.24850183725357056,0.24850183725357056
+mixed_evidence-0020,mixed_evidence,lr_unweighted,15_plus,True,demographic:SEX_F,demographic:SEX_F,0.002728402614593506,0.002728402614593506
+mixed_evidence-0020,mixed_evidence,lr_unweighted,15_plus,True,Raw logit intercept gap,intercept,0.0029695399571210146,0.0029695399571210146
+mixed_evidence-0023,mixed_evidence,lr_unweighted,5_9,True,Does the pain radiate to another location?,group:178,3.8523193150758743,3.8523193150758743
+mixed_evidence-0023,mixed_evidence,lr_unweighted,5_9,True,Have you had surgery within the last month?,group:106,2.3298967480659485,2.3298967480659485
+mixed_evidence-0023,mixed_evidence,lr_unweighted,5_9,True,Did you lose consciousness?,group:65,1.6672279462218285,1.6672279462218285
+mixed_evidence-0023,mixed_evidence,lr_unweighted,5_9,True,Have you been unable to move or get up for more than 3 consecutive days within the last 4 weeks?,group:14,1.657999962568283,1.657999962568283
+mixed_evidence-0023,mixed_evidence,lr_unweighted,5_9,True,Are you experiencing shortness of breath or difficulty breathing in a significant way?,group:188,0.41016775369644165,0.41016775369644165
+mixed_evidence-0023,mixed_evidence,lr_unweighted,5_9,True,Do you feel pain somewhere?,group:176,0.14749227464199066,0.14749227464199066
+mixed_evidence-0023,mixed_evidence,lr_unweighted,5_9,True,demographic:AGE,demographic:AGE,-0.08906308692782083,0.08906308692782083
+mixed_evidence-0023,mixed_evidence,lr_unweighted,5_9,True,demographic:SEX_F,demographic:SEX_F,-0.07961489260196686,0.07961489260196686
+mixed_evidence-0023,mixed_evidence,lr_unweighted,5_9,True,"Do you have pain somewhere, related to your reason for consulting?",group:174,-0.04586440324783325,0.04586440324783325
+mixed_evidence-0023,mixed_evidence,lr_unweighted,5_9,True,Raw logit intercept gap,intercept,0.0007889602857176214,0.0007889602857176214
+mixed_evidence-0024,mixed_evidence,lr_unweighted,5_9,False,Have you ever been diagnosed with depression?,group:203,1.9670543670654297,1.9670543670654297
+mixed_evidence-0024,mixed_evidence,lr_unweighted,5_9,False,Have you had significantly increased sweating?,group:171,-1.8824512958526611,1.8824512958526611
+mixed_evidence-0024,mixed_evidence,lr_unweighted,5_9,False,Are you feeling nauseous or do you feel like vomiting?,group:53,-1.6985505819320679,1.6985505819320679
+mixed_evidence-0024,mixed_evidence,lr_unweighted,5_9,False,How intense is the pain?,group:177,1.1351229697465897,1.1351229697465897
+mixed_evidence-0024,mixed_evidence,lr_unweighted,5_9,False,How precisely is the pain located?,group:179,0.8486664965748787,0.8486664965748787
+mixed_evidence-0024,mixed_evidence,lr_unweighted,5_9,False,demographic:SEX_M,demographic:SEX_M,0.6707469075918198,0.6707469075918198
+mixed_evidence-0024,mixed_evidence,lr_unweighted,5_9,False,demographic:AGE,demographic:AGE,0.1621133002177899,0.1621133002177899
+mixed_evidence-0024,mixed_evidence,lr_unweighted,5_9,False,Raw logit intercept gap,intercept,0.0020590077619999647,0.0020590077619999647

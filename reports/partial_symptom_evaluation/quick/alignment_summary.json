@@ -1,0 +1,8 @@
+{
+    "original_validation_cases": 132448,
+    "retained_validation_cases": 127977,
+    "excluded_validation_cases": 4471,
+    "row_order_verified": true,
+    "labels_verified": true,
+    "initial_evidence_verified": true
+}

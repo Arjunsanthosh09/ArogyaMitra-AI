@@ -1,0 +1,1479 @@
+{
+  "status": "unreviewed",
+  "approved_for_patient_use": false,
+  "medlineplus_snapshot": "datasets/medlineplus/mplus_topics_2026-12-10.xml",
+  "medlineplus_snapshot_sha256": "607dd31df92d9cb6642d0896d16577de0ed8baf54ee7f23170adc5f1b67f5752",
+  "conditions": [
+    {
+      "condition": "Acute COPD exacerbation / infection",
+      "metadata_key": "Acute COPD exacerbation / infection",
+      "icd10_id": "j44.1",
+      "mapping_status": "no_candidate_found",
+      "candidates": [],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 0,
+      "who_literal_pages": 0,
+      "candidate_count": 0
+    },
+    {
+      "condition": "Acute dystonic reactions",
+      "metadata_key": "Acute dystonic reactions",
+      "icd10_id": "G24.02",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "5755",
+          "title": "Acute Bronchitis",
+          "url": "https://medlineplus.gov/acutebronchitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6
+        },
+        {
+          "topic_id": "158",
+          "title": "Bacterial Infections",
+          "url": "https://medlineplus.gov/bacterialinfections.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.5909
+        },
+        {
+          "topic_id": "118",
+          "title": "Erectile Dysfunction",
+          "url": "https://medlineplus.gov/erectiledysfunction.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.5909
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 0,
+      "who_literal_pages": 0,
+      "candidate_count": 3
+    },
+    {
+      "condition": "Acute laryngitis",
+      "metadata_key": "Acute laryngitis",
+      "icd10_id": "J04.0",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "5755",
+          "title": "Acute Bronchitis",
+          "url": "https://medlineplus.gov/acutebronchitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.75
+        },
+        {
+          "topic_id": "7207",
+          "title": "Acute Flaccid Myelitis",
+          "url": "https://medlineplus.gov/acuteflaccidmyelitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6842
+        },
+        {
+          "topic_id": "4748",
+          "title": "Sore Throat",
+          "url": "https://medlineplus.gov/sorethroat.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6667
+        },
+        {
+          "topic_id": "1424",
+          "title": "Vasculitis",
+          "url": "https://medlineplus.gov/vasculitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6154
+        },
+        {
+          "topic_id": "264",
+          "title": "Gout",
+          "url": "https://medlineplus.gov/gout.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.5806
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 0,
+      "who_literal_pages": 0,
+      "candidate_count": 5
+    },
+    {
+      "condition": "Acute otitis media",
+      "metadata_key": "Acute otitis media",
+      "icd10_id": "H66.90",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "115",
+          "title": "Ear Infections",
+          "url": "https://medlineplus.gov/earinfections.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.8
+        },
+        {
+          "topic_id": "5755",
+          "title": "Acute Bronchitis",
+          "url": "https://medlineplus.gov/acutebronchitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6471
+        },
+        {
+          "topic_id": "5622",
+          "title": "Acute Myeloid Leukemia",
+          "url": "https://medlineplus.gov/acutemyeloidleukemia.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6
+        },
+        {
+          "topic_id": "1437",
+          "title": "Acute Lymphocytic Leukemia",
+          "url": "https://medlineplus.gov/acutelymphocyticleukemia.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.5909
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 1,
+      "who_literal_pages": 0,
+      "candidate_count": 4
+    },
+    {
+      "condition": "Acute pulmonary edema",
+      "metadata_key": "Acute pulmonary edema",
+      "icd10_id": "J81.0",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "3623",
+          "title": "Emphysema",
+          "url": "https://medlineplus.gov/emphysema.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.7
+        },
+        {
+          "topic_id": "377",
+          "title": "Pulmonary Embolism",
+          "url": "https://medlineplus.gov/pulmonaryembolism.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6154
+        },
+        {
+          "topic_id": "27",
+          "title": "COPD",
+          "url": "https://medlineplus.gov/copd.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.5862
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 0,
+      "who_literal_pages": 0,
+      "candidate_count": 3
+    },
+    {
+      "condition": "Acute rhinosinusitis",
+      "metadata_key": "Acute rhinosinusitis",
+      "icd10_id": "j01",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "5755",
+          "title": "Acute Bronchitis",
+          "url": "https://medlineplus.gov/acutebronchitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6667
+        },
+        {
+          "topic_id": "404",
+          "title": "Sinusitis",
+          "url": "https://medlineplus.gov/sinusitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6207
+        },
+        {
+          "topic_id": "1618",
+          "title": "Tendinitis",
+          "url": "https://medlineplus.gov/tendinitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 2,
+      "who_literal_pages": 0,
+      "candidate_count": 3
+    },
+    {
+      "condition": "Allergic sinusitis",
+      "metadata_key": "Allergic sinusitis",
+      "icd10_id": "J30",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "404",
+          "title": "Sinusitis",
+          "url": "https://medlineplus.gov/sinusitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6667
+        },
+        {
+          "topic_id": "6417",
+          "title": "Vaginitis",
+          "url": "https://medlineplus.gov/vaginitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.5926
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 0,
+      "who_literal_pages": 0,
+      "candidate_count": 2
+    },
+    {
+      "condition": "Anaphylaxis",
+      "metadata_key": "Anaphylaxis",
+      "icd10_id": "T78.0",
+      "mapping_status": "exact_candidate_review",
+      "candidates": [
+        {
+          "topic_id": "6257",
+          "title": "Anaphylaxis",
+          "url": "https://medlineplus.gov/anaphylaxis.html",
+          "method": "exact_title"
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 3,
+      "who_literal_pages": 14,
+      "candidate_count": 1
+    },
+    {
+      "condition": "Anemia",
+      "metadata_key": "Anemia",
+      "icd10_id": "D64.9",
+      "mapping_status": "exact_candidate_review",
+      "candidates": [
+        {
+          "topic_id": "139",
+          "title": "Anemia",
+          "url": "https://medlineplus.gov/anemia.html",
+          "method": "exact_title"
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 26,
+      "who_literal_pages": 1,
+      "candidate_count": 1
+    },
+    {
+      "condition": "Atrial fibrillation",
+      "metadata_key": "Atrial fibrillation",
+      "icd10_id": "I48.91",
+      "mapping_status": "exact_candidate_review",
+      "candidates": [
+        {
+          "topic_id": "4964",
+          "title": "Atrial Fibrillation",
+          "url": "https://medlineplus.gov/atrialfibrillation.html",
+          "method": "exact_title"
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 7,
+      "who_literal_pages": 0,
+      "candidate_count": 1
+    },
+    {
+      "condition": "Boerhaave",
+      "metadata_key": "Boerhaave",
+      "icd10_id": "K22.3",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "159",
+          "title": "Bereavement",
+          "url": "https://medlineplus.gov/bereavement.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 0,
+      "who_literal_pages": 0,
+      "candidate_count": 1
+    },
+    {
+      "condition": "Bronchiectasis",
+      "metadata_key": "Bronchiectasis",
+      "icd10_id": "J47",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "5755",
+          "title": "Acute Bronchitis",
+          "url": "https://medlineplus.gov/acutebronchitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6667
+        },
+        {
+          "topic_id": "3898",
+          "title": "Rickets",
+          "url": "https://medlineplus.gov/rickets.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6364
+        },
+        {
+          "topic_id": "1608",
+          "title": "Chronic Bronchitis",
+          "url": "https://medlineplus.gov/chronicbronchitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.625
+        },
+        {
+          "topic_id": "5935",
+          "title": "Bone Density",
+          "url": "https://medlineplus.gov/bonedensity.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6087
+        },
+        {
+          "topic_id": "5977",
+          "title": "Bronchial Disorders",
+          "url": "https://medlineplus.gov/bronchialdisorders.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6061
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 2,
+      "who_literal_pages": 0,
+      "candidate_count": 5
+    },
+    {
+      "condition": "Bronchiolitis",
+      "metadata_key": "Bronchiolitis",
+      "icd10_id": "j21",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "446",
+          "title": "Ulcerative Colitis",
+          "url": "https://medlineplus.gov/ulcerativecolitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.7
+        },
+        {
+          "topic_id": "5755",
+          "title": "Acute Bronchitis",
+          "url": "https://medlineplus.gov/acutebronchitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6897
+        },
+        {
+          "topic_id": "3898",
+          "title": "Rickets",
+          "url": "https://medlineplus.gov/rickets.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6667
+        },
+        {
+          "topic_id": "6440",
+          "title": "Tonsillitis",
+          "url": "https://medlineplus.gov/tonsillitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6667
+        },
+        {
+          "topic_id": "1608",
+          "title": "Chronic Bronchitis",
+          "url": "https://medlineplus.gov/chronicbronchitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6452
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 3,
+      "who_literal_pages": 0,
+      "candidate_count": 5
+    },
+    {
+      "condition": "Bronchitis",
+      "metadata_key": "Bronchitis",
+      "icd10_id": "j40",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "3898",
+          "title": "Rickets",
+          "url": "https://medlineplus.gov/rickets.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.7778
+        },
+        {
+          "topic_id": "5755",
+          "title": "Acute Bronchitis",
+          "url": "https://medlineplus.gov/acutebronchitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.7692
+        },
+        {
+          "topic_id": "1608",
+          "title": "Chronic Bronchitis",
+          "url": "https://medlineplus.gov/chronicbronchitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.7143
+        },
+        {
+          "topic_id": "1230",
+          "title": "Bursitis",
+          "url": "https://medlineplus.gov/bursitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6667
+        },
+        {
+          "topic_id": "241",
+          "title": "Encephalitis",
+          "url": "https://medlineplus.gov/encephalitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6364
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 2,
+      "who_literal_pages": 0,
+      "candidate_count": 5
+    },
+    {
+      "condition": "Bronchospasm / acute asthma exacerbation",
+      "metadata_key": "Bronchospasm / acute asthma exacerbation",
+      "icd10_id": "J45",
+      "mapping_status": "no_candidate_found",
+      "candidates": [],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 0,
+      "who_literal_pages": 0,
+      "candidate_count": 0
+    },
+    {
+      "condition": "Chagas",
+      "metadata_key": "Chagas",
+      "icd10_id": "B57",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "4291",
+          "title": "Gas",
+          "url": "https://medlineplus.gov/gas.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6667
+        },
+        {
+          "topic_id": "317",
+          "title": "Cannabis",
+          "url": "https://medlineplus.gov/cannabis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6
+        },
+        {
+          "topic_id": "3660",
+          "title": "Chagas Disease",
+          "url": "https://medlineplus.gov/chagasdisease.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6
+        },
+        {
+          "topic_id": "202",
+          "title": "Coronary Artery Bypass Surgery",
+          "url": "https://medlineplus.gov/coronaryarterybypasssurgery.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 0,
+      "who_literal_pages": 0,
+      "candidate_count": 4
+    },
+    {
+      "condition": "Chronic rhinosinusitis",
+      "metadata_key": "Chronic rhinosinusitis",
+      "icd10_id": "j32",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "1608",
+          "title": "Chronic Bronchitis",
+          "url": "https://medlineplus.gov/chronicbronchitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.7
+        },
+        {
+          "topic_id": "5995",
+          "title": "Chronic Pain",
+          "url": "https://medlineplus.gov/chronicpain.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.5882
+        },
+        {
+          "topic_id": "404",
+          "title": "Sinusitis",
+          "url": "https://medlineplus.gov/sinusitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.5806
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 2,
+      "who_literal_pages": 0,
+      "candidate_count": 3
+    },
+    {
+      "condition": "Cluster headache",
+      "metadata_key": "Cluster headache",
+      "icd10_id": "g44.009",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "273",
+          "title": "Headache",
+          "url": "https://medlineplus.gov/headache.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6667
+        },
+        {
+          "topic_id": "6811",
+          "title": "Cholesterol Medicines",
+          "url": "https://medlineplus.gov/cholesterolmedicines.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.5946
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 1,
+      "who_literal_pages": 0,
+      "candidate_count": 2
+    },
+    {
+      "condition": "Croup",
+      "metadata_key": "Croup",
+      "icd10_id": "J05.0",
+      "mapping_status": "exact_candidate_review",
+      "candidates": [
+        {
+          "topic_id": "6292",
+          "title": "Croup",
+          "url": "https://medlineplus.gov/croup.html",
+          "method": "exact_title"
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 2,
+      "who_literal_pages": 0,
+      "candidate_count": 1
+    },
+    {
+      "condition": "Ebola",
+      "metadata_key": "Ebola",
+      "icd10_id": "a98.4",
+      "mapping_status": "exact_candidate_review",
+      "candidates": [
+        {
+          "topic_id": "6202",
+          "title": "Ebola",
+          "url": "https://medlineplus.gov/ebola.html",
+          "method": "exact_title"
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 0,
+      "who_literal_pages": 0,
+      "candidate_count": 1
+    },
+    {
+      "condition": "Epiglottitis",
+      "metadata_key": "Epiglottitis",
+      "icd10_id": "J05.1",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "109",
+          "title": "Hepatitis",
+          "url": "https://medlineplus.gov/hepatitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6667
+        },
+        {
+          "topic_id": "324",
+          "title": "Meningitis",
+          "url": "https://medlineplus.gov/meningitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6364
+        },
+        {
+          "topic_id": "1686",
+          "title": "Hepatitis A",
+          "url": "https://medlineplus.gov/hepatitisa.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6087
+        },
+        {
+          "topic_id": "1687",
+          "title": "Hepatitis B",
+          "url": "https://medlineplus.gov/hepatitisb.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6087
+        },
+        {
+          "topic_id": "1286",
+          "title": "Hepatitis C",
+          "url": "https://medlineplus.gov/hepatitisc.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6087
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 1,
+      "who_literal_pages": 0,
+      "candidate_count": 5
+    },
+    {
+      "condition": "GERD",
+      "metadata_key": "GERD",
+      "icd10_id": "K21",
+      "mapping_status": "exact_candidate_review",
+      "candidates": [
+        {
+          "topic_id": "512",
+          "title": "GERD",
+          "url": "https://medlineplus.gov/gerd.html",
+          "method": "exact_title"
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 1,
+      "who_literal_pages": 0,
+      "candidate_count": 1
+    },
+    {
+      "condition": "Guillain-Barré syndrome",
+      "metadata_key": "Guillain-Barré syndrome",
+      "icd10_id": "G61.0",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "1234",
+          "title": "Guillain-Barre Syndrome",
+          "url": "https://medlineplus.gov/guillainbarresyndrome.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.9565
+        },
+        {
+          "topic_id": "1274",
+          "title": "Interstitial Cystitis",
+          "url": "https://medlineplus.gov/interstitialcystitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6383
+        },
+        {
+          "topic_id": "1504",
+          "title": "Turner Syndrome",
+          "url": "https://medlineplus.gov/turnersyndrome.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6316
+        },
+        {
+          "topic_id": "4318",
+          "title": "Cushing Syndrome",
+          "url": "https://medlineplus.gov/cushingsyndrome.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6154
+        },
+        {
+          "topic_id": "4361",
+          "title": "Von Hippel-Lindau Syndrome",
+          "url": "https://medlineplus.gov/vonhippellindausyndrome.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6122
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 0,
+      "who_literal_pages": 0,
+      "candidate_count": 5
+    },
+    {
+      "condition": "HIV (initial infection)",
+      "metadata_key": "HIV (initial infection)",
+      "icd10_id": "B20",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "1503",
+          "title": "HIV and Infections",
+          "url": "https://medlineplus.gov/hivandinfections.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.7317
+        },
+        {
+          "topic_id": "1241",
+          "title": "Listeria Infections",
+          "url": "https://medlineplus.gov/listeriainfections.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6667
+        },
+        {
+          "topic_id": "1228",
+          "title": "Tinea Infections",
+          "url": "https://medlineplus.gov/tineainfections.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6667
+        },
+        {
+          "topic_id": "454",
+          "title": "Viral Infections",
+          "url": "https://medlineplus.gov/viralinfections.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6667
+        },
+        {
+          "topic_id": "158",
+          "title": "Bacterial Infections",
+          "url": "https://medlineplus.gov/bacterialinfections.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6512
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 0,
+      "who_literal_pages": 0,
+      "candidate_count": 5
+    },
+    {
+      "condition": "Influenza",
+      "metadata_key": "Influenza",
+      "icd10_id": "j11.1",
+      "mapping_status": "exact_candidate_review",
+      "candidates": [
+        {
+          "topic_id": "299",
+          "title": "Flu",
+          "url": "https://medlineplus.gov/flu.html",
+          "method": "exact_medlineplus_alias"
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 9,
+      "who_literal_pages": 0,
+      "candidate_count": 1
+    },
+    {
+      "condition": "Inguinal hernia",
+      "metadata_key": "Inguinal hernia",
+      "icd10_id": "K40",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "4370",
+          "title": "Hiatal Hernia",
+          "url": "https://medlineplus.gov/hiatalhernia.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.7143
+        },
+        {
+          "topic_id": "2729",
+          "title": "Trigeminal Neuralgia",
+          "url": "https://medlineplus.gov/trigeminalneuralgia.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6286
+        },
+        {
+          "topic_id": "142",
+          "title": "Angina",
+          "url": "https://medlineplus.gov/angina.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6
+        },
+        {
+          "topic_id": "192",
+          "title": "Clinical Trials",
+          "url": "https://medlineplus.gov/clinicaltrials.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 2,
+      "who_literal_pages": 0,
+      "candidate_count": 4
+    },
+    {
+      "condition": "Larygospasm",
+      "metadata_key": "Larygospasm",
+      "icd10_id": "J38.5",
+      "mapping_status": "no_candidate_found",
+      "candidates": [],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 0,
+      "who_literal_pages": 0,
+      "candidate_count": 0
+    },
+    {
+      "condition": "Localized edema",
+      "metadata_key": "Localized edema",
+      "icd10_id": "R60.0",
+      "mapping_status": "no_candidate_found",
+      "candidates": [],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 0,
+      "who_literal_pages": 0,
+      "candidate_count": 0
+    },
+    {
+      "condition": "Myasthenia gravis",
+      "metadata_key": "Myasthenia gravis",
+      "icd10_id": "G70.0",
+      "mapping_status": "exact_candidate_review",
+      "candidates": [
+        {
+          "topic_id": "336",
+          "title": "Myasthenia Gravis",
+          "url": "https://medlineplus.gov/myastheniagravis.html",
+          "method": "exact_title"
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 1,
+      "who_literal_pages": 0,
+      "candidate_count": 1
+    },
+    {
+      "condition": "Myocarditis",
+      "metadata_key": "Myocarditis",
+      "icd10_id": "I51.4",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "4316",
+          "title": "Endocarditis",
+          "url": "https://medlineplus.gov/endocarditis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.7826
+        },
+        {
+          "topic_id": "1617",
+          "title": "Myositis",
+          "url": "https://medlineplus.gov/myositis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.7368
+        },
+        {
+          "topic_id": "3754",
+          "title": "Cardiomyopathy",
+          "url": "https://medlineplus.gov/cardiomyopathy.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.72
+        },
+        {
+          "topic_id": "5951",
+          "title": "Tooth Decay",
+          "url": "https://medlineplus.gov/toothdecay.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6316
+        },
+        {
+          "topic_id": "5",
+          "title": "Heart Attack",
+          "url": "https://medlineplus.gov/heartattack.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.625
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 6,
+      "who_literal_pages": 0,
+      "candidate_count": 5
+    },
+    {
+      "condition": "Pancreatic neoplasm",
+      "metadata_key": "Pancreatic neoplasm",
+      "icd10_id": "c25",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "110",
+          "title": "Pancreatic Diseases",
+          "url": "https://medlineplus.gov/pancreaticdiseases.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.7368
+        },
+        {
+          "topic_id": "469",
+          "title": "Pancreatic Cancer",
+          "url": "https://medlineplus.gov/pancreaticcancer.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.7222
+        },
+        {
+          "topic_id": "5876",
+          "title": "Pancreatitis",
+          "url": "https://medlineplus.gov/pancreatitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6452
+        },
+        {
+          "topic_id": "3585",
+          "title": "Benign Tumors",
+          "url": "https://medlineplus.gov/benigntumors.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6286
+        },
+        {
+          "topic_id": "482",
+          "title": "Parasitic Diseases",
+          "url": "https://medlineplus.gov/parasiticdiseases.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.5946
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 0,
+      "who_literal_pages": 0,
+      "candidate_count": 5
+    },
+    {
+      "condition": "Panic attack",
+      "metadata_key": "Panic attack",
+      "icd10_id": "f41",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "8",
+          "title": "Stroke",
+          "url": "https://medlineplus.gov/stroke.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.75
+        },
+        {
+          "topic_id": "5",
+          "title": "Heart Attack",
+          "url": "https://medlineplus.gov/heartattack.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6667
+        },
+        {
+          "topic_id": "1570",
+          "title": "Transient Ischemic Attack",
+          "url": "https://medlineplus.gov/transientischemicattack.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.5946
+        },
+        {
+          "topic_id": "5876",
+          "title": "Pancreatitis",
+          "url": "https://medlineplus.gov/pancreatitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.5833
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 0,
+      "who_literal_pages": 0,
+      "candidate_count": 4
+    },
+    {
+      "condition": "Pericarditis",
+      "metadata_key": "Pericarditis",
+      "icd10_id": "I30",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "4316",
+          "title": "Endocarditis",
+          "url": "https://medlineplus.gov/endocarditis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.75
+        },
+        {
+          "topic_id": "1223",
+          "title": "Appendicitis",
+          "url": "https://medlineplus.gov/appendicitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6667
+        },
+        {
+          "topic_id": "5664",
+          "title": "Pericardial Disorders",
+          "url": "https://medlineplus.gov/pericardialdisorders.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6667
+        },
+        {
+          "topic_id": "1095",
+          "title": "Peripheral Nerve Disorders",
+          "url": "https://medlineplus.gov/peripheralnervedisorders.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6452
+        },
+        {
+          "topic_id": "6159",
+          "title": "Psoriatic Arthritis",
+          "url": "https://medlineplus.gov/psoriaticarthritis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6452
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 6,
+      "who_literal_pages": 0,
+      "candidate_count": 5
+    },
+    {
+      "condition": "Pneumonia",
+      "metadata_key": "Pneumonia",
+      "icd10_id": "j17, j18",
+      "mapping_status": "exact_candidate_review",
+      "candidates": [
+        {
+          "topic_id": "363",
+          "title": "Pneumonia",
+          "url": "https://medlineplus.gov/pneumonia.html",
+          "method": "exact_title"
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 23,
+      "who_literal_pages": 12,
+      "candidate_count": 1
+    },
+    {
+      "condition": "Possible NSTEMI / STEMI",
+      "metadata_key": "Possible NSTEMI / STEMI",
+      "icd10_id": "I21",
+      "mapping_status": "no_candidate_found",
+      "candidates": [],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 0,
+      "who_literal_pages": 0,
+      "candidate_count": 0
+    },
+    {
+      "condition": "PSVT",
+      "metadata_key": "PSVT",
+      "icd10_id": "I47.1",
+      "mapping_status": "no_candidate_found",
+      "candidates": [],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 0,
+      "who_literal_pages": 0,
+      "candidate_count": 0
+    },
+    {
+      "condition": "Pulmonary embolism",
+      "metadata_key": "Pulmonary embolism",
+      "icd10_id": "i26",
+      "mapping_status": "exact_candidate_review",
+      "candidates": [
+        {
+          "topic_id": "377",
+          "title": "Pulmonary Embolism",
+          "url": "https://medlineplus.gov/pulmonaryembolism.html",
+          "method": "exact_title"
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 2,
+      "who_literal_pages": 3,
+      "candidate_count": 1
+    },
+    {
+      "condition": "Pulmonary neoplasm",
+      "metadata_key": "Pulmonary neoplasm",
+      "icd10_id": "c34",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "377",
+          "title": "Pulmonary Embolism",
+          "url": "https://medlineplus.gov/pulmonaryembolism.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.8333
+        },
+        {
+          "topic_id": "3623",
+          "title": "Emphysema",
+          "url": "https://medlineplus.gov/emphysema.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.7027
+        },
+        {
+          "topic_id": "378",
+          "title": "Pulmonary Fibrosis",
+          "url": "https://medlineplus.gov/pulmonaryfibrosis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6667
+        },
+        {
+          "topic_id": "3167",
+          "title": "Angioplasty",
+          "url": "https://medlineplus.gov/angioplasty.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6316
+        },
+        {
+          "topic_id": "3634",
+          "title": "Pulmonary Hypertension",
+          "url": "https://medlineplus.gov/pulmonaryhypertension.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 0,
+      "who_literal_pages": 0,
+      "candidate_count": 5
+    },
+    {
+      "condition": "Sarcoidosis",
+      "metadata_key": "Sarcoidosis",
+      "icd10_id": "d86",
+      "mapping_status": "exact_candidate_review",
+      "candidates": [
+        {
+          "topic_id": "389",
+          "title": "Sarcoidosis",
+          "url": "https://medlineplus.gov/sarcoidosis.html",
+          "method": "exact_title"
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 0,
+      "who_literal_pages": 0,
+      "candidate_count": 1
+    },
+    {
+      "condition": "Scombroid food poisoning",
+      "metadata_key": "Scombroid food poisoning",
+      "icd10_id": "T61.1",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "254",
+          "title": "Foodborne Illness",
+          "url": "https://medlineplus.gov/foodborneillness.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.7368
+        },
+        {
+          "topic_id": "177",
+          "title": "Carbon Monoxide Poisoning",
+          "url": "https://medlineplus.gov/carbonmonoxidepoisoning.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6667
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 0,
+      "who_literal_pages": 0,
+      "candidate_count": 2
+    },
+    {
+      "condition": "SLE",
+      "metadata_key": "SLE",
+      "icd10_id": "M32",
+      "mapping_status": "exact_candidate_review",
+      "candidates": [
+        {
+          "topic_id": "82",
+          "title": "Lupus",
+          "url": "https://medlineplus.gov/lupus.html",
+          "method": "exact_medlineplus_alias"
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 2,
+      "who_literal_pages": 0,
+      "candidate_count": 1
+    },
+    {
+      "condition": "Spontaneous pneumothorax",
+      "metadata_key": "Spontaneous pneumothorax",
+      "icd10_id": "J93",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "515",
+          "title": "Miscarriage",
+          "url": "https://medlineplus.gov/miscarriage.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6364
+        },
+        {
+          "topic_id": "3585",
+          "title": "Benign Tumors",
+          "url": "https://medlineplus.gov/benigntumors.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6047
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 0,
+      "who_literal_pages": 0,
+      "candidate_count": 2
+    },
+    {
+      "condition": "Spontaneous rib fracture",
+      "metadata_key": "Spontaneous rib fracture",
+      "icd10_id": "S22.9",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "515",
+          "title": "Miscarriage",
+          "url": "https://medlineplus.gov/miscarriage.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6364
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 0,
+      "who_literal_pages": 0,
+      "candidate_count": 1
+    },
+    {
+      "condition": "Stable angina",
+      "metadata_key": "Stable angina",
+      "icd10_id": "I20.9",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "142",
+          "title": "Angina",
+          "url": "https://medlineplus.gov/angina.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6316
+        },
+        {
+          "topic_id": "6415",
+          "title": "Period Pain",
+          "url": "https://medlineplus.gov/periodpain.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.5926
+        },
+        {
+          "topic_id": "2784",
+          "title": "Sleep Apnea",
+          "url": "https://medlineplus.gov/sleepapnea.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.5833
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 12,
+      "who_literal_pages": 0,
+      "candidate_count": 3
+    },
+    {
+      "condition": "Tuberculosis",
+      "metadata_key": "Tuberculosis",
+      "icd10_id": "a15",
+      "mapping_status": "exact_candidate_review",
+      "candidates": [
+        {
+          "topic_id": "41",
+          "title": "Tuberculosis",
+          "url": "https://medlineplus.gov/tuberculosis.html",
+          "method": "exact_title"
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 39,
+      "who_literal_pages": 8,
+      "candidate_count": 1
+    },
+    {
+      "condition": "Unstable angina",
+      "metadata_key": "Unstable angina",
+      "icd10_id": "I20.0",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "6415",
+          "title": "Period Pain",
+          "url": "https://medlineplus.gov/periodpain.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6207
+        },
+        {
+          "topic_id": "382",
+          "title": "Complex Regional Pain Syndrome",
+          "url": "https://medlineplus.gov/complexregionalpainsyndrome.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.5833
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 6,
+      "who_literal_pages": 0,
+      "candidate_count": 2
+    },
+    {
+      "condition": "URTI",
+      "metadata_key": "URTI",
+      "icd10_id": "j06.9",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "448",
+          "title": "Urinary Tract Infections",
+          "url": "https://medlineplus.gov/urinarytractinfections.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.8571
+        },
+        {
+          "topic_id": "1230",
+          "title": "Bursitis",
+          "url": "https://medlineplus.gov/bursitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6667
+        },
+        {
+          "topic_id": "1095",
+          "title": "Peripheral Nerve Disorders",
+          "url": "https://medlineplus.gov/peripheralnervedisorders.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6667
+        },
+        {
+          "topic_id": "289",
+          "title": "Hives",
+          "url": "https://medlineplus.gov/hives.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6154
+        },
+        {
+          "topic_id": "36",
+          "title": "Nutrition",
+          "url": "https://medlineplus.gov/nutrition.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6154
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 2,
+      "who_literal_pages": 0,
+      "candidate_count": 5
+    },
+    {
+      "condition": "Viral pharyngitis",
+      "metadata_key": "Viral pharyngitis",
+      "icd10_id": "J02.9",
+      "mapping_status": "lexical_suggestions_review",
+      "candidates": [
+        {
+          "topic_id": "4748",
+          "title": "Sore Throat",
+          "url": "https://medlineplus.gov/sorethroat.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.7857
+        },
+        {
+          "topic_id": "454",
+          "title": "Viral Infections",
+          "url": "https://medlineplus.gov/viralinfections.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.6061
+        },
+        {
+          "topic_id": "5615",
+          "title": "Giant Cell Arteritis",
+          "url": "https://medlineplus.gov/giantcellarteritis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.5882
+        },
+        {
+          "topic_id": "324",
+          "title": "Meningitis",
+          "url": "https://medlineplus.gov/meningitis.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.5882
+        },
+        {
+          "topic_id": "4322",
+          "title": "Genital Warts",
+          "url": "https://medlineplus.gov/genitalwarts.html",
+          "method": "lexical_suggestion_only",
+          "similarity": 0.5806
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 1,
+      "who_literal_pages": 0,
+      "candidate_count": 5
+    },
+    {
+      "condition": "Whooping cough",
+      "metadata_key": "Whooping cough",
+      "icd10_id": "A37",
+      "mapping_status": "exact_candidate_review",
+      "candidates": [
+        {
+          "topic_id": "461",
+          "title": "Whooping Cough",
+          "url": "https://medlineplus.gov/whoopingcough.html",
+          "method": "exact_title"
+        }
+      ],
+      "approved": false,
+      "care_content_verified": false,
+      "icmr_literal_pages": 0,
+      "who_literal_pages": 0,
+      "candidate_count": 1
+    }
+  ]
+}

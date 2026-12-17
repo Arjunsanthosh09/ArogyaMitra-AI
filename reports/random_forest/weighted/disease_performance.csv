@@ -1,0 +1,50 @@
+disease,precision,recall,f1_score,support
+Acute COPD exacerbation / infection,1.0,0.999409681227863,0.9997047534691468,1694
+Acute dystonic reactions,1.0,1.0,1.0,2980
+Acute laryngitis,0.996165191740413,0.9911945993542706,0.9936736795645138,3407
+Acute otitis media,1.0,0.9997115661955581,0.9998557622962643,3467
+Acute pulmonary edema,1.0,1.0,1.0,2500
+Acute rhinosinusitis,0.9641975308641976,0.8370846730975349,0.8961560527825588,1866
+Allergic sinusitis,1.0,1.0,1.0,1212
+Anaphylaxis,1.0,1.0,1.0,3754
+Anemia,1.0,1.0,1.0,6903
+Atrial fibrillation,1.0,1.0,1.0,2443
+Boerhaave,1.0,1.0,1.0,2075
+Bronchiectasis,0.9995329285380663,1.0,0.9997664097173558,2140
+Bronchiolitis,1.0,1.0,1.0,26
+Bronchitis,0.9997178329571106,1.0,0.9998588965711867,3543
+Bronchospasm / acute asthma exacerbation,1.0,1.0,1.0,1814
+Chagas,1.0,1.0,1.0,1124
+Chronic rhinosinusitis,0.897401282483969,0.9786529260213471,0.9362676056338028,2717
+Cluster headache,1.0,1.0,1.0,2838
+Croup,1.0,1.0,1.0,187
+Ebola,1.0,1.0,1.0,90
+Epiglottitis,1.0,1.0,1.0,2248
+GERD,1.0,1.0,1.0,3426
+Guillain-Barré syndrome,1.0,1.0,1.0,1950
+HIV (initial infection),1.0,1.0,1.0,3852
+Influenza,1.0,1.0,1.0,3590
+Inguinal hernia,1.0,1.0,1.0,2632
+Larygospasm,1.0,1.0,1.0,202
+Localized edema,1.0,1.0,1.0,3694
+Myasthenia gravis,1.0,1.0,1.0,1746
+Myocarditis,0.9993540051679587,1.0,0.9996768982229403,1547
+PSVT,0.999563128003495,1.0,0.9997815162770374,2288
+Pancreatic neoplasm,1.0,1.0,1.0,2582
+Panic attack,1.0,1.0,1.0,3237
+Pericarditis,1.0,0.9993403693931399,0.999670075882547,3032
+Pneumonia,1.0,1.0,1.0,3484
+Possible NSTEMI / STEMI,1.0,0.99932042133877,0.9996600951733514,2943
+Pulmonary embolism,1.0,1.0,1.0,3725
+Pulmonary neoplasm,1.0,1.0,1.0,1861
+SLE,1.0,1.0,1.0,1579
+Sarcoidosis,1.0,1.0,1.0,3028
+Scombroid food poisoning,1.0,1.0,1.0,2250
+Spontaneous pneumothorax,0.9992887624466572,1.0,0.9996442547136251,1405
+Spontaneous rib fracture,1.0,1.0,1.0,782
+Stable angina,0.9326424870466321,1.0,0.9651474530831099,2340
+Tuberculosis,1.0,1.0,1.0,1826
+URTI,1.0,1.0,1.0,8656
+Unstable angina,1.0,0.9392285298398836,0.9686620379057984,2748
+Viral pharyngitis,0.9963684783924465,0.9983020012128563,0.9973343026778141,8245
+Whooping cough,1.0,1.0,1.0,299

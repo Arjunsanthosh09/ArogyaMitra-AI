@@ -1,0 +1,62 @@
+{
+  "phase": "18.3.2",
+  "audit_id": "20261217T012655Z_b5790f17f1",
+  "status": "coverage_proposal_ready",
+  "baseline_mapping_id": "20261217T011506Z_ba56ccd002",
+  "baseline_manifest_sha256": "83b934f92bb48ee0efcaa93a322885e102e224bf71fec5d6b063d81a1975f8b9",
+  "corpus_manifest_sha256": "58b0c9927bf63aa1a78069efb31e6b404d6dea0cffb0e4d0e262a985ba9f6eac",
+  "proposed_terminology_sha256": "1f8af62a944310f4051968593d7298879d44d60f583f83f205cc740762b9b508",
+  "approved_for_patient_use": false,
+  "files": {
+    "candidate_review_changes.csv": {
+      "path": "runs/20261217T012655Z_b5790f17f1/candidate_review_changes.csv",
+      "sha256": "b1adee8f94f1ac87fc66f0700bbb26db8b1f8a7d9ac6c86457f1264c38e65c2c",
+      "size_bytes": 11671
+    },
+    "coverage_comparison.csv": {
+      "path": "runs/20261217T012655Z_b5790f17f1/coverage_comparison.csv",
+      "sha256": "7d9f9a8e15ad08eb97821cf80519ed13f8aac1231fff90f1e3dc8d64e6973c77",
+      "size_bytes": 4732
+    },
+    "coverage_summary.json": {
+      "path": "runs/20261217T012655Z_b5790f17f1/coverage_summary.json",
+      "sha256": "a48073b683be25f62f2e1c6bf7e4860e312b47020a96526019b74327ec892d2d",
+      "size_bytes": 3744
+    },
+    "external_reference_queue.csv": {
+      "path": "runs/20261217T012655Z_b5790f17f1/external_reference_queue.csv",
+      "sha256": "446c2216a7a38822d47d60e59bf7f10b8f4719d535e9812765433db53e6e7ee5",
+      "size_bytes": 1231
+    },
+    "proposed_mapping_candidates.json": {
+      "path": "runs/20261217T012655Z_b5790f17f1/proposed_mapping_candidates.json",
+      "sha256": "5e340b7dc091c40044e0946790e5f5e79dfee3a7b6b77b08914306ddb0fe03bd",
+      "size_bytes": 63509
+    },
+    "proposed_mapping_review.csv": {
+      "path": "runs/20261217T012655Z_b5790f17f1/proposed_mapping_review.csv",
+      "sha256": "49086f53d8c837aed02037898319dd7a03cb1913b0c00d86929ba556c10ecf5a",
+      "size_bytes": 12745
+    },
+    "proposed_medical_terminology.json": {
+      "path": "runs/20261217T012655Z_b5790f17f1/proposed_medical_terminology.json",
+      "sha256": "1f8af62a944310f4051968593d7298879d44d60f583f83f205cc740762b9b508",
+      "size_bytes": 20450
+    },
+    "search_hints.csv": {
+      "path": "runs/20261217T012655Z_b5790f17f1/search_hints.csv",
+      "sha256": "7ec1d099f614cdf4ccfc21f1f572f20c8ed92fb7756512991f3452aae22f4c44",
+      "size_bytes": 6467
+    },
+    "source_gap_report.csv": {
+      "path": "runs/20261217T012655Z_b5790f17f1/source_gap_report.csv",
+      "sha256": "a001a795dcb1f5f18b7d9246100f6c83dddac4eb845987f504167aedb676e007",
+      "size_bytes": 4162
+    },
+    "terminology_audit.csv": {
+      "path": "runs/20261217T012655Z_b5790f17f1/terminology_audit.csv",
+      "sha256": "f495944317900a4d547d9d42c4e307bb7b1bfc974dfe161dea44d4e545d9f725",
+      "size_bytes": 484
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "status": "completed",
+  "quick_mode": false,
+  "models": [
+    "rf_weighted",
+    "rf_unweighted",
+    "xgb_weighted",
+    "xgb_unweighted",
+    "lr_weighted",
+    "lr_unweighted"
+  ],
+  "model_count": 6,
+  "training_performed": false,
+  "test_dataset_used": false,
+  "split": {
+    "method": "GroupShuffleSplit by exact full encoded feature signature",
+    "requested_assessment_group_fraction": 0.4,
+    "fit_cases": 76785,
+    "assessment_cases": 51192,
+    "fit_unique_signatures": 76697,
+    "assessment_unique_signatures": 51132,
+    "shared_signatures": 0,
+    "seed": 42,
+    "quick": false,
+    "note": "No patient IDs available; similar/partial signatures may still overlap."
+  },
+  "evidence_budgets": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    10,
+    15,
+    "full"
+  ],
+  "fit_mask_trial": 1000,
+  "assessment_mask_trial": 1001,
+  "temperature_bounds": [
+    0.05,
+    20.0
+  ],
+  "minimum_fit_patients_per_bucket": 200,
+  "probability_zero_floor_for_loss": 1e-12,
+  "calibration_bins": 15,
+  "elapsed_seconds": 213.36,
+  "limitation": "Simulated DDXPlus validation cases only; scores are not clinical probabilities or triage guidance. The validation set was previously used for model development. Independent external validation is required.",
+  "note": "Each patient can contribute multiple budget scenarios. Entries are not independent patients. No deployment threshold is selected."
+}

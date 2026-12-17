@@ -1,0 +1,10 @@
+{
+    "validation": {
+        "unseen_diseases": [],
+        "training_diseases_absent_from_split": []
+    },
+    "test": {
+        "unseen_diseases": [],
+        "training_diseases_absent_from_split": []
+    }
+}

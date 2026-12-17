@@ -1,0 +1,38 @@
+{
+  "project": "ArogyaMitra AI",
+  "phase": "18.3",
+  "status": "mapping_review_ready",
+  "mapping_id": "20261217T011506Z_ba56ccd002",
+  "corpus_build_id": "20261216T170824Z_dc006bd4b5",
+  "corpus_manifest_sha256": "58b0c9927bf63aa1a78069efb31e6b404d6dea0cffb0e4d0e262a985ba9f6eac",
+  "terminology_version": "18.3.1",
+  "terminology_sha256": "63afbc20f93021fe5551bfef8260e4ad5ba83f1e2627bab05b39980bdfd2682a",
+  "condition_count": 49,
+  "medlineplus_documents": 1002,
+  "model_class_names_verified": true,
+  "status_counts": {
+    "context_only_review": 29,
+    "unmatched": 6,
+    "specific_candidate_review": 14
+  },
+  "conditions_with_any_candidate": 43,
+  "conditions_with_specific_candidates": 14,
+  "conditions_with_context_candidates": 29,
+  "candidates_total": 44,
+  "decision_counts": {
+    "pending": 44
+  },
+  "research_specific_conditions": 0,
+  "research_context_conditions": 0,
+  "clinically_approved_mappings": 0,
+  "approved_for_patient_use": false,
+  "clinical_accuracy_measured": false,
+  "guideline_pages_indexed": 0,
+  "limitations": [
+    "Candidate retrieval is not verified clinical equivalence.",
+    "Research acceptance is a self-declared review, not verified clinician approval.",
+    "Context topics are never promoted to condition-specific links.",
+    "Lexical hints cannot be accepted by this workflow; revise the curated rules after review.",
+    "No treatment, triage, patient advice, model training or MySQL write is performed."
+  ]
+}

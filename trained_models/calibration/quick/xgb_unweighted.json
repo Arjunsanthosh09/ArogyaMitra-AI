@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "project": "ArogyaMitra AI",
+  "model_id": "xgb_unweighted",
+  "model_file": "xgboost_unweighted.ubj",
+  "model_sha256": "9742fd0926fd54f0d56ad14ef9f3f73822ca90df8c74a542153a3a94794cb544",
+  "feature_order_sha256": "7b096b57448b0b8abaebcd18a15c0fdd210bc248844c76faf494761383691191",
+  "disease_order_sha256": "af9094346cbba15369dfdeef921fe1751b89935eaf417dd6647113a0b76de547",
+  "n_classes": 49,
+  "n_features": 990,
+  "method": "probability_power_temperature_preserving_exact_zero",
+  "bucket_upper_bounds": [
+    2,
+    4,
+    9,
+    14
+  ],
+  "buckets": {
+    "1_2": {
+      "fit_entries": 6006,
+      "fit_patients": 3000,
+      "fit_nll_before": 3.304317316472529,
+      "fit_nll_after": 3.1003888422007186,
+      "temperature": 1.571285889210236,
+      "status": "fitted"
+    },
+    "3_4": {
+      "fit_entries": 3039,
+      "fit_patients": 2999,
+      "fit_nll_before": 2.373010163002468,
+      "fit_nll_after": 2.2681209376480878,
+      "temperature": 1.3618322337023028,
+      "status": "fitted"
+    },
+    "5_9": {
+      "fit_entries": 7065,
+      "fit_patients": 2991,
+      "fit_nll_before": 1.0798505835596472,
+      "fit_nll_after": 1.054636439653953,
+      "temperature": 1.2074203296879285,
+      "status": "fitted"
+    },
+    "10_14": {
+      "fit_entries": 4484,
+      "fit_patients": 2630,
+      "fit_nll_before": 0.3289317668605657,
+      "fit_nll_after": 0.32461926389578527,
+      "temperature": 1.1291210866839458,
+      "status": "fitted"
+    },
+    "15_plus": {
+      "fit_entries": 3406,
+      "fit_patients": 1703,
+      "fit_nll_before": 0.1753032184092099,
+      "fit_nll_after": 0.17247385180680633,
+      "temperature": 1.1406262927759194,
+      "status": "fitted"
+    }
+  },
+  "quick_mode": true,
+  "intended_use": "Academic research only; not approved for clinical use.",
+  "thresholds_for_research_only": [
+    0.0,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    0.95,
+    0.99
+  ],
+  "limitation": "Simulated DDXPlus validation cases only; scores are not clinical probabilities or triage guidance. The validation set was previously used for model development. Independent external validation is required."
+}

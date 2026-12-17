@@ -1,0 +1,31 @@
+﻿scenario,rank,evidence_id,question,type,information_gain_bits
+initial,1,E_53,"Do you have pain somewhere, related to your reason for consulting?",B,0.7374150743
+initial,2,E_129,"Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for?",B,0.5983658296
+initial,3,E_201,Do you have a cough?,B,0.5312900933
+initial,4,E_79,Do you smoke cigarettes?,B,0.478528649
+initial,5,E_181,Do you have nasal congestion or a clear runny nose?,B,0.4511790842
+initial,6,E_151,Do you have swelling in one or more areas of your body?,B,0.4413912176
+initial,7,E_91,Do you have a fever (either felt or measured with a thermometer)?,B,0.4396082635
+initial,8,E_66,Are you experiencing shortness of breath or difficulty breathing in a significant way?,B,0.4352957401
+initial,9,E_124,Do you have asthma or have you ever had to use a bronchodilator in the past?,B,0.423020545
+initial,10,E_50,Have you had significantly increased sweating?,B,0.3540525319
+after_explicit_yes,1,E_53,"Do you have pain somewhere, related to your reason for consulting?",B,0.9531662421
+after_explicit_yes,2,E_3,Have you ever had a pericarditis?,B,0.6658974067
+after_explicit_yes,3,E_84,Do you feel weakness in both arms and/or both legs?,B,0.5505113465
+after_explicit_yes,4,E_220,Do you have pain that is increased when you breathe in deeply?,B,0.4975834835
+after_explicit_yes,5,E_157,"Have you recently had numbness, loss of sensation or tingling, in both arms and legs and around your mouth?",B,0.4946299698
+after_explicit_yes,6,E_83,Have you noticed weakness in your facial muscles and/or eyes?,B,0.4633234583
+after_explicit_yes,7,E_217,Are your symptoms worse when lying down and alleviated while sitting up?,B,0.4331014865
+after_explicit_yes,8,E_93,"Do you have numbness, loss of sensation or tingling in the feet?",B,0.415640531
+after_explicit_yes,9,E_176,"Did you previously, or do you currently, have any weakness/paralysis in one or more of your limbs or in your face?",B,0.3967026453
+after_explicit_yes,10,E_177,"Do you currently, or did you ever, have numbness, loss of sensitivity or tingling anywhere on your body?",B,0.3856690137
+after_explicit_no,1,E_53,"Do you have pain somewhere, related to your reason for consulting?",B,0.7374150743
+after_explicit_no,2,E_129,"Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for?",B,0.5983658296
+after_explicit_no,3,E_201,Do you have a cough?,B,0.5312900933
+after_explicit_no,4,E_79,Do you smoke cigarettes?,B,0.478528649
+after_explicit_no,5,E_181,Do you have nasal congestion or a clear runny nose?,B,0.4511790842
+after_explicit_no,6,E_151,Do you have swelling in one or more areas of your body?,B,0.4413912176
+after_explicit_no,7,E_91,Do you have a fever (either felt or measured with a thermometer)?,B,0.4396082635
+after_explicit_no,8,E_66,Are you experiencing shortness of breath or difficulty breathing in a significant way?,B,0.4352957401
+after_explicit_no,9,E_124,Do you have asthma or have you ever had to use a bronchodilator in the past?,B,0.423020545
+after_explicit_no,10,E_50,Have you had significantly increased sweating?,B,0.3540525319

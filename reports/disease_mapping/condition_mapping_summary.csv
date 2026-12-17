@@ -1,0 +1,50 @@
+﻿condition,scope,status,specific_candidates,context_candidates,lexical_candidates
+Acute COPD exacerbation / infection,compound_or_uncertain,context_only_review,0,1,0
+Acute dystonic reactions,condition_specific_review,context_only_review,0,1,0
+Acute laryngitis,condition_specific_review,context_only_review,0,1,0
+Acute otitis media,condition_specific_review,context_only_review,0,1,0
+Acute pulmonary edema,condition_specific_review,unmatched,0,0,0
+Acute rhinosinusitis,condition_specific_review,context_only_review,0,1,0
+Allergic sinusitis,condition_specific_review,context_only_review,0,1,0
+Anaphylaxis,condition_specific_review,specific_candidate_review,1,0,0
+Anemia,condition_specific_review,specific_candidate_review,1,0,0
+Atrial fibrillation,condition_specific_review,specific_candidate_review,1,0,0
+Boerhaave,condition_specific_review,unmatched,0,0,0
+Bronchiectasis,condition_specific_review,context_only_review,0,1,0
+Bronchiolitis,condition_specific_review,context_only_review,0,1,0
+Bronchitis,condition_specific_review,context_only_review,0,2,0
+Bronchospasm / acute asthma exacerbation,compound_or_uncertain,context_only_review,0,1,0
+Chagas,condition_specific_review,specific_candidate_review,1,0,0
+Chronic rhinosinusitis,condition_specific_review,context_only_review,0,1,0
+Cluster headache,condition_specific_review,context_only_review,0,1,0
+Croup,condition_specific_review,specific_candidate_review,1,0,0
+Ebola,condition_specific_review,specific_candidate_review,1,0,0
+Epiglottitis,condition_specific_review,unmatched,0,0,0
+GERD,condition_specific_review,specific_candidate_review,1,0,0
+Guillain-Barré syndrome,condition_specific_review,specific_candidate_review,1,0,0
+HIV (initial infection),condition_specific_review,context_only_review,0,1,0
+Influenza,condition_specific_review,unmatched,0,0,0
+Inguinal hernia,condition_specific_review,context_only_review,0,1,0
+Larygospasm,condition_specific_review,unmatched,0,0,0
+Localized edema,condition_specific_review,context_only_review,0,1,0
+Myasthenia gravis,condition_specific_review,specific_candidate_review,1,0,0
+Myocarditis,condition_specific_review,unmatched,0,0,0
+Pancreatic neoplasm,condition_specific_review,context_only_review,0,1,0
+Panic attack,condition_specific_review,context_only_review,0,1,0
+Pericarditis,condition_specific_review,context_only_review,0,1,0
+Pneumonia,condition_specific_review,specific_candidate_review,1,0,0
+Possible NSTEMI / STEMI,compound_or_uncertain,context_only_review,0,1,0
+PSVT,condition_specific_review,context_only_review,0,1,0
+Pulmonary embolism,condition_specific_review,specific_candidate_review,1,0,0
+Pulmonary neoplasm,condition_specific_review,context_only_review,0,1,0
+Sarcoidosis,condition_specific_review,specific_candidate_review,1,0,0
+Scombroid food poisoning,condition_specific_review,context_only_review,0,1,0
+SLE,condition_specific_review,context_only_review,0,1,0
+Spontaneous pneumothorax,condition_specific_review,context_only_review,0,1,0
+Spontaneous rib fracture,condition_specific_review,context_only_review,0,1,0
+Stable angina,condition_specific_review,context_only_review,0,1,0
+Tuberculosis,condition_specific_review,specific_candidate_review,1,0,0
+Unstable angina,condition_specific_review,context_only_review,0,1,0
+URTI,condition_specific_review,context_only_review,0,1,0
+Viral pharyngitis,condition_specific_review,context_only_review,0,1,0
+Whooping cough,condition_specific_review,specific_candidate_review,1,0,0
