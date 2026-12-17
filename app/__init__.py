@@ -15,6 +15,9 @@ from app.services.symptom_extractor import (
 from app.services.adaptive_questioning import (
     init_adaptive_questioning
 )
+from app.services.offline_medical_catalog import (
+    init_offline_medical_catalog
+)
 from app.routes.research_assessment import (
     research_assessment_bp,
     init_research_assessment
@@ -197,6 +200,12 @@ def create_app():
     app.register_blueprint(
         research_assessment_bp
     )
+        # Phase 19.1 - Offline Medical Information Catalog
+
+    app.config["RESEARCH_MEDICAL_CATALOG_ENABLED"] = True
+
+    init_offline_medical_catalog(app)
 
     return app
+
 
