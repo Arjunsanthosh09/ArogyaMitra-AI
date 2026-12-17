@@ -57,3 +57,4 @@ class Config:
     DEFAULT_LANGUAGE = "en"
 
     SUPPORTED_LANGUAGES = ["en", "ml"]
+    RESEARCH_MEDICAL_CATALOG_ENABLED = True

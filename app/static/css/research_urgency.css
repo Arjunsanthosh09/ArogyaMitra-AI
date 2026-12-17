@@ -1,0 +1,16 @@
+/* Scoped Phase 19.2.1 research category panel; existing dashboard untouched. */
+.ra-urgency-fields{margin:18px 0;padding:16px;border:1px solid #dfeaed;border-radius:12px;background:#f8fbfb;min-width:0}
+.ra-urgency-fields legend{padding:0 7px;font-weight:650;color:#254a50}
+.ra-urgency-fields .ra-form-grid{margin-top:12px;min-width:0}
+.ra-urgency-panel .ra-urgency-status{padding:14px;border-radius:11px;border:1px solid;margin-bottom:16px}
+.ra-urgency-status strong{display:block;font-size:1rem;line-height:1.35}
+.ra-urgency-status p{color:inherit;font-size:.84rem;margin-top:6px}
+.ra-urgency-emergency .ra-urgency-status{background:#fff1f0;border-color:#efb5b0;color:#922824}
+.ra-urgency-doctor_consultation .ra-urgency-status{background:#fff8e5;border-color:#ebd49e;color:#855514}
+.ra-urgency-lower_urgency .ra-urgency-status{background:#eaf5ef;border-color:#bfdcce;color:#305e4f}
+.ra-urgency-insufficient_information .ra-urgency-status{background:#f0f3f5;border-color:#d4dce1;color:#435765}
+.ra-urgency-panel ul{padding-left:20px;font-size:.86rem;line-height:1.5}
+.ra-urgency-panel li+li{margin-top:7px}
+.ra-urgency-panel small{display:block;font-size:.77rem;margin-top:12px}
+.ra-urgency-panel p strong{color:var(--ra-ink)}
+@media(max-width:580px){.ra-urgency-fields{padding:12px}}

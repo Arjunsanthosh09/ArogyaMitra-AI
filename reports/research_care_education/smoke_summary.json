@@ -1,0 +1,26 @@
+{
+  "project": "ArogyaMitra AI",
+  "phase": "19.2.2",
+  "status": "technical_smoke_passed",
+  "modeled_conditions": 49,
+  "curated_cards": 14,
+  "specific_topic_cards": 11,
+  "broader_background_cards": 3,
+  "conditions_without_curated_cards": 35,
+  "library_version": "19.2.2-v1",
+  "library_sha256": "fd21d2fb1b82345620dbd70f846361a95bb75398db49855dcdf8ff4d59847c1a",
+  "accepted_validation_row_index": 0,
+  "returned_card_statuses": [
+    "curated_education",
+    "reference_only",
+    "reference_only"
+  ],
+  "warning_block": true,
+  "comfort_withheld_for_consultation": true,
+  "pdf_generated": true,
+  "clinical_accuracy_measured": false,
+  "approved_for_patient_use": false,
+  "network_required": false,
+  "database_history_written": false,
+  "test_split_used": false
+}

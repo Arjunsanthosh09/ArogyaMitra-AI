@@ -1,0 +1,23 @@
+{
+  "project": "ArogyaMitra AI",
+  "phase": "19.2",
+  "status": "technical_smoke_passed",
+  "validation_cases_attempted": 1,
+  "accepted_path_exercised": true,
+  "selected_validation_row_index": 0,
+  "catalog_build_id": "20261217T154148Z_76a2d2aede",
+  "class_count": 49,
+  "warning_block_check": "passed",
+  "incomplete_checklist_check": "passed",
+  "insufficient_evidence_check": "passed",
+  "blocked_source_check": "passed",
+  "reference_packet_count": 15,
+  "source_available_packets": 14,
+  "fictional_checklist": true,
+  "clinical_use_permitted": false,
+  "clinical_accuracy_measured": false,
+  "reserved_test_rows_read": false,
+  "model_retraining_performed": false,
+  "history_written": false,
+  "limitation": "Smoke test of simulated validation cases only, not a diagnostic accuracy benchmark."
+}

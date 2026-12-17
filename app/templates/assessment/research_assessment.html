@@ -3,6 +3,7 @@
 {% block page_title %}AI Symptom Checker{% endblock %}
 {% block extra_css %}
 <link rel="stylesheet" href="{{ url_for('static', filename='css/research_assessment.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/research_urgency.css') }}">
 {% endblock %}
 
 {% macro icon(name) %}<i data-lucide="{{ name }}" aria-hidden="true"></i>{% endmacro %}
@@ -114,6 +115,24 @@
                   </fieldset>
                 {% endfor %}
               </div>
+              <fieldset class="ra-urgency-fields">
+                <legend>Fictional urgency context</legend>
+                <p class="ra-muted">Choose explicit fictional details, or Unknown. These fields test an unvalidated research policy and do not affect disease model input.</p>
+                {% set urgency_context = state.get('urgency_context', {}) %}
+                <div class="ra-form ra-form-grid">
+                  {% for key, question, options in urgency_fields %}
+                    <label>{{ question }}
+                      <select name="urgency__{{ key }}">
+                        <option value="" {% if not urgency_context.get(key) %}selected{% endif %}>Choose or leave unspecified</option>
+                        {% for value, label in options %}
+                          <option value="{{ value }}" {% if urgency_context.get(key) == value %}selected{% endif %}>{{ label }}</option>
+                        {% endfor %}
+                      </select>
+                    </label>
+                  {% endfor %}
+                </div>
+                <p class="ra-muted">A reported emergency warning overrides every field. Unknown or missing context cannot produce a lower-urgency label.</p>
+              </fieldset>
               <button type="submit" class="ra-btn ra-primary ra-full">Submit warning checklist {{ icon('arrow-right') }}</button>
               <p class="ra-muted">No answer is preselected. Even all No answers do not rule out an emergency.</p>
             </form>
@@ -219,7 +238,86 @@
           {% endfor %}{% else %}<p class="ra-muted">No local explanation available for this result.</p>{% endif %}
           <p class="ra-muted">These effects are not proof of medical causes or evidence of a confirmed condition.</p>
         </section>
-        <section class="ra-panel"><h2>Care information</h2><p>This research prototype does not prescribe remedies, medicines, or personalized care. Medical knowledge retrieval is planned for Phase 18.</p><p>For real symptoms, consult a qualified healthcare professional; do not rely on these model scores.</p></section>
+        <section class="ra-panel">
+          <div class="ra-panel-heading">
+            <div class="ra-icon">{{ icon('book-open') }}</div>
+            <div><h2>Condition information &amp; care education</h2>
+              <p>Learn about the research candidates from named medical sources.</p></div>
+          </div>
+          {% if education and education.status == 'research_education_ready' %}
+            <p class="ra-muted">{{ education.limitation }}</p>
+            {% for card in education.cards %}
+              <article class="ra-panel" style="margin-top:1rem; border:1px solid #dbe4e9;">
+                <h2>{{ card.condition }}</h2>
+                {% if card.status == 'curated_education' %}
+                  <p class="ra-muted">{{ 'Broader background (not an exact condition match)' if card.scope == 'broader_background' else 'Condition topic — curated education, not clinically approved' }}</p>
+                  {% if card.mode == 'emergency_reference' %}
+                    <p><strong>This topic can require emergency care. A fictional urgency label cannot rule it out.</strong></p>
+                  {% endif %}
+                  <h3>Overview</h3><p>{{ card.overview }}</p>
+                  <h3>Care information</h3><p>{{ card.care }}</p>
+                  {% if card.comfort %}
+                    <h3>General comfort measures for a confirmed condition</h3>
+                    <ul>{% for item in card.comfort %}<li>{{ item }}</li>{% endfor %}</ul>
+                  {% elif card.comfort_withheld %}
+                    <p class="ra-muted">Comfort-measure examples are withheld for this simulated candidate set or urgency category.</p>
+                  {% endif %}
+                  {% for heading, items in [('Precautions',card.precautions),('Prevention',card.prevention),('Warning signs described by the source',card.warning_signs)] %}
+                    <h3>{{ heading }}</h3>
+                    {% if items %}<ul>{% for item in items %}<li>{{ item }}</li>{% endfor %}</ul>
+                    {% else %}<p class="ra-muted">Not covered in this short educational card. Consult the source for more information.</p>{% endif %}
+                  {% endfor %}
+                  <h3>Sources</h3>
+                  <ul>{% for src in card.sources %}<li><a href="{{ src.url }}" target="_blank" rel="noopener noreferrer">{{ src.title }}</a> — {{ src.publisher }}</li>{% endfor %}</ul>
+                {% elif card.status == 'reference_only' %}
+                  <p>No curated education is available for this topic yet. These are catalog mapping references, not verified condition-specific advice.</p>
+                  <ul>{% for src in card.references %}<li><a href="{{ src.url }}" target="_blank" rel="noopener noreferrer">{{ src.title }}</a> — {{ src.scope|replace('-',' ') }}; {{ src.publisher }}</li>{% endfor %}</ul>
+                {% else %}
+                  <p>No verified source mapping or curated educational card is available. No care content has been invented.</p>
+                {% endif %}
+              </article>
+            {% endfor %}
+            <p class="ra-muted">Separate curated library {{ education.library_version }} · Source check: {{ education.source_checked_on }}. Not extracted from the offline catalog. Warning lists are not exhaustive.</p>
+          {% else %}
+            <p class="ra-muted">Verified care education is unavailable for this result. No personalized remedy has been generated.</p>
+          {% endif %}
+        </section>
+        <section class="ra-panel">
+          <div class="ra-panel-heading"><div class="ra-icon">{{ icon('book-open') }}</div><div><h2>Research reference library</h2><p>Source links for the simulated model candidates. References have not been clinically approved.</p></div></div>
+          {% if unified_result and unified_result.status == 'research_source_navigation_ready' %}
+            <p class="ra-muted">{{ unified_result.source_available_packets }} of {{ unified_result.packet_count }} condition–topic combinations contain source links. This measures reference availability, not accuracy.</p>
+            {% for candidate in unified_result.condition_information %}
+              <details class="ra-panel">
+                <summary><strong>{{ candidate.condition }}</strong></summary>
+                {% for packet in candidate.information %}
+                  <h3>{{ packet.intent | capitalize }}{% if packet.intent in ('care','prevention') %} — references only{% endif %}</h3>
+                  {% if not packet.groups %}
+                    <p class="ra-muted">No qualifying source found in the local research catalog.</p>
+                  {% else %}
+                    {% if packet.status == 'broader_context_sources_only' %}<p class="ra-muted">Broader background only. Not a condition-specific match.</p>{% endif %}
+                    {% for group in packet.groups %}
+                      <p><strong>{{ group.label }}</strong></p>
+                      <ul>
+                        {% for source in group.sources %}
+                        <li>
+                          <a href="{{ source.url }}" target="_blank" rel="noopener noreferrer">{{ source.title }} {{ icon('external-link') }}</a>
+                          <div class="ra-muted">{{ source.attribution }} · Snapshot: {{ source.snapshot_date }}</div>
+                          {% if source.headings %}<div class="ra-muted">Matched headings: {{ source.headings | join(' · ') }}</div>{% else %}<div class="ra-muted">General source link; no matching explicit section verified.</div>{% endif %}
+                        </li>
+                        {% endfor %}
+                      </ul>
+                    {% endfor %}
+                  {% endif %}
+                {% endfor %}
+              </details>
+            {% endfor %}
+          {% elif unified_result and unified_result.status == 'legacy_result_not_linked' %}
+            <p class="ra-muted">This result predates the unified service. Start a new fictional case to use the reference library.</p>
+          {% else %}
+            <p class="ra-muted">Verified references are unavailable for this result. No substitute source or remedy has been generated.</p>
+          {% endif %}
+          <p>This prototype does not prescribe remedies, medicines or personalized care. For actual symptoms, seek advice from a qualified healthcare professional.</p>
+        </section>
       {% elif terminal %}
         <section class="ra-panel {% if state.stage=='blocked' %}ra-danger{% else %}ra-inconclusive{% endif %}">
           <div class="ra-icon">{{ icon('siren' if state.stage=='blocked' else 'info') }}</div>
@@ -233,6 +331,18 @@
       {% endif %}
       </div>
       <aside class="ra-side">
+        {% if urgency %}
+        <section class="ra-panel ra-urgency-panel ra-urgency-{{ urgency.category }}">
+          <div class="ra-panel-heading"><div class="ra-icon">{{ icon('shield-alert' if urgency.category == 'emergency' else 'clipboard-check') }}</div><div><h2>Research urgency category</h2><p>Illustrative policy · not clinical triage</p></div></div>
+          <div class="ra-urgency-status">
+            <div><strong>{{ urgency.label }}</strong><p>{{ urgency.description }}</p></div>
+          </div>
+          <h3>Rule explanation</h3>
+          <ul>{% for reason in urgency.reasons %}<li>{{ reason }}</li>{% endfor %}</ul>
+          <p><strong>{{ urgency.caution }}</strong></p>
+          <small class="ra-muted">{{ urgency.limitation }}</small>
+        </section>
+        {% endif %}
         <section class="ra-panel">
           <h2>Assessment summary</h2>
           <div class="ra-summary-row"><span>Case type</span><strong>Simulated</strong></div>
@@ -246,7 +356,7 @@
           {% endif %}
           {% if terminal %}
             <a class="ra-btn ra-primary ra-full" href="{{ url_for('research_assessment.report',case_id=record.case_id) }}">{{ icon('download') }} Download research PDF</a>
-            <p class="ra-muted">Only a limited summary remains; draft text and questionnaire answers were removed from this completed case.</p>
+            <p class="ra-muted">Only a limited summary remains, including the research urgency category and reason codes. Draft text, questionnaire answers and temporary urgency fields were removed from this completed case.</p>
           {% endif %}
         </section>
         <section class="ra-panel">

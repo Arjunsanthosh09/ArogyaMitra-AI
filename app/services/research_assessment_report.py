@@ -9,9 +9,11 @@ from reportlab.lib.pagesizes import A4
 from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle
 
 from .research_assessment_flow import TERMINAL,DISCLAIMER,STAGE_LABELS
+from .research_urgency import terminal_urgency
+from .research_care_education import education_matches_record, safe_url
 
 
-def create_research_pdf(record):
+def create_research_pdf(record, *, education=None):
     state=record["state"]
     if state["stage"] not in TERMINAL:
         raise ValueError("Only completed research summaries can be downloaded.")
@@ -33,6 +35,15 @@ def create_research_pdf(record):
     paragraph("Outcome: "+STAGE_LABELS[state["stage"]],"Heading2")
     progress=state.get("progress",{})
     paragraph(f"Confirmed questions: {progress.get('answered_questions',0)} | Recorded evidence groups: {progress.get('recorded_evidence_groups',0)}")
+    urgency = terminal_urgency(state, confirmed_simulated_input=True)
+    if urgency:
+        paragraph("Research urgency category", "Heading2")
+        paragraph(urgency["label"])
+        paragraph(urgency["description"])
+        for reason in urgency["reasons"]:
+            paragraph("Rule explanation: " + reason, "ArogyaSmall")
+        paragraph(urgency["caution"], "ArogyaSmall")
+        paragraph(urgency["limitation"], "ArogyaSmall")
     result=state.get("result") or {}
     p=result.get("prediction") if state["stage"]=="result" else None
     if p:
@@ -54,6 +65,43 @@ def create_research_pdf(record):
                 paragraph(f"{item['label']}: {item['delta']*100:+.3f} percentage points (model score change)","ArogyaSmall")
         else:paragraph("A local model explanation was unavailable or not returned.")
         paragraph("No treatment or personalized care recommendation is provided.")
+        if education_matches_record(record, education):
+            paragraph("Condition information and care education", "Heading2")
+            paragraph(education["limitation"], "ArogyaSmall")
+            for card in education["cards"]:
+                paragraph(card["condition"], "Heading3")
+                if card["status"] == "curated_education":
+                    if card["scope"] == "broader_background":
+                        paragraph("Broader background; not an exact condition match.", "ArogyaSmall")
+                    if card["mode"] == "emergency_reference":
+                        paragraph("This topic can require emergency care. The fictional category cannot rule it out.")
+                    paragraph("Overview: " + card["overview"])
+                    paragraph("Care information: " + card["care"])
+                    for label, key in (("General comfort measure for confirmed condition", "comfort"),
+                                       ("Precaution", "precautions"), ("Prevention", "prevention"),
+                                       ("Warning sign", "warning_signs")):
+                        for line in card[key]:
+                            paragraph(label + ": " + line)
+                        if not card[key] and key != "comfort":
+                            paragraph(label + ": not covered by this short card.", "ArogyaSmall")
+                    if card["comfort_withheld"]:
+                        paragraph("Comfort examples withheld for this simulated candidate set or category.", "ArogyaSmall")
+                    sources = card["sources"]
+                else:
+                    paragraph("No curated care education available; references only." if card["status"] == "reference_only"
+                              else "No curated education or verified source mapping available.")
+                    sources = card["references"]
+                for src in sources:
+                    if safe_url(src["url"]):
+                        paragraph("Source: " + src["title"] + " | " + src["publisher"]
+                                  + (" | " + src["scope"] if "scope" in src else "")
+                                  + " | " + src["url"], "ArogyaSmall")
+            paragraph("Separate curated source library " + education["library_version"]
+                      + "; source check " + education["source_checked_on"]
+                      + ". Warning lists are not exhaustive.", "ArogyaSmall")
+        elif education is not None:
+            paragraph("Verified care education is unavailable for this result.", "ArogyaSmall")
+
     else:
         paragraph(result.get("message","No research prediction is available."))
         for label in result.get("warning_labels",[]):paragraph("Reported configured warning: "+label)

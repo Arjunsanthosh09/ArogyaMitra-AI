@@ -14,8 +14,12 @@ from app.utils.decorators import role_required
 from app.models.research_assessment import ResearchCaseStore,CaseStoreError,CaseConflict
 from app.services.research_assessment_flow import (
     TERMINAL,DISCLAIMER,STAGE_LABELS,CONTEXT_LABELS,ACTIONS,start_state,terminal,
-    advance,validate_answer,refine_location_review)
+    advance as legacy_advance,validate_answer,refine_location_review)
 from app.services.research_assessment_report import create_research_pdf
+from app.services.research_care_education import build_research_education
+from app.services.research_urgency import (
+    urgency_fields, parse_context, finalize_transition, terminal_urgency
+)
 
 research_assessment_bp=Blueprint("research_assessment",__name__,url_prefix="/patient/ai-assessment")
 
@@ -36,8 +40,33 @@ def service():
     return current_app.extensions.get("arogya_adaptive_questioning")
 
 
+def advance(state, adapt, **kwargs):
+    unified = current_app.extensions.get("arogya_unified_assessment")
+    if current_app.config.get("RESEARCH_MEDICAL_CATALOG_ENABLED", False) is True:
+        if unified is None:
+            return terminal(state, "unavailable", "model_unavailable")
+        return unified.advance(state, confirmed_simulated_input=True, **kwargs)
+    # Existing research-only assessment remains available when the catalog is disabled.
+    return legacy_advance(state, adapt, **kwargs)
+
+
 def triage():
     return current_app.extensions.get("arogya_triage_service")
+
+
+def education_for(record, unified_result=None):
+    """Read only the authenticated, server-owned case and verified projection."""
+    if record["state"]["stage"] != "result":
+        return None
+    if current_app.config.get("RESEARCH_MEDICAL_CATALOG_ENABLED", False) is not True:
+        return None
+    unified = current_app.extensions.get("arogya_unified_assessment")
+    if unified is None:
+        return None
+    if unified_result is None:
+        unified_result = unified.result_for(record, confirmed_simulated_input=True)
+    return build_research_education(record, unified_result, labels=unified.labels,
+                                    confirmed_simulated_input=True)
 
 
 def owner():
@@ -70,6 +99,8 @@ def go(cid):
 
 
 def save(record,state):
+    # Store only the compact research urgency summary on terminal transitions.
+    state = finalize_transition(record["state"], state, confirmed_simulated_input=True)
     store().save(owner(),record["case_id"],record["version"],state)
     return go(record["case_id"])
 
@@ -132,7 +163,16 @@ def case(case_id):
     engine=triage();adapt=service()
     catalog=getattr(getattr(adapt,"ranker",None),"catalog",{})
     questions=engine.questions() if engine and engine.available else []
+    unified = current_app.extensions.get("arogya_unified_assessment")
+    # The record was fetched by authenticated owner; never use submitted results.
+    unified_result = (unified.result_for(record, confirmed_simulated_input=True)
+                      if unified and current_app.config.get("RESEARCH_MEDICAL_CATALOG_ENABLED", False) is True
+                      and state["stage"] == "result" else None)
     return view("case",record=record,state=state,warning_questions=questions,
+                unified_result=unified_result,
+                education=education_for(record, unified_result),
+                urgency_fields=urgency_fields(),
+                urgency=terminal_urgency(state, confirmed_simulated_input=True),
                 catalog=catalog,terminal=state["stage"] in TERMINAL,
                 available=bool(adapt and adapt.available))
 
@@ -154,6 +194,9 @@ def screen(case_id):
     checked=engine.screen(provided)
     if checked["status"]=="emergency_warning_reported":
         return save(record,terminal(state,"blocked",checked["status"],screening=checked))
+    # Parse only explicit fictional enum choices. Missing/duplicate means unknown.
+    # Do this AFTER emergency override; no context is collected for a blocked case.
+    state["urgency_context"] = parse_context(request.form)
     valid_ids={q["id"] for q in engine.questions()}
     state["emergency_answers"]={k:v[0] for k in provided if k in valid_ids
         and len(v:=provided.getlist(k))==1 and v[0] in ("yes","no","unknown")}
@@ -216,6 +259,8 @@ def finish(case_id):
 def recheck(case_id):
     record=checked_record(case_id);state=record["state"]
     if state["stage"] not in ("question","review"):abort(409)
+    state.pop("urgency_context", None)
+    state.pop("urgency_summary", None)
     state.update(stage="screening",emergency_answers={},screening=None,next_question=None,notice="Confirm the checklist again.")
     return save(record,state)
 
@@ -237,7 +282,7 @@ def delete(case_id):
 def report(case_id):
     record=get_record(case_id)
     if record["state"]["stage"] not in TERMINAL:abort(409)
-    try:pdf=create_research_pdf(record)
+    try:pdf=create_research_pdf(record, education=education_for(record))
     except Exception:
         flash("The PDF could not be generated. Verify ReportLab is installed.","error")
         return go(case_id)
