@@ -1,0 +1,1627 @@
+[
+  {
+    "project": "ArogyaMitra AI",
+    "phase": "18.8",
+    "condition": "Acute COPD exacerbation / infection",
+    "intent": "overview",
+    "status": "broader_context_sources_only",
+    "source_groups": {
+      "reviewed-specific": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "reviewed-context": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "specific-candidates": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_pending_candidate_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "context-candidates": {
+        "retrieval_status": "results_found_research_only",
+        "reason": null,
+        "scoped_chunks": 8,
+        "retrieved_chunks": 2,
+        "sources": [
+          {
+            "document_id": "medlineplus:27",
+            "title": "COPD",
+            "url": "https://medlineplus.gov/copd.html",
+            "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+            "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+            "snapshot_date": "2026-12-10T02:30:05",
+            "source_file_sha256": "607dd31df92d9cb6642d0896d16577de0ed8baf54ee7f23170adc5f1b67f5752",
+            "document_text_sha256": "0df105bb3f9b2f6b09148bb57681d98cab1379b3f6283404f9cea2c3ec5beff9",
+            "mapping_scope": "context-candidates",
+            "mapping_links": [
+              {
+                "condition": "Acute COPD exacerbation / infection",
+                "candidate_id": "6929bc8d3baffe4c9d68f5915457a6692fec8e48946f722d44eca21ee3283902",
+                "tier": "context_candidate",
+                "mapping_mode": "coverage-proposal",
+                "decision": "pending",
+                "baseline_decision_reference": "pending",
+                "source_level": "document_candidate_not_chunk_evidence",
+                "approved_for_patient_use": false,
+                "clinical_equivalence_verified": false,
+                "eligible_for_condition_specific_research_retrieval": false
+              }
+            ],
+            "best_cosine_similarity": 0.680351734161377,
+            "retrieval_citations": [
+              {
+                "chunk_id": "chunk_acde9feeddb6f79fa778d165ac8ccecc357694f623fc6569d73a391c2bc63c03",
+                "document_id": "medlineplus:27",
+                "title": "COPD",
+                "url": "https://medlineplus.gov/copd.html",
+                "source": "medlineplus",
+                "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+                "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+                "text_sha256": "0c995dfc4fda5f953f5e1840b5c08e4a87220e139761688a8c7fa86d22558900",
+                "document_text_sha256": "0df105bb3f9b2f6b09148bb57681d98cab1379b3f6283404f9cea2c3ec5beff9",
+                "char_start": 727,
+                "char_end": 1736,
+                "section_heading_at_start": "What are the types of COPD?"
+              },
+              {
+                "chunk_id": "chunk_3715355ddebecf6711422fabeff121aa0276c67e9acd7ddc63557918975cf784",
+                "document_id": "medlineplus:27",
+                "title": "COPD",
+                "url": "https://medlineplus.gov/copd.html",
+                "source": "medlineplus",
+                "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+                "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+                "text_sha256": "2a88037bfca119ec143f474aac5c851ef7567173c61e01d949c17b88de2a9f6d",
+                "document_text_sha256": "0df105bb3f9b2f6b09148bb57681d98cab1379b3f6283404f9cea2c3ec5beff9",
+                "char_start": 0,
+                "char_end": 913,
+                "section_heading_at_start": "What is COPD?"
+              }
+            ],
+            "matching_source_sections": [
+              {
+                "heading": "What is COPD?",
+                "intent": "overview",
+                "char_start": 0,
+                "char_end": 727,
+                "text_sha256": "565654ed9b7951049a51b05da3dc7b436c974f5713be34d08799fb83e0da3fa5",
+                "source": "medlineplus",
+                "document_id": "medlineplus:27",
+                "document_text_sha256": "0df105bb3f9b2f6b09148bb57681d98cab1379b3f6283404f9cea2c3ec5beff9",
+                "url": "https://medlineplus.gov/copd.html",
+                "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+                "offset_basis": "normalized_local_xml_full_summary_unicode_characters",
+                "preview": null,
+                "approved_for_patient_use": false,
+                "section_clinically_reviewed": false,
+                "preview_status": "broader_context_link_only",
+                "supporting_chunk_id": "chunk_3715355ddebecf6711422fabeff121aa0276c67e9acd7ddc63557918975cf784"
+              }
+            ],
+            "section_status": "explicit_heading_navigation_match",
+            "approved_for_patient_use": false,
+            "clinical_equivalence_verified": false
+          }
+        ]
+      }
+    },
+    "identity": {
+      "index_build_id": "20261217T054650Z_62d791d3aa",
+      "index_manifest_sha256": "6963f21078cc00e7113b139ee8d87c5c7831b048788aaca086523559f52cfd23",
+      "retrieval_policy_sha256": "fa31a7e0ba417d402b03f1aeb7c800fdbebe8c9442e8eb8dfe1d2d86e1b0d447",
+      "index_backend": "faiss",
+      "chunk_manifest_sha256": "d5a3f2ac60fb1b0a8510ee8b09ba47a89243e7eebea630c1e985e4fe5758bee3",
+      "corpus_build_id": "20261216T170824Z_dc006bd4b5",
+      "care_information_policy_sha256": "3dca9a7a3929b4578c5386e83cab7da91132de2143cbc22572d4a53bef7c8325"
+    },
+    "research_only": true,
+    "approved_for_patient_use": false,
+    "clinical_accuracy_measured": false,
+    "clinical_use_permitted": false,
+    "clinical_care_content_approved": false,
+    "treatment_recommendations": [],
+    "emergency_screening_performed": false,
+    "generated_medical_advice": false,
+    "score_type": "cosine_similarity_not_clinical_confidence",
+    "experimental_threshold_applied": false,
+    "limitations": [
+      "Academic research only; never use these packets for diagnosis or patient care.",
+      "Pending mapping candidates and accepted research mappings have different review scopes.",
+      "Even an accepted research mapping does not establish clinical equivalence or approval.",
+      "Retrieval similarity is not a disease probability or validated medical relevance score.",
+      "Heading matches are navigational hints, not confirmation that a section answers a medical question.",
+      "Optional whole-section previews are unreviewed local XML excerpts, never care instructions.",
+      "Care and prevention return source links only; no treatment, dose, self-care plan or decision about seeing a doctor.",
+      "Only existing verified MedlinePlus XML extraction is searched; no PDF guideline or web lookup."
+    ]
+  },
+  {
+    "project": "ArogyaMitra AI",
+    "phase": "18.8",
+    "condition": "Anemia",
+    "intent": "overview",
+    "status": "pending_specific_sources_for_review",
+    "source_groups": {
+      "reviewed-specific": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "reviewed-context": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "specific-candidates": {
+        "retrieval_status": "results_found_research_only",
+        "reason": null,
+        "scoped_chunks": 2,
+        "retrieved_chunks": 1,
+        "sources": [
+          {
+            "document_id": "medlineplus:139",
+            "title": "Anemia",
+            "url": "https://medlineplus.gov/anemia.html",
+            "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+            "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+            "snapshot_date": "2026-12-10T02:30:05",
+            "source_file_sha256": "607dd31df92d9cb6642d0896d16577de0ed8baf54ee7f23170adc5f1b67f5752",
+            "document_text_sha256": "bd89c6659efa90294bb0fee9af3754eea252ada31471bc48b04a2fbf6e435be4",
+            "mapping_scope": "specific-candidates",
+            "mapping_links": [
+              {
+                "condition": "Anemia",
+                "candidate_id": "5edcc3fa767ea1e68756523a25b7bdc71a5b8b310b334aafa699ffb546b012c9",
+                "tier": "specific_candidate",
+                "mapping_mode": "coverage-proposal",
+                "decision": "pending",
+                "baseline_decision_reference": "pending",
+                "source_level": "document_candidate_not_chunk_evidence",
+                "approved_for_patient_use": false,
+                "clinical_equivalence_verified": false,
+                "eligible_for_condition_specific_research_retrieval": false
+              }
+            ],
+            "best_cosine_similarity": 0.7610056400299072,
+            "retrieval_citations": [
+              {
+                "chunk_id": "chunk_2e6126b3da5141fc45ed9f5c749307c08d796f0b050867700512fa50c78bf5d6",
+                "document_id": "medlineplus:139",
+                "title": "Anemia",
+                "url": "https://medlineplus.gov/anemia.html",
+                "source": "medlineplus",
+                "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+                "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+                "text_sha256": "e11e9d1ae0f177f89bb120467dd64ad6aff8ca0db374273898a29d7d6796ae36",
+                "document_text_sha256": "bd89c6659efa90294bb0fee9af3754eea252ada31471bc48b04a2fbf6e435be4",
+                "char_start": 0,
+                "char_end": 1006,
+                "section_heading_at_start": null
+              }
+            ],
+            "matching_source_sections": [],
+            "section_status": "no_matching_explicit_heading_in_retrieved_passages",
+            "approved_for_patient_use": false,
+            "clinical_equivalence_verified": false
+          }
+        ]
+      },
+      "context-candidates": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_pending_candidate_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      }
+    },
+    "identity": {
+      "index_build_id": "20261217T054650Z_62d791d3aa",
+      "index_manifest_sha256": "6963f21078cc00e7113b139ee8d87c5c7831b048788aaca086523559f52cfd23",
+      "retrieval_policy_sha256": "fa31a7e0ba417d402b03f1aeb7c800fdbebe8c9442e8eb8dfe1d2d86e1b0d447",
+      "index_backend": "faiss",
+      "chunk_manifest_sha256": "d5a3f2ac60fb1b0a8510ee8b09ba47a89243e7eebea630c1e985e4fe5758bee3",
+      "corpus_build_id": "20261216T170824Z_dc006bd4b5",
+      "care_information_policy_sha256": "3dca9a7a3929b4578c5386e83cab7da91132de2143cbc22572d4a53bef7c8325"
+    },
+    "research_only": true,
+    "approved_for_patient_use": false,
+    "clinical_accuracy_measured": false,
+    "clinical_use_permitted": false,
+    "clinical_care_content_approved": false,
+    "treatment_recommendations": [],
+    "emergency_screening_performed": false,
+    "generated_medical_advice": false,
+    "score_type": "cosine_similarity_not_clinical_confidence",
+    "experimental_threshold_applied": false,
+    "limitations": [
+      "Academic research only; never use these packets for diagnosis or patient care.",
+      "Pending mapping candidates and accepted research mappings have different review scopes.",
+      "Even an accepted research mapping does not establish clinical equivalence or approval.",
+      "Retrieval similarity is not a disease probability or validated medical relevance score.",
+      "Heading matches are navigational hints, not confirmation that a section answers a medical question.",
+      "Optional whole-section previews are unreviewed local XML excerpts, never care instructions.",
+      "Care and prevention return source links only; no treatment, dose, self-care plan or decision about seeing a doctor.",
+      "Only existing verified MedlinePlus XML extraction is searched; no PDF guideline or web lookup."
+    ]
+  },
+  {
+    "project": "ArogyaMitra AI",
+    "phase": "18.8",
+    "condition": "Influenza",
+    "intent": "overview",
+    "status": "insufficient_research_sources",
+    "source_groups": {
+      "reviewed-specific": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "reviewed-context": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "specific-candidates": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_pending_candidate_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "context-candidates": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_pending_candidate_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      }
+    },
+    "identity": {
+      "index_build_id": "20261217T054650Z_62d791d3aa",
+      "index_manifest_sha256": "6963f21078cc00e7113b139ee8d87c5c7831b048788aaca086523559f52cfd23",
+      "retrieval_policy_sha256": "fa31a7e0ba417d402b03f1aeb7c800fdbebe8c9442e8eb8dfe1d2d86e1b0d447",
+      "index_backend": "faiss",
+      "chunk_manifest_sha256": "d5a3f2ac60fb1b0a8510ee8b09ba47a89243e7eebea630c1e985e4fe5758bee3",
+      "corpus_build_id": "20261216T170824Z_dc006bd4b5",
+      "care_information_policy_sha256": "3dca9a7a3929b4578c5386e83cab7da91132de2143cbc22572d4a53bef7c8325"
+    },
+    "research_only": true,
+    "approved_for_patient_use": false,
+    "clinical_accuracy_measured": false,
+    "clinical_use_permitted": false,
+    "clinical_care_content_approved": false,
+    "treatment_recommendations": [],
+    "emergency_screening_performed": false,
+    "generated_medical_advice": false,
+    "score_type": "cosine_similarity_not_clinical_confidence",
+    "experimental_threshold_applied": false,
+    "limitations": [
+      "Academic research only; never use these packets for diagnosis or patient care.",
+      "Pending mapping candidates and accepted research mappings have different review scopes.",
+      "Even an accepted research mapping does not establish clinical equivalence or approval.",
+      "Retrieval similarity is not a disease probability or validated medical relevance score.",
+      "Heading matches are navigational hints, not confirmation that a section answers a medical question.",
+      "Optional whole-section previews are unreviewed local XML excerpts, never care instructions.",
+      "Care and prevention return source links only; no treatment, dose, self-care plan or decision about seeing a doctor.",
+      "Only existing verified MedlinePlus XML extraction is searched; no PDF guideline or web lookup."
+    ]
+  },
+  {
+    "project": "ArogyaMitra AI",
+    "phase": "18.8",
+    "condition": "Acute COPD exacerbation / infection",
+    "intent": "symptoms",
+    "status": "broader_context_sources_only",
+    "source_groups": {
+      "reviewed-specific": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "reviewed-context": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "specific-candidates": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_pending_candidate_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "context-candidates": {
+        "retrieval_status": "results_found_research_only",
+        "reason": null,
+        "scoped_chunks": 8,
+        "retrieved_chunks": 2,
+        "sources": [
+          {
+            "document_id": "medlineplus:27",
+            "title": "COPD",
+            "url": "https://medlineplus.gov/copd.html",
+            "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+            "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+            "snapshot_date": "2026-12-10T02:30:05",
+            "source_file_sha256": "607dd31df92d9cb6642d0896d16577de0ed8baf54ee7f23170adc5f1b67f5752",
+            "document_text_sha256": "0df105bb3f9b2f6b09148bb57681d98cab1379b3f6283404f9cea2c3ec5beff9",
+            "mapping_scope": "context-candidates",
+            "mapping_links": [
+              {
+                "condition": "Acute COPD exacerbation / infection",
+                "candidate_id": "6929bc8d3baffe4c9d68f5915457a6692fec8e48946f722d44eca21ee3283902",
+                "tier": "context_candidate",
+                "mapping_mode": "coverage-proposal",
+                "decision": "pending",
+                "baseline_decision_reference": "pending",
+                "source_level": "document_candidate_not_chunk_evidence",
+                "approved_for_patient_use": false,
+                "clinical_equivalence_verified": false,
+                "eligible_for_condition_specific_research_retrieval": false
+              }
+            ],
+            "best_cosine_similarity": 0.7201648950576782,
+            "retrieval_citations": [
+              {
+                "chunk_id": "chunk_157084cf40023036cca001e76adfb9d63a5891cef5032997c368cbc9ed2017d9",
+                "document_id": "medlineplus:27",
+                "title": "COPD",
+                "url": "https://medlineplus.gov/copd.html",
+                "source": "medlineplus",
+                "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+                "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+                "text_sha256": "1154bddbd6ad583443e476e92063cdd7489cc24c1c4d8697eb781acbf64e1d8c",
+                "document_text_sha256": "0df105bb3f9b2f6b09148bb57681d98cab1379b3f6283404f9cea2c3ec5beff9",
+                "char_start": 2363,
+                "char_end": 3313,
+                "section_heading_at_start": "Who is more likely to develop COPD?"
+              },
+              {
+                "chunk_id": "chunk_f69a91f0fd8d7925129d7df43b6e9f32f1ab7dfa6b5d5f5cab802b3f9311e4eb",
+                "document_id": "medlineplus:27",
+                "title": "COPD",
+                "url": "https://medlineplus.gov/copd.html",
+                "source": "medlineplus",
+                "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+                "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+                "text_sha256": "00e3e85886bd10124620c1b0945d6672ee223805ca6aefb0b9aaaf4b97f7a715",
+                "document_text_sha256": "0df105bb3f9b2f6b09148bb57681d98cab1379b3f6283404f9cea2c3ec5beff9",
+                "char_start": 5767,
+                "char_end": 6449,
+                "section_heading_at_start": "What are the treatments for COPD?"
+              }
+            ],
+            "matching_source_sections": [
+              {
+                "heading": "What are the symptoms of COPD?",
+                "intent": "symptoms",
+                "char_start": 2513,
+                "char_end": 3117,
+                "text_sha256": "3570c906a79bf2695b444299efc51c8204fbb309147cc101e6236db4c8995378",
+                "source": "medlineplus",
+                "document_id": "medlineplus:27",
+                "document_text_sha256": "0df105bb3f9b2f6b09148bb57681d98cab1379b3f6283404f9cea2c3ec5beff9",
+                "url": "https://medlineplus.gov/copd.html",
+                "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+                "offset_basis": "normalized_local_xml_full_summary_unicode_characters",
+                "preview": null,
+                "approved_for_patient_use": false,
+                "section_clinically_reviewed": false,
+                "preview_status": "broader_context_link_only",
+                "supporting_chunk_id": "chunk_157084cf40023036cca001e76adfb9d63a5891cef5032997c368cbc9ed2017d9"
+              }
+            ],
+            "section_status": "explicit_heading_navigation_match",
+            "approved_for_patient_use": false,
+            "clinical_equivalence_verified": false
+          }
+        ]
+      }
+    },
+    "identity": {
+      "index_build_id": "20261217T054650Z_62d791d3aa",
+      "index_manifest_sha256": "6963f21078cc00e7113b139ee8d87c5c7831b048788aaca086523559f52cfd23",
+      "retrieval_policy_sha256": "fa31a7e0ba417d402b03f1aeb7c800fdbebe8c9442e8eb8dfe1d2d86e1b0d447",
+      "index_backend": "faiss",
+      "chunk_manifest_sha256": "d5a3f2ac60fb1b0a8510ee8b09ba47a89243e7eebea630c1e985e4fe5758bee3",
+      "corpus_build_id": "20261216T170824Z_dc006bd4b5",
+      "care_information_policy_sha256": "3dca9a7a3929b4578c5386e83cab7da91132de2143cbc22572d4a53bef7c8325"
+    },
+    "research_only": true,
+    "approved_for_patient_use": false,
+    "clinical_accuracy_measured": false,
+    "clinical_use_permitted": false,
+    "clinical_care_content_approved": false,
+    "treatment_recommendations": [],
+    "emergency_screening_performed": false,
+    "generated_medical_advice": false,
+    "score_type": "cosine_similarity_not_clinical_confidence",
+    "experimental_threshold_applied": false,
+    "limitations": [
+      "Academic research only; never use these packets for diagnosis or patient care.",
+      "Pending mapping candidates and accepted research mappings have different review scopes.",
+      "Even an accepted research mapping does not establish clinical equivalence or approval.",
+      "Retrieval similarity is not a disease probability or validated medical relevance score.",
+      "Heading matches are navigational hints, not confirmation that a section answers a medical question.",
+      "Optional whole-section previews are unreviewed local XML excerpts, never care instructions.",
+      "Care and prevention return source links only; no treatment, dose, self-care plan or decision about seeing a doctor.",
+      "Only existing verified MedlinePlus XML extraction is searched; no PDF guideline or web lookup."
+    ]
+  },
+  {
+    "project": "ArogyaMitra AI",
+    "phase": "18.8",
+    "condition": "Acute COPD exacerbation / infection",
+    "intent": "causes",
+    "status": "broader_context_sources_only",
+    "source_groups": {
+      "reviewed-specific": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "reviewed-context": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "specific-candidates": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_pending_candidate_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "context-candidates": {
+        "retrieval_status": "results_found_research_only",
+        "reason": null,
+        "scoped_chunks": 8,
+        "retrieved_chunks": 2,
+        "sources": [
+          {
+            "document_id": "medlineplus:27",
+            "title": "COPD",
+            "url": "https://medlineplus.gov/copd.html",
+            "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+            "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+            "snapshot_date": "2026-12-10T02:30:05",
+            "source_file_sha256": "607dd31df92d9cb6642d0896d16577de0ed8baf54ee7f23170adc5f1b67f5752",
+            "document_text_sha256": "0df105bb3f9b2f6b09148bb57681d98cab1379b3f6283404f9cea2c3ec5beff9",
+            "mapping_scope": "context-candidates",
+            "mapping_links": [
+              {
+                "condition": "Acute COPD exacerbation / infection",
+                "candidate_id": "6929bc8d3baffe4c9d68f5915457a6692fec8e48946f722d44eca21ee3283902",
+                "tier": "context_candidate",
+                "mapping_mode": "coverage-proposal",
+                "decision": "pending",
+                "baseline_decision_reference": "pending",
+                "source_level": "document_candidate_not_chunk_evidence",
+                "approved_for_patient_use": false,
+                "clinical_equivalence_verified": false,
+                "eligible_for_condition_specific_research_retrieval": false
+              }
+            ],
+            "best_cosine_similarity": 0.7191905975341797,
+            "retrieval_citations": [
+              {
+                "chunk_id": "chunk_feba6de8b515afbdf38c172a5206641727d5260d15e148db39fa1786420c2244",
+                "document_id": "medlineplus:27",
+                "title": "COPD",
+                "url": "https://medlineplus.gov/copd.html",
+                "source": "medlineplus",
+                "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+                "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+                "text_sha256": "579729a140cbb711cfe1e9ad19495d5e7999c3e7eeda7dc8270401ec0d93c178",
+                "document_text_sha256": "0df105bb3f9b2f6b09148bb57681d98cab1379b3f6283404f9cea2c3ec5beff9",
+                "char_start": 1525,
+                "char_end": 2513,
+                "section_heading_at_start": "What causes COPD?"
+              },
+              {
+                "chunk_id": "chunk_acde9feeddb6f79fa778d165ac8ccecc357694f623fc6569d73a391c2bc63c03",
+                "document_id": "medlineplus:27",
+                "title": "COPD",
+                "url": "https://medlineplus.gov/copd.html",
+                "source": "medlineplus",
+                "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+                "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+                "text_sha256": "0c995dfc4fda5f953f5e1840b5c08e4a87220e139761688a8c7fa86d22558900",
+                "document_text_sha256": "0df105bb3f9b2f6b09148bb57681d98cab1379b3f6283404f9cea2c3ec5beff9",
+                "char_start": 727,
+                "char_end": 1736,
+                "section_heading_at_start": "What are the types of COPD?"
+              }
+            ],
+            "matching_source_sections": [
+              {
+                "heading": "What causes COPD?",
+                "intent": "causes",
+                "char_start": 1193,
+                "char_end": 1736,
+                "text_sha256": "eee5a3acbb10d5851db886b77ead96e750526dc914e1290d2233c9cbc1ca2a5a",
+                "source": "medlineplus",
+                "document_id": "medlineplus:27",
+                "document_text_sha256": "0df105bb3f9b2f6b09148bb57681d98cab1379b3f6283404f9cea2c3ec5beff9",
+                "url": "https://medlineplus.gov/copd.html",
+                "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+                "offset_basis": "normalized_local_xml_full_summary_unicode_characters",
+                "preview": null,
+                "approved_for_patient_use": false,
+                "section_clinically_reviewed": false,
+                "preview_status": "broader_context_link_only",
+                "supporting_chunk_id": "chunk_feba6de8b515afbdf38c172a5206641727d5260d15e148db39fa1786420c2244"
+              }
+            ],
+            "section_status": "explicit_heading_navigation_match",
+            "approved_for_patient_use": false,
+            "clinical_equivalence_verified": false
+          }
+        ]
+      }
+    },
+    "identity": {
+      "index_build_id": "20261217T054650Z_62d791d3aa",
+      "index_manifest_sha256": "6963f21078cc00e7113b139ee8d87c5c7831b048788aaca086523559f52cfd23",
+      "retrieval_policy_sha256": "fa31a7e0ba417d402b03f1aeb7c800fdbebe8c9442e8eb8dfe1d2d86e1b0d447",
+      "index_backend": "faiss",
+      "chunk_manifest_sha256": "d5a3f2ac60fb1b0a8510ee8b09ba47a89243e7eebea630c1e985e4fe5758bee3",
+      "corpus_build_id": "20261216T170824Z_dc006bd4b5",
+      "care_information_policy_sha256": "3dca9a7a3929b4578c5386e83cab7da91132de2143cbc22572d4a53bef7c8325"
+    },
+    "research_only": true,
+    "approved_for_patient_use": false,
+    "clinical_accuracy_measured": false,
+    "clinical_use_permitted": false,
+    "clinical_care_content_approved": false,
+    "treatment_recommendations": [],
+    "emergency_screening_performed": false,
+    "generated_medical_advice": false,
+    "score_type": "cosine_similarity_not_clinical_confidence",
+    "experimental_threshold_applied": false,
+    "limitations": [
+      "Academic research only; never use these packets for diagnosis or patient care.",
+      "Pending mapping candidates and accepted research mappings have different review scopes.",
+      "Even an accepted research mapping does not establish clinical equivalence or approval.",
+      "Retrieval similarity is not a disease probability or validated medical relevance score.",
+      "Heading matches are navigational hints, not confirmation that a section answers a medical question.",
+      "Optional whole-section previews are unreviewed local XML excerpts, never care instructions.",
+      "Care and prevention return source links only; no treatment, dose, self-care plan or decision about seeing a doctor.",
+      "Only existing verified MedlinePlus XML extraction is searched; no PDF guideline or web lookup."
+    ]
+  },
+  {
+    "project": "ArogyaMitra AI",
+    "phase": "18.8",
+    "condition": "Acute COPD exacerbation / infection",
+    "intent": "prevention",
+    "status": "broader_context_sources_only",
+    "source_groups": {
+      "reviewed-specific": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "reviewed-context": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "specific-candidates": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_pending_candidate_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "context-candidates": {
+        "retrieval_status": "results_found_research_only",
+        "reason": null,
+        "scoped_chunks": 8,
+        "retrieved_chunks": 2,
+        "sources": [
+          {
+            "document_id": "medlineplus:27",
+            "title": "COPD",
+            "url": "https://medlineplus.gov/copd.html",
+            "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+            "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+            "snapshot_date": "2026-12-10T02:30:05",
+            "source_file_sha256": "607dd31df92d9cb6642d0896d16577de0ed8baf54ee7f23170adc5f1b67f5752",
+            "document_text_sha256": "0df105bb3f9b2f6b09148bb57681d98cab1379b3f6283404f9cea2c3ec5beff9",
+            "mapping_scope": "context-candidates",
+            "mapping_links": [
+              {
+                "condition": "Acute COPD exacerbation / infection",
+                "candidate_id": "6929bc8d3baffe4c9d68f5915457a6692fec8e48946f722d44eca21ee3283902",
+                "tier": "context_candidate",
+                "mapping_mode": "coverage-proposal",
+                "decision": "pending",
+                "baseline_decision_reference": "pending",
+                "source_level": "document_candidate_not_chunk_evidence",
+                "approved_for_patient_use": false,
+                "clinical_equivalence_verified": false,
+                "eligible_for_condition_specific_research_retrieval": false
+              }
+            ],
+            "best_cosine_similarity": 0.7258267998695374,
+            "retrieval_citations": [
+              {
+                "chunk_id": "chunk_f69a91f0fd8d7925129d7df43b6e9f32f1ab7dfa6b5d5f5cab802b3f9311e4eb",
+                "document_id": "medlineplus:27",
+                "title": "COPD",
+                "url": "https://medlineplus.gov/copd.html",
+                "source": "medlineplus",
+                "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+                "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+                "text_sha256": "00e3e85886bd10124620c1b0945d6672ee223805ca6aefb0b9aaaf4b97f7a715",
+                "document_text_sha256": "0df105bb3f9b2f6b09148bb57681d98cab1379b3f6283404f9cea2c3ec5beff9",
+                "char_start": 5767,
+                "char_end": 6449,
+                "section_heading_at_start": "What are the treatments for COPD?"
+              },
+              {
+                "chunk_id": "chunk_acde9feeddb6f79fa778d165ac8ccecc357694f623fc6569d73a391c2bc63c03",
+                "document_id": "medlineplus:27",
+                "title": "COPD",
+                "url": "https://medlineplus.gov/copd.html",
+                "source": "medlineplus",
+                "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+                "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+                "text_sha256": "0c995dfc4fda5f953f5e1840b5c08e4a87220e139761688a8c7fa86d22558900",
+                "document_text_sha256": "0df105bb3f9b2f6b09148bb57681d98cab1379b3f6283404f9cea2c3ec5beff9",
+                "char_start": 727,
+                "char_end": 1736,
+                "section_heading_at_start": "What are the types of COPD?"
+              }
+            ],
+            "matching_source_sections": [
+              {
+                "heading": "Can COPD be prevented?",
+                "intent": "prevention",
+                "char_start": 6174,
+                "char_end": 6449,
+                "text_sha256": "840c0fdaccd9d851d7f087a52b3dfdc9e25c64f5599bc913f8f91c40e8214421",
+                "source": "medlineplus",
+                "document_id": "medlineplus:27",
+                "document_text_sha256": "0df105bb3f9b2f6b09148bb57681d98cab1379b3f6283404f9cea2c3ec5beff9",
+                "url": "https://medlineplus.gov/copd.html",
+                "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+                "offset_basis": "normalized_local_xml_full_summary_unicode_characters",
+                "preview": null,
+                "approved_for_patient_use": false,
+                "section_clinically_reviewed": false,
+                "preview_status": "care_and_prevention_link_only",
+                "supporting_chunk_id": "chunk_f69a91f0fd8d7925129d7df43b6e9f32f1ab7dfa6b5d5f5cab802b3f9311e4eb"
+              }
+            ],
+            "section_status": "explicit_heading_navigation_match",
+            "approved_for_patient_use": false,
+            "clinical_equivalence_verified": false
+          }
+        ]
+      }
+    },
+    "identity": {
+      "index_build_id": "20261217T054650Z_62d791d3aa",
+      "index_manifest_sha256": "6963f21078cc00e7113b139ee8d87c5c7831b048788aaca086523559f52cfd23",
+      "retrieval_policy_sha256": "fa31a7e0ba417d402b03f1aeb7c800fdbebe8c9442e8eb8dfe1d2d86e1b0d447",
+      "index_backend": "faiss",
+      "chunk_manifest_sha256": "d5a3f2ac60fb1b0a8510ee8b09ba47a89243e7eebea630c1e985e4fe5758bee3",
+      "corpus_build_id": "20261216T170824Z_dc006bd4b5",
+      "care_information_policy_sha256": "3dca9a7a3929b4578c5386e83cab7da91132de2143cbc22572d4a53bef7c8325"
+    },
+    "research_only": true,
+    "approved_for_patient_use": false,
+    "clinical_accuracy_measured": false,
+    "clinical_use_permitted": false,
+    "clinical_care_content_approved": false,
+    "treatment_recommendations": [],
+    "emergency_screening_performed": false,
+    "generated_medical_advice": false,
+    "score_type": "cosine_similarity_not_clinical_confidence",
+    "experimental_threshold_applied": false,
+    "limitations": [
+      "Academic research only; never use these packets for diagnosis or patient care.",
+      "Pending mapping candidates and accepted research mappings have different review scopes.",
+      "Even an accepted research mapping does not establish clinical equivalence or approval.",
+      "Retrieval similarity is not a disease probability or validated medical relevance score.",
+      "Heading matches are navigational hints, not confirmation that a section answers a medical question.",
+      "Optional whole-section previews are unreviewed local XML excerpts, never care instructions.",
+      "Care and prevention return source links only; no treatment, dose, self-care plan or decision about seeing a doctor.",
+      "Only existing verified MedlinePlus XML extraction is searched; no PDF guideline or web lookup."
+    ]
+  },
+  {
+    "project": "ArogyaMitra AI",
+    "phase": "18.8",
+    "condition": "Acute COPD exacerbation / infection",
+    "intent": "care",
+    "status": "broader_context_sources_only",
+    "source_groups": {
+      "reviewed-specific": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "reviewed-context": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "specific-candidates": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_pending_candidate_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "context-candidates": {
+        "retrieval_status": "results_found_research_only",
+        "reason": null,
+        "scoped_chunks": 8,
+        "retrieved_chunks": 2,
+        "sources": [
+          {
+            "document_id": "medlineplus:27",
+            "title": "COPD",
+            "url": "https://medlineplus.gov/copd.html",
+            "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+            "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+            "snapshot_date": "2026-12-10T02:30:05",
+            "source_file_sha256": "607dd31df92d9cb6642d0896d16577de0ed8baf54ee7f23170adc5f1b67f5752",
+            "document_text_sha256": "0df105bb3f9b2f6b09148bb57681d98cab1379b3f6283404f9cea2c3ec5beff9",
+            "mapping_scope": "context-candidates",
+            "mapping_links": [
+              {
+                "condition": "Acute COPD exacerbation / infection",
+                "candidate_id": "6929bc8d3baffe4c9d68f5915457a6692fec8e48946f722d44eca21ee3283902",
+                "tier": "context_candidate",
+                "mapping_mode": "coverage-proposal",
+                "decision": "pending",
+                "baseline_decision_reference": "pending",
+                "source_level": "document_candidate_not_chunk_evidence",
+                "approved_for_patient_use": false,
+                "clinical_equivalence_verified": false,
+                "eligible_for_condition_specific_research_retrieval": false
+              }
+            ],
+            "best_cosine_similarity": 0.7070877552032471,
+            "retrieval_citations": [
+              {
+                "chunk_id": "chunk_75aab29b5ed0c5ec006e9acc00be448bf0ee5437584010d392574994332875fa",
+                "document_id": "medlineplus:27",
+                "title": "COPD",
+                "url": "https://medlineplus.gov/copd.html",
+                "source": "medlineplus",
+                "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+                "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+                "text_sha256": "54625211e3cf52cbb36004337a9cc3b5824467dca81138dcbb2f804258aa3690",
+                "document_text_sha256": "0df105bb3f9b2f6b09148bb57681d98cab1379b3f6283404f9cea2c3ec5beff9",
+                "char_start": 4950,
+                "char_end": 5956,
+                "section_heading_at_start": "What are the treatments for COPD?"
+              },
+              {
+                "chunk_id": "chunk_6c6d1614fd258dd77d17a4480fa54b5bcd7a577d83885323d396eea397999470",
+                "document_id": "medlineplus:27",
+                "title": "COPD",
+                "url": "https://medlineplus.gov/copd.html",
+                "source": "medlineplus",
+                "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+                "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+                "text_sha256": "3edd1323bad65d186493fe788e523f2a21b5e3a6b88828f1ea674f8bf4a278d6",
+                "document_text_sha256": "0df105bb3f9b2f6b09148bb57681d98cab1379b3f6283404f9cea2c3ec5beff9",
+                "char_start": 3117,
+                "char_end": 4146,
+                "section_heading_at_start": "How is COPD diagnosed?"
+              }
+            ],
+            "matching_source_sections": [
+              {
+                "heading": "What are the treatments for COPD?",
+                "intent": "care",
+                "char_start": 3584,
+                "char_end": 6174,
+                "text_sha256": "5599a97f676587a9d569a6a7c85bd0999a074b4aa8f6e31c912f80aa97b68a59",
+                "source": "medlineplus",
+                "document_id": "medlineplus:27",
+                "document_text_sha256": "0df105bb3f9b2f6b09148bb57681d98cab1379b3f6283404f9cea2c3ec5beff9",
+                "url": "https://medlineplus.gov/copd.html",
+                "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+                "offset_basis": "normalized_local_xml_full_summary_unicode_characters",
+                "preview": null,
+                "approved_for_patient_use": false,
+                "section_clinically_reviewed": false,
+                "preview_status": "care_and_prevention_link_only",
+                "supporting_chunk_id": "chunk_75aab29b5ed0c5ec006e9acc00be448bf0ee5437584010d392574994332875fa"
+              }
+            ],
+            "section_status": "explicit_heading_navigation_match",
+            "approved_for_patient_use": false,
+            "clinical_equivalence_verified": false
+          }
+        ]
+      }
+    },
+    "identity": {
+      "index_build_id": "20261217T054650Z_62d791d3aa",
+      "index_manifest_sha256": "6963f21078cc00e7113b139ee8d87c5c7831b048788aaca086523559f52cfd23",
+      "retrieval_policy_sha256": "fa31a7e0ba417d402b03f1aeb7c800fdbebe8c9442e8eb8dfe1d2d86e1b0d447",
+      "index_backend": "faiss",
+      "chunk_manifest_sha256": "d5a3f2ac60fb1b0a8510ee8b09ba47a89243e7eebea630c1e985e4fe5758bee3",
+      "corpus_build_id": "20261216T170824Z_dc006bd4b5",
+      "care_information_policy_sha256": "3dca9a7a3929b4578c5386e83cab7da91132de2143cbc22572d4a53bef7c8325"
+    },
+    "research_only": true,
+    "approved_for_patient_use": false,
+    "clinical_accuracy_measured": false,
+    "clinical_use_permitted": false,
+    "clinical_care_content_approved": false,
+    "treatment_recommendations": [],
+    "emergency_screening_performed": false,
+    "generated_medical_advice": false,
+    "score_type": "cosine_similarity_not_clinical_confidence",
+    "experimental_threshold_applied": false,
+    "limitations": [
+      "Academic research only; never use these packets for diagnosis or patient care.",
+      "Pending mapping candidates and accepted research mappings have different review scopes.",
+      "Even an accepted research mapping does not establish clinical equivalence or approval.",
+      "Retrieval similarity is not a disease probability or validated medical relevance score.",
+      "Heading matches are navigational hints, not confirmation that a section answers a medical question.",
+      "Optional whole-section previews are unreviewed local XML excerpts, never care instructions.",
+      "Care and prevention return source links only; no treatment, dose, self-care plan or decision about seeing a doctor.",
+      "Only existing verified MedlinePlus XML extraction is searched; no PDF guideline or web lookup."
+    ]
+  },
+  {
+    "project": "ArogyaMitra AI",
+    "phase": "18.8",
+    "condition": "Influenza",
+    "intent": "symptoms",
+    "status": "insufficient_research_sources",
+    "source_groups": {
+      "reviewed-specific": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "reviewed-context": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "specific-candidates": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_pending_candidate_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "context-candidates": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_pending_candidate_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      }
+    },
+    "identity": {
+      "index_build_id": "20261217T054650Z_62d791d3aa",
+      "index_manifest_sha256": "6963f21078cc00e7113b139ee8d87c5c7831b048788aaca086523559f52cfd23",
+      "retrieval_policy_sha256": "fa31a7e0ba417d402b03f1aeb7c800fdbebe8c9442e8eb8dfe1d2d86e1b0d447",
+      "index_backend": "faiss",
+      "chunk_manifest_sha256": "d5a3f2ac60fb1b0a8510ee8b09ba47a89243e7eebea630c1e985e4fe5758bee3",
+      "corpus_build_id": "20261216T170824Z_dc006bd4b5",
+      "care_information_policy_sha256": "3dca9a7a3929b4578c5386e83cab7da91132de2143cbc22572d4a53bef7c8325"
+    },
+    "research_only": true,
+    "approved_for_patient_use": false,
+    "clinical_accuracy_measured": false,
+    "clinical_use_permitted": false,
+    "clinical_care_content_approved": false,
+    "treatment_recommendations": [],
+    "emergency_screening_performed": false,
+    "generated_medical_advice": false,
+    "score_type": "cosine_similarity_not_clinical_confidence",
+    "experimental_threshold_applied": false,
+    "limitations": [
+      "Academic research only; never use these packets for diagnosis or patient care.",
+      "Pending mapping candidates and accepted research mappings have different review scopes.",
+      "Even an accepted research mapping does not establish clinical equivalence or approval.",
+      "Retrieval similarity is not a disease probability or validated medical relevance score.",
+      "Heading matches are navigational hints, not confirmation that a section answers a medical question.",
+      "Optional whole-section previews are unreviewed local XML excerpts, never care instructions.",
+      "Care and prevention return source links only; no treatment, dose, self-care plan or decision about seeing a doctor.",
+      "Only existing verified MedlinePlus XML extraction is searched; no PDF guideline or web lookup."
+    ]
+  },
+  {
+    "project": "ArogyaMitra AI",
+    "phase": "18.8",
+    "condition": "Influenza",
+    "intent": "causes",
+    "status": "insufficient_research_sources",
+    "source_groups": {
+      "reviewed-specific": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "reviewed-context": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "specific-candidates": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_pending_candidate_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "context-candidates": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_pending_candidate_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      }
+    },
+    "identity": {
+      "index_build_id": "20261217T054650Z_62d791d3aa",
+      "index_manifest_sha256": "6963f21078cc00e7113b139ee8d87c5c7831b048788aaca086523559f52cfd23",
+      "retrieval_policy_sha256": "fa31a7e0ba417d402b03f1aeb7c800fdbebe8c9442e8eb8dfe1d2d86e1b0d447",
+      "index_backend": "faiss",
+      "chunk_manifest_sha256": "d5a3f2ac60fb1b0a8510ee8b09ba47a89243e7eebea630c1e985e4fe5758bee3",
+      "corpus_build_id": "20261216T170824Z_dc006bd4b5",
+      "care_information_policy_sha256": "3dca9a7a3929b4578c5386e83cab7da91132de2143cbc22572d4a53bef7c8325"
+    },
+    "research_only": true,
+    "approved_for_patient_use": false,
+    "clinical_accuracy_measured": false,
+    "clinical_use_permitted": false,
+    "clinical_care_content_approved": false,
+    "treatment_recommendations": [],
+    "emergency_screening_performed": false,
+    "generated_medical_advice": false,
+    "score_type": "cosine_similarity_not_clinical_confidence",
+    "experimental_threshold_applied": false,
+    "limitations": [
+      "Academic research only; never use these packets for diagnosis or patient care.",
+      "Pending mapping candidates and accepted research mappings have different review scopes.",
+      "Even an accepted research mapping does not establish clinical equivalence or approval.",
+      "Retrieval similarity is not a disease probability or validated medical relevance score.",
+      "Heading matches are navigational hints, not confirmation that a section answers a medical question.",
+      "Optional whole-section previews are unreviewed local XML excerpts, never care instructions.",
+      "Care and prevention return source links only; no treatment, dose, self-care plan or decision about seeing a doctor.",
+      "Only existing verified MedlinePlus XML extraction is searched; no PDF guideline or web lookup."
+    ]
+  },
+  {
+    "project": "ArogyaMitra AI",
+    "phase": "18.8",
+    "condition": "Influenza",
+    "intent": "prevention",
+    "status": "insufficient_research_sources",
+    "source_groups": {
+      "reviewed-specific": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "reviewed-context": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "specific-candidates": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_pending_candidate_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "context-candidates": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_pending_candidate_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      }
+    },
+    "identity": {
+      "index_build_id": "20261217T054650Z_62d791d3aa",
+      "index_manifest_sha256": "6963f21078cc00e7113b139ee8d87c5c7831b048788aaca086523559f52cfd23",
+      "retrieval_policy_sha256": "fa31a7e0ba417d402b03f1aeb7c800fdbebe8c9442e8eb8dfe1d2d86e1b0d447",
+      "index_backend": "faiss",
+      "chunk_manifest_sha256": "d5a3f2ac60fb1b0a8510ee8b09ba47a89243e7eebea630c1e985e4fe5758bee3",
+      "corpus_build_id": "20261216T170824Z_dc006bd4b5",
+      "care_information_policy_sha256": "3dca9a7a3929b4578c5386e83cab7da91132de2143cbc22572d4a53bef7c8325"
+    },
+    "research_only": true,
+    "approved_for_patient_use": false,
+    "clinical_accuracy_measured": false,
+    "clinical_use_permitted": false,
+    "clinical_care_content_approved": false,
+    "treatment_recommendations": [],
+    "emergency_screening_performed": false,
+    "generated_medical_advice": false,
+    "score_type": "cosine_similarity_not_clinical_confidence",
+    "experimental_threshold_applied": false,
+    "limitations": [
+      "Academic research only; never use these packets for diagnosis or patient care.",
+      "Pending mapping candidates and accepted research mappings have different review scopes.",
+      "Even an accepted research mapping does not establish clinical equivalence or approval.",
+      "Retrieval similarity is not a disease probability or validated medical relevance score.",
+      "Heading matches are navigational hints, not confirmation that a section answers a medical question.",
+      "Optional whole-section previews are unreviewed local XML excerpts, never care instructions.",
+      "Care and prevention return source links only; no treatment, dose, self-care plan or decision about seeing a doctor.",
+      "Only existing verified MedlinePlus XML extraction is searched; no PDF guideline or web lookup."
+    ]
+  },
+  {
+    "project": "ArogyaMitra AI",
+    "phase": "18.8",
+    "condition": "Influenza",
+    "intent": "care",
+    "status": "insufficient_research_sources",
+    "source_groups": {
+      "reviewed-specific": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "reviewed-context": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "specific-candidates": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_pending_candidate_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "context-candidates": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_pending_candidate_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      }
+    },
+    "identity": {
+      "index_build_id": "20261217T054650Z_62d791d3aa",
+      "index_manifest_sha256": "6963f21078cc00e7113b139ee8d87c5c7831b048788aaca086523559f52cfd23",
+      "retrieval_policy_sha256": "fa31a7e0ba417d402b03f1aeb7c800fdbebe8c9442e8eb8dfe1d2d86e1b0d447",
+      "index_backend": "faiss",
+      "chunk_manifest_sha256": "d5a3f2ac60fb1b0a8510ee8b09ba47a89243e7eebea630c1e985e4fe5758bee3",
+      "corpus_build_id": "20261216T170824Z_dc006bd4b5",
+      "care_information_policy_sha256": "3dca9a7a3929b4578c5386e83cab7da91132de2143cbc22572d4a53bef7c8325"
+    },
+    "research_only": true,
+    "approved_for_patient_use": false,
+    "clinical_accuracy_measured": false,
+    "clinical_use_permitted": false,
+    "clinical_care_content_approved": false,
+    "treatment_recommendations": [],
+    "emergency_screening_performed": false,
+    "generated_medical_advice": false,
+    "score_type": "cosine_similarity_not_clinical_confidence",
+    "experimental_threshold_applied": false,
+    "limitations": [
+      "Academic research only; never use these packets for diagnosis or patient care.",
+      "Pending mapping candidates and accepted research mappings have different review scopes.",
+      "Even an accepted research mapping does not establish clinical equivalence or approval.",
+      "Retrieval similarity is not a disease probability or validated medical relevance score.",
+      "Heading matches are navigational hints, not confirmation that a section answers a medical question.",
+      "Optional whole-section previews are unreviewed local XML excerpts, never care instructions.",
+      "Care and prevention return source links only; no treatment, dose, self-care plan or decision about seeing a doctor.",
+      "Only existing verified MedlinePlus XML extraction is searched; no PDF guideline or web lookup."
+    ]
+  },
+  {
+    "project": "ArogyaMitra AI",
+    "phase": "18.8",
+    "condition": "Anemia",
+    "intent": "symptoms",
+    "status": "pending_specific_sources_for_review",
+    "source_groups": {
+      "reviewed-specific": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "reviewed-context": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "specific-candidates": {
+        "retrieval_status": "results_found_research_only",
+        "reason": null,
+        "scoped_chunks": 2,
+        "retrieved_chunks": 1,
+        "sources": [
+          {
+            "document_id": "medlineplus:139",
+            "title": "Anemia",
+            "url": "https://medlineplus.gov/anemia.html",
+            "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+            "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+            "snapshot_date": "2026-12-10T02:30:05",
+            "source_file_sha256": "607dd31df92d9cb6642d0896d16577de0ed8baf54ee7f23170adc5f1b67f5752",
+            "document_text_sha256": "bd89c6659efa90294bb0fee9af3754eea252ada31471bc48b04a2fbf6e435be4",
+            "mapping_scope": "specific-candidates",
+            "mapping_links": [
+              {
+                "condition": "Anemia",
+                "candidate_id": "5edcc3fa767ea1e68756523a25b7bdc71a5b8b310b334aafa699ffb546b012c9",
+                "tier": "specific_candidate",
+                "mapping_mode": "coverage-proposal",
+                "decision": "pending",
+                "baseline_decision_reference": "pending",
+                "source_level": "document_candidate_not_chunk_evidence",
+                "approved_for_patient_use": false,
+                "clinical_equivalence_verified": false,
+                "eligible_for_condition_specific_research_retrieval": false
+              }
+            ],
+            "best_cosine_similarity": 0.846735417842865,
+            "retrieval_citations": [
+              {
+                "chunk_id": "chunk_3cf8ce7f4902288453ed63f5701d82229959d8da50c0ad14e219c5475288b72a",
+                "document_id": "medlineplus:139",
+                "title": "Anemia",
+                "url": "https://medlineplus.gov/anemia.html",
+                "source": "medlineplus",
+                "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+                "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+                "text_sha256": "770b2508e83fc78aa5092fe7383e4c7d39e2e7402f3f6399d8c9396c6bbd4afb",
+                "document_text_sha256": "bd89c6659efa90294bb0fee9af3754eea252ada31471bc48b04a2fbf6e435be4",
+                "char_start": 827,
+                "char_end": 1103,
+                "section_heading_at_start": null
+              }
+            ],
+            "matching_source_sections": [],
+            "section_status": "no_matching_explicit_heading_in_retrieved_passages",
+            "approved_for_patient_use": false,
+            "clinical_equivalence_verified": false
+          }
+        ]
+      },
+      "context-candidates": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_pending_candidate_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      }
+    },
+    "identity": {
+      "index_build_id": "20261217T054650Z_62d791d3aa",
+      "index_manifest_sha256": "6963f21078cc00e7113b139ee8d87c5c7831b048788aaca086523559f52cfd23",
+      "retrieval_policy_sha256": "fa31a7e0ba417d402b03f1aeb7c800fdbebe8c9442e8eb8dfe1d2d86e1b0d447",
+      "index_backend": "faiss",
+      "chunk_manifest_sha256": "d5a3f2ac60fb1b0a8510ee8b09ba47a89243e7eebea630c1e985e4fe5758bee3",
+      "corpus_build_id": "20261216T170824Z_dc006bd4b5",
+      "care_information_policy_sha256": "3dca9a7a3929b4578c5386e83cab7da91132de2143cbc22572d4a53bef7c8325"
+    },
+    "research_only": true,
+    "approved_for_patient_use": false,
+    "clinical_accuracy_measured": false,
+    "clinical_use_permitted": false,
+    "clinical_care_content_approved": false,
+    "treatment_recommendations": [],
+    "emergency_screening_performed": false,
+    "generated_medical_advice": false,
+    "score_type": "cosine_similarity_not_clinical_confidence",
+    "experimental_threshold_applied": false,
+    "limitations": [
+      "Academic research only; never use these packets for diagnosis or patient care.",
+      "Pending mapping candidates and accepted research mappings have different review scopes.",
+      "Even an accepted research mapping does not establish clinical equivalence or approval.",
+      "Retrieval similarity is not a disease probability or validated medical relevance score.",
+      "Heading matches are navigational hints, not confirmation that a section answers a medical question.",
+      "Optional whole-section previews are unreviewed local XML excerpts, never care instructions.",
+      "Care and prevention return source links only; no treatment, dose, self-care plan or decision about seeing a doctor.",
+      "Only existing verified MedlinePlus XML extraction is searched; no PDF guideline or web lookup."
+    ]
+  },
+  {
+    "project": "ArogyaMitra AI",
+    "phase": "18.8",
+    "condition": "Anemia",
+    "intent": "causes",
+    "status": "pending_specific_sources_for_review",
+    "source_groups": {
+      "reviewed-specific": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "reviewed-context": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "specific-candidates": {
+        "retrieval_status": "results_found_research_only",
+        "reason": null,
+        "scoped_chunks": 2,
+        "retrieved_chunks": 1,
+        "sources": [
+          {
+            "document_id": "medlineplus:139",
+            "title": "Anemia",
+            "url": "https://medlineplus.gov/anemia.html",
+            "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+            "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+            "snapshot_date": "2026-12-10T02:30:05",
+            "source_file_sha256": "607dd31df92d9cb6642d0896d16577de0ed8baf54ee7f23170adc5f1b67f5752",
+            "document_text_sha256": "bd89c6659efa90294bb0fee9af3754eea252ada31471bc48b04a2fbf6e435be4",
+            "mapping_scope": "specific-candidates",
+            "mapping_links": [
+              {
+                "condition": "Anemia",
+                "candidate_id": "5edcc3fa767ea1e68756523a25b7bdc71a5b8b310b334aafa699ffb546b012c9",
+                "tier": "specific_candidate",
+                "mapping_mode": "coverage-proposal",
+                "decision": "pending",
+                "baseline_decision_reference": "pending",
+                "source_level": "document_candidate_not_chunk_evidence",
+                "approved_for_patient_use": false,
+                "clinical_equivalence_verified": false,
+                "eligible_for_condition_specific_research_retrieval": false
+              }
+            ],
+            "best_cosine_similarity": 0.8083223104476929,
+            "retrieval_citations": [
+              {
+                "chunk_id": "chunk_2e6126b3da5141fc45ed9f5c749307c08d796f0b050867700512fa50c78bf5d6",
+                "document_id": "medlineplus:139",
+                "title": "Anemia",
+                "url": "https://medlineplus.gov/anemia.html",
+                "source": "medlineplus",
+                "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+                "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+                "text_sha256": "e11e9d1ae0f177f89bb120467dd64ad6aff8ca0db374273898a29d7d6796ae36",
+                "document_text_sha256": "bd89c6659efa90294bb0fee9af3754eea252ada31471bc48b04a2fbf6e435be4",
+                "char_start": 0,
+                "char_end": 1006,
+                "section_heading_at_start": null
+              }
+            ],
+            "matching_source_sections": [],
+            "section_status": "no_matching_explicit_heading_in_retrieved_passages",
+            "approved_for_patient_use": false,
+            "clinical_equivalence_verified": false
+          }
+        ]
+      },
+      "context-candidates": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_pending_candidate_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      }
+    },
+    "identity": {
+      "index_build_id": "20261217T054650Z_62d791d3aa",
+      "index_manifest_sha256": "6963f21078cc00e7113b139ee8d87c5c7831b048788aaca086523559f52cfd23",
+      "retrieval_policy_sha256": "fa31a7e0ba417d402b03f1aeb7c800fdbebe8c9442e8eb8dfe1d2d86e1b0d447",
+      "index_backend": "faiss",
+      "chunk_manifest_sha256": "d5a3f2ac60fb1b0a8510ee8b09ba47a89243e7eebea630c1e985e4fe5758bee3",
+      "corpus_build_id": "20261216T170824Z_dc006bd4b5",
+      "care_information_policy_sha256": "3dca9a7a3929b4578c5386e83cab7da91132de2143cbc22572d4a53bef7c8325"
+    },
+    "research_only": true,
+    "approved_for_patient_use": false,
+    "clinical_accuracy_measured": false,
+    "clinical_use_permitted": false,
+    "clinical_care_content_approved": false,
+    "treatment_recommendations": [],
+    "emergency_screening_performed": false,
+    "generated_medical_advice": false,
+    "score_type": "cosine_similarity_not_clinical_confidence",
+    "experimental_threshold_applied": false,
+    "limitations": [
+      "Academic research only; never use these packets for diagnosis or patient care.",
+      "Pending mapping candidates and accepted research mappings have different review scopes.",
+      "Even an accepted research mapping does not establish clinical equivalence or approval.",
+      "Retrieval similarity is not a disease probability or validated medical relevance score.",
+      "Heading matches are navigational hints, not confirmation that a section answers a medical question.",
+      "Optional whole-section previews are unreviewed local XML excerpts, never care instructions.",
+      "Care and prevention return source links only; no treatment, dose, self-care plan or decision about seeing a doctor.",
+      "Only existing verified MedlinePlus XML extraction is searched; no PDF guideline or web lookup."
+    ]
+  },
+  {
+    "project": "ArogyaMitra AI",
+    "phase": "18.8",
+    "condition": "Anemia",
+    "intent": "prevention",
+    "status": "pending_specific_sources_for_review",
+    "source_groups": {
+      "reviewed-specific": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "reviewed-context": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "specific-candidates": {
+        "retrieval_status": "results_found_research_only",
+        "reason": null,
+        "scoped_chunks": 2,
+        "retrieved_chunks": 1,
+        "sources": [
+          {
+            "document_id": "medlineplus:139",
+            "title": "Anemia",
+            "url": "https://medlineplus.gov/anemia.html",
+            "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+            "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+            "snapshot_date": "2026-12-10T02:30:05",
+            "source_file_sha256": "607dd31df92d9cb6642d0896d16577de0ed8baf54ee7f23170adc5f1b67f5752",
+            "document_text_sha256": "bd89c6659efa90294bb0fee9af3754eea252ada31471bc48b04a2fbf6e435be4",
+            "mapping_scope": "specific-candidates",
+            "mapping_links": [
+              {
+                "condition": "Anemia",
+                "candidate_id": "5edcc3fa767ea1e68756523a25b7bdc71a5b8b310b334aafa699ffb546b012c9",
+                "tier": "specific_candidate",
+                "mapping_mode": "coverage-proposal",
+                "decision": "pending",
+                "baseline_decision_reference": "pending",
+                "source_level": "document_candidate_not_chunk_evidence",
+                "approved_for_patient_use": false,
+                "clinical_equivalence_verified": false,
+                "eligible_for_condition_specific_research_retrieval": false
+              }
+            ],
+            "best_cosine_similarity": 0.7205606698989868,
+            "retrieval_citations": [
+              {
+                "chunk_id": "chunk_3cf8ce7f4902288453ed63f5701d82229959d8da50c0ad14e219c5475288b72a",
+                "document_id": "medlineplus:139",
+                "title": "Anemia",
+                "url": "https://medlineplus.gov/anemia.html",
+                "source": "medlineplus",
+                "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+                "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+                "text_sha256": "770b2508e83fc78aa5092fe7383e4c7d39e2e7402f3f6399d8c9396c6bbd4afb",
+                "document_text_sha256": "bd89c6659efa90294bb0fee9af3754eea252ada31471bc48b04a2fbf6e435be4",
+                "char_start": 827,
+                "char_end": 1103,
+                "section_heading_at_start": null
+              }
+            ],
+            "matching_source_sections": [],
+            "section_status": "no_matching_explicit_heading_in_retrieved_passages",
+            "approved_for_patient_use": false,
+            "clinical_equivalence_verified": false
+          }
+        ]
+      },
+      "context-candidates": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_pending_candidate_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      }
+    },
+    "identity": {
+      "index_build_id": "20261217T054650Z_62d791d3aa",
+      "index_manifest_sha256": "6963f21078cc00e7113b139ee8d87c5c7831b048788aaca086523559f52cfd23",
+      "retrieval_policy_sha256": "fa31a7e0ba417d402b03f1aeb7c800fdbebe8c9442e8eb8dfe1d2d86e1b0d447",
+      "index_backend": "faiss",
+      "chunk_manifest_sha256": "d5a3f2ac60fb1b0a8510ee8b09ba47a89243e7eebea630c1e985e4fe5758bee3",
+      "corpus_build_id": "20261216T170824Z_dc006bd4b5",
+      "care_information_policy_sha256": "3dca9a7a3929b4578c5386e83cab7da91132de2143cbc22572d4a53bef7c8325"
+    },
+    "research_only": true,
+    "approved_for_patient_use": false,
+    "clinical_accuracy_measured": false,
+    "clinical_use_permitted": false,
+    "clinical_care_content_approved": false,
+    "treatment_recommendations": [],
+    "emergency_screening_performed": false,
+    "generated_medical_advice": false,
+    "score_type": "cosine_similarity_not_clinical_confidence",
+    "experimental_threshold_applied": false,
+    "limitations": [
+      "Academic research only; never use these packets for diagnosis or patient care.",
+      "Pending mapping candidates and accepted research mappings have different review scopes.",
+      "Even an accepted research mapping does not establish clinical equivalence or approval.",
+      "Retrieval similarity is not a disease probability or validated medical relevance score.",
+      "Heading matches are navigational hints, not confirmation that a section answers a medical question.",
+      "Optional whole-section previews are unreviewed local XML excerpts, never care instructions.",
+      "Care and prevention return source links only; no treatment, dose, self-care plan or decision about seeing a doctor.",
+      "Only existing verified MedlinePlus XML extraction is searched; no PDF guideline or web lookup."
+    ]
+  },
+  {
+    "project": "ArogyaMitra AI",
+    "phase": "18.8",
+    "condition": "Anemia",
+    "intent": "care",
+    "status": "pending_specific_sources_for_review",
+    "source_groups": {
+      "reviewed-specific": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "reviewed-context": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_accepted_research_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      },
+      "specific-candidates": {
+        "retrieval_status": "results_found_research_only",
+        "reason": null,
+        "scoped_chunks": 2,
+        "retrieved_chunks": 1,
+        "sources": [
+          {
+            "document_id": "medlineplus:139",
+            "title": "Anemia",
+            "url": "https://medlineplus.gov/anemia.html",
+            "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+            "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+            "snapshot_date": "2026-12-10T02:30:05",
+            "source_file_sha256": "607dd31df92d9cb6642d0896d16577de0ed8baf54ee7f23170adc5f1b67f5752",
+            "document_text_sha256": "bd89c6659efa90294bb0fee9af3754eea252ada31471bc48b04a2fbf6e435be4",
+            "mapping_scope": "specific-candidates",
+            "mapping_links": [
+              {
+                "condition": "Anemia",
+                "candidate_id": "5edcc3fa767ea1e68756523a25b7bdc71a5b8b310b334aafa699ffb546b012c9",
+                "tier": "specific_candidate",
+                "mapping_mode": "coverage-proposal",
+                "decision": "pending",
+                "baseline_decision_reference": "pending",
+                "source_level": "document_candidate_not_chunk_evidence",
+                "approved_for_patient_use": false,
+                "clinical_equivalence_verified": false,
+                "eligible_for_condition_specific_research_retrieval": false
+              }
+            ],
+            "best_cosine_similarity": 0.7550994157791138,
+            "retrieval_citations": [
+              {
+                "chunk_id": "chunk_3cf8ce7f4902288453ed63f5701d82229959d8da50c0ad14e219c5475288b72a",
+                "document_id": "medlineplus:139",
+                "title": "Anemia",
+                "url": "https://medlineplus.gov/anemia.html",
+                "source": "medlineplus",
+                "source_attribution": "Source: MedlinePlus, National Library of Medicine",
+                "terms_url": "https://medlineplus.gov/about/using/usingcontent/",
+                "text_sha256": "770b2508e83fc78aa5092fe7383e4c7d39e2e7402f3f6399d8c9396c6bbd4afb",
+                "document_text_sha256": "bd89c6659efa90294bb0fee9af3754eea252ada31471bc48b04a2fbf6e435be4",
+                "char_start": 827,
+                "char_end": 1103,
+                "section_heading_at_start": null
+              }
+            ],
+            "matching_source_sections": [],
+            "section_status": "no_matching_explicit_heading_in_retrieved_passages",
+            "approved_for_patient_use": false,
+            "clinical_equivalence_verified": false
+          }
+        ]
+      },
+      "context-candidates": {
+        "retrieval_status": "insufficient_information",
+        "reason": "no_pending_candidate_mapping",
+        "scoped_chunks": 0,
+        "retrieved_chunks": 0,
+        "sources": []
+      }
+    },
+    "identity": {
+      "index_build_id": "20261217T054650Z_62d791d3aa",
+      "index_manifest_sha256": "6963f21078cc00e7113b139ee8d87c5c7831b048788aaca086523559f52cfd23",
+      "retrieval_policy_sha256": "fa31a7e0ba417d402b03f1aeb7c800fdbebe8c9442e8eb8dfe1d2d86e1b0d447",
+      "index_backend": "faiss",
+      "chunk_manifest_sha256": "d5a3f2ac60fb1b0a8510ee8b09ba47a89243e7eebea630c1e985e4fe5758bee3",
+      "corpus_build_id": "20261216T170824Z_dc006bd4b5",
+      "care_information_policy_sha256": "3dca9a7a3929b4578c5386e83cab7da91132de2143cbc22572d4a53bef7c8325"
+    },
+    "research_only": true,
+    "approved_for_patient_use": false,
+    "clinical_accuracy_measured": false,
+    "clinical_use_permitted": false,
+    "clinical_care_content_approved": false,
+    "treatment_recommendations": [],
+    "emergency_screening_performed": false,
+    "generated_medical_advice": false,
+    "score_type": "cosine_similarity_not_clinical_confidence",
+    "experimental_threshold_applied": false,
+    "limitations": [
+      "Academic research only; never use these packets for diagnosis or patient care.",
+      "Pending mapping candidates and accepted research mappings have different review scopes.",
+      "Even an accepted research mapping does not establish clinical equivalence or approval.",
+      "Retrieval similarity is not a disease probability or validated medical relevance score.",
+      "Heading matches are navigational hints, not confirmation that a section answers a medical question.",
+      "Optional whole-section previews are unreviewed local XML excerpts, never care instructions.",
+      "Care and prevention return source links only; no treatment, dose, self-care plan or decision about seeing a doctor.",
+      "Only existing verified MedlinePlus XML extraction is searched; no PDF guideline or web lookup."
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+﻿condition,specific_candidates,context_candidates,reviewed_specific,reviewed_context,category,approved_for_patient_use,overview_retrieval_status,overview_source_count
+Acute COPD exacerbation / infection,0,8,0,0,broader_context_mapping_only,False,broader_context_sources_only,1
+Acute dystonic reactions,0,1,0,0,broader_context_mapping_only,False,broader_context_sources_only,1
+Acute laryngitis,0,2,0,0,broader_context_mapping_only,False,broader_context_sources_only,1
+Acute otitis media,0,2,0,0,broader_context_mapping_only,False,broader_context_sources_only,1
+Acute pulmonary edema,0,1,0,0,broader_context_mapping_only,False,broader_context_sources_only,1
+Acute rhinosinusitis,0,2,0,0,broader_context_mapping_only,False,broader_context_sources_only,1
+Allergic sinusitis,0,2,0,0,broader_context_mapping_only,False,broader_context_sources_only,1
+Anaphylaxis,1,0,0,0,pending_specific_mapping_available,False,pending_specific_sources_for_review,1
+Anemia,2,0,0,0,pending_specific_mapping_available,False,pending_specific_sources_for_review,1
+Atrial fibrillation,7,0,0,0,pending_specific_mapping_available,False,pending_specific_sources_for_review,1
+Boerhaave,0,5,0,0,broader_context_mapping_only,False,insufficient_research_sources,0
+Bronchiectasis,0,1,0,0,broader_context_mapping_only,False,broader_context_sources_only,1
+Bronchiolitis,0,1,0,0,broader_context_mapping_only,False,broader_context_sources_only,1
+Bronchitis,0,3,0,0,broader_context_mapping_only,False,broader_context_sources_only,2
+Bronchospasm / acute asthma exacerbation,0,6,0,0,broader_context_mapping_only,False,broader_context_sources_only,1
+Chagas,4,0,0,0,pending_specific_mapping_available,False,pending_specific_sources_for_review,1
+Chronic rhinosinusitis,0,2,0,0,broader_context_mapping_only,False,broader_context_sources_only,1
+Cluster headache,0,2,0,0,broader_context_mapping_only,False,broader_context_sources_only,1
+Croup,1,0,0,0,pending_specific_mapping_available,False,pending_specific_sources_for_review,1
+Ebola,5,0,0,0,pending_specific_mapping_available,False,pending_specific_sources_for_review,1
+Epiglottitis,0,0,0,0,no_condition_mapping,False,insufficient_research_sources,0
+GERD,4,0,0,0,pending_specific_mapping_available,False,pending_specific_sources_for_review,1
+Guillain-Barré syndrome,1,0,0,0,pending_specific_mapping_available,False,pending_specific_sources_for_review,1
+HIV (initial infection),0,6,0,0,broader_context_mapping_only,False,broader_context_sources_only,1
+Influenza,0,0,0,0,no_condition_mapping,False,insufficient_research_sources,0
+Inguinal hernia,0,1,0,0,broader_context_mapping_only,False,broader_context_sources_only,1
+Larygospasm,0,0,0,0,no_condition_mapping,False,insufficient_research_sources,0
+Localized edema,0,1,0,0,broader_context_mapping_only,False,broader_context_sources_only,1
+Myasthenia gravis,6,0,0,0,pending_specific_mapping_available,False,pending_specific_sources_for_review,1
+Myocarditis,0,0,0,0,no_condition_mapping,False,insufficient_research_sources,0
+PSVT,0,4,0,0,broader_context_mapping_only,False,insufficient_research_sources,0
+Pancreatic neoplasm,0,2,0,0,broader_context_mapping_only,False,broader_context_sources_only,1
+Panic attack,0,5,0,0,broader_context_mapping_only,False,broader_context_sources_only,1
+Pericarditis,0,1,0,0,broader_context_mapping_only,False,broader_context_sources_only,1
+Pneumonia,7,0,0,0,pending_specific_mapping_available,False,pending_specific_sources_for_review,1
+Possible NSTEMI / STEMI,0,5,0,0,broader_context_mapping_only,False,insufficient_research_sources,0
+Pulmonary embolism,6,0,0,0,pending_specific_mapping_available,False,pending_specific_sources_for_review,1
+Pulmonary neoplasm,0,7,0,0,broader_context_mapping_only,False,broader_context_sources_only,1
+SLE,0,8,0,0,broader_context_mapping_only,False,broader_context_sources_only,1
+Sarcoidosis,6,0,0,0,pending_specific_mapping_available,False,pending_specific_sources_for_review,1
+Scombroid food poisoning,0,2,0,0,broader_context_mapping_only,False,broader_context_sources_only,1
+Spontaneous pneumothorax,0,1,0,0,broader_context_mapping_only,False,broader_context_sources_only,1
+Spontaneous rib fracture,0,4,0,0,broader_context_mapping_only,False,broader_context_sources_only,1
+Stable angina,0,2,0,0,broader_context_mapping_only,False,broader_context_sources_only,1
+Tuberculosis,8,0,0,0,pending_specific_mapping_available,False,pending_specific_sources_for_review,1
+URTI,0,4,0,0,broader_context_mapping_only,False,insufficient_research_sources,0
+Unstable angina,0,2,0,0,broader_context_mapping_only,False,broader_context_sources_only,1
+Viral pharyngitis,0,1,0,0,broader_context_mapping_only,False,broader_context_sources_only,1
+Whooping cough,5,0,0,0,pending_specific_mapping_available,False,pending_specific_sources_for_review,1

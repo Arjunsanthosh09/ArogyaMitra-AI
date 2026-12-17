@@ -1,0 +1,43 @@
+{
+  "project": "ArogyaMitra AI",
+  "phase": "18.8",
+  "status": "research_information_engine_ready",
+  "identity": {
+    "index_build_id": "20261217T054650Z_62d791d3aa",
+    "index_manifest_sha256": "6963f21078cc00e7113b139ee8d87c5c7831b048788aaca086523559f52cfd23",
+    "chunk_manifest_sha256": "d5a3f2ac60fb1b0a8510ee8b09ba47a89243e7eebea630c1e985e4fe5758bee3",
+    "corpus_build_id": "20261216T170824Z_dc006bd4b5",
+    "retrieval_policy_sha256": "fa31a7e0ba417d402b03f1aeb7c800fdbebe8c9442e8eb8dfe1d2d86e1b0d447",
+    "care_information_policy_sha256": "3dca9a7a3929b4578c5386e83cab7da91132de2143cbc22572d4a53bef7c8325"
+  },
+  "condition_count": 49,
+  "mapping_coverage_counts": {
+    "broader_context_mapping_only": 31,
+    "pending_specific_mapping_available": 14,
+    "no_condition_mapping": 4
+  },
+  "information_requests": 61,
+  "sample_conditions": [
+    "Acute COPD exacerbation / infection",
+    "Influenza",
+    "Anemia"
+  ],
+  "technical_packet_checks_passed": 61,
+  "packet_status_counts": {
+    "broader_context_sources_only": 31,
+    "pending_specific_sources_for_review": 18,
+    "insufficient_research_sources": 12
+  },
+  "review_queue_rows": 50,
+  "manual_review_completed": false,
+  "retrieval_threshold": 0.55,
+  "experimental_threshold_applied": false,
+  "runtime_policy_modified": false,
+  "research_only": true,
+  "approved_for_patient_use": false,
+  "clinical_care_content_approved": false,
+  "clinical_accuracy_measured": false,
+  "guideline_pages_indexed": 0,
+  "treatment_recommendations_generated": 0,
+  "limitation": "Technical source, scope and packet checks only. No human medical relevance review or clinical validation."
+}
