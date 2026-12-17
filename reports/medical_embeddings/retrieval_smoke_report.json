@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "self_queries": 16,
+  "exact_cosine_parity": true,
+  "self_score_matches": 16,
+  "title_query_checks": [
+    {
+      "document_id": "medlineplus:1",
+      "title": "HIV",
+      "status": "evaluated",
+      "source_document_in_top_10": true
+    },
+    {
+      "document_id": "medlineplus:1564",
+      "title": "Alzheimer's Caregivers",
+      "status": "evaluated",
+      "source_document_in_top_10": true
+    },
+    {
+      "document_id": "medlineplus:315",
+      "title": "Malaria",
+      "status": "evaluated",
+      "source_document_in_top_10": true
+    },
+    {
+      "document_id": "medlineplus:4361",
+      "title": "Von Hippel-Lindau Syndrome",
+      "status": "evaluated",
+      "source_document_in_top_10": true
+    },
+    {
+      "document_id": "medlineplus:5634",
+      "title": "Valley Fever",
+      "status": "evaluated",
+      "source_document_in_top_10": true
+    },
+    {
+      "document_id": "medlineplus:946",
+      "title": "Refractive Errors",
+      "status": "evaluated",
+      "source_document_in_top_10": true
+    }
+  ],
+  "title_queries_evaluated": 6,
+  "title_query_source_hits": 6,
+  "clinical_accuracy_measured": false,
+  "approved_for_patient_use": false,
+  "limitation": "Self-search and title retrieval smoke checks only; no clinical or relevance benchmark."
+}

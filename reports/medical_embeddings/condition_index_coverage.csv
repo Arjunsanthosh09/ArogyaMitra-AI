@@ -1,0 +1,50 @@
+﻿condition,specific_candidate_indexed_chunks,specific_candidate_indexed_documents,context_candidate_indexed_chunks,context_candidate_indexed_documents,lexical_hint_indexed_chunks,lexical_hint_indexed_documents,accepted_specific_research_indexed_chunks,accepted_specific_research_indexed_documents,accepted_context_research_indexed_chunks,accepted_context_research_indexed_documents,clinically_approved_chunks,approved_for_patient_use
+Acute COPD exacerbation / infection,0,0,8,1,0,0,0,0,0,0,0,False
+Acute dystonic reactions,0,0,1,1,0,0,0,0,0,0,0,False
+Acute laryngitis,0,0,2,1,0,0,0,0,0,0,0,False
+Acute otitis media,0,0,2,1,0,0,0,0,0,0,0,False
+Acute pulmonary edema,0,0,1,1,0,0,0,0,0,0,0,False
+Acute rhinosinusitis,0,0,2,1,0,0,0,0,0,0,0,False
+Allergic sinusitis,0,0,2,1,0,0,0,0,0,0,0,False
+Anaphylaxis,1,1,0,0,0,0,0,0,0,0,0,False
+Anemia,2,1,0,0,0,0,0,0,0,0,0,False
+Atrial fibrillation,7,1,0,0,0,0,0,0,0,0,0,False
+Boerhaave,0,0,5,1,0,0,0,0,0,0,0,False
+Bronchiectasis,0,0,1,1,0,0,0,0,0,0,0,False
+Bronchiolitis,0,0,1,1,0,0,0,0,0,0,0,False
+Bronchitis,0,0,3,2,0,0,0,0,0,0,0,False
+Bronchospasm / acute asthma exacerbation,0,0,6,1,0,0,0,0,0,0,0,False
+Chagas,4,1,0,0,0,0,0,0,0,0,0,False
+Chronic rhinosinusitis,0,0,2,1,0,0,0,0,0,0,0,False
+Cluster headache,0,0,2,1,0,0,0,0,0,0,0,False
+Croup,1,1,0,0,0,0,0,0,0,0,0,False
+Ebola,5,1,0,0,0,0,0,0,0,0,0,False
+Epiglottitis,0,0,0,0,0,0,0,0,0,0,0,False
+GERD,4,1,0,0,0,0,0,0,0,0,0,False
+Guillain-Barré syndrome,1,1,0,0,0,0,0,0,0,0,0,False
+HIV (initial infection),0,0,6,1,0,0,0,0,0,0,0,False
+Influenza,0,0,0,0,0,0,0,0,0,0,0,False
+Inguinal hernia,0,0,1,1,0,0,0,0,0,0,0,False
+Larygospasm,0,0,0,0,0,0,0,0,0,0,0,False
+Localized edema,0,0,1,1,0,0,0,0,0,0,0,False
+Myasthenia gravis,6,1,0,0,0,0,0,0,0,0,0,False
+Myocarditis,0,0,0,0,0,0,0,0,0,0,0,False
+PSVT,0,0,4,1,0,0,0,0,0,0,0,False
+Pancreatic neoplasm,0,0,2,1,0,0,0,0,0,0,0,False
+Panic attack,0,0,5,1,0,0,0,0,0,0,0,False
+Pericarditis,0,0,1,1,0,0,0,0,0,0,0,False
+Pneumonia,7,1,0,0,0,0,0,0,0,0,0,False
+Possible NSTEMI / STEMI,0,0,5,1,0,0,0,0,0,0,0,False
+Pulmonary embolism,6,1,0,0,0,0,0,0,0,0,0,False
+Pulmonary neoplasm,0,0,7,1,0,0,0,0,0,0,0,False
+SLE,0,0,8,1,0,0,0,0,0,0,0,False
+Sarcoidosis,6,1,0,0,0,0,0,0,0,0,0,False
+Scombroid food poisoning,0,0,2,1,0,0,0,0,0,0,0,False
+Spontaneous pneumothorax,0,0,1,1,0,0,0,0,0,0,0,False
+Spontaneous rib fracture,0,0,4,1,0,0,0,0,0,0,0,False
+Stable angina,0,0,2,1,0,0,0,0,0,0,0,False
+Tuberculosis,8,1,0,0,0,0,0,0,0,0,0,False
+URTI,0,0,4,1,0,0,0,0,0,0,0,False
+Unstable angina,0,0,2,1,0,0,0,0,0,0,0,False
+Viral pharyngitis,0,0,1,1,0,0,0,0,0,0,0,False
+Whooping cough,5,1,0,0,0,0,0,0,0,0,0,False

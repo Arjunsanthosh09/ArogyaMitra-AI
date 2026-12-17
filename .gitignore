@@ -68,3 +68,7 @@ trained_models/logistic_regression_*.joblib
 
 # Logistic Regression validation arrays
 reports/logistic_regression/**/*.npy
+
+env_rag/
+.env
+datasets/processed/medical_knowledge/vector_index/
