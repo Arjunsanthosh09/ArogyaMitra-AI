@@ -1,0 +1,1003 @@
+﻿document_id,title,url,document_text_sha256,source_characters,reconstructed_character_coverage,total_chunks,eligible_research_chunks,review_required_chunks,exact_duplicate_occurrences,unique_chunk_texts,minimum_words,maximum_words,mean_words,maximum_characters,chunks_with_overlap
+medlineplus:1,HIV,https://medlineplus.gov/hiv.html,906c9ed7b75d10e85a0a737435307b75ac9763a5fb6365af65f0d762cbb6c49e,4378,1.0,6,6,0,0,6,47,179,151.83,1070,5
+medlineplus:1010,E. coli Infections,https://medlineplus.gov/ecoliinfections.html,7adec00f41c0d0cc29659249708ef2772107ae93add479ca651e0664aff6f4af,975,1.0,1,1,0,0,1,166,166,166,975,0
+medlineplus:108,Smoking,https://medlineplus.gov/smoking.html,bdcf59b2debc85d78ba27102f02a0dff864c0052e288d6a2f1220515ccc621c9,3700,1.0,4,4,0,0,4,164,180,171,1133,3
+medlineplus:1084,Behcet's Syndrome,https://medlineplus.gov/behcetssyndrome.html,022f6adbc08440ef1a989acc13c6bd8f819815f0ac54ac3651fbd54066e465ce,954,1.0,1,1,0,0,1,162,162,162,954,0
+medlineplus:109,Hepatitis,https://medlineplus.gov/hepatitis.html,a665a7c3f49e64a24d0bea19223c8c057001447a7f1917160750578e206920a5,4009,1.0,5,5,0,0,5,105,177,157.4,1060,4
+medlineplus:110,Pancreatic Diseases,https://medlineplus.gov/pancreaticdiseases.html,f08f2b996b32e3212a9e0ed80c6a637db1ffbb1cc42cbaa6c76eae8c96a6107b,762,1.0,1,1,0,0,1,127,127,127,762,0
+medlineplus:1104,Diagnostic Imaging,https://medlineplus.gov/diagnosticimaging.html,a065d0f76c5ad33d9987349d86464c45afed0eaf69b606c3547946a294005c7f,2008,1.0,3,3,0,0,3,50,170,128.67,1047,2
+medlineplus:1105,Health Problems in Pregnancy,https://medlineplus.gov/healthproblemsinpregnancy.html,31cf618395f44549cf98f7246773ad70eb11a4d536187a6d50869b842212c32f,2898,1.0,4,4,0,0,4,65,174,139.5,1016,3
+medlineplus:111,Cervical Cancer,https://medlineplus.gov/cervicalcancer.html,92d82d5ed12b0e6f7c436e3ed570df2973cbdca11f1e1c7f03c3c9a987993c14,5884,1.0,7,7,0,0,7,137,180,167.14,1102,6
+medlineplus:1114,Managed Care,https://medlineplus.gov/managedcare.html,a5cbcde589ab0cac8e72f4f49fe0e18815f1660b8aefa10000c85714543131f8,855,1.0,1,1,0,0,1,150,150,150,855,0
+medlineplus:112,Prostate Cancer,https://medlineplus.gov/prostatecancer.html,a504de0e474342f659a4064e4b9e1d8bb8ff185507c7e367977f02d1acc52a0b,5378,1.0,6,6,0,0,6,171,180,175.83,1064,5
+medlineplus:1127,Birth Defects,https://medlineplus.gov/birthdefects.html,56008ed96f9a4287e0f4ee3d9dc5e80fbf5e7ac83e7bb94a4e8a116c6fb03ac3,4178,1.0,5,5,0,0,5,117,180,161.6,1105,4
+medlineplus:113,Depression,https://medlineplus.gov/depression.html,e87e6d3750ff65ed85fffcecbdc84f2a35c4004fa4308328b355fa6f3f72585e,6514,1.0,7,7,0,0,7,159,176,170,1112,6
+medlineplus:114,Urinary Incontinence,https://medlineplus.gov/urinaryincontinence.html,37c66eaddbe0cebeac8a361d1334594432faa00578363efa16b972e95c56af03,6085,1.0,7,7,0,0,7,140,178,167.29,1087,6
+medlineplus:115,Ear Infections,https://medlineplus.gov/earinfections.html,329b2b701d2eb3570b508984f978cd20cdfa513aad368821fc7c62925ed664ce,1206,1.0,2,2,0,0,2,56,180,118,1063,1
+medlineplus:116,Cataract,https://medlineplus.gov/cataract.html,7d74a839898170a24cada30993fcc7a246d1cb92a9314f88899b8f470ed9c8a7,3502,1.0,4,4,0,0,4,167,174,171.25,1011,3
+medlineplus:117,Lymphoma,https://medlineplus.gov/lymphoma.html,328aa23353c0549730585b01b9ec6d14934c43154171c1f916ac0f6eb3149d44,1482,1.0,2,2,0,0,2,94,180,137,1036,1
+medlineplus:118,Erectile Dysfunction,https://medlineplus.gov/erectiledysfunction.html,b8fdbc5e709ad3d457049d22456837a768ce4c6039d60fb81139170b70fe04c9,772,1.0,1,1,0,0,1,137,137,137,772,0
+medlineplus:119,Crohn's Disease,https://medlineplus.gov/crohnsdisease.html,930b4ee0d72378f7675acd56824eaa9093d6b9929e9e6d3d7331a720d668e712,5757,1.0,7,7,0,0,7,41,179,156.43,1096,6
+medlineplus:120,Alcohol Use Disorder (AUD),https://medlineplus.gov/alcoholusedisorderaud.html,73f2632f648596ae2a50eda92c89eb361a48bcacd561345cc3c63ba10035ec66,3230,1.0,4,4,0,0,4,117,180,163.75,1025,3
+medlineplus:1211,Blood Transfusion and Donation,https://medlineplus.gov/bloodtransfusionanddonation.html,9434edc8e0917d3030ba69624205d2a9c66efc44487f89980bca43d4e4e4b783,1213,1.0,2,2,0,0,2,88,150,119,870,1
+medlineplus:1212,Aphasia,https://medlineplus.gov/aphasia.html,20473a89ca75eb26104ad70c947b65ee9d7d831656beb65bfa9a07a7a4a48df0,4205,1.0,5,5,0,0,5,121,180,165.2,1094,4
+medlineplus:1213,Salmonella Infections,https://medlineplus.gov/salmonellainfections.html,d9ba339c50ae963355fc0b4fd7aee0cb251712a35ef74c63af37f2bd2d8fadd4,970,1.0,1,1,0,0,1,151,151,151,970,0
+medlineplus:1214,Toxoplasmosis,https://medlineplus.gov/toxoplasmosis.html,9b3d5945feefd95ac0754a5c0d35ce409a85cb4f6bff0880484c0aaa2c2f2297,888,1.0,1,1,0,0,1,144,144,144,888,0
+medlineplus:1215,Eczema,https://medlineplus.gov/eczema.html,1cf34d81fe9fa270a05460afdaa8bb78a8cedc6e832d7369a448fd2d42b6ed23,1201,1.0,2,2,0,0,2,69,173,121,973,1
+medlineplus:1218,Huntington's Disease,https://medlineplus.gov/huntingtonsdisease.html,02568f5c110a7af4f8047d0e89a0fbb9d51d40921d95ca52ae9165e7f53de58f,889,1.0,1,1,0,0,1,149,149,149,889,0
+medlineplus:1219,Bell's Palsy,https://medlineplus.gov/bellspalsy.html,5886c1c91384d1e48fa04ec86478a948f5713768ca21de9723eff00294f19b9e,826,1.0,1,1,0,0,1,144,144,144,826,0
+medlineplus:122,Abortion,https://medlineplus.gov/abortion.html,8d75b722b16e3e4f50271ee575ad1e958bbead20b2b33dca58539f0e2748815e,527,1.0,1,1,0,0,1,90,90,90,527,0
+medlineplus:1220,Hemochromatosis,https://medlineplus.gov/hemochromatosis.html,3e6981bcfa9f02f45473d461602520c67d4462ceeb68545a603b6ad812ab33e6,1126,1.0,2,2,0,0,2,22,175,98.5,1080,1
+medlineplus:1222,Uterine Fibroids,https://medlineplus.gov/uterinefibroids.html,026b5a274960cf7dc465060db23ac59b4ea9fbecdd3dfc201fd377202bb43a54,3537,1.0,4,4,0,0,4,157,178,166.75,1062,3
+medlineplus:1223,Appendicitis,https://medlineplus.gov/appendicitis.html,c2ef386cb22ccaf4f1e494e5161e5f8a33c469c055a2cac42980fa6dff68b694,1033,1.0,1,1,0,0,1,171,171,171,1033,0
+medlineplus:1224,Kidney Stones,https://medlineplus.gov/kidneystones.html,8aced2ad6fa1b8980e44f8be3f4e1d432dd3cf391ce359c7d02141cbeed30de9,987,1.0,2,2,0,0,2,37,180,108.5,918,1
+medlineplus:1225,Low Blood Pressure,https://medlineplus.gov/lowbloodpressure.html,fefc739f66eb7706a09db4570c403eb368b8edeaf1b30944c785d8ff7ed2002a,1139,1.0,2,2,0,0,2,54,167,110.5,994,1
+medlineplus:1226,Hemorrhoids,https://medlineplus.gov/hemorrhoids.html,8b5888da7dd35e535ffbb4ab5b221d148ed74828aa46a23b40a5fce1c3647792,3964,1.0,5,5,0,0,5,92,177,155.8,1091,4
+medlineplus:1227,Cellulitis,https://medlineplus.gov/cellulitis.html,b8fc6521fa14437d021b379ad0020c198aeb11b7291bacc3b07fdf0c1c9d6b94,626,1.0,1,1,0,0,1,110,110,110,626,0
+medlineplus:1228,Tinea Infections,https://medlineplus.gov/tineainfections.html,cdde1be9e065eb1b6db3a3326acd34ee2be545bedcad04849cfc1af6be854b95,875,1.0,1,1,0,0,1,148,148,148,875,0
+medlineplus:1229,Edema,https://medlineplus.gov/edema.html,cbd67d037e792ce00ae7b505539156d49fd8189a761bdffcec3e90ccc5676480,646,1.0,1,1,0,0,1,110,110,110,646,0
+medlineplus:1230,Bursitis,https://medlineplus.gov/bursitis.html,f6bc00de3f03bfac4d4ee327aaec6125f5fddeb4e140999dc21fcb27f1689647,1084,1.0,2,2,0,0,2,62,157,109.5,878,1
+medlineplus:1231,Phenylketonuria,https://medlineplus.gov/phenylketonuria.html,a176427c2bfd6573b33a45bd7fc9e576f2b1a39d0d8f012b1cbdb946a2f70f2e,1022,1.0,1,1,0,0,1,175,175,175,1022,0
+medlineplus:1232,Rheumatoid Arthritis,https://medlineplus.gov/rheumatoidarthritis.html,009e8b528838fdebc59f33061844f9cac06f19a087b5a0b19b13eb439e6f15be,4781,1.0,6,6,0,0,6,62,180,156.67,1095,5
+medlineplus:1233,Addison Disease,https://medlineplus.gov/addisondisease.html,464f762533487cb07992aaf11c9a86b40a2c4f0ba4f0244be49b5ee02ea3ff89,1005,1.0,1,1,0,0,1,170,170,170,1005,0
+medlineplus:1234,Guillain-Barre Syndrome,https://medlineplus.gov/guillainbarresyndrome.html,ce28d7554adc92360b7f918959ecdfbbf1122f4922468aa00995304ce34483f0,1054,1.0,1,1,0,0,1,173,173,173,1054,0
+medlineplus:1235,Temporomandibular Disorders,https://medlineplus.gov/temporomandibulardisorders.html,2128ca1f68474470f724900ca1955e241555b9e855f9e222ba5ac79af6017b99,5219,1.0,7,7,0,0,7,21,177,150.43,1089,6
+medlineplus:1236,Tinnitus,https://medlineplus.gov/tinnitus.html,36e2c0463405081e71c6f65522a3bc647dbf13effd7394797454e9e37adc7ed8,811,1.0,1,1,0,0,1,133,133,133,811,0
+medlineplus:1237,Pheochromocytoma,https://medlineplus.gov/pheochromocytoma.html,df8a71289b4fbda2751cfd7b847614adb3cdb820549540965aac781e9c036fff,867,1.0,1,1,0,0,1,134,134,134,867,0
+medlineplus:1238,Postpartum Depression,https://medlineplus.gov/postpartumdepression.html,b20862948ed368bc3a4d156286bfde2c635984945cb6c8da41104076ac7eca89,4720,1.0,6,6,0,0,6,57,180,153.83,1135,5
+medlineplus:1239,Breast Reconstruction,https://medlineplus.gov/breastreconstruction.html,a575c8d96f8ad36dda45849e010a5875e1c2f47c2748ceb9880fa4b159470653,1224,1.0,2,2,0,0,2,62,179,120.5,1029,1
+medlineplus:124,Acne,https://medlineplus.gov/acne.html,27704d2369bd8a4f71fad5eae0e31143ee59f4b5b0efee8cfe822182bce1d2b7,973,1.0,1,1,0,0,1,169,169,169,973,0
+medlineplus:1240,Neuroblastoma,https://medlineplus.gov/neuroblastoma.html,0aba77acbe12adbf437c80f15e4b55fbc9325748d44278ff9c27d18a2bda8056,3038,1.0,4,4,0,0,4,50,180,145,1088,3
+medlineplus:1241,Listeria Infections,https://medlineplus.gov/listeriainfections.html,3d511a7269af90919d516ef1c8773e5500c1a3e765c69168f2af6d5622f3c352,885,1.0,1,1,0,0,1,147,147,147,885,0
+medlineplus:1242,Creutzfeldt-Jakob Disease,https://medlineplus.gov/creutzfeldtjakobdisease.html,11b6a0cda2b09967fe81ea9c78a29fe3d7b77262e4e59768df691502d72fdc99,815,1.0,1,1,0,0,1,129,129,129,815,0
+medlineplus:1243,Prader-Willi Syndrome,https://medlineplus.gov/praderwillisyndrome.html,75068a4999fdb9dceab284341911b9250d5fef3b48c630c4e4c2c442bc420139,921,1.0,1,1,0,0,1,145,145,145,921,0
+medlineplus:1244,Dwarfism,https://medlineplus.gov/dwarfism.html,d20bc982d74b9202f8cf275113f534b8c49979965595de67bf1f983fc667c78e,928,1.0,1,1,0,0,1,154,154,154,928,0
+medlineplus:1245,Thymus Cancer,https://medlineplus.gov/thymuscancer.html,d0199d3f9f50055aad13528aa8b7a4cf930c18841a230059e896941c93172bbb,746,1.0,1,1,0,0,1,124,124,124,746,0
+medlineplus:1246,Herbal Medicine,https://medlineplus.gov/herbalmedicine.html,d2493502e9b8c23249370e265ad9b86a35cd637d036a909235919a6283796420,880,1.0,1,1,0,0,1,142,142,142,880,0
+medlineplus:1247,Rosacea,https://medlineplus.gov/rosacea.html,7e62e7aa7b90f0584ffe51ca20d5dc94abdbfc0f50835c4356a1cf80da2c0cfd,820,1.0,1,1,0,0,1,142,142,142,820,0
+medlineplus:1249,Porphyria,https://medlineplus.gov/porphyria.html,01052efbefe6b8b50746f74fc4cf45b816cbb85cdc1969f20784d44011e6e328,5639,1.0,7,7,0,0,7,56,179,156.43,1192,6
+medlineplus:1250,Osteoarthritis,https://medlineplus.gov/osteoarthritis.html,f9c3c2f602b5010ad886e295f2c7d1e6e3317a7ffb97985636b4fc6926354697,3714,1.0,4,4,0,0,4,174,180,178.25,1110,3
+medlineplus:1251,Thoracic Outlet Syndrome,https://medlineplus.gov/thoracicoutletsyndrome.html,e74bae51c05383316e4b91aab90ed430c4b39cfb23ae440cfae9a56213b8cdd3,1156,1.0,2,2,0,0,2,47,177,112,1043,1
+medlineplus:1252,Dystonia,https://medlineplus.gov/dystonia.html,b3a81cc1efb4f8719c7f074f9d86cae3cf25b298615bc5979ec4cd65a9922fa1,882,1.0,1,1,0,0,1,137,137,137,882,0
+medlineplus:1253,Impetigo,https://medlineplus.gov/impetigo.html,3291236d1adb0011e7e43c35416be3b20a761fec58a786113b7afa9b080bc48c,756,1.0,1,1,0,0,1,133,133,133,756,0
+medlineplus:1254,Scabies,https://medlineplus.gov/scabies.html,1aaab2900d01329c51a58dc3ad8a76def462b0e73a1ca6c8aa51488f366c1b49,1108,1.0,1,1,0,0,1,172,172,172,1108,0
+medlineplus:1255,Yeast Infections,https://medlineplus.gov/yeastinfections.html,0aac76f3eb803fd1868e79405035729283b4019446324d79c930b614caefb932,870,1.0,1,1,0,0,1,145,145,145,870,0
+medlineplus:1256,Food Allergy,https://medlineplus.gov/foodallergy.html,783b6da7d74f3ed8438b9542d8898ef5a35271165f9eddd29cd919881823e5c1,4074,1.0,5,5,0,0,5,108,180,164.6,1122,4
+medlineplus:1257,Medicare,https://medlineplus.gov/medicare.html,946e9d65d6d5c5fb695e940b3d44330547a36e064fd9bb1a68efbddcc59b6087,737,1.0,1,1,0,0,1,128,128,128,737,0
+medlineplus:1258,Giardia Infections,https://medlineplus.gov/giardiainfections.html,090fa6be2f9c2bf2850096c917a149aa8488c2b6be878b49be1163c843287330,1164,1.0,2,2,0,0,2,50,179,114.5,1050,1
+medlineplus:1260,Charcot-Marie-Tooth Disease,https://medlineplus.gov/charcotmarietoothdisease.html,c13cb316850c4992b841d92e5654316b3c9654ea5cbbffb36b1d488579e85959,914,1.0,1,1,0,0,1,150,150,150,914,0
+medlineplus:1262,Hodgkin Lymphoma,https://medlineplus.gov/hodgkinlymphoma.html,d4101efd0e0d5686f8e1bbd3f97aa6a1b546c2cb729e67e28ba75fd14cb0fdf2,2679,1.0,3,3,0,0,3,167,172,169,1028,2
+medlineplus:1263,Mammography,https://medlineplus.gov/mammography.html,9fab8e00ad8d66774bce1b0ed41ec090d43394bfebfd56f4fc183ae970c2b5e0,2815,1.0,4,4,0,0,4,56,177,143.25,1056,3
+medlineplus:1264,Hypoglycemia,https://medlineplus.gov/hypoglycemia.html,441d7be557a8fb9951a32bfea8b78c702e8a925fafddfdb54f9c9595967445f4,4333,1.0,5,5,0,0,5,162,179,169.4,1048,4
+medlineplus:1271,Nutritional Support,https://medlineplus.gov/nutritionalsupport.html,7a9c9e63816b9ac358095005ac57d1b0d341ed548d35913d7831802986150518,397,1.0,1,1,0,0,1,66,66,66,397,0
+medlineplus:1274,Interstitial Cystitis,https://medlineplus.gov/interstitialcystitis.html,d885e2c086c3659d55104a8b9c2d41dd4ab051d433c1edbb2f9e2e7e0e7e251a,968,1.0,1,1,0,0,1,164,164,164,968,0
+medlineplus:1276,Coronary Artery Disease,https://medlineplus.gov/coronaryarterydisease.html,b1add84f0d71ec756343dcdb389d33b6cc7a92fa6657c39bb637642e7274417d,4888,1.0,6,6,0,0,6,112,180,160.17,1012,5
+medlineplus:1277,Carcinoid Tumors,https://medlineplus.gov/carcinoidtumors.html,d958214d13f583f3d2a3157536fc8e6d64db87b8d2946eb0c992202074179d01,596,1.0,1,1,0,0,1,98,98,98,596,0
+medlineplus:128,Adrenal Gland Disorders,https://medlineplus.gov/adrenalglanddisorders.html,3b641f31798ba675b65bb154d1c061a1932b84399e3dd5e06c19afc828d677eb,3362,1.0,4,4,0,0,4,90,175,151.25,1076,3
+medlineplus:1283,Piercing and Tattoos,https://medlineplus.gov/piercingandtattoos.html,acd06ae739b06ee6f42d815ca487654d38af2b72a19894410456ba8bba3a8989,885,1.0,1,1,0,0,1,156,156,156,885,0
+medlineplus:1286,Hepatitis C,https://medlineplus.gov/hepatitisc.html,9018c256d192cf9dccb6bb1ed062a35d6d2ef535260ab950eb7c3442b933e896,4996,1.0,6,6,0,0,6,150,178,167.33,1117,5
+medlineplus:1292,Juvenile Arthritis,https://medlineplus.gov/juvenilearthritis.html,c65a722860b5b585c6bce87a5fc2ecc4022f1bf96ef93510c6734b3e0682aff9,2269,1.0,3,3,0,0,3,80,177,143.67,1077,2
+medlineplus:1299,Kidney Transplantation,https://medlineplus.gov/kidneytransplantation.html,997685d814c50cf3097299237f217a96c38ca6715f92fcf9d4852ad2fe73a2d3,819,1.0,1,1,0,0,1,147,147,147,819,0
+medlineplus:130,Air Pollution,https://medlineplus.gov/airpollution.html,0447fe68f132a923c71fd45039ab010b0398966763f3ee5474c472fc2d3de31d,623,1.0,1,1,0,0,1,102,102,102,623,0
+medlineplus:1300,Fetal Alcohol Spectrum Disorders,https://medlineplus.gov/fetalalcoholspectrumdisorders.html,798ffbdfb73c48b427d0fdfdc72f8cc3bee2b142835bb95821008b45c9ae601b,2322,1.0,3,3,0,0,3,88,176,145,1094,2
+medlineplus:1306,Vitiligo,https://medlineplus.gov/vitiligo.html,e164abb7419907152e8dbb291661f1a114ffc33f8cfa27092e844a89d30967db,872,1.0,1,1,0,0,1,150,150,150,872,0
+medlineplus:1307,Chlamydia Infections,https://medlineplus.gov/chlamydiainfections.html,7bd3549c5fe180da732b559bca43ee66883dd88e7c02265f620fcc9b79aba254,4616,1.0,6,6,0,0,6,38,180,153.17,1074,5
+medlineplus:1308,Gastrointestinal Bleeding,https://medlineplus.gov/gastrointestinalbleeding.html,0161a7e4184f1db76215f1b7605625d8220f9a03721057daefcd027f742b398d,1339,1.0,2,2,0,0,2,56,171,113.5,1014,0
+medlineplus:1309,Swallowing Disorders,https://medlineplus.gov/swallowingdisorders.html,8e6990015e54b3ed26818c65a25f4cd29a8bad35a77e7f990656e8977ee5be90,1026,1.0,1,1,0,0,1,168,168,168,1026,0
+medlineplus:1313,Underage Drinking,https://medlineplus.gov/underagedrinking.html,4418574bb501624634ea46359963cb12e6642cd26f051a6e9171840dcefe7643,854,1.0,1,1,0,0,1,142,142,142,854,0
+medlineplus:1315,Tremor,https://medlineplus.gov/tremor.html,f3cda4c3302a0442fd48855231cd4872fa9c5b4eefd9f0919dbbae46042f4d40,4742,1.0,6,6,0,0,6,85,180,158.17,1159,5
+medlineplus:1319,Spina Bifida,https://medlineplus.gov/spinabifida.html,3bf0569dbed08893e61f6e354164637dcb7926a49d39c2a566bc3cb2023fefc4,967,1.0,1,1,0,0,1,162,162,162,967,0
+medlineplus:132,Complementary and Integrative Medicine,https://medlineplus.gov/complementaryandintegrativemedicine.html,40c57e65f2feacf34e9614102f4f0a54956a592e46e1ef6fa67154d8b87f9551,1157,1.0,1,1,0,0,1,180,180,180,1157,0
+medlineplus:1327,Foot Health,https://medlineplus.gov/foothealth.html,6d484aeaea63bdb75e78de3a367db4c45fd07ea08f125e2f81bdf294a402c7c3,789,1.0,1,1,0,0,1,135,135,135,789,0
+medlineplus:1330,Asbestos,https://medlineplus.gov/asbestos.html,11d95fc1d446ef7a68c715f35a09a09c9729193094b775ed3d93cf97ef12f61f,959,1.0,1,1,0,0,1,168,168,168,959,0
+medlineplus:1339,Diabetes Type 1,https://medlineplus.gov/diabetestype1.html,6ccdc48abad3103ac09955507e954e7c150baec8e7fb29820485551b74aa0df2,2800,1.0,4,4,0,0,4,52,173,139.75,1031,3
+medlineplus:134,Methamphetamine,https://medlineplus.gov/methamphetamine.html,bff5340b18a10effbbfb6e90e25bbddffcf04d1f5cf139819ea49cf32d79dce9,700,1.0,1,1,0,0,1,129,129,129,700,0
+medlineplus:1340,Diabetic Eye Problems,https://medlineplus.gov/diabeticeyeproblems.html,e726ba81b36fd41fe256933b022a9cf912edd6cd8684245306389bf0ac618573,4494,1.0,6,6,0,0,6,55,180,152.83,1022,5
+medlineplus:1341,Diabetic Foot,https://medlineplus.gov/diabeticfoot.html,4025590f40ef8b72599b01228821d36ab91ad46a889eff6bbb85fcf0ccd2b13b,4268,1.0,6,6,0,0,6,35,175,149.17,976,5
+medlineplus:1342,Childhood Vaccines,https://medlineplus.gov/childhoodvaccines.html,b8ec7b9ee3e89478f5840a01aece289b623f88152d1868486ccdcd64e6ae7ec0,3428,1.0,4,4,0,0,4,106,180,159.5,1100,3
+medlineplus:1344,Sweat,https://medlineplus.gov/sweat.html,40afc979c12313b97eae0bf95e6e2290c3ff4644b6198b1984a22edfad6cd72f,769,1.0,1,1,0,0,1,127,127,127,769,0
+medlineplus:135,Amyotrophic Lateral Sclerosis,https://medlineplus.gov/amyotrophiclateralsclerosis.html,8fb23b7428c46d9298ab32e05926e8f516f6f5dd703066159beb8bc7b3dda7f4,3655,1.0,5,5,0,0,5,44,172,143.4,1004,4
+medlineplus:1352,Critical Care,https://medlineplus.gov/criticalcare.html,76e368606685090dffce2b42485fe973b2ac63fe28338cd30011f0c30541278a,1978,1.0,2,2,0,0,2,164,178,171,1128,1
+medlineplus:1354,Nursing Homes,https://medlineplus.gov/nursinghomes.html,2b735911d085df649ec707d218eb85dee6a7c04621c6b990661143b782a63ab7,885,1.0,1,1,0,0,1,152,152,152,885,0
+medlineplus:1355,Hospice Care,https://medlineplus.gov/hospicecare.html,cf1e4ef51f1d59d0d8c1fcc894eb0bf84cfca35687fb74c3dbdb50c8c3d2bc54,637,1.0,1,1,0,0,1,108,108,108,637,0
+medlineplus:1358,Teen Violence,https://medlineplus.gov/teenviolence.html,678728a0e131f9f101d625850e514748d25e931a56354298b246f52e6c97f22b,670,1.0,1,1,0,0,1,110,110,110,670,0
+medlineplus:1359,Quitting Smoking,https://medlineplus.gov/quittingsmoking.html,13698b543d7aa9f645b8a076fe39c3067b1e5020df0c189778f0b70a532b7e0d,2777,1.0,3,3,0,0,3,167,174,169.67,1043,2
+medlineplus:136,Anabolic Steroids,https://medlineplus.gov/anabolicsteroids.html,e1b333dae66a7341482a0ac19710ebfff0c73eebec0d5899d3405a3af8ef96d8,2303,1.0,3,3,0,0,3,81,180,144.33,1101,2
+medlineplus:1360,Penis Disorders,https://medlineplus.gov/penisdisorders.html,965c503d5dbff411636999f471c5d6daead2600b3aec9dac63bece42ae5de196,534,1.0,1,1,0,0,1,97,97,97,534,0
+medlineplus:137,Anal Disorders,https://medlineplus.gov/analdisorders.html,8b148c2d7b25e4f0e02fc5c3c0237eb0cd1da3da0009253d934d485c16effeb2,1498,1.0,2,2,0,0,2,105,180,142.5,1050,1
+medlineplus:1375,Tuberous Sclerosis,https://medlineplus.gov/tuberoussclerosis.html,b17ea63392de49b69bc11b45f00a51a7a9f8f147b824f606eb9c51df8c46d9b6,822,1.0,1,1,0,0,1,127,127,127,822,0
+medlineplus:1377,West Nile Virus,https://medlineplus.gov/westnilevirus.html,0accb95455c8d1db04886ea674e95c9449acd1df94d69be0b463b21f8df80fac,2919,1.0,4,4,0,0,4,63,177,147.75,1060,3
+medlineplus:138,Anatomy,https://medlineplus.gov/anatomy.html,6f3dddebb9713f0958531038686a7311aa3028714a53d27b9b1c449144b3c960,185,1.0,1,1,0,0,1,33,33,33,185,0
+medlineplus:1382,Polymyalgia Rheumatica,https://medlineplus.gov/polymyalgiarheumatica.html,625bda9a56be2710271b46413aa4e25d9f1f86ac953f33ed97cfa9e0f8562abc,1077,1.0,1,1,0,0,1,165,165,165,1077,0
+medlineplus:1385,Pregnancy and Substance Use,https://medlineplus.gov/pregnancyandsubstanceuse.html,208b89404016d9f2beee99a3594f3e69959b72f62eff1146a9b59ce10591bffc,3975,1.0,5,5,0,0,5,85,176,155.8,1105,4
+medlineplus:1387,Neurofibromatosis,https://medlineplus.gov/neurofibromatosis.html,4898a96546382e95c8ce036a58d423125c74b0f64f8e51ccc8863954956bdb37,1116,1.0,2,2,0,0,2,39,176,107.5,1056,1
+medlineplus:139,Anemia,https://medlineplus.gov/anemia.html,bd89c6659efa90294bb0fee9af3754eea252ada31471bc48b04a2fbf6e435be4,1103,1.0,2,2,0,0,2,48,178,113,1006,1
+medlineplus:1395,Stem Cells,https://medlineplus.gov/stemcells.html,085cfbf81540550512ae4d23fa1dab2054cd26ea1d2f28801f26aae8583c6ee0,1015,1.0,1,1,0,0,1,171,171,171,1015,0
+medlineplus:1399,Pet Health,https://medlineplus.gov/pethealth.html,4be9e87ee22889115ba426ea77effcbae16697ca6af12558f8911a757ef911b5,621,1.0,1,1,0,0,1,116,116,116,621,0
+medlineplus:140,Anesthesia,https://medlineplus.gov/anesthesia.html,966e08903f5507037743371f214b1e23c66e4cc9812a60f98ec610e7ec7dfa37,2903,1.0,4,4,0,0,4,38,174,138.75,1080,3
+medlineplus:1400,Nose Injuries and Disorders,https://medlineplus.gov/noseinjuriesanddisorders.html,299880b9b8953a83208d3ae31dfa5df8d2a4b579544bfae4e67f2ebe17936e26,872,1.0,1,1,0,0,1,159,159,159,872,0
+medlineplus:1404,Laser Eye Surgery,https://medlineplus.gov/lasereyesurgery.html,0f0f27ce71f7432b70c90bce83f3244591148c5f5820dcabb713f685c2bf7de9,540,1.0,1,1,0,0,1,95,95,95,540,0
+medlineplus:1408,Diabetes and Pregnancy,https://medlineplus.gov/diabetesandpregnancy.html,9d84bad07ea0a806272b15bc25a201d3329aac658dd9a404a546c52861191529,5127,1.0,6,6,0,0,6,145,180,169.5,1092,5
+medlineplus:141,Aneurysms,https://medlineplus.gov/aneurysms.html,22df9ec92ce6bd21f55f4104f0f3626bda8770ece2fe30a3fcc48650ee850a45,878,1.0,1,1,0,0,1,151,151,151,878,0
+medlineplus:1411,Connective Tissue Disorders,https://medlineplus.gov/connectivetissuedisorders.html,faafad680d6fd901c45f417c6ba0f05734dd2f428217d852b9a17b82d1ff152a,762,1.0,1,1,0,0,1,121,121,121,762,0
+medlineplus:1412,Cartilage Disorders,https://medlineplus.gov/cartilagedisorders.html,ee0fb37d07038f66b169327ddb5af777ad9756e3326029f03ffe885fbe63408f,774,1.0,1,1,0,0,1,127,127,127,774,0
+medlineplus:1419,Sun Exposure,https://medlineplus.gov/sunexposure.html,bacdca7be6bc7bb561e80ba8de8f87706f34a272c1e89bad657ee2095d65ca3f,860,1.0,1,1,0,0,1,150,150,150,860,0
+medlineplus:142,Angina,https://medlineplus.gov/angina.html,457f6bfdb82aa2bc0f6e8a193aa3403b9a668d7fab19a7eaac57c8f3854efbf8,1189,1.0,2,2,0,0,2,62,175,118.5,978,1
+medlineplus:1423,Sexual Problems in Women,https://medlineplus.gov/sexualproblemsinwomen.html,b5b611530ad6060ab2248455e7b48612c97d7f68dfce660d3b88ee682fa738ac,799,1.0,1,1,0,0,1,124,124,124,799,0
+medlineplus:1424,Vasculitis,https://medlineplus.gov/vasculitis.html,8f5e78fcab7859ed7b6718218d60597fb7b05586fae5e276eace718ec8300a92,1082,1.0,1,1,0,0,1,180,180,180,1082,0
+medlineplus:143,Ankylosing Spondylitis,https://medlineplus.gov/ankylosingspondylitis.html,e4d97e275e4c6ec83c8837bc17df13ca975b08bf77bd0602fa8c25064cf3855f,3447,1.0,4,4,0,0,4,162,172,167.75,1015,3
+medlineplus:1433,Choosing a Doctor or Health Care Service,https://medlineplus.gov/choosingadoctororhealthcareservice.html,2ac5bbd0d22973bd4652922365b6a041a8450405ab5f053bdfc9adaaebab5cda,426,1.0,1,1,0,0,1,74,74,74,426,0
+medlineplus:1434,Food Safety,https://medlineplus.gov/foodsafety.html,94995709b7cf0121ef498d26455425d14e02fe4f34b65752355249f78590f2bc,629,1.0,1,1,0,0,1,110,110,110,629,0
+medlineplus:1435,Drinking Water,https://medlineplus.gov/drinkingwater.html,f5147be7f704fc5f26a5306be4081c64d5c7edb37c4d37991aeaabec74d7f650,760,1.0,1,1,0,0,1,126,126,126,760,0
+medlineplus:1436,Mercury,https://medlineplus.gov/mercury.html,de49af5753588e9dbd7f26c9d3b566662cfab257a72f7f0000da0b6135b025f0,1026,1.0,1,1,0,0,1,172,172,172,1026,0
+medlineplus:1437,Acute Lymphocytic Leukemia,https://medlineplus.gov/acutelymphocyticleukemia.html,b729ea938afa94bcfd96ff076192ed84bf83e2279506ac3ce14b4616f219e911,4596,1.0,5,5,0,0,5,166,180,175.4,1066,4
+medlineplus:1438,Childhood Leukemia,https://medlineplus.gov/childhoodleukemia.html,b1bd98c453ac89eb83de957fa67a88c3eaed423fc31f0ff9d1377394520154f7,4450,1.0,6,6,0,0,6,46,175,149.5,1087,5
+medlineplus:1439,Latex Allergy,https://medlineplus.gov/latexallergy.html,37fac23513ee4246413badc1aeee40b80d73c416f1dcf5ae32111bd1374650e0,702,1.0,1,1,0,0,1,124,124,124,702,0
+medlineplus:144,Anxiety,https://medlineplus.gov/anxiety.html,4319589b782922ab21a9471cdbf50ea8a7a8eac986bf4dbb66decbd4915db73d,4701,1.0,6,6,0,0,6,72,175,153.83,1081,5
+medlineplus:1443,Radon,https://medlineplus.gov/radon.html,3c7f73b12b69ca1892d2b6206c69af61f5cd00d0728b323da130c2f24ec55fee,3365,1.0,4,4,0,0,4,159,180,168.75,995,3
+medlineplus:1445,Drug Safety,https://medlineplus.gov/drugsafety.html,fc9002db2f27516d794463970104e6821029d6236ca26e6c54bbc6bd8cac4b24,751,1.0,1,1,0,0,1,127,127,127,751,0
+medlineplus:1447,Granulomatosis with Polyangiitis,https://medlineplus.gov/granulomatosiswithpolyangiitis.html,7536eef2c818ae14f146519d126fa2bea326c8b01d503e1d18fb2532fd77c56b,812,1.0,1,1,0,0,1,132,132,132,812,0
+medlineplus:1448,Tailbone Disorders,https://medlineplus.gov/tailbonedisorders.html,84c03a3b5a2c31c5f5dd52bce4ec5d991b625ad53d818508a9e90068dda497da,569,1.0,1,1,0,0,1,98,98,98,569,0
+medlineplus:1452,Memory,https://medlineplus.gov/memory.html,fdfb659129356d1b68bf6a16fd9d7b01f2f0ec40e4c8cfac9aa6542e15b7ff11,1155,1.0,2,2,0,0,2,50,178,114,1013,1
+medlineplus:1453,Medicaid,https://medlineplus.gov/medicaid.html,54fdb626294836616fd1aa2806465853fec93949da2ff296e1a0cab42a4b11bd,614,1.0,1,1,0,0,1,106,106,106,614,0
+medlineplus:1454,Genes and Gene Therapy,https://medlineplus.gov/genesandgenetherapy.html,e400fb23b7d5ba4443af865e1b1fcaace96c91ecac7fcd7610052c474afe5db8,3079,1.0,4,4,0,0,4,47,179,144.25,1102,3
+medlineplus:1456,Caffeine,https://medlineplus.gov/caffeine.html,dfbd10152453661f7553b276a2308d8f2059f303dd04aa91c7f1eb2112b210d7,4378,1.0,5,5,0,0,5,147,179,168.8,1078,4
+medlineplus:1457,Bone Marrow Transplantation,https://medlineplus.gov/bonemarrowtransplantation.html,c879d70bd7dde5c7ceec0e45c1993ed399f64c4ab1bd0622972890f41d3f1b2f,1334,1.0,2,2,0,0,2,75,173,124,1034,1
+medlineplus:1459,Teen Sexual Health,https://medlineplus.gov/teensexualhealth.html,71eeb3d19e994ec3f0b77ab39794561c29439b69b3205e2319c9978b3c2195be,4621,1.0,6,6,0,0,6,50,180,154.83,1141,5
+medlineplus:1462,Organ Transplantation,https://medlineplus.gov/organtransplantation.html,a458c5039d69130b664c69c27f81f9cedab99ae8a0ae7e09f21bce7fa1bbc8f9,720,1.0,1,1,0,0,1,132,132,132,720,0
+medlineplus:1463,Household Products,https://medlineplus.gov/householdproducts.html,a28120c442a7197d4d23ffff08ab514625e57aa2ca6ebdc204c5fcdd62153825,996,1.0,1,1,0,0,1,159,159,159,996,0
+medlineplus:1465,Diabetic Nerve Problems,https://medlineplus.gov/diabeticnerveproblems.html,d8fcbeaf67d55e858f88a9d21b40007082f7faafc498c6a37daad7655dbb6c21,923,1.0,1,1,0,0,1,148,148,148,923,0
+medlineplus:147,Arrhythmia,https://medlineplus.gov/arrhythmia.html,ba6ae3a4d9ae66e4631c7486ff3cb3285cc002390cb57ef680f6a0e6899f9a3f,3629,1.0,4,4,0,0,4,154,179,167.25,1106,3
+medlineplus:1470,HIV and Pregnancy,https://medlineplus.gov/hivandpregnancy.html,f2b1606bff60bed2d1bd7ff2bd1f205799ddec7a5d175f9a9626d626618e0e3d,2900,1.0,4,4,0,0,4,100,176,151,979,3
+medlineplus:1473,Secondhand Smoke,https://medlineplus.gov/secondhandsmoke.html,3dd63ec86c7d30d42d86c70e2b99396390b35e86b720ad2f26b067f93094ea1f,675,1.0,1,1,0,0,1,116,116,116,675,0
+medlineplus:1474,Smokeless Tobacco,https://medlineplus.gov/smokelesstobacco.html,a9f1017ff7d2117ad34fa224cadc875e82ab42039421fb705b9a54c21800482c,771,1.0,1,1,0,0,1,136,136,136,771,0
+medlineplus:1481,Fainting,https://medlineplus.gov/fainting.html,0bda518b77bd9a619eb30bff5d984934ccbc3b67351341efa6d386addead13b6,938,1.0,1,1,0,0,1,162,162,162,938,0
+medlineplus:1483,Health Occupations,https://medlineplus.gov/healthoccupations.html,cc1c73790484be26b80977b91744643ff272855fa362467d89f87b43318f769f,529,1.0,1,1,0,0,1,88,88,88,529,0
+medlineplus:1490,Club Drugs,https://medlineplus.gov/clubdrugs.html,0394682492a9a912e6fe0a5d7845d94da2dc3b22c98816fbc9423836b3866fcc,1909,1.0,3,3,0,0,3,59,173,133.67,1009,2
+medlineplus:1495,Parenting,https://medlineplus.gov/parenting.html,16aa4c9a042c4dc42f060545cd4574054f62fca400190c72c03ee3e854121bbd,664,1.0,1,1,0,0,1,110,110,110,664,0
+medlineplus:1499,Hormones,https://medlineplus.gov/hormones.html,3162e51124b2c118be414d4159ac2490b30449f6599c185f8edc0c6a8f2bf8dc,1008,1.0,1,1,0,0,1,167,167,167,1008,0
+medlineplus:1502,Living with HIV,https://medlineplus.gov/livingwithhiv.html,5a6f0f8294ccd29b85919c3df6e467b88e9ef6607db19c35258ebfee0cc98088,2608,1.0,3,3,0,0,3,165,174,170,1022,2
+medlineplus:1503,HIV and Infections,https://medlineplus.gov/hivandinfections.html,a22b0708fcdaf0a18b7d83fe518152c80a7fed50a8d2544c654ddccd3c49e89e,1078,1.0,1,1,0,0,1,157,157,157,1078,0
+medlineplus:1504,Turner Syndrome,https://medlineplus.gov/turnersyndrome.html,263af97e552f4cc3d402b466bc887e5f65ce03834620f79e10908e6139390cb1,2282,1.0,3,3,0,0,3,70,180,142,1092,2
+medlineplus:1505,Spine Injuries and Disorders,https://medlineplus.gov/spineinjuriesanddisorders.html,7f51473a01cdb9e7cbb402ecde37695bcd6e5df0f3b212d62d135e1798847f33,646,1.0,1,1,0,0,1,107,107,107,646,0
+medlineplus:1507,Asthma in Children,https://medlineplus.gov/asthmainchildren.html,ded17795f216b311f4eca5b6db61af738c8a80c6cb7eeedbd79d9779ef1fac7c,5318,1.0,6,6,0,0,6,152,180,170.83,1069,5
+medlineplus:1508,High Blood Pressure in Pregnancy,https://medlineplus.gov/highbloodpressureinpregnancy.html,674611bda7218dd554e60028efbf5b5b8b87279f44154c4b350237ee75347990,6215,1.0,8,8,0,0,8,67,176,156.25,1044,7
+medlineplus:151,Athlete's Foot,https://medlineplus.gov/athletesfoot.html,c32e603d94c070ac040931ff0ef624b29b41e436ed38e876672a400e50abdc3f,720,1.0,1,1,0,0,1,116,116,116,720,0
+medlineplus:1510,Pneumocystis Infections,https://medlineplus.gov/pneumocystisinfections.html,c09a6c0d506d61d27ba316bf002fb96a7b0292e3ce2939c9b7f8281128029b6e,2207,1.0,3,3,0,0,3,83,179,145,1026,2
+medlineplus:1511,Islet Cell Transplantation,https://medlineplus.gov/isletcelltransplantation.html,5b88e0d4bf04061dd89389657a7eb26e9232dd2d486fbbcc0e37c09987c635fc,2602,1.0,3,3,0,0,3,153,179,168.33,1066,2
+medlineplus:1512,Diphtheria,https://medlineplus.gov/diphtheria.html,6f0de327f83b4acd0f4616a7625a2183f3079dfba51f0c26193173a55762849b,961,1.0,1,1,0,0,1,162,162,162,961,0
+medlineplus:1515,Adenoids,https://medlineplus.gov/adenoids.html,a9f9104da78d5d8fb43e0d78c5d1c43ff364a94c217439e4b1cc09c3f15b5637,3122,1.0,4,4,0,0,4,99,177,153.75,1039,3
+medlineplus:1518,Neuromuscular Disorders,https://medlineplus.gov/neuromusculardisorders.html,1e0dbebeee7291b5500833b86acbbe5a840c8460a7ebfd39139c9b54584f3a69,851,1.0,1,1,0,0,1,127,127,127,851,0
+medlineplus:1519,Premature Babies,https://medlineplus.gov/prematurebabies.html,ec45dfcc097a8f2e17920f8cf142b9d97347ba396dc7ac56b004e19fde21af7e,842,1.0,1,1,0,0,1,138,138,138,842,0
+medlineplus:152,Attention Deficit Hyperactivity Disorder,https://medlineplus.gov/attentiondeficithyperactivitydisorder.html,832438adde654894d3b2f7d9e42f2e6eff6404ecaf95217c85c98aa2e385af79,5953,1.0,7,7,0,0,7,27,175,151.86,1191,6
+medlineplus:1520,"Twins, Triplets, Multiple Births",https://medlineplus.gov/twinstripletsmultiplebirths.html,3f8e008f45724c820c45da3918c41c6874983243bf89fd4491e11dcd8379b12c,985,1.0,1,1,0,0,1,171,171,171,985,0
+medlineplus:1523,Gaucher Disease,https://medlineplus.gov/gaucherdisease.html,d267a567fe6266ccecf21c344a2277b0336f9b20c3925e2176005b9ae96a5264,1085,1.0,2,2,0,0,2,40,177,108.5,1025,1
+medlineplus:1524,Klinefelter Syndrome,https://medlineplus.gov/klinefeltersyndrome.html,d72c3042b3ab03ceb350eba22825384c2f10fefdaa2e7869492aeb1852687b04,2870,1.0,4,4,0,0,4,44,180,145,1085,3
+medlineplus:1525,Syringomyelia,https://medlineplus.gov/syringomyelia.html,f490527b038a2e49e5afcb4f7245b667e968e03be5b46f32ada6e7ac72b13fdf,843,1.0,1,1,0,0,1,145,145,145,843,0
+medlineplus:1526,Legionnaires' Disease,https://medlineplus.gov/legionnairesdisease.html,bb4af1e19d9c857783039c3b83c45629b33eff151986018d3aeee216c988a6d8,4008,1.0,5,5,0,0,5,120,178,155.6,1088,4
+medlineplus:153,Autism Spectrum Disorder,https://medlineplus.gov/autismspectrumdisorder.html,3c02402b4068b9c5f0f0364079c41c39b06c5c1d5878cd4d1aefc3944e754a5d,1468,1.0,2,2,0,0,2,87,175,131,1039,1
+medlineplus:1530,Exercise for Older Adults,https://medlineplus.gov/exerciseforolderadults.html,caace934d24633ac4d23b98c42b3f674d7024959f43f2ed9f5e546f777078c41,801,1.0,1,1,0,0,1,132,132,132,801,0
+medlineplus:1531,Snoring,https://medlineplus.gov/snoring.html,38286fe3a21407a583a6eb1038923a770678cf8999066339014538eaf8f1342d,818,1.0,1,1,0,0,1,145,145,145,818,0
+medlineplus:1532,Sciatica,https://medlineplus.gov/sciatica.html,21b32b89e466401093e0c31f40e9fb3ceb2027e3e38045faf47be6d418d0272b,839,1.0,1,1,0,0,1,153,153,153,839,0
+medlineplus:1535,Child Dental Health,https://medlineplus.gov/childdentalhealth.html,37666aa687173fad1cf29a6796b173626e6236044277691134ca3715ab5c26b1,760,1.0,1,1,0,0,1,130,130,130,760,0
+medlineplus:1536,Smoking and Youth,https://medlineplus.gov/smokingandyouth.html,5c2b494115c857e23eadca45e68d09909ff1dd225e40dc95f60db7f21d37df68,598,1.0,1,1,0,0,1,98,98,98,598,0
+medlineplus:1537,Indoor Air Pollution,https://medlineplus.gov/indoorairpollution.html,d96563201e446bd5aaf249f4e7e901a9fa32e1b0a71aeff1e73d50ebcff6e549,1000,1.0,1,1,0,0,1,165,165,165,1000,0
+medlineplus:1538,Molds,https://medlineplus.gov/molds.html,706d635d4e7031b9d5ef7f964b2007afa8b7ffb50474f3da6d3f57683b7646e7,488,1.0,1,1,0,0,1,81,81,81,488,0
+medlineplus:1539,Ozone,https://medlineplus.gov/ozone.html,a8770fc2f2f1ee1b3c00ffd9901b98bfbac70c284c7efe8d00fa82fcfc571785,854,1.0,1,1,0,0,1,142,142,142,854,0
+medlineplus:154,Autoimmune Diseases,https://medlineplus.gov/autoimmunediseases.html,4dfd7966e4d7fcc8f25b33fba85089f77ea81ac5692385b02e8ae5bf61ecaffd,3354,1.0,4,4,0,0,4,143,173,162.5,1038,3
+medlineplus:1540,Cancer--Living with Cancer,https://medlineplus.gov/cancerlivingwithcancer.html,69d11068c97f51f5ce1dfe51565ec883e5c4c7ec2eea449357a1bfc4837b1075,4306,1.0,5,5,0,0,5,159,177,169.6,1083,4
+medlineplus:1542,Sexual Health,https://medlineplus.gov/sexualhealth.html,7976dfa1f036016bd9972d7ba047219d47701858c11745d4eb19d8c0a33a9244,513,1.0,1,1,0,0,1,84,84,84,513,0
+medlineplus:1543,Cough,https://medlineplus.gov/cough.html,3afbe6bea8c567b6692f7f176fa5d1629740e9749f16a8a987f098ca2b9341f9,958,1.0,1,1,0,0,1,164,164,164,958,0
+medlineplus:1544,Choking,https://medlineplus.gov/choking.html,10d5bd2dbf7e1ae9de23f9a337c60ddde92e1c34fabea8a67f169f3d2f180645,617,1.0,1,1,0,0,1,110,110,110,617,0
+medlineplus:1545,Ear Disorders,https://medlineplus.gov/eardisorders.html,f2f57d787cc27201d465c87a5604058cbad5367da3f781b4145101e221560beb,3009,1.0,4,4,0,0,4,99,176,153.25,1041,3
+medlineplus:1547,Toddler Health,https://medlineplus.gov/toddlerhealth.html,d9b1724a4c64aa888bcff63e63221b053d3e2506d1fe68c4f8da0239f2e69a69,500,1.0,1,1,0,0,1,83,83,83,500,0
+medlineplus:1548,Infant and Newborn Development,https://medlineplus.gov/infantandnewborndevelopment.html,7e1cd554c99623d970037619994df96b95880028265431761edad32b27b235e2,874,1.0,1,1,0,0,1,156,156,156,874,0
+medlineplus:1549,Infant and Newborn Care,https://medlineplus.gov/infantandnewborncare.html,8cf7ac2a86837266de9a876a1cc72b95e26c88c58a4b17edfc5d24fe4c671590,404,1.0,1,1,0,0,1,73,73,73,404,0
+medlineplus:155,Motor Vehicle Safety,https://medlineplus.gov/motorvehiclesafety.html,234a68e2a735074b8ce854602f896e93593bd6fda19e458fb2270635ab3d0ae7,487,1.0,1,1,0,0,1,88,88,88,487,0
+medlineplus:1550,Biodefense and Bioterrorism,https://medlineplus.gov/biodefenseandbioterrorism.html,02d8755bab2e17f94dda857cd4c395a2f3b97560b8fc64cb359f34c126c299c6,859,1.0,1,1,0,0,1,131,131,131,859,0
+medlineplus:1557,Botulism,https://medlineplus.gov/botulism.html,265dbd8b3480392645df8a936bd2c5a6ef31146f2ff0690b13f23b169f359052,930,1.0,1,1,0,0,1,148,148,148,930,0
+medlineplus:1558,Alcohol,https://medlineplus.gov/alcohol.html,fa7e72094fefcdb2fc92779c52389a826dc78700a6f80c59adb41e6346efb230,3656,1.0,5,5,0,0,5,55,179,152.2,1051,4
+medlineplus:1559,Diabetes and Kidney Disease,https://medlineplus.gov/diabetesandkidneydisease.html,3f9de5ba6275ca1e81cd6ca251076ed9b34081ca91e6408b38fbe34907314dcd,2931,1.0,4,4,0,0,4,51,176,141,1050,3
+medlineplus:156,Back Injuries,https://medlineplus.gov/backinjuries.html,dc32bad557e3e27b6e412be740dcad87af3ebd7e02b491dbddc4747e9bf3234a,703,1.0,1,1,0,0,1,119,119,119,703,0
+medlineplus:1564,Alzheimer's Caregivers,https://medlineplus.gov/alzheimerscaregivers.html,ee8c69e377dc8b22fce663e12cbc2734d55e90624a6b5093f96aeb2f2c00e5d8,2798,1.0,4,4,0,0,4,35,179,140.5,1060,3
+medlineplus:1565,Anthrax,https://medlineplus.gov/anthrax.html,083bc9ae9406c8649d522edcafe5321dc70f45169e0b6c26b6266bd3b1bb4843,1014,1.0,1,1,0,0,1,177,177,177,1014,0
+medlineplus:1567,Smallpox,https://medlineplus.gov/smallpox.html,9da281dd0a9ba7425f121e7381788522ef063e31e0b5dca3278b7c69d48e8924,1022,1.0,1,1,0,0,1,171,171,171,1022,0
+medlineplus:1569,Arsenic,https://medlineplus.gov/arsenic.html,8101a75cc8a3d67e66e99107c980b16de2b331efc028957debd65f34fc8e6400,781,1.0,1,1,0,0,1,139,139,139,781,0
+medlineplus:157,Back Pain,https://medlineplus.gov/backpain.html,a8625e5ccc5629bc0ab51d2349330dd245e64866b3fc93738acb1f6b8541c631,1071,1.0,2,2,0,0,2,42,179,110.5,997,1
+medlineplus:1570,Transient Ischemic Attack,https://medlineplus.gov/transientischemicattack.html,172007c2e6199ce52e2995a108092202ba9b57b9971b87b2122ea8cbf05806a7,1174,1.0,2,2,0,0,2,56,180,118,1013,1
+medlineplus:1574,Facial Injuries and Disorders,https://medlineplus.gov/facialinjuriesanddisorders.html,b893d0636d26ac591044310d826b1fa0600a47584ee42fcd8185d87e63e9a6e0,657,1.0,1,1,0,0,1,104,104,104,657,0
+medlineplus:158,Bacterial Infections,https://medlineplus.gov/bacterialinfections.html,4dd0675f7fc0ffd3860feee18a0cfb9d4b27656fa5c0a903a829b6b7bab6594c,3225,1.0,4,4,0,0,4,98,176,154.25,1095,3
+medlineplus:1587,Teen Development,https://medlineplus.gov/teendevelopment.html,4107482482214d5e4109bedddf6eee6fb74e406793ffaf44695e9b9384ba54d1,910,1.0,1,1,0,0,1,150,150,150,910,0
+medlineplus:159,Bereavement,https://medlineplus.gov/bereavement.html,5c47e2eddf3c35001426357db5387d9ea5049b281e2a764e4e766e4dd4cd7b2e,676,1.0,1,1,0,0,1,109,109,109,676,0
+medlineplus:1590,Antioxidants,https://medlineplus.gov/antioxidants.html,bbfd6e0682e86bff5f929d10dd28bb399f584fbe55213d29cda974e9e5ba086f,1105,1.0,1,1,0,0,1,176,176,176,1105,0
+medlineplus:1591,Cryptosporidiosis,https://medlineplus.gov/cryptosporidiosis.html,22429eda85494730bcfb93b5639804744d6162b6f154ffa342322ab58540c7ca,4270,1.0,5,5,0,0,5,98,180,160.8,1111,4
+medlineplus:1594,Ehlers-Danlos Syndrome,https://medlineplus.gov/ehlersdanlossyndrome.html,a5cbec604b6f44bb7690a1e33899cccf1a013a6d8bfb940d827919aed9b363d8,697,1.0,1,1,0,0,1,107,107,107,697,0
+medlineplus:1597,Healthy Living,https://medlineplus.gov/healthyliving.html,abac02d8bf886e82982eb321946ccc6eeb7bb4446cb11d3e69a76e03537436e2,1950,1.0,2,2,0,0,2,175,179,177,1032,1
+medlineplus:1598,How to Prevent Heart Disease,https://medlineplus.gov/howtopreventheartdisease.html,8a784c2bcdf4a6d3abf4c8d7ae208a996ea67937cdb1d2f72eb51be44310368a,5982,1.0,7,7,0,0,7,152,179,172.14,1123,6
+medlineplus:1605,Mitral Valve Prolapse,https://medlineplus.gov/mitralvalveprolapse.html,85f8eb0d0564a4c7697ab05ccfccedc7dae51c619b42f2625fa67051a4daf69f,4731,1.0,6,6,0,0,6,68,180,158.83,1101,5
+medlineplus:1606,Cloning,https://medlineplus.gov/cloning.html,af0719ed704d23c9c515e386d0497b9598ac91ba78fa78aa2c3a05aa16665b57,661,1.0,1,1,0,0,1,107,107,107,661,0
+medlineplus:1607,Paget's Disease of Bone,https://medlineplus.gov/pagetsdiseaseofbone.html,91709d4e3dc0b75f7cfbba91ce395484f6af7b5045e680b6be1e2e15777fe9ad,4391,1.0,6,6,0,0,6,41,178,150.17,1065,5
+medlineplus:1608,Chronic Bronchitis,https://medlineplus.gov/chronicbronchitis.html,88500e03c78276620ddf73995b0260073e176bd700be9bab09857fbea568e40c,5378,1.0,6,6,0,0,6,146,180,170.17,1118,5
+medlineplus:1609,Fifth Disease,https://medlineplus.gov/fifthdisease.html,3e76cc8addc0f0214311a24a2aebba582fd0c0c103c38a80262492acfeb02a5b,3556,1.0,5,5,0,0,5,55,178,147.4,1043,4
+medlineplus:161,Animal Bites,https://medlineplus.gov/animalbites.html,1ea674c5ac053542960fb89ff95733f7534a01f9c20c604c5e9e6ca6a7bfa92a,859,1.0,1,1,0,0,1,144,144,144,859,0
+medlineplus:1610,Hormone Therapy for Menopause,https://medlineplus.gov/hormonetherapyformenopause.html,d4165ee3a50f9487cbf1346a5e89b4ad221b53313cecde1a6258abf875c64b5b,2771,1.0,4,4,0,0,4,57,168,138,1023,3
+medlineplus:1611,Folic Acid,https://medlineplus.gov/folicacid.html,296611caa7fe1e38495f0e111239e4a08ad4b6fb22221835e78566a3adda8862,599,1.0,1,1,0,0,1,104,104,104,599,0
+medlineplus:1612,Ankle Injuries and Disorders,https://medlineplus.gov/ankleinjuriesanddisorders.html,e91c067fba4de7f01fa19579e2c928db8ba98574aae19258fc5cda484a9a5ab6,588,1.0,1,1,0,0,1,105,105,105,588,0
+medlineplus:1613,Vegetarian Diet,https://medlineplus.gov/vegetariandiet.html,cdc5c15cd35c2168bdd8ea9b0d014a61ac259fbeb196391c287a89d9276c199b,768,1.0,1,1,0,0,1,122,122,122,768,0
+medlineplus:1616,Nutrition for Older Adults,https://medlineplus.gov/nutritionforolderadults.html,031af89523db6a7d70c19e1b91d8a839f330d7b1fa15a650e194694ec557a7cc,3711,1.0,5,5,0,0,5,96,178,156.8,1005,4
+medlineplus:1617,Myositis,https://medlineplus.gov/myositis.html,20faccffbc61e75674dfc88aa83c60fee54d3cd1548cc185be15f980db890cca,904,1.0,1,1,0,0,1,136,136,136,904,0
+medlineplus:1618,Tendinitis,https://medlineplus.gov/tendinitis.html,f790e0fd315bfb6124b29964dd176434751503882920a7a57286303b9f49e126,829,1.0,1,1,0,0,1,128,128,128,829,0
+medlineplus:1621,Bruises,https://medlineplus.gov/bruises.html,c2c2f14c4f6682eb3315b7ec4aa728610ac983fca7c07b6068a41b33d6d9fbfe,694,1.0,1,1,0,0,1,125,125,125,694,0
+medlineplus:1624,Acoustic Neuroma,https://medlineplus.gov/acousticneuroma.html,8dbaabe7bf2906afc800964d1b3e19ebbdac132359fe49d562df058f5695c9e0,995,1.0,1,1,0,0,1,168,168,168,995,0
+medlineplus:163,Bladder Cancer,https://medlineplus.gov/bladdercancer.html,0133eefea35285aa6bff0e39f002910a7acf998ef9f8b2739cc3ab3fa5e870e6,713,1.0,1,1,0,0,1,118,118,118,713,0
+medlineplus:164,Bladder Diseases,https://medlineplus.gov/bladderdiseases.html,2fb906034248fe754917472c579641636d6d14d195b165056ef95364c487bf51,803,1.0,1,1,0,0,1,129,129,129,803,0
+medlineplus:1645,Tick Bites,https://medlineplus.gov/tickbites.html,cf9de86bfd1c1f0c13207e9b3227400b31058e848ac532c690629bdb1f8379a6,3094,1.0,4,4,0,0,4,118,180,162.25,981,3
+medlineplus:1646,Assisted Living,https://medlineplus.gov/assistedliving.html,0ec41ec2c642b91be897e01a23bff10e2af41b698160a5438b9742af8e17dbc0,1394,1.0,2,2,0,0,2,60,179,119.5,1074,1
+medlineplus:1647,Osteonecrosis,https://medlineplus.gov/osteonecrosis.html,faa2ca6c0eda488b65012fb3ca5cc360be65d8d2be7298533d51c0a63298db3e,1254,1.0,2,2,0,0,2,68,173,120.5,968,1
+medlineplus:165,Vision Impairment and Blindness,https://medlineplus.gov/visionimpairmentandblindness.html,f2bd630a5655f7cc61f686bf0b244812e5848d353262fda894d414ae0c8ffba8,3813,1.0,4,4,0,0,4,173,177,175.25,1077,3
+medlineplus:1650,Voice Disorders,https://medlineplus.gov/voicedisorders.html,06086120e4d2773530428266f5e4074a50f8045a0d9be7f3ef45129aae9206ff,1196,1.0,2,2,0,0,2,62,177,119.5,995,1
+medlineplus:1652,Hemorrhagic Fevers,https://medlineplus.gov/hemorrhagicfevers.html,9e581e4151ada7b8ede2452d2436d2702799d8e63089d31deb228670eb9855d5,900,1.0,1,1,0,0,1,147,147,147,900,0
+medlineplus:1653,Heartburn,https://medlineplus.gov/heartburn.html,74231905e9ec3f9e55d6e20f2cb04587c93f85ed3b1fb3d266d4e95addb2d311,681,1.0,1,1,0,0,1,110,110,110,681,0
+medlineplus:1656,Plague,https://medlineplus.gov/plague.html,388198bd54eb3bb25fd56d77687b91f22d5535b24434edd307611895eb82d052,922,1.0,1,1,0,0,1,151,151,151,922,0
+medlineplus:1657,Wrist Injuries and Disorders,https://medlineplus.gov/wristinjuriesanddisorders.html,c0a2be08c30fca541c7674f04403a974d204a64510109711d24c4db8a688e293,2997,1.0,4,4,0,0,4,83,179,153.75,1073,3
+medlineplus:1659,Home Care Services,https://medlineplus.gov/homecareservices.html,95b49d1e65189ad48a94d355cab992be5032b75dbe005323137ef4a3075d8228,1004,1.0,2,2,0,0,2,34,176,105,972,1
+medlineplus:166,Bleeding Disorders,https://medlineplus.gov/bleedingdisorders.html,e548fc594a366c1580df94e2235cfddfd7c751a1f642cd310a66995898101330,795,1.0,1,1,0,0,1,135,135,135,795,0
+medlineplus:1660,Throat Disorders,https://medlineplus.gov/throatdisorders.html,8a1557777892a3d5865d8d7e38f36ff9a8252391e7250ecb4737bdc63ca395ad,769,1.0,1,1,0,0,1,131,131,131,769,0
+medlineplus:1661,Falls,https://medlineplus.gov/falls.html,86eb47b9b98a622023305770e282cfca939f82894fe5ac0849eb3a372bd30a5c,1653,1.0,2,2,0,0,2,149,178,163.5,1006,1
+medlineplus:1674,Meniere's Disease,https://medlineplus.gov/menieresdisease.html,fbb3da14de3525512efd66fa2d28238833a4af067e6085f4368065659d4626c8,1214,1.0,2,2,0,0,2,75,166,120.5,917,1
+medlineplus:1677,Pelvic Floor Disorders,https://medlineplus.gov/pelvicfloordisorders.html,ac178d3e981e96eb1e534be8cb0bba13f29b0505ae4f187f2a45e982627f302d,1360,1.0,2,2,0,0,2,81,174,127.5,1013,1
+medlineplus:1681,Retinal Disorders,https://medlineplus.gov/retinaldisorders.html,b3c1b25e6240f308f29fc193fcc96ecd204915ba5038ccf3d2af187959ff50de,3528,1.0,4,4,0,0,4,160,177,167.75,1057,3
+medlineplus:1683,Deep Vein Thrombosis,https://medlineplus.gov/deepveinthrombosis.html,049b69b2d01bc055bec4988e2dd9cd1a6e4f2a0bb2a0eed8cfe80df05f490faf,895,1.0,1,1,0,0,1,165,165,165,895,0
+medlineplus:1686,Hepatitis A,https://medlineplus.gov/hepatitisa.html,d62e4a76463decfe27d37c86a47a3fbeffa45f735e01ac9539aaf4289b0fdb3f,3151,1.0,4,4,0,0,4,147,172,161.25,953,3
+medlineplus:1687,Hepatitis B,https://medlineplus.gov/hepatitisb.html,e983d03030f35b57bc2ab8dd797ef0d39d7d2ab7c53f8936dacbd18a483697dc,4564,1.0,6,6,0,0,6,43,180,153.67,1065,5
+medlineplus:169,Bone Cancer,https://medlineplus.gov/bonecancer.html,6aa99ba189c8cceabea37885f01b9f556d1c306c701989abc300e58eb821c7cc,811,1.0,1,1,0,0,1,139,139,139,811,0
+medlineplus:1691,Wilson Disease,https://medlineplus.gov/wilsondisease.html,ab2ae7dec6f4a416702ff83a8c671a499af21d318f31d8475f46c937fba82e72,1287,1.0,2,2,0,0,2,64,180,122,1044,1
+medlineplus:1692,Alpha-1 Antitrypsin Deficiency,https://medlineplus.gov/alpha1antitrypsindeficiency.html,b44cdf08dfa32066860c4e9a4a95cb67c7b991f2fd6cecca5536eb3fcc7d9b29,4915,1.0,6,6,0,0,6,113,175,160.83,1052,5
+medlineplus:1694,Spinal Muscular Atrophy,https://medlineplus.gov/spinalmuscularatrophy.html,42b211e3819e5e8f0c0cbb0bbec3910b89be62f2baba0338e731847311203528,4839,1.0,6,6,0,0,6,140,179,163,1045,5
+medlineplus:170,Bone Diseases,https://medlineplus.gov/bonediseases.html,bfd28de6d456244bce05a1e5a5becc0252ed43b6e0d7df23c8c390a565dbcc53,1013,1.0,1,1,0,0,1,172,172,172,1013,0
+medlineplus:1701,Vulvar Cancer,https://medlineplus.gov/vulvarcancer.html,7185c046764b0e7dcd8fa01ac366e39121e1ebcb63363698fdb38da8fb255515,1088,1.0,2,2,0,0,2,37,178,107.5,1058,1
+medlineplus:1702,Sports Safety,https://medlineplus.gov/sportssafety.html,261519c1f7304884fb054410a978755276557d2ca3f01378cbe64d6bb0d5f706,558,1.0,1,1,0,0,1,99,99,99,558,0
+medlineplus:1703,Metabolic Disorders,https://medlineplus.gov/metabolicdisorders.html,2bb265c460c295fa50ca6d1552cfc0fa62c790563fd0ad9dfb572b60094eefc6,952,1.0,1,1,0,0,1,162,162,162,952,0
+medlineplus:1706,Prescription Drug Misuse,https://medlineplus.gov/prescriptiondrugmisuse.html,b99ea5436688061879b831fc2132eeb32d57e802153fdc47f88b3e01d785ac17,3302,1.0,4,4,0,0,4,97,178,155,1104,3
+medlineplus:1707,Muscle Cramps,https://medlineplus.gov/musclecramps.html,f3fb0b1638d2b9c3ce8d6d74df534f9590cec64e92128de51399df7288074812,2546,1.0,3,3,0,0,3,162,173,168.33,1033,2
+medlineplus:171,Bone Marrow Diseases,https://medlineplus.gov/bonemarrowdiseases.html,dad3b3f56eea2e963bcd56d925f507fcdb886ee423ed33114b662189ee156a80,1016,1.0,1,1,0,0,1,170,170,170,1016,0
+medlineplus:1714,Water Safety (Recreational),https://medlineplus.gov/watersafetyrecreational.html,851e333041c911cf7f97ebf2a9c5f7dfe9c24c6ae56d1c087e9ad8ff7c566a25,492,1.0,1,1,0,0,1,92,92,92,492,0
+medlineplus:1715,HPV,https://medlineplus.gov/hpv.html,f86771cb97db3471f883f6aff46749e538ec9b2564eb57f00d509e93ef638abe,3988,1.0,5,5,0,0,5,83,176,156.2,1061,4
+medlineplus:1718,Leukodystrophies,https://medlineplus.gov/leukodystrophies.html,20e2f4f13d8ab60224e3fb5ef82c90a6d4ec09ee7cdf21d0eb1a93a5214200a1,2678,1.0,3,3,0,0,3,138,176,161,1114,2
+medlineplus:173,Brain Tumors,https://medlineplus.gov/braintumors.html,b583954d2b98343606de5b4663a4fb0eccb4804315cf911514649d06ca0ed938,1036,1.0,1,1,0,0,1,174,174,174,1036,0
+medlineplus:174,Brain Diseases,https://medlineplus.gov/braindiseases.html,6132f2f5306f9561ea35b28abe6d99ac2967b04209e38adcf358f087b82d57fb,1811,1.0,2,2,0,0,2,140,179,159.5,1104,1
+medlineplus:175,Breastfeeding,https://medlineplus.gov/breastfeeding.html,49c67f0938fd9f95893ae993861d27ad6263b6cbee7738e38dd27474c80a00a7,1027,1.0,1,1,0,0,1,166,166,166,1027,0
+medlineplus:176,Burns,https://medlineplus.gov/burns.html,877cde5b93848e35b1be995b748477c638eaa58bbde9fe2fea8048b28378cfe5,1072,1.0,1,1,0,0,1,175,175,175,1072,0
+medlineplus:177,Carbon Monoxide Poisoning,https://medlineplus.gov/carbonmonoxidepoisoning.html,0805f24eb9a5a721b8f8a35fa286c7468e919de4b9ee5d214310d7c9edcb9010,823,1.0,1,1,0,0,1,152,152,152,823,0
+medlineplus:179,Carpal Tunnel Syndrome,https://medlineplus.gov/carpaltunnelsyndrome.html,1b156f18671b5e57c21c75585946e8a9cab62c14c231e80fe75140b2f7784f89,5323,1.0,6,6,0,0,6,169,179,174.17,1082,5
+medlineplus:180,Cerebral Palsy,https://medlineplus.gov/cerebralpalsy.html,3e5c82065228cdc3df9a2525d7453b9190ed04dd3ae32340d2e2c791260941e0,5414,1.0,7,7,0,0,7,50,178,156.14,1075,6
+medlineplus:182,Chickenpox,https://medlineplus.gov/chickenpox.html,1376d078e08cba4e49c154a5fcf7e938975f4799c1cd3faa192012f00839c744,1228,1.0,2,2,0,0,2,59,178,118.5,1080,1
+medlineplus:183,Child Abuse,https://medlineplus.gov/childabuse.html,1134c0853b6e28644a2de593d18594ff718ee9ee99702860cd3890e5b4421ef0,625,1.0,1,1,0,0,1,113,113,113,625,0
+medlineplus:184,Child Behavior Disorders,https://medlineplus.gov/childbehaviordisorders.html,afcea0c8a4d79e70dc928f0443665bbf573f225da44f02fc7a54de41c41c346a,1051,1.0,1,1,0,0,1,176,176,176,1051,0
+medlineplus:185,Child Development,https://medlineplus.gov/childdevelopment.html,ab1fab7941fef0eeeeb14389b274eaf9dae7e2bcfe9a3a85bc8c69f79d5307d4,885,1.0,1,1,0,0,1,146,146,146,885,0
+medlineplus:189,Circumcision,https://medlineplus.gov/circumcision.html,a3ea6281660f84ee15ee7354ff7df9d6cf789701e6cfca1d6ab07f4c2e07a2b4,2030,1.0,3,3,0,0,3,55,172,130.33,1009,2
+medlineplus:190,Cirrhosis,https://medlineplus.gov/cirrhosis.html,714f24c52244511f3410d6ea381c266121438c507fae7ed7875a75aecf928725,1080,1.0,1,1,0,0,1,177,177,177,1080,0
+medlineplus:191,Cleft Lip and Palate,https://medlineplus.gov/cleftlipandpalate.html,02b598e11c34f48c58b3746ddd4c976bef4024eaa82439fa22952f8217955146,1390,1.0,2,2,0,0,2,96,176,136,894,1
+medlineplus:192,Clinical Trials,https://medlineplus.gov/clinicaltrials.html,86e2bd328d7049d80b656d582713d3969d28797e097090da3bc933c9f232a40c,1324,1.0,2,2,0,0,2,81,177,129,1056,1
+medlineplus:193,Cocaine,https://medlineplus.gov/cocaine.html,132583a21ccf71d5f5aa917adadc9a234fdb3b12e77af43f9fbfb0d0ed5508fb,3953,1.0,5,5,0,0,5,86,176,155,1073,4
+medlineplus:194,Colonic Diseases,https://medlineplus.gov/colonicdiseases.html,e6aed16880113c0fd0f3360ca8d22ce7adaa8513b4f55f50c005f7b211a9ae66,819,1.0,1,1,0,0,1,131,131,131,819,0
+medlineplus:196,Common Cold,https://medlineplus.gov/commoncold.html,7af0f4c79ea7361684679b09be109c2003489a5d2af0454ea78719147bdce9ea,3628,1.0,4,4,0,0,4,177,180,178.25,1072,3
+medlineplus:198,Congenital Heart Defects,https://medlineplus.gov/congenitalheartdefects.html,70a80a4c27e21d2b363e62a5f51fc43cc6b29688d58fb112ab933d3caf2a938b,6399,1.0,8,8,0,0,8,67,178,156,1145,7
+medlineplus:199,Heart Failure,https://medlineplus.gov/heartfailure.html,8e540df729b0b36f0a63f7ffa831d0cbbb3ef2fd4727ccedd55bb73c57fdacb1,6889,1.0,8,8,0,0,8,130,176,166.75,1095,7
+medlineplus:2,Asthma,https://medlineplus.gov/asthma.html,f20b37ea2af51835c74bce6f7e100c4ef2aa93601956892c2784413f3c098420,5232,1.0,6,6,0,0,6,154,180,171.67,1055,5
+medlineplus:200,Constipation,https://medlineplus.gov/constipation.html,27063c1355b91cb7716cc2670ef895766ef9136c9183c68c76bedf97c79e0794,860,1.0,1,1,0,0,1,147,147,147,860,0
+medlineplus:201,Eyewear,https://medlineplus.gov/eyewear.html,b0d2826fb500b5afdc58f6bc663701323802513bdd2cc19761083ef198dcdbbf,655,1.0,1,1,0,0,1,106,106,106,655,0
+medlineplus:202,Coronary Artery Bypass Surgery,https://medlineplus.gov/coronaryarterybypasssurgery.html,e63af56db74a770c0d11c4928589f85ccfcb5fc39694144df26fb3b849eaf970,3049,1.0,4,4,0,0,4,73,178,145.25,1134,3
+medlineplus:203,Cystic Fibrosis,https://medlineplus.gov/cysticfibrosis.html,4768fc1c3b35b3fdf2b634ecb9d3b1aa9dba23b5d1a2df490c240bd1dc838ed9,1114,1.0,2,2,0,0,2,37,176,106.5,1068,1
+medlineplus:204,Hearing Disorders and Deafness,https://medlineplus.gov/hearingdisordersanddeafness.html,d957d4224a97c4345c4b54182203ab3cb073fe8a8eb933ec093dbe68c99e9e21,5619,1.0,7,7,0,0,7,83,180,160.57,1074,6
+medlineplus:205,Dementia,https://medlineplus.gov/dementia.html,9e7e782ab883dd6f5506f4bc1eb27614ca890445da79adb7ca9748f73647f2fd,5144,1.0,6,6,0,0,6,112,179,164.67,1141,5
+medlineplus:208,Rashes,https://medlineplus.gov/rashes.html,90346b1ca3242239dc3b37695f3509eeb6bb22eeef5cf5534a1dd66c8c95d973,1101,1.0,2,2,0,0,2,41,166,103.5,966,1
+medlineplus:209,Developmental Disabilities,https://medlineplus.gov/developmentaldisabilities.html,09a307891410ad2d0b11f70b3092a57237f8871b46660b53a175361cb785c10a,2511,1.0,3,3,0,0,3,82,178,144,1222,2
+medlineplus:21,Older Adult Health,https://medlineplus.gov/olderadulthealth.html,1fac3de4070f16f7e0fec3fdd8305a963d2fdd6a7be7d8a05bd4abe38952eb0b,630,1.0,1,1,0,0,1,113,113,113,630,0
+medlineplus:210,Laboratory Tests,https://medlineplus.gov/laboratorytests.html,27af8caf7d3f55165cffed2727558dfdbba4d174193132d208ec7a9f077b2eb9,690,1.0,1,1,0,0,1,117,117,117,690,0
+medlineplus:211,Diarrhea,https://medlineplus.gov/diarrhea.html,e17fa1c1ad2321219c37879a8943a40eb6908114df2f58514d245c35410b3881,4684,1.0,6,6,0,0,6,94,180,158.5,1122,5
+medlineplus:214,Diverticulosis and Diverticulitis,https://medlineplus.gov/diverticulosisanddiverticulitis.html,8f0bf0f773d9022684c9a1edc5cba3526e0a1c3d65e4ad1ce8584ea8478a63e2,5341,1.0,6,6,0,0,6,111,180,160.33,1184,5
+medlineplus:216,Dizziness and Vertigo,https://medlineplus.gov/dizzinessandvertigo.html,fc2d468f1d0ab22f6a52364dae0fbcaf1f4cfd631dd56a5254def0691417f0cc,1923,1.0,3,3,0,0,3,48,175,132.67,1035,2
+medlineplus:217,Down Syndrome,https://medlineplus.gov/downsyndrome.html,0968e644fe598b690a9bc113db2d06c35b49f71345d88e384e90384c3ac5fd7f,4153,1.0,5,5,0,0,5,132,180,166,1060,4
+medlineplus:218,Drowning,https://medlineplus.gov/drowning.html,42a1d5266fde612f6f37a1f2e56ea4faa5cb672d5a3c11371a6e3cd928a9e880,569,1.0,1,1,0,0,1,100,100,100,569,0
+medlineplus:22,Alzheimer's Disease,https://medlineplus.gov/alzheimersdisease.html,9051798b069f1eb343df7dc49ce44faff694667a69382ae714301aff6f3f75b9,3682,1.0,5,5,0,0,5,47,177,147.2,1083,4
+medlineplus:222,Antibiotics,https://medlineplus.gov/antibiotics.html,57edfafbec1eac5d59225a9abdc82696223290be923bf0ff84048878acae69c1,2806,1.0,3,3,0,0,3,154,176,167.67,1104,2
+medlineplus:23,Arthritis,https://medlineplus.gov/arthritis.html,e9205b02a0b48f3f93bce08aa17af5ec2ffb23d0a049cee1c5039abb858d4140,3151,1.0,4,4,0,0,4,102,180,156.25,1064,3
+medlineplus:237,Eating Disorders,https://medlineplus.gov/eatingdisorders.html,ab512a789401cfd30a04a35b37f96cf314cefea3fc3928adce6a89e1ea5942d5,6504,1.0,7,7,0,0,7,139,180,172.29,1172,6
+medlineplus:24,Allergy,https://medlineplus.gov/allergy.html,213ab6d09b8636f070a0b37938cd6a0c46d98ddc7a945b54054ca70d8b1fbde8,879,1.0,1,1,0,0,1,143,143,143,879,0
+medlineplus:240,First Aid,https://medlineplus.gov/firstaid.html,8c29574d59545d703c828965838e979343ca88a419575baefc5272606b045186,2501,1.0,3,3,0,0,3,137,180,160.33,1050,2
+medlineplus:241,Encephalitis,https://medlineplus.gov/encephalitis.html,f61bf1a06b6b115f3a3bdff625c01747114eeedb487ad7447ca9ee9bfebcea55,4638,1.0,5,5,0,0,5,153,180,169.6,1129,4
+medlineplus:243,Endometriosis,https://medlineplus.gov/endometriosis.html,cad6c773aabf5c937e7bd5703ee12ab7975debf8518b73b2785e9ddcc28d8c60,3715,1.0,4,4,0,0,4,168,180,172.25,1190,3
+medlineplus:244,Epilepsy,https://medlineplus.gov/epilepsy.html,9e049c4c52c2d69b17d21d26eb7548463c91fd93a2e71bbfcf220af1bc1edfd9,859,1.0,1,1,0,0,1,134,134,134,859,0
+medlineplus:245,Esophageal Cancer,https://medlineplus.gov/esophagealcancer.html,7ac1742cb4e6129a1e6483e19c6ead9c017a79ffd5303d5c2819478d26bb4a74,690,1.0,1,1,0,0,1,114,114,114,690,0
+medlineplus:246,Esophagus Disorders,https://medlineplus.gov/esophagusdisorders.html,bf4d1005d16f886ff57e0930061c462d8e90e22bcee62feecc260140976c3255,3880,1.0,5,5,0,0,5,42,180,149,1118,4
+medlineplus:247,Eye Diseases,https://medlineplus.gov/eyediseases.html,e89f6b8f4033a2df2c91ff8da4cbeb3dcfe1d014b8baa2206819ccc575f547f3,3111,1.0,4,4,0,0,4,100,179,153.25,1037,3
+medlineplus:25,Cancer,https://medlineplus.gov/cancer.html,b071f9849274ef4315f76b0ce7e436879aa32cc24f3b5162c2bf6242f58296ca,3964,1.0,5,5,0,0,5,95,180,157.2,1017,4
+medlineplus:250,Infertility,https://medlineplus.gov/infertility.html,3c04d1d08a6e2c42c77374aecc5d6ca0f5f6baca30f44037b320c3d90c437dd9,2766,1.0,3,3,0,0,3,146,180,167,1128,2
+medlineplus:254,Foodborne Illness,https://medlineplus.gov/foodborneillness.html,638f8772f7c7bc76c700a658fc94f83ba2c71e381c2e392fb94ecd36214817ec,1429,1.0,2,2,0,0,2,92,180,136,1038,1
+medlineplus:257,Fractures,https://medlineplus.gov/fractures.html,27b1d273bd099b9edce7b2d7ac86a5a7ab60f3a1691330395eee5fea701fd55c,2829,1.0,4,4,0,0,4,48,178,143.25,1010,3
+medlineplus:258,Fungal Infections,https://medlineplus.gov/fungalinfections.html,66258cd02d9182c960397ac7735cabcb150877fd82de6fab67918c3144c6d39d,755,1.0,1,1,0,0,1,137,137,137,755,0
+medlineplus:259,Gallbladder Diseases,https://medlineplus.gov/gallbladderdiseases.html,25d3959a4f4ffc59968de358397071098a8a55d644446537b76f2fb4e4f6f1a0,722,1.0,1,1,0,0,1,118,118,118,722,0
+medlineplus:26,Cholesterol,https://medlineplus.gov/cholesterol.html,a65e0bee7afea336d844f2cf4fdafdf8f153b6d192b8fe862b37d3f1951a9ffe,6523,1.0,8,8,0,0,8,72,180,159.88,1134,7
+medlineplus:262,Genetic Testing,https://medlineplus.gov/genetictesting.html,9e949485f234e4904081ba787944be5e74fe5667bee74db26be22cfc76b8cb11,6134,1.0,8,8,0,0,8,46,180,157,1062,7
+medlineplus:264,Gout,https://medlineplus.gov/gout.html,5b455adbce7cc736ce7503a23359b59e5f28c3512051351b2c3800020b18e2ce,5016,1.0,6,6,0,0,6,152,177,168.83,1034,5
+medlineplus:265,Growth Disorders,https://medlineplus.gov/growthdisorders.html,8e9789df0205ce189b580887a4f89ce4b09ed7d25b27cc95d2980f7a5191c4da,1093,1.0,2,2,0,0,2,46,169,107.5,1003,1
+medlineplus:266,Gum Disease,https://medlineplus.gov/gumdisease.html,92849bcc1175a6178804dadadbffc203a45cc63c93e39ddc61799c35daaa9289,793,1.0,1,1,0,0,1,130,130,130,793,0
+medlineplus:27,COPD,https://medlineplus.gov/copd.html,0df105bb3f9b2f6b09148bb57681d98cab1379b3f6283404f9cea2c3ec5beff9,6449,1.0,8,8,0,0,8,120,178,164.5,1109,7
+medlineplus:271,Traumatic Brain Injury,https://medlineplus.gov/traumaticbraininjury.html,28cca6307326da658665561e28da066570eb898963fa8add7e8b321a8e951f20,6545,1.0,8,8,0,0,8,120,180,164.75,1157,7
+medlineplus:272,Head Lice,https://medlineplus.gov/headlice.html,4281df449ad1ddfdc07fbfa515b7e698704eddb5aa668f45daecd8a607d164fc,4249,1.0,5,5,0,0,5,164,179,173.6,1046,4
+medlineplus:2720,Nasal Cancer,https://medlineplus.gov/nasalcancer.html,37e685a0678243f10f21a46041caf1a0ec86b1b8c69001167e56e2244d2cd61f,772,1.0,1,1,0,0,1,130,130,130,772,0
+medlineplus:2724,Radiation Therapy,https://medlineplus.gov/radiationtherapy.html,d052f5e61a9140a7d9df6c8f6a6817598eb491651adc3a85e72fc2834cab9eee,1998,1.0,3,3,0,0,3,46,178,131.33,1105,2
+medlineplus:2727,Chiropractic,https://medlineplus.gov/chiropractic.html,2c45b9b196c0dcb780c475f2516cb6d16d2191fdf6729faab75258e4643eba16,638,1.0,1,1,0,0,1,95,95,95,638,0
+medlineplus:2729,Trigeminal Neuralgia,https://medlineplus.gov/trigeminalneuralgia.html,849ae3e12fe2bd2015932309bba2bddd90e0ce9147962c52d10bd1893f8ceba7,864,1.0,1,1,0,0,1,146,146,146,864,0
+medlineplus:273,Headache,https://medlineplus.gov/headache.html,faf3c96b39f39c5d414bd0d2a954601f6055db79532b26133b4651420dd7ea9e,1111,1.0,2,2,0,0,2,75,142,108.5,853,1
+medlineplus:2737,Tay-Sachs Disease,https://medlineplus.gov/taysachsdisease.html,cceeab15c5a98da9d4c0b52d4cca4c2cfb235d7a1c7510c7ea9473f9b47bcfe3,999,1.0,1,1,0,0,1,171,171,171,999,0
+medlineplus:274,Health Insurance,https://medlineplus.gov/healthinsurance.html,937f60c44cb29390f94d9315a3f5a0a7e30825f651142925a1432ed437f618e8,806,1.0,1,1,0,0,1,132,132,132,806,0
+medlineplus:275,Health Statistics,https://medlineplus.gov/healthstatistics.html,5b478791f33d9487acf5e02eb044271ea44b27fcc702e0aba2b08d4e39f3d863,1567,1.0,2,2,0,0,2,120,172,146,1043,1
+medlineplus:277,Heart Diseases,https://medlineplus.gov/heartdiseases.html,cbf5d35f9a56e8f67c564ae8e50b903fd0e2dda1b6b0a08f5a704ef4ca4f7809,4058,1.0,5,5,0,0,5,118,177,157.4,1120,4
+medlineplus:278,Heart Transplantation,https://medlineplus.gov/hearttransplantation.html,cdd00577a865d1729ba55656d0d41d62a2c2899eda81de50614b7db8b705799c,796,1.0,1,1,0,0,1,129,129,129,796,0
+medlineplus:2780,Calcium,https://medlineplus.gov/calcium.html,f8d8143f6490f54b2ae520ab964cecc22514e04a262ff86645b518fa5219be81,3637,1.0,5,5,0,0,5,85,180,153.8,1032,4
+medlineplus:2784,Sleep Apnea,https://medlineplus.gov/sleepapnea.html,12de760f4ba7f57507a63796342b8e9ef1657aed249f9bd4b05aa9ce5208b1a7,1137,1.0,2,2,0,0,2,48,169,108.5,989,1
+medlineplus:279,Heart Valve Diseases,https://medlineplus.gov/heartvalvediseases.html,e9a634a171e8b39e604407dd817524e34c3e5401fd1940bfe72cbe5b7a1c2e7e,5880,1.0,7,7,0,0,7,162,180,171.86,1036,6
+medlineplus:28,Dental Health,https://medlineplus.gov/dentalhealth.html,bddef62e1b81cba9ca13efb513763b8fe422588dc4711aad3566a5713e80b47c,563,1.0,1,1,0,0,1,97,97,97,563,0
+medlineplus:280,Heat Illness,https://medlineplus.gov/heatillness.html,4a5a60dfc9ec8def9be984c905585068bdd1114f57d28107244a45576065eec2,1485,1.0,2,2,0,0,2,114,170,142,1015,1
+medlineplus:283,Hernia,https://medlineplus.gov/hernia.html,b255ec380b2056b10ba5293f6add9bb9cddbdd35f9347cfe7cb1c70c56e0a979,853,1.0,1,1,0,0,1,146,146,146,853,0
+medlineplus:284,Herniated Disk,https://medlineplus.gov/herniateddisk.html,c8500dd2edbea6d1e979ec485019cfd366ac0834e05359a93730de5d35e136ef,812,1.0,1,1,0,0,1,131,131,131,812,0
+medlineplus:285,Heroin,https://medlineplus.gov/heroin.html,c953db9ab54563c7bd135e8fe8da2401e0124ab7b2e961b0e711d86fd41ba4dc,3979,1.0,5,5,0,0,5,90,179,154.4,1126,4
+medlineplus:286,Herpes Simplex,https://medlineplus.gov/herpessimplex.html,1cf5c19cd0f6a776361f0c81672ae61006f4447407e975bd69781a1e85ea1bee,1032,1.0,1,1,0,0,1,180,180,180,1032,0
+medlineplus:287,Hip Injuries and Disorders,https://medlineplus.gov/hipinjuriesanddisorders.html,1f9fe4f5718f1788891fa3bf84d1795574fbf886e5f499351f6126c9aaa1d0fd,1168,1.0,2,2,0,0,2,64,175,119.5,961,1
+medlineplus:289,Hives,https://medlineplus.gov/hives.html,aa732ab1e8468b2576a249cfb5fd3b20abb298b48ea6b6e56027a1d0b958c1b8,589,1.0,1,1,0,0,1,106,106,106,589,0
+medlineplus:29,Digestive Diseases,https://medlineplus.gov/digestivediseases.html,229807dbfbd043a32d331770b84e5a56e8d6a82f39b03944e173f99588901340,791,1.0,1,1,0,0,1,133,133,133,791,0
+medlineplus:291,Hypothermia,https://medlineplus.gov/hypothermia.html,f234c8213640b77c6cb6e48f05f2498d039ca7e5134575c833a5b4ff6e48ecfb,833,1.0,1,1,0,0,1,148,148,148,833,0
+medlineplus:292,Hysterectomy,https://medlineplus.gov/hysterectomy.html,0fe8ac643e1b00a9fe38fa088ee804ec94eba83a685cdcaace7b62749986b0eb,3928,1.0,5,5,0,0,5,60,180,150,1141,4
+medlineplus:294,Vaccines,https://medlineplus.gov/vaccines.html,be5704b12b318ecae9d1dc76bd38c691ae8161d094fc5c3149cc2fba36eebed2,3966,1.0,5,5,0,0,5,65,177,148.4,1072,4
+medlineplus:295,Immune System and Disorders,https://medlineplus.gov/immunesystemanddisorders.html,e16895343ccc9f394db46b2e6dca047b4ffd8998e84c3fd2bf0b4354f96923f0,3719,1.0,5,5,0,0,5,29,180,144.6,1092,4
+medlineplus:298,Infectious Mononucleosis,https://medlineplus.gov/infectiousmononucleosis.html,18fa793418b640e3aaf172a2b5f6e8f9a8b6f4a8ccff66c406944c6dad2f367f,3928,1.0,5,5,0,0,5,71,180,151.6,1044,4
+medlineplus:3,Breast Cancer,https://medlineplus.gov/breastcancer.html,f33e6d11547aaa3ce5418de66cb76c0c808a53c963e14d227c3f396ae1e4d58b,6305,1.0,8,8,0,0,8,79,180,162.38,1076,7
+medlineplus:30,Drug Use and Addiction,https://medlineplus.gov/druguseandaddiction.html,63fc512a1f9b6b861175eda8fd426e66f8364bc84b72b4e0805493a00dbfb6a2,5510,1.0,6,6,0,0,6,169,179,176,1119,5
+medlineplus:301,Kidney Cancer,https://medlineplus.gov/kidneycancer.html,7042afd228ed0fa6511ea8b06a694da2e7527f22c90676bd7cdd8855bd142ef5,1157,1.0,2,2,0,0,2,57,173,115,1012,1
+medlineplus:3012,Exercise for Children,https://medlineplus.gov/exerciseforchildren.html,5803c9418695a8de5895ddc1a5a8009c651df483203d1e9b61a2000b168d8442,744,1.0,1,1,0,0,1,129,129,129,744,0
+medlineplus:3015,Botox,https://medlineplus.gov/botox.html,c9657d172788e4d9807941fdad3333aadd2cd95dd382f466b0630b8b546ad721,1022,1.0,1,1,0,0,1,157,157,157,1022,0
+medlineplus:3017,Syphilis,https://medlineplus.gov/syphilis.html,6c7b1f8305774dd04dbb5818d34f0a8a9f72a6af30cd4a762cc97be2fe93bacc,1219,1.0,2,2,0,0,2,67,172,119.5,1012,1
+medlineplus:3019,Gonorrhea,https://medlineplus.gov/gonorrhea.html,7bcf95942ebf6168cac98e17493efa934fdf61176adff94f1c9f9a5a1146fe5c,1294,1.0,2,2,0,0,2,69,167,118,1087,1
+medlineplus:302,Kidney Failure,https://medlineplus.gov/kidneyfailure.html,e812aa57cf94bf435aadd31d97a55dd0901522ff1f0dad07a0c38b0bda5add5b,903,1.0,1,1,0,0,1,150,150,150,903,0
+medlineplus:3022,Brain Malformations,https://medlineplus.gov/brainmalformations.html,4faf893278ca2bb7986a0c5d47a5d86813c9cd482f7074461275ecd25884a490,936,1.0,1,1,0,0,1,145,145,145,936,0
+medlineplus:3038,Ostomy,https://medlineplus.gov/ostomy.html,d09a57e2e3ebd80731eccdbfaa039109962c043bcc77b86a588b911f2ee7902a,861,1.0,1,1,0,0,1,154,154,154,861,0
+medlineplus:304,Knee Injuries and Disorders,https://medlineplus.gov/kneeinjuriesanddisorders.html,61a312597bb6de06f08da23f709615b2de7b9b6090b95874907658768cdb3dbf,1029,1.0,1,1,0,0,1,169,169,169,1029,0
+medlineplus:3040,Infection Control,https://medlineplus.gov/infectioncontrol.html,3ae7e9356951903ea1d30e2767359bf9d63646066a1207f0937ef6c56e6912ac,730,1.0,1,1,0,0,1,119,119,119,730,0
+medlineplus:3044,Pelvic Inflammatory Disease,https://medlineplus.gov/pelvicinflammatorydisease.html,5d215bf4518fd69e345a5ac1359f8627195fe8a643a749a0ddeaf3c88c78f829,3388,1.0,4,4,0,0,4,150,177,167.75,1022,3
+medlineplus:3046,Diabetes Insipidus,https://medlineplus.gov/diabetesinsipidus.html,7068e242f04d96da541f89bd75ad7f26cfdc8ccc0d4c5ae87ab9a5c6a7a1df5c,731,1.0,1,1,0,0,1,123,123,123,731,0
+medlineplus:3048,Diabetic Diet,https://medlineplus.gov/diabeticdiet.html,d18f615ecf483f9825a4ee1efb2fb1244c707578f7de6d8f3430e1dbc460daba,4311,1.0,6,6,0,0,6,54,180,154,1008,5
+medlineplus:305,Childbirth,https://medlineplus.gov/childbirth.html,83004bb91dc89df2bf97d1c139877a9a33d2a025e2606717ede323fed46d2100,2817,1.0,3,3,0,0,3,166,177,171.33,1058,2
+medlineplus:3052,Dislocations,https://medlineplus.gov/dislocations.html,b26afa2bf6a9b36437de9007302dcb17ae09f58cb5dab5c977910d32eabf8af4,904,1.0,1,1,0,0,1,150,150,150,904,0
+medlineplus:3054,Fistulas,https://medlineplus.gov/fistulas.html,221f012f90095054543ca73c98d07b55fba6297dc5d3b1d8a5ca708039993923,673,1.0,1,1,0,0,1,115,115,115,673,0
+medlineplus:3056,Gastroenteritis,https://medlineplus.gov/gastroenteritis.html,51a80447e9062f6f68c67743c69d4da1426a808fbe79a2958b6265d06596fd8c,4129,1.0,5,5,0,0,5,115,179,158.8,1157,4
+medlineplus:3059,Dietary Fiber,https://medlineplus.gov/dietaryfiber.html,19f140303cc6130f5730067c9d85a1ae97c347c10d33880d08d14e2cdfa2ef7e,669,1.0,1,1,0,0,1,114,114,114,669,0
+medlineplus:306,Learning Disabilities,https://medlineplus.gov/learningdisabilities.html,6009c492b95a8f9d409b5efa4843d35f996ee9dcd21c9a67f73645e4fa604cd0,2576,1.0,3,3,0,0,3,105,178,149,1123,2
+medlineplus:3061,Abdominal Pain,https://medlineplus.gov/abdominalpain.html,e77ffbe10e8143c394953ef1c4a41eef6171d682b846a9b8a0dff6cac048f2d8,768,1.0,1,1,0,0,1,141,141,141,768,0
+medlineplus:3063,Abscess,https://medlineplus.gov/abscess.html,13f2c90814eeae4d5c19b7d24756026f87baa8a2e07fe421ffd18c4ce6212e01,697,1.0,1,1,0,0,1,116,116,116,697,0
+medlineplus:3065,Pinworms,https://medlineplus.gov/pinworms.html,b38dc099bfe94d154169d1e5eed59fe5d8cf04c1f2770b5c42ce0ee703d97971,1382,1.0,2,2,0,0,2,91,173,132,1022,1
+medlineplus:3067,Itching,https://medlineplus.gov/itching.html,69d73abe86b5eaa7efce32bc467b368cc99871f1e4aae095b0ba18582f0020b6,1451,1.0,2,2,0,0,2,92,173,132.5,1066,1
+medlineplus:3069,Tooth Disorders,https://medlineplus.gov/toothdisorders.html,5164cceb7f4e54670c6156c58f1930503e6dcd70e20a021a24622f9fbbfe6454,2433,1.0,3,3,0,0,3,128,174,158,1033,2
+medlineplus:3071,Acupuncture,https://medlineplus.gov/acupuncture.html,563259d6f4097f52d9d5baedd268372a9eefb3d5f70fb19ff28c51c05a8f02ff,671,1.0,1,1,0,0,1,102,102,102,671,0
+medlineplus:3073,Talking With Your Doctor,https://medlineplus.gov/talkingwithyourdoctor.html,43001d39e512adde9f35980dc14dd6dccd0cc1f38095036de63d53a1b0804969,1828,1.0,2,2,0,0,2,171,174,172.5,971,1
+medlineplus:3075,Wilms Tumor,https://medlineplus.gov/wilmstumor.html,e0815ac73db42ee927aca8c29490e0cca69b3378d57b8660cdb8ba8d4aabe311,720,1.0,1,1,0,0,1,121,121,121,720,0
+medlineplus:3077,Breathing Problems,https://medlineplus.gov/breathingproblems.html,fdf791f49ada87221fb5d42dcf9b9d180b5a92605f27ccc2d26fd12b97751747,741,1.0,1,1,0,0,1,132,132,132,741,0
+medlineplus:3083,Child Nutrition,https://medlineplus.gov/childnutrition.html,4ada267c5b91123e27ffd57dca1cec53ac9640e1b9d68624c6558da6e40eed03,758,1.0,1,1,0,0,1,128,128,128,758,0
+medlineplus:309,Liver Cancer,https://medlineplus.gov/livercancer.html,192966ac98828ad4e0b145279ce6f6ce6faaf1443fd3b2e913cc3e1ee2b6b71e,841,1.0,1,1,0,0,1,138,138,138,841,0
+medlineplus:3091,Prenatal Testing,https://medlineplus.gov/prenataltesting.html,5eb371b2bde126510be865650ed3c6eeec8d7e895faddec296be5fc5bff8ab68,2005,1.0,3,3,0,0,3,49,180,134.33,1057,2
+medlineplus:31,Medicines,https://medlineplus.gov/medicines.html,2f22ebd3dcd6a294db05b972a5e57fead1e901b6b180c4bdcdc40fa28cb25de4,1035,1.0,2,2,0,0,2,52,160,106,911,1
+medlineplus:310,Liver Diseases,https://medlineplus.gov/liverdiseases.html,3a46fae3dbd27d8c6e81e429b0ca7004ed03aad958ae303b7cf253734b59175d,793,1.0,1,1,0,0,1,131,131,131,793,0
+medlineplus:3101,Respiratory Syncytial Virus Infections,https://medlineplus.gov/respiratorysyncytialvirusinfections.html,2f529e7ad7e8c2f06d2ce91b2321dedd582b2c3189d39c629325796b776c6195,4948,1.0,6,6,0,0,6,140,174,166.17,1078,5
+medlineplus:3104,Dengue,https://medlineplus.gov/dengue.html,0b784fe6f14d330d8c3ebbf848a4c3f546a37ad6dfa000ca45898340c37a8f1c,2891,1.0,4,4,0,0,4,72,180,148.5,1009,3
+medlineplus:3106,Motion Sickness,https://medlineplus.gov/motionsickness.html,c0398c36e6659875388b986a7d81f30760ae5b65492945cbd8989e56eb4c53af,979,1.0,1,1,0,0,1,176,176,176,979,0
+medlineplus:311,Liver Transplantation,https://medlineplus.gov/livertransplantation.html,5bd67882717a57328f6159da5d86df04f4a42fb2b50bea6bb52e2af2107ca7d8,1030,1.0,1,1,0,0,1,180,180,180,1030,0
+medlineplus:3115,Hemophilia,https://medlineplus.gov/hemophilia.html,d842bb019e00aaa4fc9e8eee0cdba49cf53e6caf445cdbeb8a4e221f6dc741b8,5566,1.0,7,7,0,0,7,83,177,159.14,1041,6
+medlineplus:3117,Genetic Brain Disorders,https://medlineplus.gov/geneticbraindisorders.html,99dce8734723512e6a3e3fbc76a3ef447986c7966b73506b070b7f85fb3b9ad7,974,1.0,1,1,0,0,1,156,156,156,974,0
+medlineplus:312,Lung Transplantation,https://medlineplus.gov/lungtransplantation.html,16a1f6a2f6589a07f6818b2c2516791f59ed7eee708fbca3a8f87b4b9100cd10,748,1.0,1,1,0,0,1,120,120,120,748,0
+medlineplus:313,Macular Degeneration,https://medlineplus.gov/maculardegeneration.html,e113e973033cc001addab1eac438af034056fc478e001991f4f7338a07464c75,3518,1.0,5,5,0,0,5,41,177,148.4,1055,4
+medlineplus:3134,Colonic Polyps,https://medlineplus.gov/colonicpolyps.html,a298a8ee1ce072d49d79b818d58e3c02ea400e617f14a112d2a17825a8dd74cb,3661,1.0,5,5,0,0,5,53,176,146.2,1047,4
+medlineplus:3136,Assistive Devices,https://medlineplus.gov/assistivedevices.html,30f62bb3c52f2e299131c7ca4414d81a486e28391de5a2391644d1dbfc1d5947,1260,1.0,2,2,0,0,2,70,180,125,1050,1
+medlineplus:3140,Seasonal Affective Disorder,https://medlineplus.gov/seasonalaffectivedisorder.html,d5b0a9595151c6eb8b7f8a8a3cb30456b942d0d9e8b5f43b9399082ced0aabe0,1499,1.0,2,2,0,0,2,97,179,138,1026,1
+medlineplus:315,Malaria,https://medlineplus.gov/malaria.html,a1d79f3506ad9669988c57bfbc227f460962f4be844bbb1313f4fca835d3560e,992,1.0,1,1,0,0,1,168,168,168,992,0
+medlineplus:3154,Infections and Pregnancy,https://medlineplus.gov/infectionsandpregnancy.html,8662d11847681d35d2bdf4f6543ec532987918b22c5e62554c16d8f68b61d5dd,2079,1.0,3,3,0,0,3,50,180,132,1126,2
+medlineplus:3157,Migraine,https://medlineplus.gov/migraine.html,2d050be0f8643d59d18d84727ad8a0cdccdbb6345f9a5572bf1aad256884f87c,5191,1.0,6,6,0,0,6,126,180,165.83,1098,5
+medlineplus:3159,Cesarean Delivery,https://medlineplus.gov/cesareandelivery.html,21fea8bf94c71c88a117f23d479c30bb2bc6475a9dee111f1819df4f5c9ea43b,2537,1.0,3,3,0,0,3,143,179,166,1019,2
+medlineplus:3162,Child Mental Health,https://medlineplus.gov/childmentalhealth.html,b0f4419e6664790afa333932a9ad885a683d091b4abae672451f645e14df55eb,1190,1.0,2,2,0,0,2,63,165,114,948,1
+medlineplus:3167,Angioplasty,https://medlineplus.gov/angioplasty.html,ba48cbb9ee841441f24aa69d70d9202165f7d48dde0c37e5e25c03f0c1e9c53e,3174,1.0,4,4,0,0,4,115,176,157.25,1106,3
+medlineplus:317,Cannabis,https://medlineplus.gov/cannabis.html,41b75095b73eda68c9b0ffcbdb96cd1aee825afd2f4717ae725bda024abbdb61,4008,1.0,5,5,0,0,5,53,180,150.8,1085,4
+medlineplus:3172,Water Pollution,https://medlineplus.gov/waterpollution.html,a8d8413f8bb8eaffa3aba4930ef77f5a3372f7c287be379b46d7154427d2d578,1168,1.0,2,2,0,0,2,40,178,109,1096,1
+medlineplus:3174,Chemical Emergencies,https://medlineplus.gov/chemicalemergencies.html,1f6c5bd1e2e3ffa56a9e839bb91bacee170bc44db504dcc9e99d08fff086744e,899,1.0,1,1,0,0,1,149,149,149,899,0
+medlineplus:3176,Evaluating Health Information,https://medlineplus.gov/evaluatinghealthinformation.html,77802810562076c81a56cbae8ed0be8071448ed425b21e13980e29a94801edf3,4886,1.0,6,6,0,0,6,98,179,162.83,1079,5
+medlineplus:318,Measles,https://medlineplus.gov/measles.html,4a64bd63431c538cba7949fe6ae649b1c1cf331ce73897b4860c2085617da5c9,597,1.0,1,1,0,0,1,99,99,99,597,0
+medlineplus:3186,Financial Assistance,https://medlineplus.gov/financialassistance.html,8bcfaf608959bc4008f53fb5844c454c4e08754b907d48ba0a5ce06df2b25d17,448,1.0,1,1,0,0,1,72,72,72,448,0
+medlineplus:3192,Cancer Alternative Therapies,https://medlineplus.gov/canceralternativetherapies.html,07ecb6302046120ffd904901fa6d5c7724f4d435d3759e973d335e40ea81bd4f,1638,1.0,2,2,0,0,2,111,169,140,1078,1
+medlineplus:3195,Scars,https://medlineplus.gov/scars.html,c1375c50d965fad2bd535de3f8f5456df8941455375fdff0b23c1164fb532a72,745,1.0,1,1,0,0,1,133,133,133,745,0
+medlineplus:32,Fibromyalgia,https://medlineplus.gov/fibromyalgia.html,18a30104a2b38648218dfe7b3f1821b8c74f10a6f025074d5ca2b4827e1a584b,4293,1.0,5,5,0,0,5,108,178,161.4,1153,4
+medlineplus:321,Melanoma,https://medlineplus.gov/melanoma.html,4e38ee7bd49aa73908eb029a9ad3cad6b42384e13211eeeea1b271fd322a21b8,992,1.0,1,1,0,0,1,174,174,174,992,0
+medlineplus:3210,Sepsis,https://medlineplus.gov/sepsis.html,53a29b0a5adf5d22c18434de93650380a4c731fc64946f75f3b2113352789f24,3048,1.0,4,4,0,0,4,90,172,148.75,1067,3
+medlineplus:3215,Rotavirus Infections,https://medlineplus.gov/rotavirusinfections.html,cae7b062369e6dab8a51a013bc5109f1ec791fa3f14a90bb167f0a6faadeab31,821,1.0,1,1,0,0,1,134,134,134,821,0
+medlineplus:3217,Hantavirus Infections,https://medlineplus.gov/hantavirusinfections.html,177024adb5c359dec4b58450fde7678a1576e9ed5ebf082eaa85dc1cfe7f824b,1192,1.0,2,2,0,0,2,45,179,112,1060,1
+medlineplus:322,Men's Health,https://medlineplus.gov/menshealth.html,29a462d260719f72abcd5cc5cc4ec5ac40e57354d109cc1e676881bd283a18bf,1668,1.0,2,2,0,0,2,128,179,153.5,1102,1
+medlineplus:3229,Mpox,https://medlineplus.gov/mpox.html,822e5a91c6bf7e4fa2c865ba7418477a6c00251f834f8435a9d80fdbbea3212f,5864,1.0,7,7,0,0,7,162,178,172.57,1026,6
+medlineplus:324,Meningitis,https://medlineplus.gov/meningitis.html,8a7f7e3ccab5148221e45dcd6a867b1327b4bcfc8970379e358c6f9655e082c0,1315,1.0,2,2,0,0,2,71,173,122,1065,1
+medlineplus:325,Menstruation,https://medlineplus.gov/menstruation.html,cadb86db4295672ac66e750d712c690398062cfe736f2002e40be93314b94858,2679,1.0,3,3,0,0,3,140,180,163,1158,2
+medlineplus:33,Genetic Disorders,https://medlineplus.gov/geneticdisorders.html,2dfbccbe62c7f24b3959a222945acb55003da491a03f804c34ed5b0fb66088eb,3030,1.0,4,4,0,0,4,51,178,145.25,1112,3
+medlineplus:330,Head and Neck Cancer,https://medlineplus.gov/headandneckcancer.html,9d5936ece9e2c278660623c1fd47382178c631f003385b6336fd9028c20d5b8b,3126,1.0,4,4,0,0,4,120,174,159.25,967,3
+medlineplus:3302,Weight Loss Surgery,https://medlineplus.gov/weightlosssurgery.html,3457aae048b3d025ae3d2be13f46ca647cdc3a56ca13e91914240a8ad11c453b,767,1.0,1,1,0,0,1,130,130,130,767,0
+medlineplus:331,Oral Cancer,https://medlineplus.gov/oralcancer.html,df0ce0f55bee511e8aad911154def24ead929a2f13242f2ef46ab5094df50c36,2115,1.0,3,3,0,0,3,114,174,151.67,903,2
+medlineplus:332,Multiple Myeloma,https://medlineplus.gov/multiplemyeloma.html,dfc775fb44caf88759b1e7490be6476ee5901a4ee669b88800e1fe8dd3c66913,1130,1.0,2,2,0,0,2,49,167,108,985,1
+medlineplus:334,Mumps,https://medlineplus.gov/mumps.html,583fbccae2acf457fbfd6fe4ab434de12cd466f4235eb173a4ddc18a0372f321,692,1.0,1,1,0,0,1,122,122,122,692,0
+medlineplus:335,Muscular Dystrophy,https://medlineplus.gov/musculardystrophy.html,29b5fd9ee728c7b091899b893a6072cbb0500c5d2cefe1e89aa3c1060bfb4293,3534,1.0,4,4,0,0,4,152,178,168.5,1029,3
+medlineplus:336,Myasthenia Gravis,https://medlineplus.gov/myastheniagravis.html,0bdcd0851c98ff2e9d99b7425af66f952f71c33eb919dfd7d88c311fe2444acd,5068,1.0,6,6,0,0,6,79,180,160.5,1216,5
+medlineplus:339,Neck Injuries and Disorders,https://medlineplus.gov/neckinjuriesanddisorders.html,2c4cc9f79c28e65ca4f61f7869df0303cfb02692501db49e2a3baf31184ef276,771,1.0,1,1,0,0,1,129,129,129,771,0
+medlineplus:3397,Ergonomics,https://medlineplus.gov/ergonomics.html,1b36a661c0665344f0ba19d2a8806fea1dacce81361358db4ce3df0da2dc97bb,845,1.0,1,1,0,0,1,152,152,152,845,0
+medlineplus:340,Neural Tube Defects,https://medlineplus.gov/neuraltubedefects.html,d9e21eb83d6c7b9d5b21c23f4b4ea45f4a032232ec563d51f10da1bb13956574,1360,1.0,2,2,0,0,2,80,177,128.5,1070,1
+medlineplus:341,Neurologic Diseases,https://medlineplus.gov/neurologicdiseases.html,12574f2f93677cd7d87707a9e2a2de517fcd6af9e8bfef743e46bb74e601db39,876,1.0,1,1,0,0,1,143,143,143,876,0
+medlineplus:3447,Pacemakers and Implantable Defibrillators,https://medlineplus.gov/pacemakersandimplantabledefibrillators.html,7b5470697aec2b6f62377f5b8d6a4e18d44b182d2fda6a8fa21bfc214239e3e1,1365,1.0,2,2,0,0,2,87,175,131,1075,1
+medlineplus:347,Occupational Health,https://medlineplus.gov/occupationalhealth.html,6adb10a2f8af8eb2223fbff7f997051a91ef79afc89995c3bdc7f361580b08b6,629,1.0,1,1,0,0,1,104,104,104,629,0
+medlineplus:348,Ovarian Cancer,https://medlineplus.gov/ovariancancer.html,050d3fe4cb32dacbb35fa6a4e21f62d1da846c7a8a081397d9bcad77e5217537,3995,1.0,5,5,0,0,5,88,179,157.8,1065,4
+medlineplus:349,Ovarian Cysts,https://medlineplus.gov/ovariancysts.html,1a8514ff28750310b4fcc57d64a7d5590b885a1fd52b3c5069efb9877c29184b,1245,1.0,2,2,0,0,2,75,180,127.5,998,1
+medlineplus:35,Mental Health,https://medlineplus.gov/mentalhealth.html,e3cd7d5a9b703be4163b5ebf2dccb675185f6bd7f5d51ede144e5aba67b6ac07,3378,1.0,4,4,0,0,4,137,178,160.25,1072,3
+medlineplus:351,Pain,https://medlineplus.gov/pain.html,95175cff95d2f5d4dc8e10913075056116705aeb271f5165e30285f28aa5d32a,3781,1.0,5,5,0,0,5,77,179,156.6,1043,4
+medlineplus:352,Pancreas Transplantation,https://medlineplus.gov/pancreastransplantation.html,57748e3b094772816443c5b6e16e0fc38fc1633755e14732f3ced110f2b41755,754,1.0,1,1,0,0,1,132,132,132,754,0
+medlineplus:3528,Metabolic Syndrome,https://medlineplus.gov/metabolicsyndrome.html,9bfc741f67efbb213a74c2b7f0aefe871ea5f0aa48d04bc2299c4f0649ac350a,4042,1.0,5,5,0,0,5,69,180,155,1114,4
+medlineplus:3536,Homelessness and Health,https://medlineplus.gov/homelessnessandhealth.html,34263f128659aa09d6f87ee01bdb829bae870ecc22f48b8c5d334804023c8aed,1692,1.0,2,2,0,0,2,128,156,142,1020,1
+medlineplus:3538,Dietary Supplements,https://medlineplus.gov/dietarysupplements.html,247de18f0ab1f41c207e25006ab986afc3d71dde7496f72dd2fd3b7b2d946dd4,843,1.0,1,1,0,0,1,139,139,139,843,0
+medlineplus:356,Parathyroid Disorders,https://medlineplus.gov/parathyroiddisorders.html,0b9d8ab321e8c639aa609a376d13681226028cb9b4f7229caf5df7cf49f588be,1024,1.0,1,1,0,0,1,158,158,158,1024,0
+medlineplus:357,Peptic Ulcer,https://medlineplus.gov/pepticulcer.html,179c337f6f1dbba4b9d97fb13ef50e1e4e0439d1d77493c0e304147fc52dc0f9,1241,1.0,2,2,0,0,2,71,167,119,946,1
+medlineplus:3577,Male Breast Cancer,https://medlineplus.gov/malebreastcancer.html,d7edea9c99f5b5efca2f62366f5b2727098b5717237e79c038df037f4d4fc9b6,741,1.0,1,1,0,0,1,119,119,119,741,0
+medlineplus:3583,Dentures,https://medlineplus.gov/dentures.html,87052d56c36f92f1b416262fd66c3e801e44bc2bb617580f62cf5b413e6bec36,1158,1.0,2,2,0,0,2,60,173,116.5,975,1
+medlineplus:3585,Benign Tumors,https://medlineplus.gov/benigntumors.html,8f6880c0f826273694d22628863cd08af257ad43e6e47b7b89f7fbbc1e1d4125,782,1.0,1,1,0,0,1,137,137,137,782,0
+medlineplus:3593,Dietary Fats,https://medlineplus.gov/dietaryfats.html,dd16fd9c372ec2ec6121e3ccb25e76a92c8ab7fba2c0907f90ed2cb1a6ab648f,1422,1.0,2,2,0,0,2,95,178,136.5,1056,1
+medlineplus:36,Nutrition,https://medlineplus.gov/nutrition.html,60f1f238b9d9fdb93aa37fb9880c229c2f1930a26518c4b7b7817a08a97a6010,2776,1.0,3,3,0,0,3,168,172,169.67,1080,2
+medlineplus:360,Phobias,https://medlineplus.gov/phobias.html,87725bffd1ef561518ad7316300897337363c22c26ef1d6af8b645a97bf828cc,966,1.0,1,1,0,0,1,158,158,158,966,0
+medlineplus:3609,Progressive Supranuclear Palsy,https://medlineplus.gov/progressivesupranuclearpalsy.html,215996f90c57d71d391f33de60c49ded21dccaa240215978f2ac615587d33d72,2544,1.0,3,3,0,0,3,116,180,158,1138,2
+medlineplus:3612,School Health,https://medlineplus.gov/schoolhealth.html,5a4103e4c442d4fa68912a1a8e9cd3bd66d68ba54251b94fb17b9cf5c4a097db,617,1.0,1,1,0,0,1,97,97,97,617,0
+medlineplus:3614,Orthodontia,https://medlineplus.gov/orthodontia.html,e61ac0ad5edd7029f036456a598c58a57b0f33d1423d70f6b9ad8ea7eca403e9,698,1.0,1,1,0,0,1,115,115,115,698,0
+medlineplus:362,Pituitary Disorders,https://medlineplus.gov/pituitarydisorders.html,9ee6ab07c72171abf3e52fc1b173d2a6bc100119460594c24fa32bc36914fff6,376,1.0,1,1,0,0,1,66,66,66,376,0
+medlineplus:3623,Emphysema,https://medlineplus.gov/emphysema.html,80a68f5f4fd37eaabc2a5f70964883cb864b45a4a42ff8c5c2cadd43dde9ce84,5670,1.0,7,7,0,0,7,47,179,155.57,1094,6
+medlineplus:3629,Stuttering,https://medlineplus.gov/stuttering.html,84f6ac24d088fc661b39dbbb37861de928468f741e77a6a9cfa74698fdb5cb8c,4364,1.0,5,5,0,0,5,145,180,167.2,1064,4
+medlineplus:363,Pneumonia,https://medlineplus.gov/pneumonia.html,04676cf9db1b8545dd4f8b50c5e691b7dfb6fae1f0d86d553766cfa7115804f0,5796,1.0,7,7,0,0,7,107,177,164.43,1070,6
+medlineplus:3634,Pulmonary Hypertension,https://medlineplus.gov/pulmonaryhypertension.html,f10d2a43fc24c75234448cfd3c884957ceeca8eb8a6b54e66aab32535714b3fa,4863,1.0,6,6,0,0,6,48,180,155.5,1176,5
+medlineplus:3637,Teen Mental Health,https://medlineplus.gov/teenmentalhealth.html,5d24699b0cbb4f56d5f654844131ed8986c9b43a3cc2950089f112a776724ce8,899,1.0,1,1,0,0,1,159,159,159,899,0
+medlineplus:3639,CPR,https://medlineplus.gov/cpr.html,51d649154e617612301cc1eefd132a54a98cf4b1e609fc202fbc07fff278c584,3095,1.0,4,4,0,0,4,96,179,153.75,1049,3
+medlineplus:364,Poisoning,https://medlineplus.gov/poisoning.html,9185d94c1bfacc63ff4f3c9715a064f65a02c76ecf0de149c8f4de7c5851447f,901,1.0,1,1,0,0,1,150,150,150,901,0
+medlineplus:3644,Occupational Health for Health Care Providers,https://medlineplus.gov/occupationalhealthforhealthcareproviders.html,1692ab9cc98a65621f6b10a41832135e65441e55fad2177b3b107c7593f64130,470,1.0,1,1,0,0,1,72,72,72,470,0
+medlineplus:3646,Blood Disorders,https://medlineplus.gov/blooddisorders.html,dcd515c59244d1e1952d352f71a5556ed5ed1fb3b8184ecce20386fdc39c8a86,888,1.0,1,1,0,0,1,152,152,152,888,0
+medlineplus:3648,Toe Injuries and Disorders,https://medlineplus.gov/toeinjuriesanddisorders.html,2fa31eb28a2abc5bcc9ac3a7813464da856da045a5a694d88cd84a8978ee6fc5,713,1.0,1,1,0,0,1,119,119,119,713,0
+medlineplus:365,Polio and Post-Polio Syndrome,https://medlineplus.gov/polioandpostpoliosyndrome.html,607f0da9308da6ffe06efe205cfbcd8b59330332afc336d12e81ebf058cf7452,5592,1.0,7,7,0,0,7,103,180,165.29,1030,6
+medlineplus:3650,Heel Injuries and Disorders,https://medlineplus.gov/heelinjuriesanddisorders.html,cedaf918a24ff14f69c303ab33380e7cec22565eed32191c0790d70ac830b4be,703,1.0,1,1,0,0,1,116,116,116,703,0
+medlineplus:3652,Intestinal Cancer,https://medlineplus.gov/intestinalcancer.html,754dd7cab277549cdd5269af72a61d678bc623ba7e975aa53c7a3c129435fe36,720,1.0,1,1,0,0,1,118,118,118,720,0
+medlineplus:3660,Chagas Disease,https://medlineplus.gov/chagasdisease.html,578784b2f07e778c6f894863f48ab054d3d588edb6162caab17bd1d8f672c8a7,2866,1.0,4,4,0,0,4,43,180,144.5,1052,3
+medlineplus:3666,Sodium,https://medlineplus.gov/sodium.html,bf234dd19e8abdca51a292754889acd9865c7cf8eed4390bbedc93d5b794e5c8,1053,1.0,2,2,0,0,2,41,171,106,931,1
+medlineplus:3668,Dietary Proteins,https://medlineplus.gov/dietaryproteins.html,ef82f940a8b00e3e1062e0d5367ab857e69ebbf508ce41b427b146a875ce4cd1,801,1.0,1,1,0,0,1,143,143,143,801,0
+medlineplus:367,Post-Traumatic Stress Disorder,https://medlineplus.gov/posttraumaticstressdisorder.html,607769e53c987127ff3867ae85b2f575b52939570a4499e26416c41486017551,5389,1.0,7,7,0,0,7,48,179,152.71,1055,6
+medlineplus:3670,Carbohydrates,https://medlineplus.gov/carbohydrates.html,1aad5743767c8a62ced64612cce33e0b204609960263a41f9d5c1190398bbc20,4433,1.0,6,6,0,0,6,63,180,155.17,1088,5
+medlineplus:368,Pregnancy,https://medlineplus.gov/pregnancy.html,8cee2fa1a76534c8424d5423489ec09dd1b21f3a7d80cace140aab202315f206,1691,1.0,2,2,0,0,2,145,174,159.5,1021,1
+medlineplus:3684,Primary Ovarian Insufficiency,https://medlineplus.gov/primaryovarianinsufficiency.html,36aa9fef9fc391e45ba97f96843cf972148585323cec19cfde0713c997361262,5743,1.0,7,7,0,0,7,63,178,157.86,1111,6
+medlineplus:3690,Fragile X Syndrome,https://medlineplus.gov/fragilexsyndrome.html,e7a103d77467f2ac49309858415189568186ee1eeded371790a1916b73fba752,957,1.0,1,1,0,0,1,154,154,154,957,0
+medlineplus:3693,Hearing Problems in Children,https://medlineplus.gov/hearingproblemsinchildren.html,a6b15b0fc3cb9437eb453d57c52c35d3c7da887bc3ca6284913e7cd39d7d06f8,828,1.0,1,1,0,0,1,137,137,137,828,0
+medlineplus:3698,Rural Health Concerns,https://medlineplus.gov/ruralhealthconcerns.html,24d0c398fa14d36f74c5e283ee3a11ac57ddefa807b3534ba13967119148bf08,1649,1.0,2,2,0,0,2,130,179,154.5,1017,1
+medlineplus:37,Osteoporosis,https://medlineplus.gov/osteoporosis.html,f523e5ca80e692ee2832a082632262bd25b27e92945ff6fe2389f92f72bee9b9,4969,1.0,6,6,0,0,6,109,178,162.67,1114,5
+medlineplus:371,Pressure Sores,https://medlineplus.gov/pressuresores.html,76f6f8b395b3e195fe77a2a1abf5ae59ff502d4c8398e6c91ece7cd7d086d3b2,684,1.0,1,1,0,0,1,120,120,120,684,0
+medlineplus:373,Psoriasis,https://medlineplus.gov/psoriasis.html,7193f286d68c820f4f389cdb1326251eae8eacf7dbe0259a8375ccc24e4dfb9a,1097,1.0,2,2,0,0,2,43,176,109.5,1023,1
+medlineplus:3738,Global Health,https://medlineplus.gov/globalhealth.html,61856bd4ed47d6c33e8b7c4af188a5af97e24137b3313f98ca8876bde602f6fb,919,1.0,1,1,0,0,1,143,143,143,919,0
+medlineplus:3748,Leishmaniasis,https://medlineplus.gov/leishmaniasis.html,68286cb266f9cba85b04b96ae7be2bd5a4c4947076f6aed4a008e93a1ce6edd0,1132,1.0,2,2,0,0,2,38,177,107.5,1043,1
+medlineplus:3750,Infant and Newborn Nutrition,https://medlineplus.gov/infantandnewbornnutrition.html,2a5f310ac19346af865ff10acaa5eb065b63bb4730bbf52693a5912306f9437a,2059,1.0,3,3,0,0,3,82,171,140.67,940,2
+medlineplus:3752,Mastectomy,https://medlineplus.gov/mastectomy.html,a071cdebcdd1b643a39b113fcd5de1f6db129d31da6422d617ea6fd5faf48f63,2067,1.0,3,3,0,0,3,68,180,137,1057,2
+medlineplus:3754,Cardiomyopathy,https://medlineplus.gov/cardiomyopathy.html,4ae2f9806bed89cb8186e3003e8c359bec1fd1e542cf5affb2d9eb9a3091e8f8,870,1.0,1,1,0,0,1,134,134,134,870,0
+medlineplus:3756,Food Labeling,https://medlineplus.gov/foodlabeling.html,fb16fbc837dd5a193f96702ef4c800c7f83ceb1baaecb3dfe48ccd6a39a0fc35,1576,1.0,2,2,0,0,2,140,169,154.5,917,1
+medlineplus:377,Pulmonary Embolism,https://medlineplus.gov/pulmonaryembolism.html,6a043401addff5f8a8912c8a75f2bca17de24eadbb4e840ee5d0e83de2096b33,4575,1.0,6,6,0,0,6,38,180,151.17,1058,5
+medlineplus:3775,Skin Aging,https://medlineplus.gov/skinaging.html,aec80634920bfaa0b7027fcaa3137e86af97762238a9f074520d5b551b5d8c49,832,1.0,1,1,0,0,1,140,140,140,832,0
+medlineplus:378,Pulmonary Fibrosis,https://medlineplus.gov/pulmonaryfibrosis.html,03d704ee96570269db087e84dc25a95ac4fbaae18c72c3b0d1b618ca39a512c9,1150,1.0,2,2,0,0,2,33,180,106.5,1104,1
+medlineplus:3781,Child Sexual Abuse,https://medlineplus.gov/childsexualabuse.html,64abe256305fed62e4cc6002fbd486a0baad62f7987020f25a0b9f52fe09c555,552,1.0,1,1,0,0,1,97,97,97,552,0
+medlineplus:3787,Bile Duct Diseases,https://medlineplus.gov/bileductdiseases.html,28a7707a558c513d74bd3cb5e4b9f1fb974be9bc731d417ad2bd4fa3cadbddce,837,1.0,1,1,0,0,1,141,141,141,837,0
+medlineplus:3789,Dialysis,https://medlineplus.gov/dialysis.html,7f4ab37b2c775adf1e6c62302db2e2d0e0c11f42a6c9643eb0bcc78595bec683,755,1.0,1,1,0,0,1,126,126,126,755,0
+medlineplus:379,Radiation Exposure,https://medlineplus.gov/radiationexposure.html,88488079421ffed542328d94b8d80cd7c5d53745abb22f14ba3d93f5fa256698,4533,1.0,6,6,0,0,6,58,173,148.17,1109,5
+medlineplus:3791,Anal Cancer,https://medlineplus.gov/analcancer.html,a9992fa182ddc96682fbc22280fb4cc2fe84e525e18743cb565d707d39919eda,3317,1.0,4,4,0,0,4,150,180,170.25,1051,3
+medlineplus:3793,Premenstrual Syndrome,https://medlineplus.gov/premenstrualsyndrome.html,4cbab164b09cdc351d73e68b544b0e7e30a0e466d7547cd0afb1be365accd4d7,3513,1.0,4,4,0,0,4,144,179,164.75,1132,3
+medlineplus:3795,Ataxia Telangiectasia,https://medlineplus.gov/ataxiatelangiectasia.html,f76f538a7032462eb81f5fe06cde33451f4ebd8d8d06abf54b46b72f2ff97bd6,838,1.0,1,1,0,0,1,124,124,124,838,0
+medlineplus:3797,Coping with Disasters,https://medlineplus.gov/copingwithdisasters.html,c6aa0e1c33940091bce3703d728e1ea09bcd8846db1bf180f6aaea2a54becb37,940,1.0,1,1,0,0,1,156,156,156,940,0
+medlineplus:3799,Over-the-Counter Medicines,https://medlineplus.gov/overthecountermedicines.html,17bf0b1bba505b6d9c3e92da081bfe65b892509a1cd4f618200e5df2f6e8e32a,1652,1.0,2,2,0,0,2,124,175,149.5,1097,1
+medlineplus:38,Plastic and Cosmetic Surgery,https://medlineplus.gov/plasticandcosmeticsurgery.html,f8270fc3ddc34ad9c9afe629614ef8282c9929e72408f0415cf0d6cd2a64b440,572,1.0,1,1,0,0,1,100,100,100,572,0
+medlineplus:380,Sexual Assault,https://medlineplus.gov/sexualassault.html,27594d2218d3f1174b5621f52c26b258ef2a24e84ead5610dca0995bbed970f1,5858,1.0,7,7,0,0,7,112,179,165.14,1127,6
+medlineplus:381,Raynaud Phenomenon,https://medlineplus.gov/raynaudphenomenon.html,aa6fec0a88e898c2261c986789e042cac9fe9bf012b59616e99a5ec9b1ed79bf,4946,1.0,6,6,0,0,6,93,177,157.67,1078,5
+medlineplus:3811,Genetic Counseling,https://medlineplus.gov/geneticcounseling.html,c0784e5fd36b95126503109afe85ebffb65f0c8c5921708503ba003f8171384d,741,1.0,1,1,0,0,1,135,135,135,741,0
+medlineplus:382,Complex Regional Pain Syndrome,https://medlineplus.gov/complexregionalpainsyndrome.html,d6b8ca7cc608e3c060970fbb2d79a76a464a90a03a03376df078923f3d69f174,4654,1.0,6,6,0,0,6,58,179,154,1054,5
+medlineplus:384,Restless Legs,https://medlineplus.gov/restlesslegs.html,78a1c9df78ce3e2323bdd48a1fd2c8eae29cf47ed5b2d8230b0532a72b58ad7a,1020,1.0,1,1,0,0,1,170,170,170,1020,0
+medlineplus:385,Reye Syndrome,https://medlineplus.gov/reyesyndrome.html,78db9030e3dafeb3d2b77653845e0b1c675d66d49a402e2ed3b8d736ee2d2a04,1013,1.0,1,1,0,0,1,160,160,160,1013,0
+medlineplus:3858,Wounds and Injuries,https://medlineplus.gov/woundsandinjuries.html,6c4ac31d906adf757ca73a98806eba85554e4202a0eefcb46076396fe763d17e,1043,1.0,1,1,0,0,1,176,176,176,1043,0
+medlineplus:387,Rubella,https://medlineplus.gov/rubella.html,e36ba2bfe8b0ab45ba0249f8e8b2eed36a693c1fc3356b3e8f1ba629824ebb01,654,1.0,1,1,0,0,1,113,113,113,654,0
+medlineplus:3873,Emergency Medical Services,https://medlineplus.gov/emergencymedicalservices.html,c759b7219439e55a4eb38ed866538b0a9042be2b8c56289a571ab8d805968240,762,1.0,1,1,0,0,1,126,126,126,762,0
+medlineplus:3878,"Poison Ivy, Oak, and Sumac",https://medlineplus.gov/poisonivyoakandsumac.html,2adb8a043272b9cc7a734c29760ac2a62d9f1c17f4b74c053fec54cc89693b14,860,1.0,1,1,0,0,1,157,157,157,860,0
+medlineplus:388,Salivary Gland Disorders,https://medlineplus.gov/salivaryglanddisorders.html,df63ff21709c2ecd39adbe93976b97b09b27324eccf7e0ab7805c34817f53a1e,781,1.0,1,1,0,0,1,135,135,135,781,0
+medlineplus:389,Sarcoidosis,https://medlineplus.gov/sarcoidosis.html,9fffbf485c050bdcbab45658031231c0218058ee127e3e80a0a703ca7f59216a,5191,1.0,6,6,0,0,6,128,180,165.33,1094,5
+medlineplus:3892,Personal Health Records,https://medlineplus.gov/personalhealthrecords.html,2c0da88fe37abb5513e3c43e64ecdcffad3ffa15919debd9443d33f614a62a4c,798,1.0,1,1,0,0,1,140,140,140,798,0
+medlineplus:3894,Understanding Medical Research,https://medlineplus.gov/understandingmedicalresearch.html,ce959e5b5cd595eb173a35edd9d6c4b1d1e46fa727f54135362de5a3080fb76a,2448,1.0,3,3,0,0,3,146,170,162,1008,2
+medlineplus:3898,Rickets,https://medlineplus.gov/rickets.html,c11a52d90b4552a85a564480854944b34b533c7824a225b42e69deea8a5bb516,1020,1.0,1,1,0,0,1,176,176,176,1020,0
+medlineplus:39,Reproductive Hazards,https://medlineplus.gov/reproductivehazards.html,36db064b0a34ec9727325f2734a024c06bf05d9ec6853b0573c2c5d8a46cb18c,2477,1.0,3,3,0,0,3,128,180,160.67,1099,2
+medlineplus:392,Schizophrenia,https://medlineplus.gov/schizophrenia.html,88432b630f30ac844f0acc608671440d7fa2820993f82f1364a20ebee087d3b6,1464,1.0,2,2,0,0,2,92,173,132.5,1085,1
+medlineplus:3920,Adhesions,https://medlineplus.gov/adhesions.html,ec107848d32f0d136dd8bebfbf3db7f8592df89e905ef5b042627e3913265518,1392,1.0,2,2,0,0,2,74,173,123.5,1071,1
+medlineplus:3922,Hip Replacement,https://medlineplus.gov/hipreplacement.html,a134caaea261949c6def1d4f6fcd7a49220a3508f5e8ab3e9cd73c1ef4811fae,1029,1.0,1,1,0,0,1,163,163,163,1029,0
+medlineplus:3924,Knee Replacement,https://medlineplus.gov/kneereplacement.html,67b3f59cf5896c2c0d9f5ecd369a5d4f0b71a18b5f1e1d7bf1c1d35ae9da0c7f,4219,1.0,5,5,0,0,5,128,180,164.6,1075,4
+medlineplus:394,Scleroderma,https://medlineplus.gov/scleroderma.html,9b30196dfb5700042b686b6135451fc3be9cdc4807622545653d1e1bca8a2338,5314,1.0,6,6,0,0,6,150,178,170.5,1063,5
+medlineplus:3949,X-Rays,https://medlineplus.gov/xrays.html,b6b92e19b6ecdbd19a3a5cdc1c806ea4ad65ef568b4926385f767b3c537a596c,1867,1.0,3,3,0,0,3,48,176,131,1040,2
+medlineplus:395,Scoliosis,https://medlineplus.gov/scoliosis.html,7cf28a79a867b51ff913ea882a3ebd1ea9ab0329a40986be2a120001fd8d903f,961,1.0,1,1,0,0,1,167,167,167,961,0
+medlineplus:3951,CT Scans,https://medlineplus.gov/ctscans.html,1ba6da8d2bb24d5d30ffe06bc1378ff53b1a6f6b0457e0e56ff3b582e58f683d,2453,1.0,3,3,0,0,3,151,179,164.33,959,2
+medlineplus:3953,MRI Scans,https://medlineplus.gov/mriscans.html,ba742e226d9820f16731ab14dde863ba45ae5c4d8c1e9eadf05447221b1b01b9,2352,1.0,3,3,0,0,3,117,178,156,1013,2
+medlineplus:3955,Nuclear Scans,https://medlineplus.gov/nuclearscans.html,25c5d6281a6b6451449b1d24880e1e484b9e29f9343e00e991320215d7ddaed7,2488,1.0,3,3,0,0,3,161,180,168.33,1042,2
+medlineplus:396,Seizures,https://medlineplus.gov/seizures.html,f53a3243a6128ae49d2c8948018b98f6e1aabc51c610461fc3624f092c8fbdec,998,1.0,1,1,0,0,1,163,163,163,998,0
+medlineplus:3980,Cytomegalovirus Infections,https://medlineplus.gov/cytomegalovirusinfections.html,c544b339ccafa877228beaad3073d866635dd7f1405a922863b3e50426a703f3,1004,1.0,1,1,0,0,1,173,173,173,1004,0
+medlineplus:4,Diabetes,https://medlineplus.gov/diabetes.html,4d6f901348244eb00ca4d57a0510b6412b1376516327408dcaa52c3c762bb60a,5899,1.0,7,7,0,0,7,133,178,168,1092,6
+medlineplus:40,Skin Conditions,https://medlineplus.gov/skinconditions.html,86eba52588035313c7414f8d3a2aff42989c5c326b7af33ad8df9b66228cee1a,2191,1.0,3,3,0,0,3,93,176,148,1012,2
+medlineplus:400,Sexually Transmitted Infections,https://medlineplus.gov/sexuallytransmittedinfections.html,09f1b8819179c41099733ad84aa199b7bb1f6dc74e1d21a4a44d8236d68470a8,3786,1.0,5,5,0,0,5,57,180,149,1140,4
+medlineplus:4014,Mesothelioma,https://medlineplus.gov/mesothelioma.html,2cb2840a8dd13f279de060b32d9cd0815cc1f243e42f6f04b81c404350edd3bf,1245,1.0,2,2,0,0,2,52,180,116,1092,1
+medlineplus:402,Sickle Cell Disease,https://medlineplus.gov/sicklecelldisease.html,4fe14dcd07be5638e04fb3f522b5bef63d74b2d759dede4532f663ee57f1a870,6236,1.0,8,8,0,0,8,100,179,162.62,1069,7
+medlineplus:4026,Bullying and Cyberbullying,https://medlineplus.gov/bullyingandcyberbullying.html,ba4948714f227ca82afae8cdd1075882c0905f6ab22779de72bea3459afffbaa,6108,1.0,7,7,0,0,7,140,180,168.71,1128,6
+medlineplus:404,Sinusitis,https://medlineplus.gov/sinusitis.html,cfbdb5f2e5937421638032b78cddb7c31c254d0d855cbfff7760bb841719cfc0,1190,1.0,2,2,0,0,2,46,179,112.5,1102,1
+medlineplus:4041,Newborn Screening,https://medlineplus.gov/newbornscreening.html,1be7e8964b80eb82378704c4f0ca18dcc322ad58c1e26fdb34b0af0416b0d26d,1093,1.0,2,2,0,0,2,33,175,104,1032,1
+medlineplus:405,Skin Cancer,https://medlineplus.gov/skincancer.html,55d86150f3c3eadfe39d6bcc488913968564d73b4029c1bdc83a8a1b562a4fbf,1035,1.0,2,2,0,0,2,28,179,103.5,1005,1
+medlineplus:4055,Animal Diseases and Your Health,https://medlineplus.gov/animaldiseasesandyourhealth.html,e90ff9f6cbfaa28fed1aef320794de9139a2d29844439b3819bd90c26f1137a5,1075,1.0,2,2,0,0,2,52,161,106.5,959,1
+medlineplus:4059,Pain Relievers,https://medlineplus.gov/painrelievers.html,c1527e08393d2d49dae357776ebeb25b72965e7148b7376140154769c2c9a9fc,2601,1.0,3,3,0,0,3,124,170,154.67,1126,2
+medlineplus:406,Skin Pigmentation Disorders,https://medlineplus.gov/skinpigmentationdisorders.html,5af9793941a6a420a368b7cc1a6c7f89607dc6358af396a0fea8d2298a9ac3b9,833,1.0,1,1,0,0,1,133,133,133,833,0
+medlineplus:4063,Carotid Artery Disease,https://medlineplus.gov/carotidarterydisease.html,79e1e9ac508e1644b00a0cf8511f69f9d4b3ff751a553e5525596c4ebd7a1fa4,1465,1.0,2,2,0,0,2,110,170,140,996,1
+medlineplus:4070,Lewy Body Dementia,https://medlineplus.gov/lewybodydementia.html,3bb3617c20b9e2f82eaf073f3aa1a5ee446c307e1ad969ff74d9932a0bcb714d,5586,1.0,7,7,0,0,7,57,179,156.43,1111,6
+medlineplus:4077,Obesity in Children,https://medlineplus.gov/obesityinchildren.html,cecc3c90c285fc49676af34ea12cd5816445e2ce65e33cc95a2f51da64069fb5,1051,1.0,1,1,0,0,1,180,180,180,1051,0
+medlineplus:408,Sleep Disorders,https://medlineplus.gov/sleepdisorders.html,529ed0854d78c41c227f581b270e6cc49aec28d9a72f03ea7ee891f847bd0f1f,4758,1.0,5,5,0,0,5,171,180,177.2,1109,4
+medlineplus:4083,Peripheral Arterial Disease,https://medlineplus.gov/peripheralarterialdisease.html,a8348f7c0d4378f01a93f088ba93b4f84ef8e35276e0771fa29846aade5c1463,1665,1.0,2,2,0,0,2,152,166,159,957,1
+medlineplus:409,Speech and Communication Disorders,https://medlineplus.gov/speechandcommunicationdisorders.html,436bd4b6b31f09c3fbd00de5efc84ad34cc990322809a06445edae3f737440cd,701,1.0,1,1,0,0,1,106,106,106,701,0
+medlineplus:41,Tuberculosis,https://medlineplus.gov/tuberculosis.html,a5d80b88be0443c82c02dc346eb08abad315ab66f373803d7ee4af4a6b7856b5,5957,1.0,8,8,0,0,8,57,177,154.75,1003,7
+medlineplus:410,Spinal Cord Diseases,https://medlineplus.gov/spinalcorddiseases.html,7ea8908a40bf179863f88b651450f11faa291834b2f453a8353bc768b011c1aa,814,1.0,1,1,0,0,1,136,136,136,814,0
+medlineplus:411,Spinal Cord Injuries,https://medlineplus.gov/spinalcordinjuries.html,a65cf86842ccc7ac4129b971a610a766cbd94ee73fbde4c3bb9d0987097a5e94,1193,1.0,2,2,0,0,2,59,170,114.5,1044,1
+medlineplus:4117,Personality Disorders,https://medlineplus.gov/personalitydisorders.html,5ae96d4d227c1979a9bbc05ce805d1c48ee0467db87c30dc392b5081919db7d1,4558,1.0,5,5,0,0,5,131,180,164.6,1120,4
+medlineplus:412,Spinal Stenosis,https://medlineplus.gov/spinalstenosis.html,91b19f9cdb6096f47aeb9c76ce02243ce81f4d170dedb2259d153fbbd62524d6,835,1.0,1,1,0,0,1,137,137,137,835,0
+medlineplus:414,Spleen Diseases,https://medlineplus.gov/spleendiseases.html,ddc6458b93e2e5d4ccc2c43080fbf99daf7a472b8d81b7df0be4ed4c41a9b503,779,1.0,1,1,0,0,1,141,141,141,779,0
+medlineplus:4141,Mobility Aids,https://medlineplus.gov/mobilityaids.html,4ece6074c462396e15f8c3a98c69b6bc40d21d39f6a52c23acf33e17b5468089,1530,1.0,2,2,0,0,2,121,173,147,947,1
+medlineplus:4146,Antidepressants,https://medlineplus.gov/antidepressants.html,fa9c4292b4a8ef9396a27a4b816ad429a8f0166d5e317e666c74e84ab006348f,6212,1.0,7,7,0,0,7,82,180,163.71,1211,6
+medlineplus:415,Sports Fitness,https://medlineplus.gov/sportsfitness.html,52a45e7e28dd77ef2ffb74e7d47ab087eeae95d8eaf50c1a0ffce0d563ca1c10,791,1.0,1,1,0,0,1,139,139,139,791,0
+medlineplus:4151,Advance Directives,https://medlineplus.gov/advancedirectives.html,fdfad692014d64b56f95fe2c5584d16e15c51d2ec27c6440c65b1ac52bb03a17,889,1.0,1,1,0,0,1,158,158,158,889,0
+medlineplus:4154,Medical Device Safety,https://medlineplus.gov/medicaldevicesafety.html,e6c5d12a56b48a2ce31b5648f46eeddb151589aaccd7a2aef25170f29d5418bc,635,1.0,1,1,0,0,1,112,112,112,635,0
+medlineplus:4157,Inhalants,https://medlineplus.gov/inhalants.html,ae91028b02e91bd8daa3779008101e94dc4fed9683fe56c68ff4431fce5d6d22,3934,1.0,5,5,0,0,5,52,176,150.2,1116,4
+medlineplus:417,Sprains and Strains,https://medlineplus.gov/sprainsandstrains.html,24a462b9802f6735b4e7764c7c276a4c5b8167a47a4cac9b4be8d6afcd686fbd,999,1.0,1,1,0,0,1,160,160,160,999,0
+medlineplus:4177,Childhood Brain Tumors,https://medlineplus.gov/childhoodbraintumors.html,a67049773e5859330a27eb6fad401dc0646b305f35c5ca08cb9d12abb3546611,1195,1.0,2,2,0,0,2,40,180,110,1110,1
+medlineplus:418,Staphylococcal Infections,https://medlineplus.gov/staphylococcalinfections.html,016e49321cc785534a4097146206dab11d1e50d37c0420cfa05f8a92621740f7,4556,1.0,5,5,0,0,5,166,176,172.6,1068,4
+medlineplus:4180,Psychotic Disorders,https://medlineplus.gov/psychoticdisorders.html,b81a6357a5879ae6a1e4c6f9727310b0e3da8542cde7599aaad85007e8bf9a2e,875,1.0,1,1,0,0,1,133,133,133,875,0
+medlineplus:4182,Germs and Hygiene,https://medlineplus.gov/germsandhygiene.html,46c18c7337fd8658a05ff117a7cf2607bb6594c6741024f72b2fe30c906773d7,2327,1.0,3,3,0,0,3,106,178,153.67,1016,2
+medlineplus:419,Stomach Cancer,https://medlineplus.gov/stomachcancer.html,54615c1c60e3cd00aebbe7d70e71fecd5857923edda78bde9bcb566c78b393b9,1057,1.0,1,1,0,0,1,176,176,176,1057,0
+medlineplus:4198,Bird Flu,https://medlineplus.gov/birdflu.html,32e863c27ec50296fa7423913dd65e6d72543a003e6f690b2dc700ef8c555e47,3640,1.0,5,5,0,0,5,57,179,149.8,1026,4
+medlineplus:42,Glaucoma,https://medlineplus.gov/glaucoma.html,a106531f24a51984df744f4407eb558175753766bf9012e7d3f1246324c67f69,3989,1.0,5,5,0,0,5,103,179,161.8,1080,4
+medlineplus:420,Stomach Disorders,https://medlineplus.gov/stomachdisorders.html,f9b8dbf995175cd542855470578ca0d7caa128e76700e2f0cd1b97345ebda5ee,878,1.0,1,1,0,0,1,143,143,143,878,0
+medlineplus:4208,Coping with Chronic Illness,https://medlineplus.gov/copingwithchronicillness.html,483c6301c6f0ec7739c4ec464c2ba8e6b361a8a8898530a80bedd7f5a269821b,907,1.0,1,1,0,0,1,162,162,162,907,0
+medlineplus:421,Streptococcal Infections,https://medlineplus.gov/streptococcalinfections.html,c26b245baf511e88b16a9cd904b42179a291f512857843d7f29083ffbf115115,3872,1.0,5,5,0,0,5,88,178,155.4,1092,4
+medlineplus:4212,Heart Disease in Women,https://medlineplus.gov/heartdiseaseinwomen.html,acc02be805ded8a0a2418785182a6521a5ef4b69483b3be97ef18ac0a71ab894,6121,1.0,8,8,0,0,8,39,180,157.38,1042,7
+medlineplus:422,Stress,https://medlineplus.gov/stress.html,f7066ae8ae9519ea1b7ee4a23d06c46eb0089581b28c40c58110a1b549c38c09,4244,1.0,5,5,0,0,5,153,178,170,1029,4
+medlineplus:4239,Thalassemia,https://medlineplus.gov/thalassemia.html,3cd1524567d4016e2eb45e4e9421e4e37da50f8cd203fd62e6c9910e2688ac39,980,1.0,1,1,0,0,1,158,158,158,980,0
+medlineplus:424,Suicide,https://medlineplus.gov/suicide.html,5364cddb68acbe2d42d24071ee4fcba271cdd60fb0b9b549676ee421947b8b31,3590,1.0,5,5,0,0,5,60,178,147.8,1061,4
+medlineplus:4242,Autonomic Nervous System Disorders,https://medlineplus.gov/autonomicnervoussystemdisorders.html,172d4a998e78336a6353c88d0172ce3a0f5ab765f346775c2269e6c7e3c64d0c,1030,1.0,1,1,0,0,1,162,162,162,1030,0
+medlineplus:4253,Patient Rights,https://medlineplus.gov/patientrights.html,3722f3fc0c594d90d0fa19789ca29b423a5bdda8661ef8dd2182a21da5c46d07,2235,1.0,3,3,0,0,3,94,171,145,1054,2
+medlineplus:426,Surgery,https://medlineplus.gov/surgery.html,8e93951a12b6600eea1b1a452f9aa4fc73603c22d581eff9f637e535e51a0b4a,834,1.0,1,1,0,0,1,140,140,140,834,0
+medlineplus:4266,Sudden Cardiac Arrest,https://medlineplus.gov/suddencardiacarrest.html,0c6f55c56e78b5e6869bd067fe5c97bfbecef26c497ebb9165d273ab1c4eef61,7281,1.0,9,9,0,0,9,96,178,161.44,1032,8
+medlineplus:4270,Dual Diagnosis,https://medlineplus.gov/dualdiagnosis.html,880cf2da77d0d944c8a333ba4aea16430b448cd353e642810d7c6a4ff411691c,2788,1.0,3,3,0,0,3,160,180,170,1083,2
+medlineplus:4272,Rett Syndrome,https://medlineplus.gov/rettsyndrome.html,b53d6f1cc88619573bfbabbe8a8805afb61fd0c31c1df37e0357fcfdb66d11d7,852,1.0,1,1,0,0,1,136,136,136,852,0
+medlineplus:4274,Bone Grafts,https://medlineplus.gov/bonegrafts.html,09884587770a643aa0728311d97ed54e6fd2de585b51854728c9e1cd3d28ff13,744,1.0,1,1,0,0,1,130,130,130,744,0
+medlineplus:4280,Testicular Disorders,https://medlineplus.gov/testiculardisorders.html,3b1fc0111ecad7cc75b4887feda47915f46bf91232909413fefab2e1844082f3,578,1.0,1,1,0,0,1,95,95,95,578,0
+medlineplus:4287,HIV Medicines,https://medlineplus.gov/hivmedicines.html,56f4e89b721de60ddb8d4f559000ab5d564fa61b9601f26d4db51ec0c9f50b1c,4602,1.0,6,6,0,0,6,38,179,151.17,1153,5
+medlineplus:4291,Gas,https://medlineplus.gov/gas.html,9b49fa6bf42dcb0423cb7f32d2d9fdd89dfa6b4bddfbf674fae4f754dd0ac176,986,1.0,1,1,0,0,1,175,175,175,986,0
+medlineplus:4293,Indigestion,https://medlineplus.gov/indigestion.html,6a811d1059a0bde410eebd0e3bb3779c35cf98ca883965ba496d40e9858269f3,1010,1.0,1,1,0,0,1,174,174,174,1010,0
+medlineplus:4298,Minerals,https://medlineplus.gov/minerals.html,d19caee09c269ae71d968383c01a80e7c8e1464b09e73a787f27caf3e2f005b9,914,1.0,1,1,0,0,1,143,143,143,914,0
+medlineplus:430,Taste and Smell Disorders,https://medlineplus.gov/tasteandsmelldisorders.html,511303ab52006bba2dd1168cd3229882eb44a028037aa960a587d4fdc414f5c0,951,1.0,1,1,0,0,1,168,168,168,951,0
+medlineplus:4308,Compulsive Gambling,https://medlineplus.gov/compulsivegambling.html,999f37b0338ca5f6f13883f87f0be4a6cac4f80e72777c4c739388185adf236b,593,1.0,1,1,0,0,1,102,102,102,593,0
+medlineplus:431,Teenage Pregnancy,https://medlineplus.gov/teenagepregnancy.html,3532f676358d400131a40c4fca856361761181ef131d6a32d895d77229601368,799,1.0,1,1,0,0,1,136,136,136,799,0
+medlineplus:4316,Endocarditis,https://medlineplus.gov/endocarditis.html,2afb450e03f95e225232e2af23e2317032160fe9d0df770354a4d9803c1014fe,5787,1.0,7,7,0,0,7,63,179,159,1127,6
+medlineplus:4318,Cushing Syndrome,https://medlineplus.gov/cushingsyndrome.html,bdff2635aaeb95c23adffe19b20e135d5bd3eb4564fb23adae7d3ae53f3b69e5,5175,1.0,6,6,0,0,6,133,179,169.67,1090,5
+medlineplus:4320,Cat Scratch Disease,https://medlineplus.gov/catscratchdisease.html,32a87067236cf815dd1560a37e0af802370ea8338a4c65c6feec30446e4be91e,766,1.0,1,1,0,0,1,138,138,138,766,0
+medlineplus:4322,Genital Warts,https://medlineplus.gov/genitalwarts.html,278af179427676cc3739fb0c3cb7077db1907413a77132d44caddfc8db5c8ec8,2605,1.0,3,3,0,0,3,168,172,170,1006,2
+medlineplus:4325,Trichomoniasis,https://medlineplus.gov/trichomoniasis.html,fa1a463248d2cadc618a5981825f5ce907d7f214f689f8dc5dbaf1a5b5f7c03c,1342,1.0,2,2,0,0,2,78,168,123,1013,1
+medlineplus:4329,Arm Injuries and Disorders,https://medlineplus.gov/arminjuriesanddisorders.html,b4819f26bb9e91c118e96cdee299d448305a18d2c7f08904bff8426efd1ee345,531,1.0,1,1,0,0,1,94,94,94,531,0
+medlineplus:434,Testicular Cancer,https://medlineplus.gov/testicularcancer.html,e695028498062b14e1b5e091757c93fdd9a03f995c6e57c56ec7bb18923bf25c,2613,1.0,3,3,0,0,3,169,176,172.67,1055,2
+medlineplus:435,Tetanus,https://medlineplus.gov/tetanus.html,f74331c9a536a56a4da8042cfdc9d1d1f82141892cbb72b722d994a95993a9f2,769,1.0,1,1,0,0,1,138,138,138,769,0
+medlineplus:4355,Cancer in Children,https://medlineplus.gov/cancerinchildren.html,80b1bc400a1d6924d475c8b1c71fae77fb26bac989516a6a13973a38d0de0f3a,1270,1.0,2,2,0,0,2,52,180,116,1055,1
+medlineplus:4359,Friedreich Ataxia,https://medlineplus.gov/friedreichataxia.html,2a1f9761b76c4c222e8f385c2e764fb6bdceacbc3deae9eaaaa8c741612ded42,864,1.0,1,1,0,0,1,133,133,133,864,0
+medlineplus:4361,Von Hippel-Lindau Syndrome,https://medlineplus.gov/vonhippellindausyndrome.html,d40602c513657b5ecefd7d329e2292600ee3d86ffbd281d1d8d3e4703e67039f,2409,1.0,3,3,0,0,3,131,173,156,966,2
+medlineplus:4363,Hidradenitis Suppurativa,https://medlineplus.gov/hidradenitissuppurativa.html,08d53f895008d6a79a734d5a1ef8b2e7995a826a579942a5f6fe0b60e2055558,3404,1.0,4,4,0,0,4,152,175,166.25,1045,3
+medlineplus:4368,Usher Syndrome,https://medlineplus.gov/ushersyndrome.html,6ef3825c5cc01621323f911669ba27aa23f6c1f7ba526a852a913acf15d1020e,975,1.0,1,1,0,0,1,163,163,163,975,0
+medlineplus:4370,Hiatal Hernia,https://medlineplus.gov/hiatalhernia.html,5a78c6751aa124b4ee5c38df39e71d78eca5c8866669f16bcfc1e0f23316fde2,1596,1.0,2,2,0,0,2,141,170,155.5,936,1
+medlineplus:438,Thyroid Cancer,https://medlineplus.gov/thyroidcancer.html,80dd5f2919e0d76a1f56fee24bffdf0150c45657c15f68c7edad906682198a60,2562,1.0,3,3,0,0,3,135,178,163.67,1067,2
+medlineplus:439,Thyroid Diseases,https://medlineplus.gov/thyroiddiseases.html,635380353315fbd6d185bd227978c1341c7fe7695a05190e5b74769e694d6144,1266,1.0,2,2,0,0,2,68,167,117.5,1042,1
+medlineplus:4398,Eye Infections,https://medlineplus.gov/eyeinfections.html,ce857488402d685c96d5e0f5bb83d660b150798fc4b710cf279c88afed53583f,665,1.0,1,1,0,0,1,112,112,112,665,0
+medlineplus:4400,Color Blindness,https://medlineplus.gov/colorblindness.html,b8a4cb2935ea13bbd14131450e0f3854acdced752543917fdb2a7c60b0ef7129,582,1.0,1,1,0,0,1,104,104,104,582,0
+medlineplus:442,Tourette Syndrome,https://medlineplus.gov/tourettesyndrome.html,63be81cbc2219ca6a6130ab468d4e7f5b2c1887f9fa04932c1103903f23b3985,902,1.0,1,1,0,0,1,143,143,143,902,0
+medlineplus:444,Traveler's Health,https://medlineplus.gov/travelershealth.html,656a03a40d7be8326be9888613ba1014f37dac175544e5461cd5d201b6c18dcb,1022,1.0,1,1,0,0,1,174,174,174,1022,0
+medlineplus:4452,Jaundice,https://medlineplus.gov/jaundice.html,94f6a3be62d9158f8b1b55665a8399f1db2e33ff651c5138016f0327fa5921b6,806,1.0,1,1,0,0,1,143,143,143,806,0
+medlineplus:4455,Preconception Care,https://medlineplus.gov/preconceptioncare.html,7dabe241159647d9f1809275f6ae67f54b500254435883e3df3688cac44f8283,937,1.0,1,1,0,0,1,165,165,165,937,0
+medlineplus:446,Ulcerative Colitis,https://medlineplus.gov/ulcerativecolitis.html,211c38435bc99a7fb61c91650249e7579ed52238acd53edefade48c26335780c,960,1.0,1,1,0,0,1,168,168,168,960,0
+medlineplus:448,Urinary Tract Infections,https://medlineplus.gov/urinarytractinfections.html,6ad9dd5136967719026097ed4d6462419f4ed51eb890663689459e2adfc3d548,931,1.0,1,1,0,0,1,175,175,175,931,0
+medlineplus:4482,Health Screening,https://medlineplus.gov/healthscreening.html,325be6c60fe39a110478e6811e8a00d7dccdee6f0f72a550ebfeab5e45100d95,792,1.0,1,1,0,0,1,132,132,132,792,0
+medlineplus:4484,Family History,https://medlineplus.gov/familyhistory.html,872674ee6c66d5b1b06bd85e023b86a6070fac7d5018c5b7b5e01b9b5635d675,806,1.0,1,1,0,0,1,133,133,133,806,0
+medlineplus:4486,Pelvic Pain,https://medlineplus.gov/pelvicpain.html,7c38e00579e463cc9f78a7bf31d28132ffe095d92507f4bc4e4286717e3d8ffc,1035,1.0,2,2,0,0,2,58,173,115.5,887,1
+medlineplus:449,Uterine Cancer,https://medlineplus.gov/uterinecancer.html,fc8cd57e6556088f647ba2682fbb96211023bc733cc3bc2d7ad6c292f78ab096,3030,1.0,4,4,0,0,4,74,179,143.5,1073,3
+medlineplus:4491,Moles,https://medlineplus.gov/moles.html,9ae4d4d7da9a7535d9334306bfbaab0a82cf8046d21abe0db3cbeadf15218f6f,855,1.0,1,1,0,0,1,154,154,154,855,0
+medlineplus:451,Vaginal Diseases,https://medlineplus.gov/vaginaldiseases.html,fce95499d4eb1d77b75459b042719f768f17c78c7ece05629087947e633b95da,410,1.0,1,1,0,0,1,65,65,65,410,0
+medlineplus:4513,Endoscopy,https://medlineplus.gov/endoscopy.html,213d914485e9eb21e9115803fe25568fd100fe734e996d1130312e351d8f71ff,692,1.0,1,1,0,0,1,112,112,112,692,0
+medlineplus:453,Veterans and Military Health,https://medlineplus.gov/veteransandmilitaryhealth.html,9f7449b621362b0aafdd5714e7fe0a62ffc3cd7c49876d6d33ef3ed87f24fcdf,3167,1.0,4,4,0,0,4,71,178,148.25,1152,3
+medlineplus:4539,MRSA,https://medlineplus.gov/mrsa.html,7df728e4792bd1a0bfd8d3fc129aad77b64c87ba5a8aeb5e6935736da9d1e9cf,961,1.0,1,1,0,0,1,145,145,145,961,0
+medlineplus:454,Viral Infections,https://medlineplus.gov/viralinfections.html,ea7d1f646f5c0d0778ba5e880913f4e675a43494e035c357563d6d5488173211,2540,1.0,3,3,0,0,3,126,177,159,1053,2
+medlineplus:4550,Vulvar Disorders,https://medlineplus.gov/vulvardisorders.html,07c6718636863bc6978e0f5ab6446eda562d6f9bc512f506e3a614f217c1afac,2956,1.0,4,4,0,0,4,63,176,144.25,1065,3
+medlineplus:4553,Arteriovenous Malformations,https://medlineplus.gov/arteriovenousmalformations.html,2e03cb1c926bcc5a93c0c3a268e57178d0af500d2bf76838d1b8d6e387f29e5a,3347,1.0,4,4,0,0,4,128,180,165.75,1069,3
+medlineplus:4557,Steroids,https://medlineplus.gov/steroids.html,e759c009420e0047ad3b877bd76e6b1c8ec61fb362617330199ef57f00b42ce4,737,1.0,1,1,0,0,1,120,120,120,737,0
+medlineplus:456,Vitamins,https://medlineplus.gov/vitamins.html,8dfe70c466680c5f486b9190156a8f25aacb326e3e4aed604261fa08fa3b40d7,992,1.0,1,1,0,0,1,176,176,176,992,0
+medlineplus:4565,Health Literacy,https://medlineplus.gov/healthliteracy.html,74a05642e6071a6313b3916faa31c0f8bb6a0f35efe7b72fc10196921bf7a913,2002,1.0,3,3,0,0,3,31,177,125,1095,2
+medlineplus:4567,Diabetes Complications,https://medlineplus.gov/diabetescomplications.html,c2b0562413e1fe3d685a059cede2b12a53aa04aabccdd0423b0e93518cd45994,2488,1.0,3,3,0,0,3,132,175,157.33,1008,2
+medlineplus:4578,Health Disparities,https://medlineplus.gov/healthdisparities.html,5cfd1ca61b9f0f661ed1c47b578f883236f84062148dd6b51c5053aad347abf8,617,1.0,1,1,0,0,1,103,103,103,617,0
+medlineplus:4589,Eosinophilic Disorders,https://medlineplus.gov/eosinophilicdisorders.html,6ee24e88c637a36efc1a49768c0f7a2f9c48857ce48b97ec191158cc4e8c93c2,797,1.0,1,1,0,0,1,131,131,131,797,0
+medlineplus:459,Warts,https://medlineplus.gov/warts.html,7f1eb21cda02087f1b2c6b4443366e2f84e5f2470a2794f9ba7257e016fc8cdf,610,1.0,1,1,0,0,1,106,106,106,610,0
+medlineplus:4594,Earthquakes,https://medlineplus.gov/earthquakes.html,6f4f8014a14aef7abfdb23ef007d0ae6a282bc090645b71b4610defdd1b5693b,748,1.0,1,1,0,0,1,127,127,127,748,0
+medlineplus:4596,Floods,https://medlineplus.gov/floods.html,ece5ab2731e9b3dd5f29c793286ea75f31aabf62409eb039ba37bbb5b9a2d997,887,1.0,1,1,0,0,1,154,154,154,887,0
+medlineplus:4598,Radiation Emergencies,https://medlineplus.gov/radiationemergencies.html,70ab87db49d7b8d9b0f62625e81498f008f39f40c5fa55ad93e28a4895b7fd5a,885,1.0,1,1,0,0,1,152,152,152,885,0
+medlineplus:4600,Volcanoes,https://medlineplus.gov/volcanoes.html,3d4aa4a370bd1d8090484279ac08a2e1f3ca318954821aeca0187c1d0dc3d13f,806,1.0,1,1,0,0,1,133,133,133,806,0
+medlineplus:4602,Tornadoes,https://medlineplus.gov/tornadoes.html,abdf0b2e9295d737d9dec162b516ee2a26e67febeef2c95e538180ae6b906721,755,1.0,1,1,0,0,1,126,126,126,755,0
+medlineplus:4604,Wildfires,https://medlineplus.gov/wildfires.html,39920a63ea55cfb14cf65aa75ecac87ff0c4a30dcbd72872ce312fcb376e72ed,1003,1.0,1,1,0,0,1,169,169,169,1003,0
+medlineplus:4606,Tsunamis,https://medlineplus.gov/tsunamis.html,180a5e0fea1e2149c81f1cdff0b6311f1934da4a326aa6a715ae31028f176da6,775,1.0,1,1,0,0,1,132,132,132,775,0
+medlineplus:4608,Winter Weather Emergencies,https://medlineplus.gov/winterweatheremergencies.html,251554926b0bfa2d6e84804569f869933471eed7844828e9607d01d290ded4fb,1948,1.0,3,3,0,0,3,44,179,132.67,1072,2
+medlineplus:461,Whooping Cough,https://medlineplus.gov/whoopingcough.html,f6ecc851561355dba8aefe0b89826aa6bf5960194398de6e49b66848c0d2cd1f,4315,1.0,5,5,0,0,5,152,180,170.2,1076,4
+medlineplus:4610,Lymphedema,https://medlineplus.gov/lymphedema.html,f44bf642e1bc81a6f23f29f399a34c2d1bc38c5a80d51e199b612af0cb6a34d9,626,1.0,1,1,0,0,1,104,104,104,626,0
+medlineplus:4614,Hurricanes,https://medlineplus.gov/hurricanes.html,7779ddbcb6fad92d196c49c2c2cbca8e69aa3ae5c0feefd4b892aa83b21e648a,794,1.0,1,1,0,0,1,129,129,129,794,0
+medlineplus:4617,C. diff Infections,https://medlineplus.gov/cdiffinfections.html,866fdcb9332435b9d4d4dfbdeaa877f9e9d4f72553bd2cfbef8a19c2f646c979,3500,1.0,5,5,0,0,5,59,171,146.2,988,4
+medlineplus:462,Women's Health,https://medlineplus.gov/womenshealth.html,2069067c3741d511d6542496475a49c6e60fcfc179af8c88161a5ad53dd66272,890,1.0,1,1,0,0,1,145,145,145,890,0
+medlineplus:4621,Joint Disorders,https://medlineplus.gov/jointdisorders.html,b2fa404579f028d8b2348447e54e159e9eaefe1b0cb2460bf2826fc8fb6145e6,4540,1.0,6,6,0,0,6,43,178,151.5,1070,5
+medlineplus:4627,Pleural Disorders,https://medlineplus.gov/pleuraldisorders.html,6f520f2ff3dc6e8dae3b80cd087372a6da06522238330d50e779440c27bfff66,1140,1.0,2,2,0,0,2,59,166,112.5,959,1
+medlineplus:464,Cancer Chemotherapy,https://medlineplus.gov/cancerchemotherapy.html,622c27c2d3e8445e291f5f0402793f3fa40e0d9ba744b6fb5c4e0d7abcfd0b44,2029,1.0,3,3,0,0,3,42,178,129.33,1054,2
+medlineplus:4643,Gallstones,https://medlineplus.gov/gallstones.html,f55bbe4eb4ccbde72b87ff70bf7313e2141410f7653c713ce04509486f0cde43,1144,1.0,2,2,0,0,2,35,174,104.5,1075,1
+medlineplus:4645,Gallbladder Cancer,https://medlineplus.gov/gallbladdercancer.html,297d2b4e0427e09f440078e8741c7f7c08ebbb622594118b5cfbcdecbb70cafc,947,1.0,1,1,0,0,1,155,155,155,947,0
+medlineplus:469,Pancreatic Cancer,https://medlineplus.gov/pancreaticcancer.html,eec3032b90ccc31bfe3de64b6df7303d047ebf974fca5a3ad1d430b6195a17bc,1195,1.0,2,2,0,0,2,48,171,109.5,1050,1
+medlineplus:471,Obsessive-Compulsive Disorder,https://medlineplus.gov/obsessivecompulsivedisorder.html,55d9afe23281af6a199a364d1cb60ab455f8321585722412e0bb2076adedee2d,5186,1.0,6,6,0,0,6,97,180,163.17,1162,5
+medlineplus:474,Breast Diseases,https://medlineplus.gov/breastdiseases.html,70c04f99a566a6dc28f04e0f396f7189fa97a1d5e308f0079b5f326bebfe9161,2493,1.0,3,3,0,0,3,126,179,155.67,1151,2
+medlineplus:4744,Chest Pain,https://medlineplus.gov/chestpain.html,36ed3dc01642a991fe7f4271bf5dd7be517b802c71825bf99db69b1b46c2a349,685,1.0,1,1,0,0,1,118,118,118,685,0
+medlineplus:4746,Hay Fever,https://medlineplus.gov/hayfever.html,4d2262109e1825db2cfaa557089dbacbd7d0a2a84fa23ede34da64873489d152,770,1.0,1,1,0,0,1,135,135,135,770,0
+medlineplus:4748,Sore Throat,https://medlineplus.gov/sorethroat.html,ce636c79be495cdcb103977977d24d080454b9e41b19834ded9c59a5e9255c0f,550,1.0,1,1,0,0,1,92,92,92,550,0
+medlineplus:475,Endocrine Diseases,https://medlineplus.gov/endocrinediseases.html,478da156051a5b943162297f4d113e0f11d72c29aaf7e28b758abbf358eb3061,972,1.0,1,1,0,0,1,153,153,153,972,0
+medlineplus:4751,Health Checkup,https://medlineplus.gov/healthcheckup.html,faeaa861408bb25882b2848a6347ff44b7e332d33abf415b8b72af8d441e02b7,1172,1.0,2,2,0,0,2,52,178,115,1051,1
+medlineplus:477,Uterine Diseases,https://medlineplus.gov/uterinediseases.html,37246a88f2cf02c2e525f7409199e489db42813596d2052b4a024a68ae7d1630,1839,1.0,2,2,0,0,2,153,168,160.5,1079,1
+medlineplus:480,Weight Control,https://medlineplus.gov/weightcontrol.html,0653b5741b80e7b5ddc31967f83c0e48941ef58ee30dd55b7b467f559c083cad,4851,1.0,6,6,0,0,6,114,180,159.33,1061,5
+medlineplus:481,Kaposi Sarcoma,https://medlineplus.gov/kaposisarcoma.html,622dd63f81f39132c04bacfa7dcaaf5c36abf5540439637b04484b058ac80dc8,3494,1.0,4,4,0,0,4,163,179,170,1056,3
+medlineplus:482,Parasitic Diseases,https://medlineplus.gov/parasiticdiseases.html,af8c182f87b05550ce1c6f5f43a1092b27109db909b0fa8dacb716e356158dbd,830,1.0,1,1,0,0,1,136,136,136,830,0
+medlineplus:4823,Palliative Care,https://medlineplus.gov/palliativecare.html,2e70763788ed3f256fce336b2a3bcc0914071588d91fea691bcacf312cd1ae9d,600,1.0,1,1,0,0,1,99,99,99,600,0
+medlineplus:484,Lung Diseases,https://medlineplus.gov/lungdiseases.html,5f14c53f582b838e08812b2104324ba8332f0f414731dadf2cb9b6ebe16128f1,709,1.0,1,1,0,0,1,118,118,118,709,0
+medlineplus:485,Safety,https://medlineplus.gov/safety.html,e4c51873a53f27f6d85da56d3fbd76eb4d6cddf25d0c114fc68bd73dde05e3ad,588,1.0,1,1,0,0,1,100,100,100,588,0
+medlineplus:486,Health Facilities,https://medlineplus.gov/healthfacilities.html,503b7cb5903398328bf9a8eaf5f5d6132f726a92445dd4b06b7a7088c0bbf198,649,1.0,1,1,0,0,1,109,109,109,649,0
+medlineplus:4861,Blood Thinners,https://medlineplus.gov/bloodthinners.html,aef60bd59a05618218b31740e6349214fae98dc6e1fe3d091dd2ac11886cc0c2,2237,1.0,3,3,0,0,3,93,180,146,1075,2
+medlineplus:4867,Concussion,https://medlineplus.gov/concussion.html,ba396c612081508ae7041292ac5b73c764963d9b2e07a59333e810994a54e747,2472,1.0,3,3,0,0,3,122,179,160,1026,2
+medlineplus:4875,Vaginal Bleeding,https://medlineplus.gov/vaginalbleeding.html,5d1981dd3db8227b415a64677c72a3ed4b5d633a76783687a0dc4f7d68ee1e6a,886,1.0,1,1,0,0,1,138,138,138,886,0
+medlineplus:4883,Veterans and Military Family Health,https://medlineplus.gov/veteransandmilitaryfamilyhealth.html,3d1fa6870be56de585a6f7864eae7ca5226fe0935de42363d9b5a29c0987afcf,865,1.0,1,1,0,0,1,133,133,133,865,0
+medlineplus:4889,Urine and Urination,https://medlineplus.gov/urineandurination.html,870ff94faec180aa914af46ede7beb05338878ee1af2d70817cdab9c28d26f2d,1055,1.0,1,1,0,0,1,180,180,180,1055,0
+medlineplus:489,Nausea and Vomiting,https://medlineplus.gov/nauseaandvomiting.html,14a60e3e28c47a0395a923b0fdd3e0278a77354f2164ee5ecb932d52216b2590,2059,1.0,3,3,0,0,3,72,180,138.33,1057,2
+medlineplus:490,Exercise and Physical Fitness,https://medlineplus.gov/exerciseandphysicalfitness.html,f5a68cfbc0814727cbdb98927a876ac24c6860bb2fa55d0500fba62764e5ffa2,4894,1.0,6,6,0,0,6,106,177,161.17,1087,5
+medlineplus:4909,Statins,https://medlineplus.gov/statins.html,c2da40be019b293937fcd363aa9ca186d7c7c7adcb5a1ea0544d140919849fe8,3351,1.0,4,4,0,0,4,115,178,159.5,1081,3
+medlineplus:491,Eye Cancer,https://medlineplus.gov/eyecancer.html,adce3b488b178992e3a88efd586da843954e8c94806b3687bc1717a221ce0d81,606,1.0,1,1,0,0,1,107,107,107,606,0
+medlineplus:4911,Impaired Driving,https://medlineplus.gov/impaireddriving.html,1756e26344b175be6083ddb5a21e881532dc6beebb9ed4f87a5230df60d09216,571,1.0,1,1,0,0,1,99,99,99,571,0
+medlineplus:4916,Colonoscopy,https://medlineplus.gov/colonoscopy.html,40504bd326ce497e41b6203fc53833d37dfb508111c04802efb17439f0a2837d,6340,1.0,8,8,0,0,8,96,177,162.12,1115,7
+medlineplus:4919,Postpartum Care,https://medlineplus.gov/postpartumcare.html,ac01e7a6f5fb0e4f61f9766ecd2b655d6c10d936be8ad4455edb9db935c661b4,1111,1.0,2,2,0,0,2,65,163,114,912,1
+medlineplus:492,Eye Injuries,https://medlineplus.gov/eyeinjuries.html,0f02b5a4647abc2e1d4b6133e9dabc1b92786305cb8f5179ae696411d9c5ed6b,751,1.0,1,1,0,0,1,132,132,132,751,0
+medlineplus:4921,Kawasaki Disease,https://medlineplus.gov/kawasakidisease.html,b213931148b2c11aefa2233a5403d53299de3f3e359f0d0e3fb698b84c3d4e5f,3432,1.0,4,4,0,0,4,137,179,165.75,1056,3
+medlineplus:4924,Diets,https://medlineplus.gov/diets.html,bfb1d3a5ce57292a446f37cc081c318932be22f1ced4a676646f00eb3cc94258,1352,1.0,2,2,0,0,2,102,160,131,944,1
+medlineplus:4926,Brain Aneurysm,https://medlineplus.gov/brainaneurysm.html,1febd1dd02d5f2d45ffe25654668b38b1a0f0a03ebf77b8a9ec58f6a8a806462,931,1.0,1,1,0,0,1,163,163,163,931,0
+medlineplus:4931,Aortic Aneurysm,https://medlineplus.gov/aorticaneurysm.html,5b8be992887e8484d286ae6fd9c422dd3340efbf4f399a6d01fc0a90b43be719,4622,1.0,6,6,0,0,6,38,179,153.5,1128,5
+medlineplus:4935,Diabetes Medicines,https://medlineplus.gov/diabetesmedicines.html,b0d2dc5cd33062ebdfacbd6d17dec38d80f063f536b3a370dfb62ca04c01e8be,4074,1.0,5,5,0,0,5,97,180,157.8,1026,4
+medlineplus:4939,Blood Pressure Medicines,https://medlineplus.gov/bloodpressuremedicines.html,a7bfaa2b1e42b3a34be8de49181f3e847d2cdcf016059d51726863009ac80170,2211,1.0,3,3,0,0,3,92,172,138.67,1068,2
+medlineplus:494,Vaginal Cancer,https://medlineplus.gov/vaginalcancer.html,4ed4bc7bd217a44855a4ef0c91b19f117733f66d16b25d93b45ac6cf1cf08843,1966,1.0,3,3,0,0,3,49,176,133,1036,2
+medlineplus:4946,Pink Eye,https://medlineplus.gov/pinkeye.html,115bffacbcaf7df7f885083d1a30fde90403bd9833283c1974f28b0c9d37d63e,621,1.0,1,1,0,0,1,99,99,99,621,0
+medlineplus:4948,Pemphigus,https://medlineplus.gov/pemphigus.html,9d2064b48adbe846ea42f082ceb4814db2aa66fd8495b3471c80e7ee187f87df,905,1.0,1,1,0,0,1,147,147,147,905,0
+medlineplus:495,Soft Tissue Sarcoma,https://medlineplus.gov/softtissuesarcoma.html,6e08fae024638e1c4d7afe5e58a46fee3f01e6c302c6056b1c3fb54624be2fd4,803,1.0,1,1,0,0,1,130,130,130,803,0
+medlineplus:4959,Drugs and Young People,https://medlineplus.gov/drugsandyoungpeople.html,0770b85d07f4b2408e2cd22fba1d8ddee6147e3c71d26be29547c30d8b7a238b,4750,1.0,5,5,0,0,5,172,180,175.8,1164,4
+medlineplus:496,End of Life Issues,https://medlineplus.gov/endoflifeissues.html,b006c3328b71abd58aadb6ed968178201126a9cf646aa5a292c5de498f79b1dc,644,1.0,1,1,0,0,1,112,112,112,644,0
+medlineplus:4961,Cold and Cough Medicines,https://medlineplus.gov/coldandcoughmedicines.html,1523f0d9ec848caac6697e908890c68d88d75f7bee698f6ce2278871c62c2356,1813,1.0,3,3,0,0,3,48,174,127,965,2
+medlineplus:4964,Atrial Fibrillation,https://medlineplus.gov/atrialfibrillation.html,228eab479c073be393b5cf319ce060dfe3f5eea25a03c4f0cceb445d33f08199,5799,1.0,7,7,0,0,7,122,179,162.29,1095,6
+medlineplus:498,Pesticides,https://medlineplus.gov/pesticides.html,584e27e1a31e9db20a14dcadf54172701edcde02350eab2e3889a04e10699d70,800,1.0,1,1,0,0,1,124,124,124,800,0
+medlineplus:5,Heart Attack,https://medlineplus.gov/heartattack.html,5bff54468ed9503a76df2c7bfe5774a28afa97d9a87cddea451f45908ff2b15a,4067,1.0,5,5,0,0,5,128,177,160.6,986,4
+medlineplus:500,Noise,https://medlineplus.gov/noise.html,180926c4f2f1e74b0c81bb2dc034c79c7b0bcff43958f9f7ba4a057870ca9cbd,820,1.0,1,1,0,0,1,135,135,135,820,0
+medlineplus:501,Children's Health,https://medlineplus.gov/childrenshealth.html,ea3d1acdb6ba59ded11cd83011a3ffa1d4216dca8a6bdebb3c224cba9b39f4b7,681,1.0,1,1,0,0,1,110,110,110,681,0
+medlineplus:503,Cosmetics,https://medlineplus.gov/cosmetics.html,f53aac121af9131c7b1eb545ec8f0cc87624e55b597a7b8aa56bd2a8a8821cdc,1064,1.0,1,1,0,0,1,175,175,175,1064,0
+medlineplus:504,Sudden Infant Death Syndrome,https://medlineplus.gov/suddeninfantdeathsyndrome.html,d194cd66586bcb335655a774bc565a9ea290c92671a0f97255343da03a87fbaf,1339,1.0,2,2,0,0,2,75,180,127.5,993,1
+medlineplus:505,Shoulder Injuries and Disorders,https://medlineplus.gov/shoulderinjuriesanddisorders.html,9525d9fd3d093503841427ea10396c7915f67bb2a92011338103b5066f99c32b,1093,1.0,1,1,0,0,1,172,172,172,1093,0
+medlineplus:506,Elbow Injuries and Disorders,https://medlineplus.gov/elbowinjuriesanddisorders.html,b75893e3fbbffdfcb2135f2f42bf27787aff99eb78243c140b5407945afacaaa,616,1.0,1,1,0,0,1,102,102,102,616,0
+medlineplus:507,Hand Injuries and Disorders,https://medlineplus.gov/handinjuriesanddisorders.html,b86cdd31daaeb978487b0f912c1c51ae729aaec367e300c9c62f5ab9032ce7f5,580,1.0,1,1,0,0,1,99,99,99,580,0
+medlineplus:508,Foot Injuries and Disorders,https://medlineplus.gov/footinjuriesanddisorders.html,85e75fc2ca3be8cb926e4f10d9a1ec8ccae470f84abc07cc235ee6919a8b4512,502,1.0,1,1,0,0,1,91,91,91,502,0
+medlineplus:509,Leg Injuries and Disorders,https://medlineplus.gov/leginjuriesanddisorders.html,c49359347f0513c2d42aa72cb393f524928376f826940c1c7660da5f44a90bc9,612,1.0,1,1,0,0,1,98,98,98,612,0
+medlineplus:510,Muscle Disorders,https://medlineplus.gov/muscledisorders.html,3a328f35a4b2a301f9ebd79cd1a160c7e895e90db3beea7e5c562ffeb83a98a3,547,1.0,1,1,0,0,1,87,87,87,547,0
+medlineplus:511,Fever,https://medlineplus.gov/fever.html,3475d3b977dd44e96411bee54562c336409fed792ed46a1e9f36690a701d5a1a,1127,1.0,2,2,0,0,2,45,180,112.5,1058,1
+medlineplus:512,GERD,https://medlineplus.gov/gerd.html,3050db15f62f71f4c5f26e47c22c64af0ddc8297dc83a4cf6507003b06365d8f,3347,1.0,4,4,0,0,4,122,177,161.75,1026,3
+medlineplus:513,Infectious Diseases,https://medlineplus.gov/infectiousdiseases.html,0baa7964c9b844c852da88641cf7fbced0e69679bf6f9d4fa783e48b6dd6f3ad,2697,1.0,3,3,0,0,3,164,176,168.67,1074,2
+medlineplus:514,Intimate Partner Violence,https://medlineplus.gov/intimatepartnerviolence.html,eaad5d29de21df3b8db3ca9723102cfba580f1d8ed010d716ceacf5020c4ed6e,4687,1.0,6,6,0,0,6,63,178,157.5,1057,5
+medlineplus:5144,Climate Change,https://medlineplus.gov/climatechange.html,e710bd05950ba4a368d44abf4f82268f9e3a7141e97342e9c22dfdbaae8a6144,1006,1.0,1,1,0,0,1,165,165,165,1006,0
+medlineplus:5147,Cold Sores,https://medlineplus.gov/coldsores.html,24aba6ea61f917b0f97f6c2702b10a886a834fa8177b33790e90e865e2367e71,1059,1.0,2,2,0,0,2,42,180,111,988,1
+medlineplus:515,Miscarriage,https://medlineplus.gov/miscarriage.html,eeb45013641de51fdf568e5aa2a2969475595c99dcc7fb77b9b35db755891a40,2972,1.0,4,4,0,0,4,52,176,142.25,1069,3
+medlineplus:518,Limb Loss,https://medlineplus.gov/limbloss.html,073c06788b93690642c94588f05331afac09299e6409d084d148cd314e162dbb,866,1.0,1,1,0,0,1,147,147,147,866,0
+medlineplus:5188,H1N1 Flu (Swine Flu),https://medlineplus.gov/h1n1fluswineflu.html,a11b2bcdafe29f29391392adfddb1bfd8b3725864ec896b2fb2e56170e84d58c,1166,1.0,2,2,0,0,2,60,177,118.5,996,1
+medlineplus:519,Rare Diseases,https://medlineplus.gov/rarediseases.html,8bf8fb889689ccdaab0909189af5df239af2728d978261e337bb27fca48a5103,629,1.0,1,1,0,0,1,105,105,105,629,0
+medlineplus:520,Movement Disorders,https://medlineplus.gov/movementdisorders.html,b45e2bea5364b61916bb89bf706ab85ac66f1a634257daa8c2068160edcf022c,1487,1.0,2,2,0,0,2,93,171,132,1132,1
+medlineplus:521,Environmental Health,https://medlineplus.gov/environmentalhealth.html,26c259396f9c910a31fd10364b48dfbfd60c15bb8d098364aaef3f484a926887,523,1.0,1,1,0,0,1,86,86,86,523,0
+medlineplus:5211,Adrenal Gland Cancer,https://medlineplus.gov/adrenalglandcancer.html,2fd5204f5f24386abb2de8e16f075fb87c4ad55c71fd04079ca2aa16a44a6aa8,861,1.0,1,1,0,0,1,136,136,136,861,0
+medlineplus:5214,Cochlear Implants,https://medlineplus.gov/cochlearimplants.html,a111a1864b14f55b7cbd4eb8d802ac3a0d1c893d537445b0effd0468e5da76d1,525,1.0,1,1,0,0,1,88,88,88,525,0
+medlineplus:5216,Hearing Aids,https://medlineplus.gov/hearingaids.html,9fa7303a22bd159d92a4b000e8fe479614e60c835c3627f77883b23fd627df8f,1323,1.0,2,2,0,0,2,86,168,127,924,1
+medlineplus:5218,Platelet Disorders,https://medlineplus.gov/plateletdisorders.html,2a8d003fd77ed8f32b57e1d013cf9bfb1393a14ace0020aa295a415c67990c54,1588,1.0,2,2,0,0,2,126,169,147.5,959,1
+medlineplus:522,Rehabilitation,https://medlineplus.gov/rehabilitation.html,5f076fd8b536e92dbbf9deec25cc3106abde055c209eb16c82b710c8f2102f8f,3074,1.0,4,4,0,0,4,53,178,142,1180,3
+medlineplus:523,Rabies,https://medlineplus.gov/rabies.html,1684a481304c392bd517ecd9eb8b649b735c5b969cd8e59a6cf473409bc92f61,832,1.0,1,1,0,0,1,142,142,142,832,0
+medlineplus:5249,Spider Bites,https://medlineplus.gov/spiderbites.html,6de14f793f6054c9835952664a2612626bd4405ca909cd246a70725bd291ada6,704,1.0,1,1,0,0,1,121,121,121,704,0
+medlineplus:525,Family Issues,https://medlineplus.gov/familyissues.html,5db4aa048ede56e4ed02048d566fc5e45ea562bd624cc4a65b1baed46918c205,689,1.0,1,1,0,0,1,113,113,113,689,0
+medlineplus:526,Insect Bites and Stings,https://medlineplus.gov/insectbitesandstings.html,35f010d5ade9fa31e314318f0abf33706e658908c087ebc20d7bff6f2520d2ee,678,1.0,1,1,0,0,1,108,108,108,678,0
+medlineplus:5262,Bowel Movement,https://medlineplus.gov/bowelmovement.html,5e534faa6dfa9ac3723adc7c52723833076ab057a66dd9fc6d09b0bb7cc75df3,747,1.0,1,1,0,0,1,120,120,120,747,0
+medlineplus:5266,Tongue Disorders,https://medlineplus.gov/tonguedisorders.html,5d94be7439ba3608472580f1e3074bc1733827810866c8fec8122cb91c01ffc2,407,1.0,1,1,0,0,1,68,68,68,407,0
+medlineplus:527,Disabilities,https://medlineplus.gov/disabilities.html,a0f69bf14f0e9e677da7000e00b2a38e7b099638a91c12a28f27db2c7d22e393,3989,1.0,5,5,0,0,5,58,180,150.8,1168,4
+medlineplus:5273,Amyloidosis,https://medlineplus.gov/amyloidosis.html,d858a39774897f86763ada5c138b2b382bc5c131e8b83c80195200bcca8ae0a2,668,1.0,1,1,0,0,1,115,115,115,668,0
+medlineplus:5275,Intestinal Obstruction,https://medlineplus.gov/intestinalobstruction.html,dd7360f84e4f1d8e82a1fd76f9f72c961a01de9a18518a5a36e4ca1a753a4425,552,1.0,1,1,0,0,1,84,84,84,552,0
+medlineplus:5282,Hair Loss,https://medlineplus.gov/hairloss.html,c85385840aed5f731fa6d3153d6753a04c4128446353032045b05f2cbb377108,626,1.0,1,1,0,0,1,109,109,109,626,0
+medlineplus:529,Elder Abuse,https://medlineplus.gov/elderabuse.html,b71874ca5b4ea00ac79f29f0f1c995c0204d1bfe005da1422f85a6f5fa5a83f0,832,1.0,1,1,0,0,1,138,138,138,832,0
+medlineplus:530,Disaster Preparation and Recovery,https://medlineplus.gov/disasterpreparationandrecovery.html,ab7241d4e87116cfdc75cc116823c8582af7bbeb2f752e88508c82a076a04e0f,747,1.0,1,1,0,0,1,121,121,121,747,0
+medlineplus:531,Hair Problems,https://medlineplus.gov/hairproblems.html,dd01b855e84ae35c2ba884432bc6403cd8982e0b81f58e18de7410ac9b0d4c44,458,1.0,1,1,0,0,1,87,87,87,458,0
+medlineplus:5316,Bowel Incontinence,https://medlineplus.gov/bowelincontinence.html,2a4786199c8643812fbc354ab464b884f9824b4571e09851148aada1f331dd1d,611,1.0,1,1,0,0,1,107,107,107,611,0
+medlineplus:532,Nail Diseases,https://medlineplus.gov/naildiseases.html,81348bad957e8c4a1e5b19b8a35715c49d1448d5c28f893f8ba92a51371230f1,757,1.0,1,1,0,0,1,128,128,128,757,0
+medlineplus:5321,Women's Health Checkup,https://medlineplus.gov/womenshealthcheckup.html,50f005821cbd7f0d2c84e481adeb78f66f7ef94404d5858acbdd1d46e0006941,2145,1.0,3,3,0,0,3,77,177,143.33,1016,2
+medlineplus:5324,Fatigue,https://medlineplus.gov/fatigue.html,272e7cc23b0f63a7a4dc312f91f7155cf5bc421315874fea2cbe57ea617b261d,2763,1.0,3,3,0,0,3,161,177,170.67,1134,2
+medlineplus:5328,Pituitary Tumors,https://medlineplus.gov/pituitarytumors.html,fd9be99900b9f22e40ecd57a66658f23e986c00c4710b45c507f8a86f251a1e1,836,1.0,1,1,0,0,1,132,132,132,836,0
+medlineplus:533,Vascular Diseases,https://medlineplus.gov/vasculardiseases.html,62ab9aa4a3dc3cfdc88a0e47c7d782dcce759e0f5be245ae6cd809200558b81b,3728,1.0,5,5,0,0,5,49,178,148,1083,4
+medlineplus:5331,Salivary Gland Cancer,https://medlineplus.gov/salivaryglandcancer.html,73ee5e67cd025832299631342251239bfaded13146eef1391df1bdca43eed7d5,787,1.0,1,1,0,0,1,134,134,134,787,0
+medlineplus:5334,Oxygen Therapy,https://medlineplus.gov/oxygentherapy.html,9423131f0e13fa1f393084ea6ba179e0111690ae7ced5c4dbd3f507b4edf2d5a,2957,1.0,4,4,0,0,4,54,179,144.75,1063,3
+medlineplus:535,Child Safety,https://medlineplus.gov/childsafety.html,526a268cc1d0576efa01198daf27419eac437cb87d7c5fc79c4c6c95da8fe7ec,434,1.0,1,1,0,0,1,76,76,76,434,0
+medlineplus:5350,Ureteral Disorders,https://medlineplus.gov/ureteraldisorders.html,b055c2328b10621ad66e77930ecb3d0e433911a5b8afa2ebdbf82fba17af17ed,917,1.0,1,1,0,0,1,157,157,157,917,0
+medlineplus:5352,Urethral Disorders,https://medlineplus.gov/urethraldisorders.html,6b244b50a049ad2d38dccd53ece42eb4a99500535027e23bb90546b36e2797e6,870,1.0,1,1,0,0,1,149,149,149,870,0
+medlineplus:5356,Finger Injuries and Disorders,https://medlineplus.gov/fingerinjuriesanddisorders.html,1b58308aa122337eac2cc3be81354ec7e695006a80be04a330f2b516c5d6cb7d,715,1.0,1,1,0,0,1,116,116,116,715,0
+medlineplus:5358,Skin Infections,https://medlineplus.gov/skininfections.html,3241f48eae555b4c7926174a883d2a27ddc8647cde8a777c1329b13cc8864be9,2556,1.0,3,3,0,0,3,167,180,171.33,1069,2
+medlineplus:536,Fire Safety,https://medlineplus.gov/firesafety.html,4092b99b9d56cd2d5fef4b263bcfbbbd39cc7dfbcb64fa86dcf81f748222bbba,730,1.0,1,1,0,0,1,133,133,133,730,0
+medlineplus:5360,Mycobacterial Infections,https://medlineplus.gov/mycobacterialinfections.html,65b14bca36742f0129d97cf5141edb66d1615d2818f66182853071adef63e0d5,768,1.0,1,1,0,0,1,124,124,124,768,0
+medlineplus:5373,Vitamin A,https://medlineplus.gov/vitamina.html,18935db57c0df552339e11c36bb714c1be12acf0215ce718d7a3670e82489812,743,1.0,1,1,0,0,1,122,122,122,743,0
+medlineplus:5376,B Vitamins,https://medlineplus.gov/bvitamins.html,bd35a4ee04022ef5c163243657ff93982c5ae5d53710ae1c39a5ec94935b5102,573,1.0,1,1,0,0,1,106,106,106,573,0
+medlineplus:5380,Vitamin C,https://medlineplus.gov/vitaminc.html,da90551c6e773c893481979b39baa95cbf79738a1cfeb221e502553143daba76,523,1.0,1,1,0,0,1,83,83,83,523,0
+medlineplus:5383,Vitamin D,https://medlineplus.gov/vitamind.html,cf42944bc04296e572bca6c810ce3410c3d0bf78241df0bbe0ff40d8286f6a7f,2488,1.0,3,3,0,0,3,163,175,170.67,953,2
+medlineplus:5385,Vitamin E,https://medlineplus.gov/vitamine.html,09e799dc474314f817dc1d5052c7818fef0d41c28513fdf2e335df5bf9f8b71a,719,1.0,1,1,0,0,1,118,118,118,719,0
+medlineplus:5388,Vitamin K,https://medlineplus.gov/vitamink.html,6f670250feea75532a3124774332bcc45f7fb66d34d1315370d1631f482d0e35,847,1.0,1,1,0,0,1,148,148,148,847,0
+medlineplus:540,Varicose Veins,https://medlineplus.gov/varicoseveins.html,23425306178b7716d6e59a126af1e40830ed5699626d48294b2526eedb0ef31c,1114,1.0,2,2,0,0,2,62,163,112.5,947,1
+medlineplus:5400,Atherosclerosis,https://medlineplus.gov/atherosclerosis.html,56466fcc6a926bab9d5d8cd489345a59551ebd7c6741d07194522bf355aa3517,6220,1.0,7,7,0,0,7,156,180,168.14,1113,6
+medlineplus:5402,Birthmarks,https://medlineplus.gov/birthmarks.html,da4ccf494b0503953a3eb3627108fddf46704c4023ecfed7b6b5037157894240,1116,1.0,2,2,0,0,2,44,174,109,1023,1
+medlineplus:5404,Eyelid Disorders,https://medlineplus.gov/eyeliddisorders.html,c389c0e3f6202453fb479abf843c041b06e20096c7377450e5311826a7118313,3233,1.0,4,4,0,0,4,73,180,152.75,1153,3
+medlineplus:5410,Tears,https://medlineplus.gov/tears.html,36204b0ae527a673fc6f7112bb8adca2cb9b5d652f57c1e382841a6e3420b62b,471,1.0,1,1,0,0,1,86,86,86,471,0
+medlineplus:5415,Cervix Disorders,https://medlineplus.gov/cervixdisorders.html,b9562ad4e87ac1978bcbfd56b0e23ece8a797b5e3c7a471821186fb32663968f,3556,1.0,4,4,0,0,4,167,176,171.5,1023,3
+medlineplus:5417,College Health,https://medlineplus.gov/collegehealth.html,266d9ce4ce1f1ecc4c580c52b8d1c3d1419e345c98e2b00c96f0afd42db5b435,690,1.0,1,1,0,0,1,114,114,114,690,0
+medlineplus:5419,After Surgery,https://medlineplus.gov/aftersurgery.html,8f185c080a6929aa741fe5f84570a565eb2207aab395b6cf19060c1c12f7af4f,1041,1.0,2,2,0,0,2,36,177,106.5,999,1
+medlineplus:5422,Toddler Nutrition,https://medlineplus.gov/toddlernutrition.html,cace3ef3d31a15457cf08038dd21708f7ad0cd3c198c95695899d37fa5af1ca7,335,1.0,1,1,0,0,1,60,60,60,335,0
+medlineplus:5424,Toddler Development,https://medlineplus.gov/toddlerdevelopment.html,2355baa695ca7bf1e18380752e3dad36de5fa77583cf126cb04695d036f6a092,735,1.0,1,1,0,0,1,123,123,123,735,0
+medlineplus:5428,Common Infant and Newborn Problems,https://medlineplus.gov/commoninfantandnewbornproblems.html,a3a0cfd4d60974ddc315332feefa7335f6ff44e3ada9f4d025ed43078bf6ca45,437,1.0,1,1,0,0,1,77,77,77,437,0
+medlineplus:5431,Uncommon Infant and Newborn Problems,https://medlineplus.gov/uncommoninfantandnewbornproblems.html,a54562b8fe23f183a5863fd1b778c3b8180578a71e8abc63aca8b368e929a372,511,1.0,1,1,0,0,1,93,93,93,511,0
+medlineplus:5435,Baby Health Checkup,https://medlineplus.gov/babyhealthcheckup.html,70eca2980a365cb36d06c369ef10e12396f556ae409dfc38da434208554f580b,1667,1.0,2,2,0,0,2,158,163,160.5,966,1
+medlineplus:5446,Small Intestine Disorders,https://medlineplus.gov/smallintestinedisorders.html,08d8b125d79780d80638783b449f1e4fbaf6b496b1c1e14d80cc791666e9333c,625,1.0,1,1,0,0,1,104,104,104,625,0
+medlineplus:5448,Tracheal Disorders,https://medlineplus.gov/trachealdisorders.html,b78ed441caac9462095f81817ff135783028bfd0722e1795494d405b371f7878,740,1.0,1,1,0,0,1,123,123,123,740,0
+medlineplus:5459,Malabsorption Syndromes,https://medlineplus.gov/malabsorptionsyndromes.html,d439a2891871573883e870bf43a3b4f5c2a675dafa3c1a03c937aa58c4db5939,814,1.0,1,1,0,0,1,128,128,128,814,0
+medlineplus:5461,Malnutrition,https://medlineplus.gov/malnutrition.html,f27ca9ab3a425724f593aa3626e742baed5d78ab1bd51a0989564eff150b36e2,3667,1.0,4,4,0,0,4,144,177,165.25,1118,3
+medlineplus:5526,Medical Ethics,https://medlineplus.gov/medicalethics.html,5aa33dae806e688e6982bb89956dd89babcbaf469c99d4de96a276a713c9f740,957,1.0,1,1,0,0,1,168,168,168,957,0
+medlineplus:5532,Corneal Disorders,https://medlineplus.gov/cornealdisorders.html,20e8f9dcedd6ea54da949684951d929da15bf1eba98708b38a36cc97b93f8d48,604,1.0,1,1,0,0,1,102,102,102,604,0
+medlineplus:5534,Tumors and Pregnancy,https://medlineplus.gov/tumorsandpregnancy.html,4e9017345129b759f4e6064718e6b4bb9e7e05b4604432795cd343c0d16ec28c,1057,1.0,1,1,0,0,1,179,179,179,1057,0
+medlineplus:5536,Jaw Injuries and Disorders,https://medlineplus.gov/jawinjuriesanddisorders.html,8898a3544671b4e9509f25ca273ef09d493f9b46002d25407c6d45c2c8eebe14,1133,1.0,2,2,0,0,2,57,177,117,996,1
+medlineplus:5542,Iron,https://medlineplus.gov/iron.html,696a21307e97a1003ea6c7b3436efb7d3074c4d94aa7f1082f84e976bd4da350,2622,1.0,3,3,0,0,3,141,176,163,1037,2
+medlineplus:5550,Myelodysplastic Syndromes,https://medlineplus.gov/myelodysplasticsyndromes.html,ed0e4afeac5ebcab89dcd21a31e8a8489a4f8ad9c07a865d19a987654da871e6,1228,1.0,2,2,0,0,2,74,163,118.5,959,1
+medlineplus:5554,Oil Spills,https://medlineplus.gov/oilspills.html,b667a81adeeb481c3283fdb701603579ab0f031ee85c91d46b0bff9d5ff4f7ff,644,1.0,1,1,0,0,1,107,107,107,644,0
+medlineplus:5559,Coma,https://medlineplus.gov/coma.html,1146b62ec29258ac6fe283c4c1832d9dd2514955804470de78b90622db619a77,654,1.0,1,1,0,0,1,117,117,117,654,0
+medlineplus:5562,Delirium,https://medlineplus.gov/delirium.html,29157944d0fe345ee17b110b103a6820c61f4de3d1aa40748b149f34356498b1,4261,1.0,5,5,0,0,5,98,180,158.8,1146,4
+medlineplus:5569,Puberty,https://medlineplus.gov/puberty.html,0ab891492cdd42590ba5384dd6c343e512a088343d2f9e144cdb1c5b06fffa04,901,1.0,1,1,0,0,1,160,160,160,901,0
+medlineplus:5571,Sexual Problems in Men,https://medlineplus.gov/sexualproblemsinmen.html,7b5f3b90ef1025e8e8b235ae2ec80284085d70ab68fdd8b5b62e6f1a71ebd636,446,1.0,1,1,0,0,1,72,72,72,446,0
+medlineplus:5573,Artificial Limbs,https://medlineplus.gov/artificiallimbs.html,095a8aa1a5d59e3b0e4756fbf7afd53088d37ee1af22bd042857347c9604373f,559,1.0,1,1,0,0,1,95,95,95,559,0
+medlineplus:5578,Pregnancy and Medicines,https://medlineplus.gov/pregnancyandmedicines.html,63223f2cf7535258562e00eb0d05bf4636188a0a66f01924dfc43084731f0c07,1493,1.0,2,2,0,0,2,92,178,135,1094,1
+medlineplus:5580,Gangrene,https://medlineplus.gov/gangrene.html,833fbba2fdd9a4601085751f887146e37b80a2fbd09c5de62bcc7711eca4f71e,753,1.0,1,1,0,0,1,125,125,125,753,0
+medlineplus:5583,Peritoneal Disorders,https://medlineplus.gov/peritonealdisorders.html,f1c29c16c7466e76d615d95f0f1d3126d36b66758f500138165162344304fbbc,497,1.0,1,1,0,0,1,79,79,79,497,0
+medlineplus:5597,Interstitial Lung Diseases,https://medlineplus.gov/interstitiallungdiseases.html,a062998a4fbd2dba723e7e786aceb87229c1087df8fbe9ff578ba0798b406aef,903,1.0,1,1,0,0,1,145,145,145,903,0
+medlineplus:5603,Drug Reactions,https://medlineplus.gov/drugreactions.html,31b85c8fa0ba38b72950c1660f24b12e0a9d0b6045f2866c55033a37a754db67,1850,1.0,2,2,0,0,2,164,177,170.5,1059,1
+medlineplus:5607,Foreign Bodies,https://medlineplus.gov/foreignbodies.html,cb460417c11cf9f18390aa3c204108838d90cae9c36e4fd3aebea4d8f9cb36dd,582,1.0,1,1,0,0,1,104,104,104,582,0
+medlineplus:5610,Body Weight,https://medlineplus.gov/bodyweight.html,26bcac0968576fdffd34bf88ce891c9bf22eabbe4d29d7c27f8ee902c529d98f,3522,1.0,4,4,0,0,4,169,179,174.25,1078,3
+medlineplus:5615,Giant Cell Arteritis,https://medlineplus.gov/giantcellarteritis.html,37a3f817ddf5db0489da77f377791fed40ce25c7060aa3d5afbf3b0d9b2ad1c3,4836,1.0,6,6,0,0,6,97,180,161.5,1102,5
+medlineplus:5617,Cardiac Rehabilitation,https://medlineplus.gov/cardiacrehabilitation.html,7bf0017deee47b30bf7bcdf6679479d76ee4b7a370b92e44cd1e91dfaef5f5dc,805,1.0,1,1,0,0,1,131,131,131,805,0
+medlineplus:5620,Leukemia,https://medlineplus.gov/leukemia.html,1cdb3d6d2b74e20c829baafcf2304f3cd470c2375c115158395616ca6fe52b85,3716,1.0,5,5,0,0,5,40,179,147.8,1033,4
+medlineplus:5622,Acute Myeloid Leukemia,https://medlineplus.gov/acutemyeloidleukemia.html,7efe830b343299693d9cd0970d2529bb8657078373c26df0e0143376b00bf898,3913,1.0,5,5,0,0,5,87,179,156.6,1050,4
+medlineplus:5624,Chronic Myeloid Leukemia,https://medlineplus.gov/chronicmyeloidleukemia.html,18ab3dce43dc065ba813706d39b086fd0a48ca68c5a280b4cd1b2b00e2e03679,5605,1.0,7,7,0,0,7,77,180,161.43,1101,6
+medlineplus:5628,Aspergillosis,https://medlineplus.gov/aspergillosis.html,6c81525bfb3152b2c59841c2c0077585ec677c4724be3b91c55ade8ba8791412,1235,1.0,2,2,0,0,2,79,151,115,945,1
+medlineplus:5632,Histoplasmosis,https://medlineplus.gov/histoplasmosis.html,65cf7f414e758e71ffccd778e551d1870ac1c851ef033e526552a920cdfe50ed,2605,1.0,3,3,0,0,3,137,177,162.67,1079,2
+medlineplus:5634,Valley Fever,https://medlineplus.gov/valleyfever.html,a4d25dd8123de629ec9e662b5bb36a4705a7c918f7002da66156e79bde519d62,1343,1.0,2,2,0,0,2,67,173,120,1033,1
+medlineplus:5649,Bed Bugs,https://medlineplus.gov/bedbugs.html,9dd984c3ab18798a4cf016f3ad83553e3d0501c8faff228b90ebfba7b2c3abf5,1358,1.0,2,2,0,0,2,97,179,138,979,1
+medlineplus:5651,Meningococcal Disease,https://medlineplus.gov/meningococcaldisease.html,de66b8a5eaad24707bef347942edf081bf59a53a3594c2408fc786231c219dec,5761,1.0,7,7,0,0,7,51,177,155,1106,6
+medlineplus:5654,Female Infertility,https://medlineplus.gov/femaleinfertility.html,e9960ebb177a5adb6bd338f2dfd14a5b1fb0fd316fb5a2c6038f5fe8dd28c19b,1135,1.0,2,2,0,0,2,38,177,107.5,1076,1
+medlineplus:5656,Male Infertility,https://medlineplus.gov/maleinfertility.html,e087b3849e6c5696c6a538795cdfb24cd832e4000168245118e95f95df0a7e5d,886,1.0,1,1,0,0,1,152,152,152,886,0
+medlineplus:5664,Pericardial Disorders,https://medlineplus.gov/pericardialdisorders.html,7f9365532dfae6a4a21904a4c0fdb693ea8cd7b3272208a0f1cb9078284c56f7,837,1.0,1,1,0,0,1,138,138,138,837,0
+medlineplus:5668,Infectious Arthritis,https://medlineplus.gov/infectiousarthritis.html,d326e38534ec4283ba105b6a0f1d01182bb32dc00c6f76af4e414604675b60b1,1164,1.0,2,2,0,0,2,55,173,114,1001,1
+medlineplus:5673,Walking Problems,https://medlineplus.gov/walkingproblems.html,b15de52ccdbff9fec7f4cfba1eff570da0aae5b1127b680d08d3f439edc63290,1942,1.0,2,2,0,0,2,175,175,175,1110,1
+medlineplus:5676,Mental Disorders,https://medlineplus.gov/mentaldisorders.html,6e45a59c4001d94070fbf816deffbee55d7402566be48902b54636295a4d978f,2633,1.0,3,3,0,0,3,152,170,163.33,1094,2
+medlineplus:5682,Stillbirth,https://medlineplus.gov/stillbirth.html,609eff2a57ad336fa90cb69bde78de1f054bd078f1f76d6e63b0c62873f2f0d9,2837,1.0,4,4,0,0,4,48,179,143,1059,3
+medlineplus:5704,Healthy Aging,https://medlineplus.gov/healthyaging.html,73963168f2f3df106bd4f547ab44e3eec09346b2ee87ba1b0f172dcc6aac1f29,3082,1.0,4,4,0,0,4,99,176,153,1048,3
+medlineplus:5709,Cholera,https://medlineplus.gov/cholera.html,77b78b4a49202f684ad7275846bfc2a1ca1ec34786f64dc8caea4011aae44fa3,1927,1.0,3,3,0,0,3,40,177,131.33,1035,2
+medlineplus:5714,Pneumococcal Infections,https://medlineplus.gov/pneumococcalinfections.html,17dbfbc43812b24a516da437d5fad815e5e22f6fa97508ebdb637c2937157592,906,1.0,1,1,0,0,1,148,148,148,906,0
+medlineplus:5717,Shock,https://medlineplus.gov/shock.html,b6282be944fe8fe21d6a6d1ead64b70908b3e077b65dbb0e088ea01035f620a5,1139,1.0,2,2,0,0,2,47,174,110.5,1051,1
+medlineplus:5719,Medication Errors,https://medlineplus.gov/medicationerrors.html,fe729a65584af5fb91338b7addcd846e27256e37280af43270f2f753be513e0d,1625,1.0,2,2,0,0,2,126,180,153,1044,1
+medlineplus:5737,HIV in Women,https://medlineplus.gov/hivinwomen.html,ce19cb67c53b988d0996db85c2c6049ade628869e5a5870fec3752bffed5b327,2012,1.0,3,3,0,0,3,74,175,139,1007,2
+medlineplus:5739,Bone Infections,https://medlineplus.gov/boneinfections.html,60113b254d6a8b39633ff5b11cd8e185a2aafc19661f297aad78a2e88a617c7f,662,1.0,1,1,0,0,1,116,116,116,662,0
+medlineplus:5741,Mild Cognitive Impairment,https://medlineplus.gov/mildcognitiveimpairment.html,05a97cad4917ebf019b505e329faf8ee1a97db50a9af12b42cf98e2f53ac9673,1149,1.0,2,2,0,0,2,61,173,117,1004,1
+medlineplus:5755,Acute Bronchitis,https://medlineplus.gov/acutebronchitis.html,36088491f186f5ed2a88bb3cf54bbe438b87f15d7a588f1f46310abd7a5d45fb,1264,1.0,2,2,0,0,2,63,171,117,1048,1
+medlineplus:5757,Craniofacial Abnormalities,https://medlineplus.gov/craniofacialabnormalities.html,1f88ceb71c335d5933e3063346e62ead7dde57c37242ff4d51b36bed9f29cd74,473,1.0,1,1,0,0,1,81,81,81,473,0
+medlineplus:5784,Prediabetes,https://medlineplus.gov/prediabetes.html,15ebccaa0a4dc01570980a8c2236176062ecd176e27fbd12f96b55e7d963abf4,3417,1.0,4,4,0,0,4,165,173,168.25,1020,3
+medlineplus:5798,Dry Mouth,https://medlineplus.gov/drymouth.html,d18e82ee871faf79bf9f4ad14c7bebcc63a177a132b8ac614a22b39bbca4b368,3304,1.0,4,4,0,0,4,133,179,165,1067,3
+medlineplus:5804,Ovarian Disorders,https://medlineplus.gov/ovariandisorders.html,61c85ce6e9f883beb19adc96f749e6884deba8cfff14e417eee059b09a93782f,2861,1.0,3,3,0,0,3,164,178,170.33,1095,2
+medlineplus:5808,Kidney Cysts,https://medlineplus.gov/kidneycysts.html,1a9af862ac89312d8dbfc992e8b881df559158ef160a196e824a4c0625db81f2,1316,1.0,2,2,0,0,2,91,167,129,973,1
+medlineplus:5811,Ectopic Pregnancy,https://medlineplus.gov/ectopicpregnancy.html,f9d528186557f86cf8e0bece14d7a73c94622441784f5c4d3119cd89999b0cae,2699,1.0,3,3,0,0,3,147,177,166,1114,2
+medlineplus:5818,Tubal Ligation,https://medlineplus.gov/tuballigation.html,846dc03f17f3b0bd8f6ea7355d661ae54b0482accb0f839e94ff8837b18186a6,674,1.0,1,1,0,0,1,118,118,118,674,0
+medlineplus:5821,Vasectomy,https://medlineplus.gov/vasectomy.html,f31808fcfbe5fec8424275d105ac6896ec6aed0d59a602a847480ccb4cf49876,1876,1.0,3,3,0,0,3,44,179,132.33,993,2
+medlineplus:5825,Head Injuries,https://medlineplus.gov/headinjuries.html,057dee2b089db09a8e8b706198f767263953dadfdebf251a6fedbe0f5ca46b43,1219,1.0,2,2,0,0,2,63,176,119.5,1027,1
+medlineplus:5829,Frostbite,https://medlineplus.gov/frostbite.html,0436ca5dbcacc7b9bbff7ec994261b0b6f54bb1853fdd4c9f5c3f033c35f32a0,1086,1.0,2,2,0,0,2,62,163,112.5,890,1
+medlineplus:5833,Corns and Calluses,https://medlineplus.gov/cornsandcalluses.html,2a9693c92a5817c86ec8df7e0559cff7bff9abab72623057d023fa375642b24d,664,1.0,1,1,0,0,1,119,119,119,664,0
+medlineplus:5841,Throat Cancer,https://medlineplus.gov/throatcancer.html,3fbc10352ee9d2856b50868e515bf1dfb773072bf8b91c85789886bb66fe9451,1085,1.0,2,2,0,0,2,34,178,106,1055,1
+medlineplus:5858,Chest Injuries and Disorders,https://medlineplus.gov/chestinjuriesanddisorders.html,e422ac029b37be7299fbfdc6b7306acac7d4c3d11fb671c9cdd3bbc128d667ac,2175,1.0,3,3,0,0,3,52,180,137,1152,2
+medlineplus:5863,Genital Herpes,https://medlineplus.gov/genitalherpes.html,0085623d83365907a22800146543d4a8d6beb09e57730a83d46824f5d2b8d5c1,1352,1.0,2,2,0,0,2,97,168,132.5,970,1
+medlineplus:5870,Rectal Disorders,https://medlineplus.gov/rectaldisorders.html,a6572f50de8bd3bb83780e57b35d3cc1e38f8f2badf35f7df2b3d16216765233,484,1.0,1,1,0,0,1,75,75,75,484,0
+medlineplus:5873,Eye Movement Disorders,https://medlineplus.gov/eyemovementdisorders.html,0c1001ea69543f6f32ad5a08bf55275d144534b118b3e5af6cf1b1c372643bc6,753,1.0,1,1,0,0,1,128,128,128,753,0
+medlineplus:5876,Pancreatitis,https://medlineplus.gov/pancreatitis.html,439259e8516fa8b7c1a6b7354d22fcda44bc777f09e1e146ecd6c1672de95b47,1503,1.0,2,2,0,0,2,95,176,135.5,1113,1
+medlineplus:5893,Childbirth Problems,https://medlineplus.gov/childbirthproblems.html,72f2dda1a7006d2a4ab3cf9c3710904d7806ec913f86f6d63f55f7929def9c90,2285,1.0,3,3,0,0,3,127,179,158.33,1012,2
+medlineplus:5901,Rh Incompatibility,https://medlineplus.gov/rhincompatibility.html,64655300e85c327c3d58789fe8708caa3e649f58973cb40717af75616fbf1ed1,2548,1.0,3,3,0,0,3,119,178,158,1084,2
+medlineplus:5905,Bile Duct Cancer,https://medlineplus.gov/bileductcancer.html,4eae09c3f4f377f5e2b95042318948f9d168c87871f5621967cc76e87bdf8303,885,1.0,1,1,0,0,1,150,150,150,885,0
+medlineplus:591,Lymphatic Diseases,https://medlineplus.gov/lymphaticdiseases.html,646b982f6108855a59c7a568f326e458fc5ee50cd46be0caa7da3b89ba89b263,748,1.0,1,1,0,0,1,124,124,124,748,0
+medlineplus:5912,Polycystic Ovary Syndrome,https://medlineplus.gov/polycysticovarysyndrome.html,7ef1da43d0867a0e4fbcdd0341e1aeb5ebb5aa12429b9f9888d92e6788cd3a69,6000,1.0,7,7,0,0,7,98,178,165.29,1091,6
+medlineplus:5914,Stroke Rehabilitation,https://medlineplus.gov/strokerehabilitation.html,0d94a187e5a144072e9a8375aa488440029e247c9dd14906b391f6ddf3bdf1aa,3981,1.0,5,5,0,0,5,73,179,151.8,1132,4
+medlineplus:5919,Cerebellar Disorders,https://medlineplus.gov/cerebellardisorders.html,37d6b32918af835cfc3d547295f9f6377610c4434feb12f3b01820adeb7f9ce0,596,1.0,1,1,0,0,1,98,98,98,596,0
+medlineplus:5921,Biopsy,https://medlineplus.gov/biopsy.html,a7fe4d79ce17889317ff04914e78e74ef5d3aea5ab74eb86642ad3679f471320,607,1.0,1,1,0,0,1,112,112,112,607,0
+medlineplus:5930,Diabetes Type 2,https://medlineplus.gov/diabetestype2.html,c58cb42ca2e7859f1cd95653f12d42cd5eb12ccea57fc2a7273714b4b9855b02,4449,1.0,6,6,0,0,6,68,178,155.33,1036,5
+medlineplus:5932,Rotator Cuff Injuries,https://medlineplus.gov/rotatorcuffinjuries.html,4b3e1cb943f49dde0d5e2aa4be1984e54e23c8da0906c67c61cc6a85bccc7b43,4106,1.0,5,5,0,0,5,144,176,164.4,1015,4
+medlineplus:5935,Bone Density,https://medlineplus.gov/bonedensity.html,eee2093399065277e66215294da27f83c73e4040195b4b1254903ade6624a2e4,2314,1.0,3,3,0,0,3,104,180,154,1023,2
+medlineplus:594,Mouth Disorders,https://medlineplus.gov/mouthdisorders.html,e324c7a590d92aef6941c34cccfb81d6d5e999e293887cb4fe802a5c8ee13902,1170,1.0,2,2,0,0,2,66,172,119,919,1
+medlineplus:5949,Potassium,https://medlineplus.gov/potassium.html,cfc47e66fb68b036b17c58f6303e3c860ba9f932bcdf2bc896af0f0652995c47,960,1.0,1,1,0,0,1,168,168,168,960,0
+medlineplus:5951,Tooth Decay,https://medlineplus.gov/toothdecay.html,2109457f4e24a3f4d46587e3fd5ff50a43c617486adcad09e24f9bfdb4551be9,5326,1.0,7,7,0,0,7,54,179,156.86,1051,6
+medlineplus:5953,Balance Problems,https://medlineplus.gov/balanceproblems.html,d5af8dce182815f8b9838e67ffe69cc853c904875ee38d2548dbafe34bbc1790,1221,1.0,2,2,0,0,2,68,172,120,987,1
+medlineplus:5955,Aplastic Anemia,https://medlineplus.gov/aplasticanemia.html,ae8a4d21a13584a485a10c1dad9a92d99cee3cdc06c1ef9081420e1bdfb019b6,2204,1.0,3,3,0,0,3,63,178,136.67,1050,2
+medlineplus:5959,Speech and Language Problems in Children,https://medlineplus.gov/speechandlanguageproblemsinchildren.html,330b6db01c846806cdbcd787b6cbc7a863d993775cf5e823cd7d6a3367e665ac,886,1.0,1,1,0,0,1,143,143,143,886,0
+medlineplus:5968,Haemophilus Infections,https://medlineplus.gov/haemophilusinfections.html,43ed8680af1256722620dd787d669b33b5ccf753af0dcf576642e9d57bdbca9d,906,1.0,1,1,0,0,1,152,152,152,906,0
+medlineplus:5977,Bronchial Disorders,https://medlineplus.gov/bronchialdisorders.html,0c514343138f3da393fab83fd32e16e1aa6da260967105922a75858ede9206a8,765,1.0,1,1,0,0,1,125,125,125,765,0
+medlineplus:5980,Pulmonary Rehabilitation,https://medlineplus.gov/pulmonaryrehabilitation.html,282ea8fbb9a6a78dbd45e95bf605b21153bd504184b8de4c2c324a8a8abeda21,3900,1.0,5,5,0,0,5,116,175,156.6,1057,4
+medlineplus:5984,Pregnancy and Nutrition,https://medlineplus.gov/pregnancyandnutrition.html,080def1c111a61f4021153fadeb1632f7c979ddb6cb3eee812bf30ac1cd3a5f2,5096,1.0,6,6,0,0,6,124,179,167,1058,5
+medlineplus:5987,Chronic Kidney Disease,https://medlineplus.gov/chronickidneydisease.html,cecfdf6e12ff00c0a4b74111af454b706b55abc1441d7afe8215f81e4fe5b44a,1622,1.0,2,2,0,0,2,123,179,151,1057,1
+medlineplus:5995,Chronic Pain,https://medlineplus.gov/chronicpain.html,95b60f0347fffadbee5b99fbfc591df2536bdfbf682f6cb6826b15deb2763467,2979,1.0,4,4,0,0,4,112,176,156.75,989,3
+medlineplus:6,Prenatal Care,https://medlineplus.gov/prenatalcare.html,06d6c24ea932961b6dfe158bb3f62234a5a1590b37b7f4aa880e0308e9ab5a88,2747,1.0,3,3,0,0,3,165,176,172,1038,2
+medlineplus:600,Bipolar Disorder,https://medlineplus.gov/bipolardisorder.html,bc1b253e00b89b74ba22600af0bc0106432d021cdb7cc93d6124116157e8de4b,6516,1.0,8,8,0,0,8,55,180,159.12,1110,7
+medlineplus:6005,Medicines and Children,https://medlineplus.gov/medicinesandchildren.html,4257678763a8948021e4a1a39ac9b02d3dae126b6cf45eb80a4ad6450c752a9b,2193,1.0,3,3,0,0,3,77,174,140.33,1041,2
+medlineplus:601,Panic Disorder,https://medlineplus.gov/panicdisorder.html,7377411a9e77edee619c80b278296fa5ee6cb9e7edc35405e7721e6cb6002c0d,4037,1.0,5,5,0,0,5,94,177,157.8,1100,4
+medlineplus:6011,Diabetic Heart Disease,https://medlineplus.gov/diabeticheartdisease.html,fce95477543e596cb56a6270ae7b218875088d791a231ba4008581e6cbb44f53,3975,1.0,5,5,0,0,5,99,179,156.2,1002,4
+medlineplus:6016,Respiratory Failure,https://medlineplus.gov/respiratoryfailure.html,da47efa3c4f74b1a41ebc75dc84d05971f75f53e40f8be765fe82bbc9d1ae9e7,5496,1.0,7,7,0,0,7,50,178,154.29,1125,6
+medlineplus:6026,Diabetes in Children and Teens,https://medlineplus.gov/diabetesinchildrenandteens.html,d1dd3260647fd4d2d8be87954408f01fe5b212d59a5be8b0bb76461e11f635c3,1343,1.0,2,2,0,0,2,91,178,134.5,1025,1
+medlineplus:6033,Bad Breath,https://medlineplus.gov/badbreath.html,b171994252a67223fac0cf2373a397f3ed5b24d76fdcffc31316787b1d794316,795,1.0,1,1,0,0,1,141,141,141,795,0
+medlineplus:6037,Blood,https://medlineplus.gov/blood.html,30c0b9a9d7921fd7f7623db90823abaa623efee6d1d28895e805d61b9f9f1daa,1485,1.0,2,2,0,0,2,111,174,142.5,958,1
+medlineplus:6039,Bleeding,https://medlineplus.gov/bleeding.html,2de41ff5eb803c42732761eeb2070adc415c87bc1099afe36c6e2112f1ebb9cd,1199,1.0,2,2,0,0,2,50,176,113,997,1
+medlineplus:6046,Campylobacter Infections,https://medlineplus.gov/campylobacterinfections.html,63a34ec557e2e88e4003a1e1cf9442a9d77cb65ce771e6d245e9b84e582ce87e,1118,1.0,2,2,0,0,2,37,175,106,1076,1
+medlineplus:6051,Dehydration,https://medlineplus.gov/dehydration.html,18e9dd0c3dab0a7f61764c4495df495838c51054047912dd85e74c3cafcc7d98,3432,1.0,4,4,0,0,4,159,176,169.5,1024,3
+medlineplus:6053,Canker Sores,https://medlineplus.gov/cankersores.html,3ef719df7c81fe8cde53bc4e8f4d72c13f9094ac8d1bd5dcfe0988c5d55b9cb6,701,1.0,1,1,0,0,1,127,127,127,701,0
+medlineplus:6055,Insomnia,https://medlineplus.gov/insomnia.html,7e23015f2923426e84fa6d02cd54cb8c7db10673cf7ae930e34522d914332e3d,3470,1.0,4,4,0,0,4,152,175,166.75,1059,3
+medlineplus:6057,Fetal Health and Development,https://medlineplus.gov/fetalhealthanddevelopment.html,44c60fc41348689ad1b96befeede35e967c70a5ac110561b771f1236c7df6c34,1054,1.0,2,2,0,0,2,46,165,105.5,952,1
+medlineplus:6063,Mood Disorders,https://medlineplus.gov/mooddisorders.html,b860adcf2344d54c3946cdd36cda68eb77e4b8c42a6f9dd1795cdcc7aa9b37be,549,1.0,1,1,0,0,1,86,86,86,549,0
+medlineplus:607,Hydrocephalus,https://medlineplus.gov/hydrocephalus.html,60da192b664ef44f5f5458cde71f00dabc0432f490d43c05b54203201947fb73,1250,1.0,2,2,0,0,2,49,177,113,1138,1
+medlineplus:6071,Body Lice,https://medlineplus.gov/bodylice.html,9c857fda817a87fcb00e09572ce139125808b1ffb981008f068214ce57595ba0,2347,1.0,3,3,0,0,3,150,171,160.33,995,2
+medlineplus:6076,Blood Clots,https://medlineplus.gov/bloodclots.html,371822ec58cd81ab2ab31ec27457c03b6693cbcc272b4f465b5c3d780020286d,4161,1.0,5,5,0,0,5,141,179,166.8,1051,4
+medlineplus:6078,Helicobacter pylori Infections,https://medlineplus.gov/helicobacterpyloriinfections.html,85d46fbfdf7576ccf34952080cf3143a125b2183d4af67dcffafc1678607bf53,1711,1.0,2,2,0,0,2,165,171,168,945,1
+medlineplus:608,Lead Poisoning,https://medlineplus.gov/leadpoisoning.html,915d94801574807781fcce1c6c3bfb488ca0a7cd8201c03df114af516f2a8b55,1229,1.0,2,2,0,0,2,58,172,115,988,1
+medlineplus:6081,Inhalation Injuries,https://medlineplus.gov/inhalationinjuries.html,870a13926d08bce6e09b9edc48c6a02bc8e00a57f38d16780501f3f05d8594b5,1936,1.0,3,3,0,0,3,39,176,129,1037,2
+medlineplus:6084,Hiccups,https://medlineplus.gov/hiccups.html,c2683670d062b3114bba4b99667e54b8ae77a49dcbc268f7f6bf0c98f228bdf4,1704,1.0,2,2,0,0,2,149,177,163,1019,1
+medlineplus:6089,Brachial Plexus Injuries,https://medlineplus.gov/brachialplexusinjuries.html,052f4d8612155ba8af62570954a60a7a09ddcd89697a0efca52665f13acd733a,785,1.0,1,1,0,0,1,131,131,131,785,0
+medlineplus:609,Teen Health,https://medlineplus.gov/teenhealth.html,84beba66999eeacc50b91f98de8725af4af61006d1c549474cac2c73f0e1d77a,666,1.0,1,1,0,0,1,117,117,117,666,0
+medlineplus:6091,Self-Harm,https://medlineplus.gov/selfharm.html,7cf3fe9a8c72e76125215f8c1bd88acde39c8a617ff29d413ea3a425dee39df9,3029,1.0,4,4,0,0,4,64,180,149.75,1087,3
+medlineplus:6095,Barotrauma,https://medlineplus.gov/barotrauma.html,73eadfa91542d88451cb229d51a221bcefaedaa8eebd030291914b2ddaed2fc4,606,1.0,1,1,0,0,1,101,101,101,606,0
+medlineplus:61,Obesity,https://medlineplus.gov/obesity.html,5bc72a0c5ab8428d8c11852ee7a4d06dd30463581fc295a00d493c7b37007a41,3923,1.0,5,5,0,0,5,85,180,153.4,1077,4
+medlineplus:610,Caregivers,https://medlineplus.gov/caregivers.html,bbe38c00555ee70a3576808f2b53eca5257588b549a89aca6ce6b46450d263dc,1551,1.0,2,2,0,0,2,131,171,151,1037,1
+medlineplus:6103,Norovirus Infections,https://medlineplus.gov/norovirusinfections.html,83f348dbdc6c67dad4803ecabf78d7127e01a36956c7e6f8131dcd087d6bc30c,786,1.0,1,1,0,0,1,121,121,121,786,0
+medlineplus:6105,Birth Weight,https://medlineplus.gov/birthweight.html,b666ca799149c6ea9da8d6ba467f52c3124c78a17a95b6124b559d5a0461526c,2062,1.0,3,3,0,0,3,49,179,133.67,1071,2
+medlineplus:611,Paralysis,https://medlineplus.gov/paralysis.html,f4d14590f1dda0d42ab92a1437bbf3a0829bea7cda751d73eb9789ce83c80b5c,805,1.0,1,1,0,0,1,142,142,142,805,0
+medlineplus:6121,Blood Glucose,https://medlineplus.gov/bloodglucose.html,9f1e6709ea03c3567ee175abf5c1354703123b96ace70b5463c2745e1aa575f9,4624,1.0,6,6,0,0,6,86,176,155.17,1009,5
+medlineplus:6125,Hyperglycemia,https://medlineplus.gov/hyperglycemia.html,831cb2c858eab0db733dcc9be35385fd4a267d902a781c1f859c979f4caf281f,4433,1.0,5,5,0,0,5,169,179,172.4,1105,4
+medlineplus:6132,Overactive Bladder,https://medlineplus.gov/overactivebladder.html,1da9f8323785614eb6f642026745e95497bccdc4564e70abe20eed6db0106c37,4369,1.0,5,5,0,0,5,151,180,170.8,1088,4
+medlineplus:614,Irritable Bowel Syndrome,https://medlineplus.gov/irritablebowelsyndrome.html,3e4bf044672e7f0ce5aa1ee28074dc259510e5e5e33349bf11dd86fa5808b66b,927,1.0,1,1,0,0,1,157,157,157,927,0
+medlineplus:6141,Retinal Detachment,https://medlineplus.gov/retinaldetachment.html,b821b024c6c83b1cd692061e112c32241831773c935d73ac01fb1c2abadcec74,1186,1.0,2,2,0,0,2,52,178,115,982,1
+medlineplus:6143,Collapsed Lung,https://medlineplus.gov/collapsedlung.html,04a80bc9ae37d6b6d28f40941bca3a8bf7b2b3d9a03337d28b9829e47be913fe,689,1.0,1,1,0,0,1,128,128,128,689,0
+medlineplus:615,Organ Donation,https://medlineplus.gov/organdonation.html,24407f4f0b91bb054ca14c5cc14aba903ffb13d519de6a6ea3376cf9d57e9599,786,1.0,1,1,0,0,1,140,140,140,786,0
+medlineplus:6155,G6PD Deficiency,https://medlineplus.gov/g6pddeficiency.html,1b3a42aa340274c4d255266830a2ae7feb9a62d31d0187e38eafab37be1fe292,982,1.0,1,1,0,0,1,160,160,160,982,0
+medlineplus:6159,Psoriatic Arthritis,https://medlineplus.gov/psoriaticarthritis.html,029a82f9a35bc58a1adee30d35d90d08a935eaa3c512bfdb38be94752966b8a9,711,1.0,1,1,0,0,1,123,123,123,711,0
+medlineplus:616,Patient Safety,https://medlineplus.gov/patientsafety.html,cd5a39797827e8b7dc080ef8811594e8b579a7ace1dfeb32eb8a2efd99b8b8fe,835,1.0,1,1,0,0,1,142,142,142,835,0
+medlineplus:6164,Chiari Malformation,https://medlineplus.gov/chiarimalformation.html,28a03753c720914b4b6dda30cb70b49c0fca88f7044e6fff58cdeaa6d6206371,881,1.0,1,1,0,0,1,145,145,145,881,0
+medlineplus:6175,Hypothyroidism,https://medlineplus.gov/hypothyroidism.html,e5b63948ee1c8dc640c1137f821c5d78ca6bca8f16cb2fcad1c1e03c5cb0285d,4757,1.0,6,6,0,0,6,59,179,151,1128,5
+medlineplus:6177,Hyperthyroidism,https://medlineplus.gov/hyperthyroidism.html,1141ad5c870ad0400d360c6c84d72e18011f1d02178a6f9e2ff6eebf606111e2,5762,1.0,7,7,0,0,7,52,179,156.86,1141,6
+medlineplus:6189,Amblyopia,https://medlineplus.gov/amblyopia.html,f10ce207eabada39fdf8406eeb4aafbc43337c5be9f657a8a718c7cf043a3fcc,1164,1.0,2,2,0,0,2,71,178,124.5,956,1
+medlineplus:619,Degenerative Nerve Diseases,https://medlineplus.gov/degenerativenervediseases.html,b1cbcc14094c6c52e90968ee5521ef32e6199851e4a50ceaa9db461294fd01e5,744,1.0,1,1,0,0,1,109,109,109,744,0
+medlineplus:6196,Enlarged Prostate (BPH),https://medlineplus.gov/enlargedprostatebph.html,c69a153a4699e6f85bb52500adacd91cfd4c9978708d5ae18cbac96f9aff6714,5800,1.0,7,7,0,0,7,118,180,165.86,1060,6
+medlineplus:62,Menopause,https://medlineplus.gov/menopause.html,88c92ccf658caf09e6dfe6ad8ea1eb321be0ffe7c234ab8a24ea9a79aa986fc2,6298,1.0,7,7,0,0,7,164,179,173,1124,6
+medlineplus:620,Sports Injuries,https://medlineplus.gov/sportsinjuries.html,e5d77aa393057c833bd425c8a732ce5b48911ce84e5a032c28cec20dda1aae7e,929,1.0,1,1,0,0,1,145,145,145,929,0
+medlineplus:6202,Ebola,https://medlineplus.gov/ebola.html,3fc957523632e53a3058b8fb5e37904a05d97b494abaf16ecbe1d03cb54b8460,3694,1.0,5,5,0,0,5,71,178,148.2,1018,4
+medlineplus:6206,Cervical Cancer Screening,https://medlineplus.gov/cervicalcancerscreening.html,abbe04c9e67e82a1a0c2ffdcb5c996ca66c80950f3cf81c24847f74bd7484bb7,3878,1.0,5,5,0,0,5,49,174,145.2,1065,4
+medlineplus:6208,Prostate Cancer Screening,https://medlineplus.gov/prostatecancerscreening.html,b287a96f492d055ceeec223ae4a9450b2e5c99e8247f8e45ab908615e294da4d,4803,1.0,6,6,0,0,6,107,180,164,1068,5
+medlineplus:6234,Preterm Labor,https://medlineplus.gov/pretermlabor.html,408dde4311da84f5c9abbd44357231ebeef8da9bf671ab1b88d311f330c2327d,575,1.0,1,1,0,0,1,94,94,94,575,0
+medlineplus:6236,Flu Shot,https://medlineplus.gov/flushot.html,909ea1a9994bfbd671d12528cac8067399c33f1f56389d12cc4c505aa6612dca,4474,1.0,6,6,0,0,6,91,175,156.5,1028,5
+medlineplus:6242,Assisted Reproductive Technology,https://medlineplus.gov/assistedreproductivetechnology.html,720f9df8532d04efb4ff17ea8930e5ac7446cbdfbc8155acb972f88637b585d0,838,1.0,1,1,0,0,1,139,139,139,838,0
+medlineplus:6244,Gluten Sensitivity,https://medlineplus.gov/glutensensitivity.html,ff454f2b156e85966721d1b2f41c12ba749cdcb25754bcb1397aa08966a2504c,1689,1.0,2,2,0,0,2,130,171,150.5,1111,1
+medlineplus:6248,Ischemic Stroke,https://medlineplus.gov/ischemicstroke.html,5ac031fe8b308ef62f91b4b795cdf557ea019c4438564794fe5d9f4a1af68bc9,3314,1.0,4,4,0,0,4,158,169,165,1048,3
+medlineplus:6252,Antibiotic Resistance,https://medlineplus.gov/antibioticresistance.html,ffe0bfe166841f9237d134a287dd90d5577a13a845acd6f5822339a2c089f4ef,3093,1.0,4,4,0,0,4,52,178,143.25,1150,3
+medlineplus:6257,Anaphylaxis,https://medlineplus.gov/anaphylaxis.html,4a98be1aa743c608e810a1dfd6de369bb90e213adcd993adb6f60be50fec37d5,903,1.0,1,1,0,0,1,144,144,144,903,0
+medlineplus:6263,Hemorrhagic Stroke,https://medlineplus.gov/hemorrhagicstroke.html,21c0a83afc59ccfd7e7b6d4587a64acf6cb7ae894d597f74c4b694951b5c0590,3176,1.0,4,4,0,0,4,113,180,155.25,1120,3
+medlineplus:6278,DASH Eating Plan,https://medlineplus.gov/dasheatingplan.html,283570c1eb00236593ba61e595b677538953bcea8662df7405bd82f98606c19d,904,1.0,1,1,0,0,1,139,139,139,904,0
+medlineplus:6280,Electrical Injuries,https://medlineplus.gov/electricalinjuries.html,eaaac0c30775716fe8da85829dfb6fc50bd141c4159175a211173b44ead85876,997,1.0,1,1,0,0,1,165,165,165,997,0
+medlineplus:6288,Vital Signs,https://medlineplus.gov/vitalsigns.html,6259b9ec091f045d45cc23b304171d9a09dcb47384ac8c7653bf764c3621a9b1,1262,1.0,2,2,0,0,2,92,167,129.5,960,1
+medlineplus:6290,E-Cigarettes,https://medlineplus.gov/ecigarettes.html,273a1b6ba34a6c38ff2a0d8712261c2fbd48eb3baeca2461ca1e35e594286c57,2886,1.0,3,3,0,0,3,155,177,167.67,1111,2
+medlineplus:6292,Croup,https://medlineplus.gov/croup.html,4e7da19c72ccb0a4dd62c2819a77ce33c0808648b56a7d007ef643b7463eb246,934,1.0,1,1,0,0,1,159,159,159,934,0
+medlineplus:6308,A1C,https://medlineplus.gov/a1c.html,ba0f2ae7028c88ba368fa5b53b93cb82b6d28b850b685c340e947b8aca0e6874,1086,1.0,2,2,0,0,2,49,173,111,936,1
+medlineplus:6322,"Tetanus, Diphtheria, and Pertussis Vaccines",https://medlineplus.gov/tetanusdiphtheriaandpertussisvaccines.html,1db063040f4c490b01881d92f7ca6703acb83be8c4a60125124266b6e66b9458,1609,1.0,2,2,0,0,2,132,170,151,1050,1
+medlineplus:6342,Zika Virus,https://medlineplus.gov/zikavirus.html,c6f058c83fbcf11e7ff291e201b625a9631b77ab7b6512f96eb15cd0550ad674,1440,1.0,2,2,0,0,2,110,169,139.5,991,1
+medlineplus:6345,Chikungunya,https://medlineplus.gov/chikungunya.html,ea356cc003276b8c21be4cebd4c1404a2a393cdcbc0ad536d6c8816a66857c74,1682,1.0,2,2,0,0,2,123,170,146.5,1026,1
+medlineplus:6351,Blood Count Tests,https://medlineplus.gov/bloodcounttests.html,35891706cf8466c912acd5dcec7de228e3f690c1319b7c25a8eb4e32df9a30a1,1004,1.0,1,1,0,0,1,179,179,179,1004,0
+medlineplus:6355,Urinalysis,https://medlineplus.gov/urinalysis.html,52d2f210d8dd75072f60d09f2d49030fd743014aa74a654838237b6783a6551c,705,1.0,1,1,0,0,1,122,122,122,705,0
+medlineplus:6371,Thyroid Tests,https://medlineplus.gov/thyroidtests.html,ad34f8b0b2bdfaae4651518a08f238fd2645abc24f380d5333beca05ace50f8f,1494,1.0,2,2,0,0,2,105,165,135,1053,1
+medlineplus:6382,Kidney Tests,https://medlineplus.gov/kidneytests.html,5987b056b221bc7bd1961a1f000331203646ff9da9ba09e7984decbafc7b2f61,1471,1.0,2,2,0,0,2,98,177,137.5,1019,1
+medlineplus:6385,Amino Acid Metabolism Disorders,https://medlineplus.gov/aminoacidmetabolismdisorders.html,0964e56c3bef9586f0c7e6b21397ed60a48e4338fbd9dffa1f3ae2a1af949d1e,1282,1.0,2,2,0,0,2,62,180,121,1075,1
+medlineplus:6387,Lipid Metabolism Disorders,https://medlineplus.gov/lipidmetabolismdisorders.html,b6192eea2c5d7f48fbe1c283e450c40033aac0f990b97ee36fe5909a4df1c1a2,1550,1.0,2,2,0,0,2,116,177,146.5,1043,1
+medlineplus:6389,Carbohydrate Metabolism Disorders,https://medlineplus.gov/carbohydratemetabolismdisorders.html,4e9387815fa8b045187e6eeccdd785fc7ba4d1a36b1039fab70ab793121848da,1401,1.0,2,2,0,0,2,106,164,135,955,1
+medlineplus:6391,Mitochondrial Diseases,https://medlineplus.gov/mitochondrialdiseases.html,cf8c5bd7f9824760b9ece118ce37be13c60296c5bf51728e8ad0c6092c0cc3e8,1519,1.0,2,2,0,0,2,109,177,143,1039,1
+medlineplus:6410,"Dandruff, Cradle Cap, and Other Scalp Conditions",https://medlineplus.gov/dandruffcradlecapandotherscalpconditions.html,17e362adb6e83f136e5a78b687fc5ffc3eb09a13f0abcb2adcc19886ee57ab52,1453,1.0,2,2,0,0,2,135,156,145.5,865,1
+medlineplus:6415,Period Pain,https://medlineplus.gov/periodpain.html,52d466573b5c0035fbec090a32a0f52604a3814d238962dc9604950252e8c5a1,3979,1.0,5,5,0,0,5,96,178,157.6,1086,4
+medlineplus:6417,Vaginitis,https://medlineplus.gov/vaginitis.html,fe3618c80f6cdd6013169c64089e1f5eab96e43f3fee375c02cbe3aeb693967f,4926,1.0,6,6,0,0,6,97,176,160.17,1125,5
+medlineplus:6419,Blisters,https://medlineplus.gov/blisters.html,5aac2c8a41cf8082743f8b3503dedf03129b840246c1a25cb775b88152c00a1f,2200,1.0,3,3,0,0,3,77,179,143,1076,2
+medlineplus:6425,Eye Care,https://medlineplus.gov/eyecare.html,32ae7b43190066a5c96fce935931c37b7df3c4dd5559d20c56a993914b0a2d1b,5807,1.0,7,7,0,0,7,158,176,167.14,1012,6
+medlineplus:6427,Optic Nerve Disorders,https://medlineplus.gov/opticnervedisorders.html,a616d4a12762e37637158f2389be832e2d94c969484076141b4b7001506c094f,1430,1.0,2,2,0,0,2,86,179,132.5,1030,1
+medlineplus:6429,Cancer Immunotherapy,https://medlineplus.gov/cancerimmunotherapy.html,2721ac7fe38298509b80f7268c814f79a816baa8a13764302870b2aceb781111,2442,1.0,3,3,0,0,3,113,175,150.33,1125,2
+medlineplus:6431,Opioids and Opioid Use Disorder (OUD),https://medlineplus.gov/opioidsandopioidusedisorderoud.html,b8173bfa3e6add39e09ae265ea8362efdbee2228d1f45be3652a9e8ded6844c8,3350,1.0,4,4,0,0,4,142,178,163.25,1070,3
+medlineplus:6440,Tonsillitis,https://medlineplus.gov/tonsillitis.html,1d0b564dc01cdbdc7fd46cb62c7236e855ba59362c836ef8b8a890559b216c25,4599,1.0,6,6,0,0,6,57,179,155,1104,5
+medlineplus:6448,Vitamin D Deficiency,https://medlineplus.gov/vitaminddeficiency.html,62f4c6f32e70ca29b5f53454710d129909a1a3591e162c03e5e61d861e62934e,4936,1.0,6,6,0,0,6,157,179,169.17,1038,5
+medlineplus:6452,Heart Health Tests,https://medlineplus.gov/hearthealthtests.html,b37001524ce4dfe834d6448af19c32003bf064accf1fa07277af9f0c0db7a55e,6384,1.0,8,8,0,0,8,52,179,159.38,1092,7
+medlineplus:6465,Steatotic Liver Disease,https://medlineplus.gov/steatoticliverdisease.html,446bf31917a55843061770fba6e8a29731bf7b771ddb1cc9273624cd45c41707,5742,1.0,7,7,0,0,7,127,177,160.57,1097,6
+medlineplus:6467,Reflux in Infants,https://medlineplus.gov/refluxininfants.html,784bbde88ac4a999f29a1451bf12c07636c4230f2600188320a11e9c12a72ddb,6042,1.0,7,7,0,0,7,159,180,169,1039,6
+medlineplus:6469,Healthy Sleep,https://medlineplus.gov/healthysleep.html,5d973714c148d9879eb393e736693acd677a2c3c42660d6711ca1a200c6727a3,5200,1.0,7,7,0,0,7,54,178,154.57,1107,6
+medlineplus:6521,Reflux in Children,https://medlineplus.gov/refluxinchildren.html,6043802df7c8d2fbd7535ad8ae45423d6987e16ed05cc33793f7b2e0796a5b4a,5504,1.0,7,7,0,0,7,39,178,154.71,1087,6
+medlineplus:6541,Tanning,https://medlineplus.gov/tanning.html,6badb3432e0beab25f3f6ff30bcf94dad64a14a80e3b993165b86f38de6f4001,5027,1.0,7,7,0,0,7,44,178,156.43,998,6
+medlineplus:6543,Health Risks of an Inactive Lifestyle,https://medlineplus.gov/healthrisksofaninactivelifestyle.html,e292dbdb8eeb88c2346ac3ea88bdab1432538d0b0792b2bee2dc2be8a464c61a,4432,1.0,6,6,0,0,6,93,176,156.5,1039,5
+medlineplus:6545,Mosquito Bites,https://medlineplus.gov/mosquitobites.html,5c05ccd3af285abd2abf29f81c52c75c86b17be7d60a4d704948bab1e7100e81,4786,1.0,6,6,0,0,6,91,178,158.83,1058,5
+medlineplus:6601,Benefits of Exercise,https://medlineplus.gov/benefitsofexercise.html,12b8896a6f1a4a4c41f1cba8397831dabc4ebab230b02246b2f6d57ebfaeea7c,5543,1.0,7,7,0,0,7,87,180,159.57,1069,6
+medlineplus:6603,How Much Exercise Do I Need?,https://medlineplus.gov/howmuchexercisedoineed.html,5782ac65534163535ed0298d862cf2bc7068aa8a76489e071209b15175ebc7b0,4208,1.0,5,5,0,0,5,96,176,155.8,1158,4
+medlineplus:6621,Alcohol Use Disorder (AUD) Treatment,https://medlineplus.gov/alcoholusedisorderaudtreatment.html,43c184c8d5e1600418518c0572464dfaa3cef179f3f3c9a77e55e34121cca371,4465,1.0,5,5,0,0,5,164,179,172,1094,4
+medlineplus:6661,How to Prevent Diabetes,https://medlineplus.gov/howtopreventdiabetes.html,dd4380f9db8f5fe765811dcae8604b52b881f08019f7e7d158a84c2be8275147,4127,1.0,5,5,0,0,5,160,179,168.2,1006,4
+medlineplus:6809,How to Lower Cholesterol,https://medlineplus.gov/howtolowercholesterol.html,ec9a71fa656a181dc9f7a7de4e94e74351165dbf7a6dc9c9e6cceb6fa124ebb8,4750,1.0,5,5,0,0,5,167,178,171.8,1149,4
+medlineplus:6811,Cholesterol Medicines,https://medlineplus.gov/cholesterolmedicines.html,881f1cb5dadadf08f29a3f4235b2687ab42a426434d4462778ba52bc5cc51dc4,4549,1.0,5,5,0,0,5,162,178,172.8,1085,4
+medlineplus:6909,VLDL Cholesterol,https://medlineplus.gov/vldlcholesterol.html,f5cd6906dbe545112a186f20981969acf4b11440955f9838c196b30f74c8ed3f,2115,1.0,3,3,0,0,3,43,177,131,1081,2
+medlineplus:6927,Dislocated Shoulder,https://medlineplus.gov/dislocatedshoulder.html,2ba4fa483d376179282eb30ff52d70d6ccc482f0a1f55fc4f21bea90d03ad1dc,2917,1.0,4,4,0,0,4,92,177,150,1049,3
+medlineplus:6931,Teen Depression,https://medlineplus.gov/teendepression.html,c5eaf3da2494d1dd6f34465f47639a6a48628ebda87f77bf4d156dffdcbebf88,5827,1.0,7,7,0,0,7,143,177,169,1120,6
+medlineplus:6947,Pubic Lice,https://medlineplus.gov/pubiclice.html,28f0571bd3e97632085f12c1129c30b8aee764f4624b5ef8f5ecca978f62376d,2580,1.0,3,3,0,0,3,166,176,172.67,1076,2
+medlineplus:6967,Eosinophilic Esophagitis,https://medlineplus.gov/eosinophilicesophagitis.html,273b0c64ef191e0adaad164f984335cfeeb546b1ae8c0bff3af023bd70def18b,4992,1.0,6,6,0,0,6,131,180,164.83,1093,5
+medlineplus:7,Prostate Diseases,https://medlineplus.gov/prostatediseases.html,5e278fd21e8ff4ea8245b91fde5bffcad626d38fa71dae17803f50d38aa5d71f,4330,1.0,5,5,0,0,5,163,175,170.8,1092,4
+medlineplus:7107,Non-Drug Pain Management,https://medlineplus.gov/nondrugpainmanagement.html,30c5263da9e3c0200477360d45926e9bc313bee5ba9c98717acbd6d771967190,4455,1.0,5,5,0,0,5,152,180,169.4,1151,4
+medlineplus:7109,Opioid Overdose,https://medlineplus.gov/opioidoverdose.html,ddeddb124ab79f7383bbf9a0d747f7a01182adf99fe7ef4375a4c659671ab6fc,4377,1.0,6,6,0,0,6,29,179,148,1037,5
+medlineplus:7127,Safe Opioid Use,https://medlineplus.gov/safeopioiduse.html,5eae54f07ffa3913b0e9d62f20e0bee689cb2b9f7aea0e0a8ced735070a1a55c,4500,1.0,6,6,0,0,6,109,174,156.17,1024,5
+medlineplus:7129,Opioid Use Disorder (OUD) Treatment,https://medlineplus.gov/opioidusedisorderoudtreatment.html,99bb5f5bf31da7d97dbba83f6f582d517f1a2c5fe804d89ce8f8a6ab1e314315,5403,1.0,6,6,0,0,6,120,178,166,1118,5
+medlineplus:7131,Pregnancy and Opioids,https://medlineplus.gov/pregnancyandopioids.html,ca7512d99a3b44726b93030b78346472383c10235e1b89f568f51cbf15ee2724,3886,1.0,4,4,0,0,4,164,180,175.75,1122,3
+medlineplus:7207,Acute Flaccid Myelitis,https://medlineplus.gov/acuteflaccidmyelitis.html,4b5091bcdc4a5b7da422ee8c03247c45d1bb012e0cd621524026d7626edbff43,3292,1.0,4,4,0,0,4,102,179,157.75,1077,3
+medlineplus:724,Health Fraud,https://medlineplus.gov/healthfraud.html,db0f1edbc3b741fb05408fac52ec94c5c04ee79c14a1993bd1e37c96bbb76e8b,1894,1.0,2,2,0,0,2,149,175,162,1115,1
+medlineplus:7347,HIV: PrEP and PEP,https://medlineplus.gov/hivprepandpep.html,28e8b8a9342623d13eca8a883fcab4c7c3608a2de732bdfc841bf5850306feff,4564,1.0,6,6,0,0,6,100,176,157.33,961,5
+medlineplus:7407,How to Improve Mental Health,https://medlineplus.gov/howtoimprovementalhealth.html,400dd95b1378ada08378fd331d99222faa743af986034a1c929fdae9e07a5e6d,5367,1.0,6,6,0,0,6,168,180,172.17,1138,5
+medlineplus:7427,Older Adult Mental Health,https://medlineplus.gov/olderadultmentalhealth.html,dc6425100bf930db35ce317cc40d5cce4f56227202af0181f04a81c8139fd39c,2045,1.0,3,3,0,0,3,50,177,133.67,1061,2
+medlineplus:7467,Telehealth,https://medlineplus.gov/telehealth.html,51b2ff23ba069e62b9b89392aa560e7e2c410759c64eff3b0c8e15f4dd86cca6,3076,1.0,4,4,0,0,4,53,180,144.75,1145,3
+medlineplus:7547,Caregiver Health,https://medlineplus.gov/caregiverhealth.html,a523705ebae1968c3e33f6e8d8dba3044dc0f5bc9768312c840da9d90690bb6e,4236,1.0,5,5,0,0,5,136,177,166.2,1089,4
+medlineplus:7607,"Cleaning, Disinfecting, and Sanitizing",https://medlineplus.gov/cleaningdisinfectingandsanitizing.html,086841831bd3307054e2770a8cdfa29a04f1067058029443f6877cb1d26c32c8,3464,1.0,4,4,0,0,4,159,177,171.25,1033,3
+medlineplus:7627,COVID-19 Testing,https://medlineplus.gov/covid19testing.html,cb85083caa3780d45121de993c2de6fda32fa5b3ae773a8c34653f35d0d1b588,1071,1.0,2,2,0,0,2,53,159,106,886,1
+medlineplus:7647,COVID-19 Vaccines,https://medlineplus.gov/covid19vaccines.html,facbeb848e5effeb9e1b8b661f06f58deec57185bb2954f07624a09597028c5d,753,1.0,1,1,0,0,1,128,128,128,753,0
+medlineplus:7667,Vaccine Safety,https://medlineplus.gov/vaccinesafety.html,b6a6f97310407b738afe49234a9f068bb4220e2abbd7780ed0c6867ed9a2e931,4181,1.0,5,5,0,0,5,127,178,164,1081,4
+medlineplus:7807,Long COVID,https://medlineplus.gov/longcovid.html,fb5571a1e4388a6cc77915f7718f4069f8b8bddf9d9fa249b11e4bb9aa793045,3625,1.0,4,4,0,0,4,167,177,171.75,1112,3
+medlineplus:8,Stroke,https://medlineplus.gov/stroke.html,b99038effc8f28c1bbe24adbfa0c1bb35fbf97dc57f897b09e53ac7a7396ae6f,6137,1.0,7,7,0,0,7,168,179,175.43,1066,6
+medlineplus:82,Lupus,https://medlineplus.gov/lupus.html,6522f7a0d2e95452deb77a4dd5977dc36893aec682d512ad45877d4ae9d70e61,6379,1.0,8,8,0,0,8,46,180,158.38,1093,7
+medlineplus:83,Multiple Sclerosis,https://medlineplus.gov/multiplesclerosis.html,c7086916fa816279f48ec94b60348445c74480103503b80f52a82cf6218eb335,4070,1.0,5,5,0,0,5,87,180,158.2,1091,4
+medlineplus:84,Lyme Disease,https://medlineplus.gov/lymedisease.html,b8e8f49fdb1d328b1f908dd15976a4b2dfd403d55a85195cb1c011f0bf96efb6,5436,1.0,7,7,0,0,7,77,180,158.14,1046,6
+medlineplus:85,Parkinson's Disease,https://medlineplus.gov/parkinsonsdisease.html,58302487e7ca44d8b39f4bba6a4cdc22b4d88df92dfa4fcde8f0ef5dfb5f9488,1357,1.0,2,2,0,0,2,75,178,126.5,1024,1
+medlineplus:86,Lung Cancer,https://medlineplus.gov/lungcancer.html,d6f61c873b44fa912db62facf07eae41aec1e9a10df2ac711e8212c380516975,5120,1.0,7,7,0,0,7,60,179,154.43,1072,6
+medlineplus:87,Chronic Lymphocytic Leukemia,https://medlineplus.gov/chroniclymphocyticleukemia.html,c70b17eb472b373f489e7635c97f14097c6a21b6d26bef836a1bcb8d50f8d0bf,4387,1.0,5,5,0,0,5,165,178,172.8,1083,4
+medlineplus:88,Colorectal Cancer,https://medlineplus.gov/colorectalcancer.html,84c2065328518ea71827ef625ef8bbe939088c6cc4fc311d73fb331b66a41723,5690,1.0,7,7,0,0,7,53,179,152.57,1051,6
+medlineplus:89,Myalgic Encephalomyelitis/Chronic Fatigue Syndrome,https://medlineplus.gov/myalgicencephalomyelitischronicfatiguesyndrome.html,6e6c171ca6692ad20130ae0c6cd7f40eb7d7f1133a2ad07704bf560424bd3322,4817,1.0,6,6,0,0,6,36,180,152.83,1097,5
+medlineplus:897,Celiac Disease,https://medlineplus.gov/celiacdisease.html,285bda0bb793384a4189ab773da663f2f841130d4dc443a41c69b3126fd1cbee,4982,1.0,6,6,0,0,6,99,178,160.67,1116,5
+medlineplus:898,Lactose Intolerance,https://medlineplus.gov/lactoseintolerance.html,d48ed4e425b6916d75b59ad2769b884debdb9d45e5953d4046f75a71cd1767bf,774,1.0,1,1,0,0,1,139,139,139,774,0
+medlineplus:899,Electromagnetic Fields,https://medlineplus.gov/electromagneticfields.html,3c54538244991d4f6f2b373f0b2edf1bc36e552ab26b0b93fbfff78912bc467e,1211,1.0,2,2,0,0,2,52,174,113,1062,1
+medlineplus:90,Shingles,https://medlineplus.gov/shingles.html,77a872d1d3d982beb2c8834d621c6dfade306059aeeac2b3b8604b10cb44686a,4416,1.0,6,6,0,0,6,30,179,151.83,1048,5
+medlineplus:91,Kidney Diseases,https://medlineplus.gov/kidneydiseases.html,c0b92561a449430e6f7c2d9aec42d0395838dcbd6da5d84fc6e01b912a50804d,1054,1.0,1,1,0,0,1,176,176,176,1054,0
+medlineplus:918,Sjögren's Disease,https://medlineplus.gov/sjogrensdisease.html,81aed9de0671bb00d054f6d95a669b7655f079621e2237e15b91ed5be02cf567,4450,1.0,5,5,0,0,5,163,180,171.6,1131,4
+medlineplus:939,Marfan Syndrome,https://medlineplus.gov/marfansyndrome.html,3b28ec883a73a44dcf556dbd4144c6a37453ffaba7e5fa4250d29075590e7aa3,965,1.0,1,1,0,0,1,152,152,152,965,0
+medlineplus:940,Osteogenesis Imperfecta,https://medlineplus.gov/osteogenesisimperfecta.html,526d23899c9c707e7d8378cb39ceb9a9fa0e26ecf0e46a55884e4a937f084d66,989,1.0,1,1,0,0,1,164,164,164,989,0
+medlineplus:946,Refractive Errors,https://medlineplus.gov/refractiveerrors.html,d5f9bbae2b44b400fe3d7ed19fb5f337bcd796088012193c427f8684465c045d,3236,1.0,4,4,0,0,4,111,174,156.5,1051,3

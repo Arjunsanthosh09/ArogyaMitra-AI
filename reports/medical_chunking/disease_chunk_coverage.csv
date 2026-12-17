@@ -1,0 +1,50 @@
+﻿condition,candidate_status,baseline_status,specific_candidate_documents,specific_candidate_eligible_chunks,context_candidate_documents,context_candidate_eligible_chunks,lexical_hint_documents,lexical_hint_eligible_chunks,accepted_specific_research_documents,accepted_specific_research_eligible_chunks,accepted_context_research_documents,accepted_context_research_eligible_chunks,clinically_approved_chunks,approved_for_patient_use
+Acute COPD exacerbation / infection,context_only_review,context_only_review,0,0,1,8,0,0,0,0,0,0,0,False
+Acute dystonic reactions,context_only_review,context_only_review,0,0,1,1,0,0,0,0,0,0,0,False
+Acute laryngitis,context_only_review,context_only_review,0,0,1,2,0,0,0,0,0,0,0,False
+Acute otitis media,context_only_review,context_only_review,0,0,1,2,0,0,0,0,0,0,0,False
+Acute pulmonary edema,context_only_review,unmatched,0,0,1,1,0,0,0,0,0,0,0,False
+Acute rhinosinusitis,context_only_review,context_only_review,0,0,1,2,0,0,0,0,0,0,0,False
+Allergic sinusitis,context_only_review,context_only_review,0,0,1,2,0,0,0,0,0,0,0,False
+Anaphylaxis,specific_candidate_review,specific_candidate_review,1,1,0,0,0,0,0,0,0,0,0,False
+Anemia,specific_candidate_review,specific_candidate_review,1,2,0,0,0,0,0,0,0,0,0,False
+Atrial fibrillation,specific_candidate_review,specific_candidate_review,1,7,0,0,0,0,0,0,0,0,0,False
+Boerhaave,context_only_review,unmatched,0,0,1,5,0,0,0,0,0,0,0,False
+Bronchiectasis,context_only_review,context_only_review,0,0,1,1,0,0,0,0,0,0,0,False
+Bronchiolitis,context_only_review,context_only_review,0,0,1,1,0,0,0,0,0,0,0,False
+Bronchitis,context_only_review,context_only_review,0,0,2,3,0,0,0,0,0,0,0,False
+Bronchospasm / acute asthma exacerbation,context_only_review,context_only_review,0,0,1,6,0,0,0,0,0,0,0,False
+Chagas,specific_candidate_review,specific_candidate_review,1,4,0,0,0,0,0,0,0,0,0,False
+Chronic rhinosinusitis,context_only_review,context_only_review,0,0,1,2,0,0,0,0,0,0,0,False
+Cluster headache,context_only_review,context_only_review,0,0,1,2,0,0,0,0,0,0,0,False
+Croup,specific_candidate_review,specific_candidate_review,1,1,0,0,0,0,0,0,0,0,0,False
+Ebola,specific_candidate_review,specific_candidate_review,1,5,0,0,0,0,0,0,0,0,0,False
+Epiglottitis,unmatched,unmatched,0,0,0,0,0,0,0,0,0,0,0,False
+GERD,specific_candidate_review,specific_candidate_review,1,4,0,0,0,0,0,0,0,0,0,False
+Guillain-Barré syndrome,specific_candidate_review,specific_candidate_review,1,1,0,0,0,0,0,0,0,0,0,False
+HIV (initial infection),context_only_review,context_only_review,0,0,1,6,0,0,0,0,0,0,0,False
+Influenza,unmatched,unmatched,0,0,0,0,0,0,0,0,0,0,0,False
+Inguinal hernia,context_only_review,context_only_review,0,0,1,1,0,0,0,0,0,0,0,False
+Larygospasm,unmatched,unmatched,0,0,0,0,0,0,0,0,0,0,0,False
+Localized edema,context_only_review,context_only_review,0,0,1,1,0,0,0,0,0,0,0,False
+Myasthenia gravis,specific_candidate_review,specific_candidate_review,1,6,0,0,0,0,0,0,0,0,0,False
+Myocarditis,unmatched,unmatched,0,0,0,0,0,0,0,0,0,0,0,False
+Pancreatic neoplasm,context_only_review,context_only_review,0,0,1,2,0,0,0,0,0,0,0,False
+Panic attack,context_only_review,context_only_review,0,0,1,5,0,0,0,0,0,0,0,False
+Pericarditis,context_only_review,context_only_review,0,0,1,1,0,0,0,0,0,0,0,False
+Pneumonia,specific_candidate_review,specific_candidate_review,1,7,0,0,0,0,0,0,0,0,0,False
+Possible NSTEMI / STEMI,context_only_review,context_only_review,0,0,1,5,0,0,0,0,0,0,0,False
+PSVT,context_only_review,context_only_review,0,0,1,4,0,0,0,0,0,0,0,False
+Pulmonary embolism,specific_candidate_review,specific_candidate_review,1,6,0,0,0,0,0,0,0,0,0,False
+Pulmonary neoplasm,context_only_review,context_only_review,0,0,1,7,0,0,0,0,0,0,0,False
+Sarcoidosis,specific_candidate_review,specific_candidate_review,1,6,0,0,0,0,0,0,0,0,0,False
+Scombroid food poisoning,context_only_review,context_only_review,0,0,1,2,0,0,0,0,0,0,0,False
+SLE,context_only_review,context_only_review,0,0,1,8,0,0,0,0,0,0,0,False
+Spontaneous pneumothorax,context_only_review,context_only_review,0,0,1,1,0,0,0,0,0,0,0,False
+Spontaneous rib fracture,context_only_review,context_only_review,0,0,1,4,0,0,0,0,0,0,0,False
+Stable angina,context_only_review,context_only_review,0,0,1,2,0,0,0,0,0,0,0,False
+Tuberculosis,specific_candidate_review,specific_candidate_review,1,8,0,0,0,0,0,0,0,0,0,False
+Unstable angina,context_only_review,context_only_review,0,0,1,2,0,0,0,0,0,0,0,False
+URTI,context_only_review,context_only_review,0,0,1,4,0,0,0,0,0,0,0,False
+Viral pharyngitis,context_only_review,context_only_review,0,0,1,1,0,0,0,0,0,0,0,False
+Whooping cough,specific_candidate_review,specific_candidate_review,1,5,0,0,0,0,0,0,0,0,0,False
