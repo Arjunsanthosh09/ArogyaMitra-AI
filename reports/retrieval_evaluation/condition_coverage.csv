@@ -1,0 +1,50 @@
+﻿condition,specific_candidates,context_candidates,reviewed_specific,reviewed_context,any_pending_candidate,accepted_research_mapping,approved_for_patient_use
+Acute COPD exacerbation / infection,0,8,0,0,True,False,False
+Acute dystonic reactions,0,1,0,0,True,False,False
+Acute laryngitis,0,2,0,0,True,False,False
+Acute otitis media,0,2,0,0,True,False,False
+Acute pulmonary edema,0,1,0,0,True,False,False
+Acute rhinosinusitis,0,2,0,0,True,False,False
+Allergic sinusitis,0,2,0,0,True,False,False
+Anaphylaxis,1,0,0,0,True,False,False
+Anemia,2,0,0,0,True,False,False
+Atrial fibrillation,7,0,0,0,True,False,False
+Boerhaave,0,5,0,0,True,False,False
+Bronchiectasis,0,1,0,0,True,False,False
+Bronchiolitis,0,1,0,0,True,False,False
+Bronchitis,0,3,0,0,True,False,False
+Bronchospasm / acute asthma exacerbation,0,6,0,0,True,False,False
+Chagas,4,0,0,0,True,False,False
+Chronic rhinosinusitis,0,2,0,0,True,False,False
+Cluster headache,0,2,0,0,True,False,False
+Croup,1,0,0,0,True,False,False
+Ebola,5,0,0,0,True,False,False
+Epiglottitis,0,0,0,0,False,False,False
+GERD,4,0,0,0,True,False,False
+Guillain-Barré syndrome,1,0,0,0,True,False,False
+HIV (initial infection),0,6,0,0,True,False,False
+Influenza,0,0,0,0,False,False,False
+Inguinal hernia,0,1,0,0,True,False,False
+Larygospasm,0,0,0,0,False,False,False
+Localized edema,0,1,0,0,True,False,False
+Myasthenia gravis,6,0,0,0,True,False,False
+Myocarditis,0,0,0,0,False,False,False
+PSVT,0,4,0,0,True,False,False
+Pancreatic neoplasm,0,2,0,0,True,False,False
+Panic attack,0,5,0,0,True,False,False
+Pericarditis,0,1,0,0,True,False,False
+Pneumonia,7,0,0,0,True,False,False
+Possible NSTEMI / STEMI,0,5,0,0,True,False,False
+Pulmonary embolism,6,0,0,0,True,False,False
+Pulmonary neoplasm,0,7,0,0,True,False,False
+SLE,0,8,0,0,True,False,False
+Sarcoidosis,6,0,0,0,True,False,False
+Scombroid food poisoning,0,2,0,0,True,False,False
+Spontaneous pneumothorax,0,1,0,0,True,False,False
+Spontaneous rib fracture,0,4,0,0,True,False,False
+Stable angina,0,2,0,0,True,False,False
+Tuberculosis,8,0,0,0,True,False,False
+URTI,0,4,0,0,True,False,False
+Unstable angina,0,2,0,0,True,False,False
+Viral pharyngitis,0,1,0,0,True,False,False
+Whooping cough,5,0,0,0,True,False,False

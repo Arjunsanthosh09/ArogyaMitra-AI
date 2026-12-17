@@ -1,0 +1,28 @@
+{
+  "phase": "18.7",
+  "status": "development_selection_frozen",
+  "split": "development",
+  "identity": {
+    "benchmark_sha256": "8b9487422eed1c0cac3990bb81f1c5dadb142759b045b7e6a32bff6c9aab5e55",
+    "index_manifest_sha256": "6963f21078cc00e7113b139ee8d87c5c7831b048788aaca086523559f52cfd23",
+    "retrieval_policy_sha256": "fa31a7e0ba417d402b03f1aeb7c800fdbebe8c9442e8eb8dfe1d2d86e1b0d447",
+    "evaluation_config_sha256": "e87bf9050b21da60b78fc99d08d15efb01ca925a3d3a84ace7cd3012c44d752b",
+    "index_build_id": "20261217T054650Z_62d791d3aa"
+  },
+  "selection": {
+    "selected_threshold": 0.65,
+    "hit_rate_floor": 0.98,
+    "baseline_threshold": 0.55,
+    "selection_k": 5,
+    "objective": "development macro known-target F1 using precision among returned documents",
+    "tie_break": "higher development hit rate, then higher threshold",
+    "clinical_threshold_calibrated": false,
+    "runtime_policy_modified": false
+  },
+  "heldout_queries_used": false,
+  "rankings_sha256": "640cba78ce18c93d27b6af7b4b640e6e17f1985dfe6b83eb4d387a0922810ee1",
+  "summary_sha256": "b886f2f33bea2d13487c9d3004da4125970de2c579e68868655f7851719815b9",
+  "research_only": true,
+  "approved_for_patient_use": false,
+  "clinical_accuracy_measured": false
+}

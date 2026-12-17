@@ -1,0 +1,206 @@
+{
+  "project": "ArogyaMitra AI",
+  "phase": "18.7",
+  "identity": {
+    "benchmark_sha256": "8b9487422eed1c0cac3990bb81f1c5dadb142759b045b7e6a32bff6c9aab5e55",
+    "index_manifest_sha256": "6963f21078cc00e7113b139ee8d87c5c7831b048788aaca086523559f52cfd23",
+    "retrieval_policy_sha256": "fa31a7e0ba417d402b03f1aeb7c800fdbebe8c9442e8eb8dfe1d2d86e1b0d447",
+    "evaluation_config_sha256": "e87bf9050b21da60b78fc99d08d15efb01ca925a3d3a84ace7cd3012c44d752b",
+    "index_build_id": "20261217T054650Z_62d791d3aa"
+  },
+  "split": "heldout",
+  "development_selection_sha256": "666fcb7e7ffb2bd9dde13e9cd80212f6f86bcc91878372d60e8ff92c614c71a5",
+  "selection": {
+    "selected_threshold": 0.65,
+    "hit_rate_floor": 0.98,
+    "baseline_threshold": 0.55,
+    "selection_k": 5,
+    "objective": "development macro known-target F1 using precision among returned documents",
+    "tie_break": "higher development hit rate, then higher threshold",
+    "clinical_threshold_calibrated": false,
+    "runtime_policy_modified": false
+  },
+  "selected_using_heldout": false,
+  "baseline_threshold": 0.55,
+  "selected_threshold": 0.65,
+  "research_only": true,
+  "approved_for_patient_use": false,
+  "clinical_accuracy_measured": false,
+  "status": "heldout_proxy_evaluated",
+  "label_type": "title_target_proxy",
+  "heldout_queries": 60,
+  "comparison": [
+    {
+      "label": "baseline",
+      "threshold": 0.55,
+      "total_queries": 60,
+      "evaluated_queries": 60,
+      "no_known_positive_queries": 0,
+      "at_k": {
+        "1": {
+          "precision": 0.9166666666666666,
+          "recall": 0.9166666666666666,
+          "precision_returned": 0.9166666666666666,
+          "f1_returned": 0.9166666666666666,
+          "ndcg": 0.9166666666666666,
+          "hit_rate": 0.9166666666666666,
+          "returned": 1,
+          "known_relevant_retrieved": 0.9166666666666666,
+          "unjudged_returned": 0.08333333333333333,
+          "abstained": 0.0,
+          "mrr": 0.9166666666666666,
+          "map": 0.9166666666666666
+        },
+        "3": {
+          "precision": 0.3277777777777778,
+          "recall": 0.9833333333333333,
+          "precision_returned": 0.3277777777777778,
+          "f1_returned": 0.49166666666666664,
+          "ndcg": 0.9543643251190486,
+          "hit_rate": 0.9833333333333333,
+          "returned": 3,
+          "known_relevant_retrieved": 0.9833333333333333,
+          "unjudged_returned": 2.0166666666666666,
+          "abstained": 0.0,
+          "mrr": 0.9444444444444444,
+          "map": 0.9444444444444444
+        },
+        "5": {
+          "precision": 0.2,
+          "recall": 1.0,
+          "precision_returned": 0.2,
+          "f1_returned": 0.33333333333333337,
+          "ndcg": 0.9615422677536052,
+          "hit_rate": 1.0,
+          "returned": 5,
+          "known_relevant_retrieved": 1,
+          "unjudged_returned": 4,
+          "abstained": 0.0,
+          "mrr": 0.9486111111111111,
+          "map": 0.9486111111111111
+        },
+        "10": {
+          "precision": 0.1,
+          "recall": 1.0,
+          "precision_returned": 0.1,
+          "f1_returned": 0.18181818181818182,
+          "ndcg": 0.9615422677536052,
+          "hit_rate": 1.0,
+          "returned": 10,
+          "known_relevant_retrieved": 1,
+          "unjudged_returned": 9,
+          "abstained": 0.0,
+          "mrr": 0.9486111111111111,
+          "map": 0.9486111111111111
+        }
+      }
+    },
+    {
+      "label": "development_selected",
+      "threshold": 0.65,
+      "total_queries": 60,
+      "evaluated_queries": 60,
+      "no_known_positive_queries": 0,
+      "at_k": {
+        "1": {
+          "precision": 0.9166666666666666,
+          "recall": 0.9166666666666666,
+          "precision_returned": 0.9166666666666666,
+          "f1_returned": 0.9166666666666666,
+          "ndcg": 0.9166666666666666,
+          "hit_rate": 0.9166666666666666,
+          "returned": 1,
+          "known_relevant_retrieved": 0.9166666666666666,
+          "unjudged_returned": 0.08333333333333333,
+          "abstained": 0.0,
+          "mrr": 0.9166666666666666,
+          "map": 0.9166666666666666
+        },
+        "3": {
+          "precision": 0.3277777777777778,
+          "recall": 0.9833333333333333,
+          "precision_returned": 0.36666666666666664,
+          "f1_returned": 0.5222222222222223,
+          "ndcg": 0.9543643251190486,
+          "hit_rate": 0.9833333333333333,
+          "returned": 2.8666666666666667,
+          "known_relevant_retrieved": 0.9833333333333333,
+          "unjudged_returned": 1.8833333333333333,
+          "abstained": 0.0,
+          "mrr": 0.9444444444444444,
+          "map": 0.9444444444444444
+        },
+        "5": {
+          "precision": 0.2,
+          "recall": 1.0,
+          "precision_returned": 0.26166666666666666,
+          "f1_returned": 0.3927777777777778,
+          "ndcg": 0.9615422677536052,
+          "hit_rate": 1.0,
+          "returned": 4.5,
+          "known_relevant_retrieved": 1,
+          "unjudged_returned": 3.5,
+          "abstained": 0.0,
+          "mrr": 0.9486111111111111,
+          "map": 0.9486111111111111
+        },
+        "10": {
+          "precision": 0.1,
+          "recall": 1.0,
+          "precision_returned": 0.19728174603174603,
+          "f1_returned": 0.2956962481962482,
+          "ndcg": 0.9615422677536052,
+          "hit_rate": 1.0,
+          "returned": 7.583333333333333,
+          "known_relevant_retrieved": 1,
+          "unjudged_returned": 6.583333333333333,
+          "abstained": 0.0,
+          "mrr": 0.9486111111111111,
+          "map": 0.9486111111111111
+        }
+      }
+    }
+  ],
+  "latency": {
+    "samples": 60,
+    "measurements": {
+      "encoding": {
+        "mean_ms": 9.090783328671629,
+        "median_ms": 8.706599997822195,
+        "p95_ms": 11.78770000115037,
+        "max_ms": 15.066300053149462
+      },
+      "vector_search": {
+        "mean_ms": 0.6753783343204608,
+        "median_ms": 0.6442999583669007,
+        "p95_ms": 0.771900056861341,
+        "max_ms": 1.2719000224024057
+      },
+      "ranking": {
+        "mean_ms": 114.45389000776534,
+        "median_ms": 111.04349995730445,
+        "p95_ms": 209.19860003050417,
+        "max_ms": 237.79079993255436
+      },
+      "core_total": {
+        "mean_ms": 124.22005167075743,
+        "median_ms": 120.13299996033311,
+        "p95_ms": 220.33000004012138,
+        "max_ms": 248.8205999834463
+      }
+    },
+    "scope": "Warm query encoding + all-vector search + ranking at minimum threshold; excludes startup, integrity checks and file output."
+  },
+  "startup_verification_and_model_load_ms": 13521.755299996585,
+  "rankings_sha256": "6f3b2373b13d5c7235bab7a024544149bc0219a61d7fc97aa7baf43ad3ddfd30",
+  "review_pool_sha256": "d80e09e0a96df08b1a2b11830c44a3a18626e33a3a6b8d7071373f7737406ce8",
+  "review_pool_pairs": 982,
+  "human_judgments_supplied": false,
+  "conditions_without_candidate": [
+    "Epiglottitis",
+    "Influenza",
+    "Larygospasm",
+    "Myocarditis"
+  ],
+  "limitation": "Title target proxy; unknown documents are unjudged, not confirmed irrelevant. Clinical applicability and threshold calibration not established."
+}

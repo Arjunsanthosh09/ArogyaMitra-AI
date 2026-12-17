@@ -1,0 +1,1706 @@
+{
+  "project": "ArogyaMitra AI",
+  "phase": "18.7",
+  "label_type": "title_target_proxy",
+  "index_build_id": "20261217T054650Z_62d791d3aa",
+  "index_manifest_sha256": "6963f21078cc00e7113b139ee8d87c5c7831b048788aaca086523559f52cfd23",
+  "evaluation_config_sha256": "e87bf9050b21da60b78fc99d08d15efb01ca925a3d3a84ace7cd3012c44d752b",
+  "retrieval_policy_sha256": "fa31a7e0ba417d402b03f1aeb7c800fdbebe8c9442e8eb8dfe1d2d86e1b0d447",
+  "indexed_documents": 1002,
+  "source_document_groups": 1002,
+  "selected_document_groups": 120,
+  "development_queries": 60,
+  "heldout_queries": 60,
+  "cases": [
+    {
+      "query_id": "title_98f9ed8002dcb16f9a69d67bae0f17f92d2f52aa2e3d3cd7ae4684aaf881e75b",
+      "group_id": "98f9ed8002dcb16f9a69d67bae0f17f92d2f52aa2e3d3cd7ae4684aaf881e75b",
+      "group_documents": [
+        "medlineplus:4883"
+      ],
+      "split": "development",
+      "query": "Overview of Veterans and Military Family Health",
+      "representative_document_id": "medlineplus:4883",
+      "judgments": {
+        "medlineplus:4883": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_625e10319b97448f918fcb71b87ee1f59a6497a424d0b7fed98f734f19975c3b",
+      "group_id": "625e10319b97448f918fcb71b87ee1f59a6497a424d0b7fed98f734f19975c3b",
+      "group_documents": [
+        "medlineplus:4578"
+      ],
+      "split": "development",
+      "query": "Overview of Health Disparities",
+      "representative_document_id": "medlineplus:4578",
+      "judgments": {
+        "medlineplus:4578": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_936dd2265c88f655a75655b35c2f35854e1a1dfd62fc9dd9bc22f0fab58f002d",
+      "group_id": "936dd2265c88f655a75655b35c2f35854e1a1dfd62fc9dd9bc22f0fab58f002d",
+      "group_documents": [
+        "medlineplus:3698"
+      ],
+      "split": "development",
+      "query": "Overview of Rural Health Concerns",
+      "representative_document_id": "medlineplus:3698",
+      "judgments": {
+        "medlineplus:3698": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_1c77e65049be0c51d0ccba2684ee3436fa85b096d3a3d24ed52f2cc73c541d7d",
+      "group_id": "1c77e65049be0c51d0ccba2684ee3436fa85b096d3a3d24ed52f2cc73c541d7d",
+      "group_documents": [
+        "medlineplus:6967"
+      ],
+      "split": "development",
+      "query": "Overview of Eosinophilic Esophagitis",
+      "representative_document_id": "medlineplus:6967",
+      "judgments": {
+        "medlineplus:6967": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_692586dcf5b7ed3777a3fcfdf68e49c2f59e0d2e5645d89249d532cb0780e305",
+      "group_id": "692586dcf5b7ed3777a3fcfdf68e49c2f59e0d2e5645d89249d532cb0780e305",
+      "group_documents": [
+        "medlineplus:6345"
+      ],
+      "split": "development",
+      "query": "Overview of Chikungunya",
+      "representative_document_id": "medlineplus:6345",
+      "judgments": {
+        "medlineplus:6345": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_1a84259e22894ea36a2a605e0b70fb6c60fee5c95fb0026acdd0064a851df35f",
+      "group_id": "1a84259e22894ea36a2a605e0b70fb6c60fee5c95fb0026acdd0064a851df35f",
+      "group_documents": [
+        "medlineplus:3077"
+      ],
+      "split": "development",
+      "query": "Overview of Breathing Problems",
+      "representative_document_id": "medlineplus:3077",
+      "judgments": {
+        "medlineplus:3077": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_108d7aa34c270b410d9ba115784ff5a270b68aaaa0fb6c8ddd9f55d6a27b8456",
+      "group_id": "108d7aa34c270b410d9ba115784ff5a270b68aaaa0fb6c8ddd9f55d6a27b8456",
+      "group_documents": [
+        "medlineplus:446"
+      ],
+      "split": "development",
+      "query": "Overview of Ulcerative Colitis",
+      "representative_document_id": "medlineplus:446",
+      "judgments": {
+        "medlineplus:446": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_c1b9157b1def6d456749e2d946fad3c54e96ad037b362e203c8c138c4a0b8cd3",
+      "group_id": "c1b9157b1def6d456749e2d946fad3c54e96ad037b362e203c8c138c4a0b8cd3",
+      "group_documents": [
+        "medlineplus:254"
+      ],
+      "split": "development",
+      "query": "Overview of Foodborne Illness",
+      "representative_document_id": "medlineplus:254",
+      "judgments": {
+        "medlineplus:254": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_02583dd9d638aca3b8ff7260ae6fb698104e2e7fa372ac5fa1b8b178d3b4c6d1",
+      "group_id": "02583dd9d638aca3b8ff7260ae6fb698104e2e7fa372ac5fa1b8b178d3b4c6d1",
+      "group_documents": [
+        "medlineplus:1"
+      ],
+      "split": "development",
+      "query": "Overview of HIV",
+      "representative_document_id": "medlineplus:1",
+      "judgments": {
+        "medlineplus:1": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_4f1f8a7260d979134a1c0f6d72c034acb85e33c69f1b345505079a98b83259ad",
+      "group_id": "4f1f8a7260d979134a1c0f6d72c034acb85e33c69f1b345505079a98b83259ad",
+      "group_documents": [
+        "medlineplus:119"
+      ],
+      "split": "development",
+      "query": "Overview of Crohn's Disease",
+      "representative_document_id": "medlineplus:119",
+      "judgments": {
+        "medlineplus:119": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_74dd879a2b87dd3378af8272c94adb7a906a54747a6e47503397d133d1cb38a4",
+      "group_id": "74dd879a2b87dd3378af8272c94adb7a906a54747a6e47503397d133d1cb38a4",
+      "group_documents": [
+        "medlineplus:4368"
+      ],
+      "split": "development",
+      "query": "Overview of Usher Syndrome",
+      "representative_document_id": "medlineplus:4368",
+      "judgments": {
+        "medlineplus:4368": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_cfada9ae92944daed47080ad34f56a8d7d25c124288167a627911fbb7b4bb986",
+      "group_id": "cfada9ae92944daed47080ad34f56a8d7d25c124288167a627911fbb7b4bb986",
+      "group_documents": [
+        "medlineplus:193"
+      ],
+      "split": "development",
+      "query": "Overview of Cocaine",
+      "representative_document_id": "medlineplus:193",
+      "judgments": {
+        "medlineplus:193": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_0d9f00d6110da7ace20db7f8ec1e1b282d57fb9bff7a863c102f423cc8de9a67",
+      "group_id": "0d9f00d6110da7ace20db7f8ec1e1b282d57fb9bff7a863c102f423cc8de9a67",
+      "group_documents": [
+        "medlineplus:4948"
+      ],
+      "split": "development",
+      "query": "Overview of Pemphigus",
+      "representative_document_id": "medlineplus:4948",
+      "judgments": {
+        "medlineplus:4948": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_b6361a9d2c7bc90ad9bdf8f8a70cf8f5bd1bd4894477d609072d614371e8166e",
+      "group_id": "b6361a9d2c7bc90ad9bdf8f8a70cf8f5bd1bd4894477d609072d614371e8166e",
+      "group_documents": [
+        "medlineplus:1587"
+      ],
+      "split": "development",
+      "query": "Overview of Teen Development",
+      "representative_document_id": "medlineplus:1587",
+      "judgments": {
+        "medlineplus:1587": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_245f9c1e754686425f196130d8ddeaf98a91ccc6d37946d1fd1d6871cda4c98b",
+      "group_id": "245f9c1e754686425f196130d8ddeaf98a91ccc6d37946d1fd1d6871cda4c98b",
+      "group_documents": [
+        "medlineplus:480"
+      ],
+      "split": "development",
+      "query": "Overview of Weight Control",
+      "representative_document_id": "medlineplus:480",
+      "judgments": {
+        "medlineplus:480": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_3e0819bea420961a2ab21df27997091e7027d0cf6490d123ee6f0e682b6d6776",
+      "group_id": "3e0819bea420961a2ab21df27997091e7027d0cf6490d123ee6f0e682b6d6776",
+      "group_documents": [
+        "medlineplus:1677"
+      ],
+      "split": "development",
+      "query": "Overview of Pelvic Floor Disorders",
+      "representative_document_id": "medlineplus:1677",
+      "judgments": {
+        "medlineplus:1677": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_b1b15085c42271362a0a2e2bd88a5fe8bd761fe7bf08106c2f493780aadee17c",
+      "group_id": "b1b15085c42271362a0a2e2bd88a5fe8bd761fe7bf08106c2f493780aadee17c",
+      "group_documents": [
+        "medlineplus:6125"
+      ],
+      "split": "development",
+      "query": "Overview of Hyperglycemia",
+      "representative_document_id": "medlineplus:6125",
+      "judgments": {
+        "medlineplus:6125": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_ca586bd795539b729a6b54d07c31e6ab55ebc4babf126d110d420fb78fd0f3b7",
+      "group_id": "ca586bd795539b729a6b54d07c31e6ab55ebc4babf126d110d420fb78fd0f3b7",
+      "group_documents": [
+        "medlineplus:1354"
+      ],
+      "split": "development",
+      "query": "Overview of Nursing Homes",
+      "representative_document_id": "medlineplus:1354",
+      "judgments": {
+        "medlineplus:1354": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_6dc9070e37bcf11946ac0f4229cdd131cbc82bf113cd3841313126172b6d1328",
+      "group_id": "6dc9070e37bcf11946ac0f4229cdd131cbc82bf113cd3841313126172b6d1328",
+      "group_documents": [
+        "medlineplus:194"
+      ],
+      "split": "development",
+      "query": "Overview of Colonic Diseases",
+      "representative_document_id": "medlineplus:194",
+      "judgments": {
+        "medlineplus:194": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_c410b295f790ddf1d6ed274154445b20fc271a132f61cc1209c9aaab436376e1",
+      "group_id": "c410b295f790ddf1d6ed274154445b20fc271a132f61cc1209c9aaab436376e1",
+      "group_documents": [
+        "medlineplus:5328"
+      ],
+      "split": "development",
+      "query": "Overview of Pituitary Tumors",
+      "representative_document_id": "medlineplus:5328",
+      "judgments": {
+        "medlineplus:5328": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_2e35df27d6a2eb8c3b68ba2a7415ad9342b2775c766aec6c9d25ff4d81e1454e",
+      "group_id": "2e35df27d6a2eb8c3b68ba2a7415ad9342b2775c766aec6c9d25ff4d81e1454e",
+      "group_documents": [
+        "medlineplus:404"
+      ],
+      "split": "development",
+      "query": "Overview of Sinusitis",
+      "representative_document_id": "medlineplus:404",
+      "judgments": {
+        "medlineplus:404": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_322ff221fed5c1cdc6c90bebf6c9d15a85ed64578c19189106c1287f35e9be43",
+      "group_id": "322ff221fed5c1cdc6c90bebf6c9d15a85ed64578c19189106c1287f35e9be43",
+      "group_documents": [
+        "medlineplus:6005"
+      ],
+      "split": "development",
+      "query": "Overview of Medicines and Children",
+      "representative_document_id": "medlineplus:6005",
+      "judgments": {
+        "medlineplus:6005": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_f81aebccb2f1315c1ac199c3afe4b52fdbf21446e59705740b45e6a5ad3f7a53",
+      "group_id": "f81aebccb2f1315c1ac199c3afe4b52fdbf21446e59705740b45e6a5ad3f7a53",
+      "group_documents": [
+        "medlineplus:4293"
+      ],
+      "split": "development",
+      "query": "Overview of Indigestion",
+      "representative_document_id": "medlineplus:4293",
+      "judgments": {
+        "medlineplus:4293": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_e64b2609ed6f803cf60368fa1a5d128450078c611272e9b42de301792fcb3dec",
+      "group_id": "e64b2609ed6f803cf60368fa1a5d128450078c611272e9b42de301792fcb3dec",
+      "group_documents": [
+        "medlineplus:273"
+      ],
+      "split": "development",
+      "query": "Overview of Headache",
+      "representative_document_id": "medlineplus:273",
+      "judgments": {
+        "medlineplus:273": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_fd373a8e956e1d4bea50c7d2a3bfdc78998e7f45cfb79625980d42c2516ea6c0",
+      "group_id": "fd373a8e956e1d4bea50c7d2a3bfdc78998e7f45cfb79625980d42c2516ea6c0",
+      "group_documents": [
+        "medlineplus:4146"
+      ],
+      "split": "development",
+      "query": "Overview of Antidepressants",
+      "representative_document_id": "medlineplus:4146",
+      "judgments": {
+        "medlineplus:4146": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_c739354e466669a8771798ee06c65be65154362e8d31568e7fde7589231b549b",
+      "group_id": "c739354e466669a8771798ee06c65be65154362e8d31568e7fde7589231b549b",
+      "group_documents": [
+        "medlineplus:1448"
+      ],
+      "split": "development",
+      "query": "Overview of Tailbone Disorders",
+      "representative_document_id": "medlineplus:1448",
+      "judgments": {
+        "medlineplus:1448": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_05c5088cd560146da1b8a6ea1144844da517df66815ab7fd78916c3dc67a1661",
+      "group_id": "05c5088cd560146da1b8a6ea1144844da517df66815ab7fd78916c3dc67a1661",
+      "group_documents": [
+        "medlineplus:4308"
+      ],
+      "split": "development",
+      "query": "Overview of Compulsive Gambling",
+      "representative_document_id": "medlineplus:4308",
+      "judgments": {
+        "medlineplus:4308": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_0a6d0b374f2cbbce3c35bd76f9bc6761a1ce33fb63829691ec886503349bc922",
+      "group_id": "0a6d0b374f2cbbce3c35bd76f9bc6761a1ce33fb63829691ec886503349bc922",
+      "group_documents": [
+        "medlineplus:615"
+      ],
+      "split": "development",
+      "query": "Overview of Organ Donation",
+      "representative_document_id": "medlineplus:615",
+      "judgments": {
+        "medlineplus:615": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_6229d52ea608aaa03be0f0849c8c39b0c04640f03b5fe290e52aee19a493b23a",
+      "group_id": "6229d52ea608aaa03be0f0849c8c39b0c04640f03b5fe290e52aee19a493b23a",
+      "group_documents": [
+        "medlineplus:5380"
+      ],
+      "split": "development",
+      "query": "Overview of Vitamin C",
+      "representative_document_id": "medlineplus:5380",
+      "judgments": {
+        "medlineplus:5380": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_564bf0c69183170ef5ef6b21b3fde75479f9572c7352aaf9f73f175f1cae983d",
+      "group_id": "564bf0c69183170ef5ef6b21b3fde75479f9572c7352aaf9f73f175f1cae983d",
+      "group_documents": [
+        "medlineplus:6541"
+      ],
+      "split": "development",
+      "query": "Overview of Tanning",
+      "representative_document_id": "medlineplus:6541",
+      "judgments": {
+        "medlineplus:6541": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_252b3ac7cc4f08a2376ef713cd554f97f15cfee4b75dc99cfbbe379f9b729278",
+      "group_id": "252b3ac7cc4f08a2376ef713cd554f97f15cfee4b75dc99cfbbe379f9b729278",
+      "group_documents": [
+        "medlineplus:165"
+      ],
+      "split": "development",
+      "query": "Overview of Vision Impairment and Blindness",
+      "representative_document_id": "medlineplus:165",
+      "judgments": {
+        "medlineplus:165": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_b0a82e5363d4dfdf710cb84ae5366115b915f00dd22d96345fabcbb6ea9d103b",
+      "group_id": "b0a82e5363d4dfdf710cb84ae5366115b915f00dd22d96345fabcbb6ea9d103b",
+      "group_documents": [
+        "medlineplus:1591"
+      ],
+      "split": "development",
+      "query": "Overview of Cryptosporidiosis",
+      "representative_document_id": "medlineplus:1591",
+      "judgments": {
+        "medlineplus:1591": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_ed9547e165239bd80b882aac33e0a9242e18ebfa0bf454cb93e532eeef5875aa",
+      "group_id": "ed9547e165239bd80b882aac33e0a9242e18ebfa0bf454cb93e532eeef5875aa",
+      "group_documents": [
+        "medlineplus:135"
+      ],
+      "split": "development",
+      "query": "Overview of Amyotrophic Lateral Sclerosis",
+      "representative_document_id": "medlineplus:135",
+      "judgments": {
+        "medlineplus:135": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_f0aa2626f1e68c64e554f8aade8973ed2f6a44bcdbf492b21e489f7b27f04263",
+      "group_id": "f0aa2626f1e68c64e554f8aade8973ed2f6a44bcdbf492b21e489f7b27f04263",
+      "group_documents": [
+        "medlineplus:151"
+      ],
+      "split": "development",
+      "query": "Overview of Athlete's Foot",
+      "representative_document_id": "medlineplus:151",
+      "judgments": {
+        "medlineplus:151": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_260e5cb05993f6a081359d25378015082b654376d47fde7cf7e507118dce148a",
+      "group_id": "260e5cb05993f6a081359d25378015082b654376d47fde7cf7e507118dce148a",
+      "group_documents": [
+        "medlineplus:1251"
+      ],
+      "split": "development",
+      "query": "Overview of Thoracic Outlet Syndrome",
+      "representative_document_id": "medlineplus:1251",
+      "judgments": {
+        "medlineplus:1251": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_55b0d7240806c7b72c4d77a8a089030ecd8384091a3336f1558d47acb8444001",
+      "group_id": "55b0d7240806c7b72c4d77a8a089030ecd8384091a3336f1558d47acb8444001",
+      "group_documents": [
+        "medlineplus:1236"
+      ],
+      "split": "development",
+      "query": "Overview of Tinnitus",
+      "representative_document_id": "medlineplus:1236",
+      "judgments": {
+        "medlineplus:1236": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_bf65bfbde87de5456e6d6cec0c681cb3eb08941be5cd6c491fd8d5992ffc2e0d",
+      "group_id": "bf65bfbde87de5456e6d6cec0c681cb3eb08941be5cd6c491fd8d5992ffc2e0d",
+      "group_documents": [
+        "medlineplus:1434"
+      ],
+      "split": "development",
+      "query": "Overview of Food Safety",
+      "representative_document_id": "medlineplus:1434",
+      "judgments": {
+        "medlineplus:1434": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_51e3b0e86d7298fbf47214a94dfa19418171105d1709d79622a99a77e8fd8dcf",
+      "group_id": "51e3b0e86d7298fbf47214a94dfa19418171105d1709d79622a99a77e8fd8dcf",
+      "group_documents": [
+        "medlineplus:5949"
+      ],
+      "split": "development",
+      "query": "Overview of Potassium",
+      "representative_document_id": "medlineplus:5949",
+      "judgments": {
+        "medlineplus:5949": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_d65ca0a6ef0d67c03e0c06a0c01304f1dc28d18fa0078b4007757b3978fd6398",
+      "group_id": "d65ca0a6ef0d67c03e0c06a0c01304f1dc28d18fa0078b4007757b3978fd6398",
+      "group_documents": [
+        "medlineplus:1238"
+      ],
+      "split": "development",
+      "query": "Overview of Postpartum Depression",
+      "representative_document_id": "medlineplus:1238",
+      "judgments": {
+        "medlineplus:1238": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_0ad7aa9e9b3e3a422991c3158813296798597cce7fa699e23df0fe4bb3acaa2a",
+      "group_id": "0ad7aa9e9b3e3a422991c3158813296798597cce7fa699e23df0fe4bb3acaa2a",
+      "group_documents": [
+        "medlineplus:3634"
+      ],
+      "split": "development",
+      "query": "Overview of Pulmonary Hypertension",
+      "representative_document_id": "medlineplus:3634",
+      "judgments": {
+        "medlineplus:3634": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_a1651cc4aedfebf3d011d7b1a74d809413cd144d7d43b34ffea341250177f453",
+      "group_id": "a1651cc4aedfebf3d011d7b1a74d809413cd144d7d43b34ffea341250177f453",
+      "group_documents": [
+        "medlineplus:313"
+      ],
+      "split": "development",
+      "query": "Overview of Macular Degeneration",
+      "representative_document_id": "medlineplus:313",
+      "judgments": {
+        "medlineplus:313": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_2a562a3bfeaf10975a6d729dbaf2f4b0c30756bcf05d10788f882d14833f0638",
+      "group_id": "2a562a3bfeaf10975a6d729dbaf2f4b0c30756bcf05d10788f882d14833f0638",
+      "group_documents": [
+        "medlineplus:1567"
+      ],
+      "split": "development",
+      "query": "Overview of Smallpox",
+      "representative_document_id": "medlineplus:1567",
+      "judgments": {
+        "medlineplus:1567": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_7d86e663133a07ead34a1b3398330e5b7b9e6b55e2e8cf531b17996b6db254e3",
+      "group_id": "7d86e663133a07ead34a1b3398330e5b7b9e6b55e2e8cf531b17996b6db254e3",
+      "group_documents": [
+        "medlineplus:272"
+      ],
+      "split": "development",
+      "query": "Overview of Head Lice",
+      "representative_document_id": "medlineplus:272",
+      "judgments": {
+        "medlineplus:272": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_57b91f73d7caf92f8265f43c4bb49c47e2dd2a39ed4ab9ce27b4760550c57151",
+      "group_id": "57b91f73d7caf92f8265f43c4bb49c47e2dd2a39ed4ab9ce27b4760550c57151",
+      "group_documents": [
+        "medlineplus:469"
+      ],
+      "split": "development",
+      "query": "Overview of Pancreatic Cancer",
+      "representative_document_id": "medlineplus:469",
+      "judgments": {
+        "medlineplus:469": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_79ff0f1d9a13687d80fa137794588238d0e7885b478238587bf5b4bf0d58b77a",
+      "group_id": "79ff0f1d9a13687d80fa137794588238d0e7885b478238587bf5b4bf0d58b77a",
+      "group_documents": [
+        "medlineplus:5719"
+      ],
+      "split": "development",
+      "query": "Overview of Medication Errors",
+      "representative_document_id": "medlineplus:5719",
+      "judgments": {
+        "medlineplus:5719": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_fc48aa73c16037b98ae2fe2ad1df90ef0f47f6f9ce379d4c09db79ab14af56a8",
+      "group_id": "fc48aa73c16037b98ae2fe2ad1df90ef0f47f6f9ce379d4c09db79ab14af56a8",
+      "group_documents": [
+        "medlineplus:4208"
+      ],
+      "split": "development",
+      "query": "Overview of Coping with Chronic Illness",
+      "representative_document_id": "medlineplus:4208",
+      "judgments": {
+        "medlineplus:4208": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_a969a15b837c66320c77fbe0f5559acdb1db9764a3e28d9c69d99758156c91c1",
+      "group_id": "a969a15b837c66320c77fbe0f5559acdb1db9764a3e28d9c69d99758156c91c1",
+      "group_documents": [
+        "medlineplus:1246"
+      ],
+      "split": "development",
+      "query": "Overview of Herbal Medicine",
+      "representative_document_id": "medlineplus:1246",
+      "judgments": {
+        "medlineplus:1246": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_132b4590e177106e86838258a8a81e43fcc149223febbe4c3c574d5dce12a111",
+      "group_id": "132b4590e177106e86838258a8a81e43fcc149223febbe4c3c574d5dce12a111",
+      "group_documents": [
+        "medlineplus:264"
+      ],
+      "split": "development",
+      "query": "Overview of Gout",
+      "representative_document_id": "medlineplus:264",
+      "judgments": {
+        "medlineplus:264": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_a30a7d299b9ed068897aed38417779a1e26af8aaf74e6072480790273ebec2cd",
+      "group_id": "a30a7d299b9ed068897aed38417779a1e26af8aaf74e6072480790273ebec2cd",
+      "group_documents": [
+        "medlineplus:494"
+      ],
+      "split": "development",
+      "query": "Overview of Vaginal Cancer",
+      "representative_document_id": "medlineplus:494",
+      "judgments": {
+        "medlineplus:494": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_0c3c55f8535b305138ec6f90235422a7c72128c6d694f9cbe9b7c45b8d9fa223",
+      "group_id": "0c3c55f8535b305138ec6f90235422a7c72128c6d694f9cbe9b7c45b8d9fa223",
+      "group_documents": [
+        "medlineplus:3775"
+      ],
+      "split": "development",
+      "query": "Overview of Skin Aging",
+      "representative_document_id": "medlineplus:3775",
+      "judgments": {
+        "medlineplus:3775": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_f791f02234f43a1f4726c9ad4f7059b650fc851c99c1c71690955ad95f701803",
+      "group_id": "f791f02234f43a1f4726c9ad4f7059b650fc851c99c1c71690955ad95f701803",
+      "group_documents": [
+        "medlineplus:4270"
+      ],
+      "split": "development",
+      "query": "Overview of Dual Diagnosis",
+      "representative_document_id": "medlineplus:4270",
+      "judgments": {
+        "medlineplus:4270": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_11c1c19b87e9e42c0c61c22ec23d9791663508cd2e0e923ff440ca5d24d43e51",
+      "group_id": "11c1c19b87e9e42c0c61c22ec23d9791663508cd2e0e923ff440ca5d24d43e51",
+      "group_documents": [
+        "medlineplus:368"
+      ],
+      "split": "development",
+      "query": "Overview of Pregnancy",
+      "representative_document_id": "medlineplus:368",
+      "judgments": {
+        "medlineplus:368": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_4cdcacd41ff27563dd3fa451abae06d2c60e186f3c9ad434b75e3ad1094890ed",
+      "group_id": "4cdcacd41ff27563dd3fa451abae06d2c60e186f3c9ad434b75e3ad1094890ed",
+      "group_documents": [
+        "medlineplus:1535"
+      ],
+      "split": "development",
+      "query": "Overview of Child Dental Health",
+      "representative_document_id": "medlineplus:1535",
+      "judgments": {
+        "medlineplus:1535": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_e8c322e862fb9fb83baf648f68a2577d8677b2eb68dd41676d4fd1b76f2fb4e5",
+      "group_id": "e8c322e862fb9fb83baf648f68a2577d8677b2eb68dd41676d4fd1b76f2fb4e5",
+      "group_documents": [
+        "medlineplus:1344"
+      ],
+      "split": "development",
+      "query": "Overview of Sweat",
+      "representative_document_id": "medlineplus:1344",
+      "judgments": {
+        "medlineplus:1344": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_bee510e693706156277b986ef28d61ca23416de3ccd047b2c555193d3d076e76",
+      "group_id": "bee510e693706156277b986ef28d61ca23416de3ccd047b2c555193d3d076e76",
+      "group_documents": [
+        "medlineplus:1598"
+      ],
+      "split": "development",
+      "query": "Overview of How to Prevent Heart Disease",
+      "representative_document_id": "medlineplus:1598",
+      "judgments": {
+        "medlineplus:1598": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_b844c7c96c465dafd65e18eed27425356cdeb15299cfaa8866fa4c0a52fb61ed",
+      "group_id": "b844c7c96c465dafd65e18eed27425356cdeb15299cfaa8866fa4c0a52fb61ed",
+      "group_documents": [
+        "medlineplus:6105"
+      ],
+      "split": "development",
+      "query": "Overview of Birth Weight",
+      "representative_document_id": "medlineplus:6105",
+      "judgments": {
+        "medlineplus:6105": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_b14a9088b516ee1aef384c45ff5b2289469d076249593b2cb37ce5f2ce026819",
+      "group_id": "b14a9088b516ee1aef384c45ff5b2289469d076249593b2cb37ce5f2ce026819",
+      "group_documents": [
+        "medlineplus:1256"
+      ],
+      "split": "development",
+      "query": "Overview of Food Allergy",
+      "representative_document_id": "medlineplus:1256",
+      "judgments": {
+        "medlineplus:1256": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_6dae334a19eebae94ed06641f8bae7bc21e927bb246a5e1f39c4dd8ba522e577",
+      "group_id": "6dae334a19eebae94ed06641f8bae7bc21e927bb246a5e1f39c4dd8ba522e577",
+      "group_documents": [
+        "medlineplus:163"
+      ],
+      "split": "development",
+      "query": "Overview of Bladder Cancer",
+      "representative_document_id": "medlineplus:163",
+      "judgments": {
+        "medlineplus:163": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_4622085eeaea14a4c9a074b2229b2e5d32131013fa9b7442659c568f4c100b23",
+      "group_id": "4622085eeaea14a4c9a074b2229b2e5d32131013fa9b7442659c568f4c100b23",
+      "group_documents": [
+        "medlineplus:6387"
+      ],
+      "split": "development",
+      "query": "Overview of Lipid Metabolism Disorders",
+      "representative_document_id": "medlineplus:6387",
+      "judgments": {
+        "medlineplus:6387": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_cc31bd610b1cc01f0cee58fbb526776500ce3c6ca7577db7780600997a842a10",
+      "group_id": "cc31bd610b1cc01f0cee58fbb526776500ce3c6ca7577db7780600997a842a10",
+      "group_documents": [
+        "medlineplus:481"
+      ],
+      "split": "development",
+      "query": "Overview of Kaposi Sarcoma",
+      "representative_document_id": "medlineplus:481",
+      "judgments": {
+        "medlineplus:481": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_5bb1c8e6688000df6d477fcce30d1cc22a4c099a7c72b90b0e2f7f9aaaf05392",
+      "group_id": "5bb1c8e6688000df6d477fcce30d1cc22a4c099a7c72b90b0e2f7f9aaaf05392",
+      "group_documents": [
+        "medlineplus:311"
+      ],
+      "split": "heldout",
+      "query": "Overview of Liver Transplantation",
+      "representative_document_id": "medlineplus:311",
+      "judgments": {
+        "medlineplus:311": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_25aa3d13e2aaec58ebe7ae93555334b824b73a67dee5cf6c4b10f9dbd3a9cc17",
+      "group_id": "25aa3d13e2aaec58ebe7ae93555334b824b73a67dee5cf6c4b10f9dbd3a9cc17",
+      "group_documents": [
+        "medlineplus:1548"
+      ],
+      "split": "heldout",
+      "query": "Overview of Infant and Newborn Development",
+      "representative_document_id": "medlineplus:1548",
+      "judgments": {
+        "medlineplus:1548": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_273724467e6ccd0af6734a5b21d653ef54591bd97c1e654de2aa883b5a352b3b",
+      "group_id": "273724467e6ccd0af6734a5b21d653ef54591bd97c1e654de2aa883b5a352b3b",
+      "group_documents": [
+        "medlineplus:39"
+      ],
+      "split": "heldout",
+      "query": "Overview of Reproductive Hazards",
+      "representative_document_id": "medlineplus:39",
+      "judgments": {
+        "medlineplus:39": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_81bb73ed09ac093d381b2116e2390ef9f968bbf8f5349d0a75a1ee8d9f7b54fe",
+      "group_id": "81bb73ed09ac093d381b2116e2390ef9f968bbf8f5349d0a75a1ee8d9f7b54fe",
+      "group_documents": [
+        "medlineplus:620"
+      ],
+      "split": "heldout",
+      "query": "Overview of Sports Injuries",
+      "representative_document_id": "medlineplus:620",
+      "judgments": {
+        "medlineplus:620": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_a53cf2f18419f1aae36ef898cbebc55aa0f838f64030b4f3dd44599f081ef817",
+      "group_id": "a53cf2f18419f1aae36ef898cbebc55aa0f838f64030b4f3dd44599f081ef817",
+      "group_documents": [
+        "medlineplus:1524"
+      ],
+      "split": "heldout",
+      "query": "Overview of Klinefelter Syndrome",
+      "representative_document_id": "medlineplus:1524",
+      "judgments": {
+        "medlineplus:1524": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_4f91a2faa2d1a940468f78790a755df16ad1642a3d5c2e67dbfd0d0128c77ed9",
+      "group_id": "4f91a2faa2d1a940468f78790a755df16ad1642a3d5c2e67dbfd0d0128c77ed9",
+      "group_documents": [
+        "medlineplus:5656"
+      ],
+      "split": "heldout",
+      "query": "Overview of Male Infertility",
+      "representative_document_id": "medlineplus:5656",
+      "judgments": {
+        "medlineplus:5656": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_acb03ce9d90ef6ffbe2d95d904fc191e24ba045ee96cb1f4bd4f8fbe165cd3e4",
+      "group_id": "acb03ce9d90ef6ffbe2d95d904fc191e24ba045ee96cb1f4bd4f8fbe165cd3e4",
+      "group_documents": [
+        "medlineplus:315"
+      ],
+      "split": "heldout",
+      "query": "Overview of Malaria",
+      "representative_document_id": "medlineplus:315",
+      "judgments": {
+        "medlineplus:315": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_c9c593bdaf0b5dd315516a7517b4ac8d4e54642dfe2dda277c3a908619c29ba1",
+      "group_id": "c9c593bdaf0b5dd315516a7517b4ac8d4e54642dfe2dda277c3a908619c29ba1",
+      "group_documents": [
+        "medlineplus:3140"
+      ],
+      "split": "heldout",
+      "query": "Overview of Seasonal Affective Disorder",
+      "representative_document_id": "medlineplus:3140",
+      "judgments": {
+        "medlineplus:3140": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_879352d88a17cdd463bd8fbbff6bd6cc030352457fbd79429ef44459898d26b5",
+      "group_id": "879352d88a17cdd463bd8fbbff6bd6cc030352457fbd79429ef44459898d26b5",
+      "group_documents": [
+        "medlineplus:3648"
+      ],
+      "split": "heldout",
+      "query": "Overview of Toe Injuries and Disorders",
+      "representative_document_id": "medlineplus:3648",
+      "judgments": {
+        "medlineplus:3648": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_936197635dd3e61a95031a77716c98b749af8dfee8fada48714db5fabd249683",
+      "group_id": "936197635dd3e61a95031a77716c98b749af8dfee8fada48714db5fabd249683",
+      "group_documents": [
+        "medlineplus:1319"
+      ],
+      "split": "heldout",
+      "query": "Overview of Spina Bifida",
+      "representative_document_id": "medlineplus:1319",
+      "judgments": {
+        "medlineplus:1319": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_7f030fcc1be19125b096b264d574b515f0244aed9cce3d30ea63cb2dc8d07510",
+      "group_id": "7f030fcc1be19125b096b264d574b515f0244aed9cce3d30ea63cb2dc8d07510",
+      "group_documents": [
+        "medlineplus:3052"
+      ],
+      "split": "heldout",
+      "query": "Overview of Dislocations",
+      "representative_document_id": "medlineplus:3052",
+      "judgments": {
+        "medlineplus:3052": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_b9a371bd9672cd5bc29040704c78df89faeaa53f674d89408803f609ae8330fe",
+      "group_id": "b9a371bd9672cd5bc29040704c78df89faeaa53f674d89408803f609ae8330fe",
+      "group_documents": [
+        "medlineplus:5980"
+      ],
+      "split": "heldout",
+      "query": "Overview of Pulmonary Rehabilitation",
+      "representative_document_id": "medlineplus:5980",
+      "judgments": {
+        "medlineplus:5980": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_1a0b8c39875129eadc4966cdb18e56e67b45ee861a57721e1f072d62ee900962",
+      "group_id": "1a0b8c39875129eadc4966cdb18e56e67b45ee861a57721e1f072d62ee900962",
+      "group_documents": [
+        "medlineplus:439"
+      ],
+      "split": "heldout",
+      "query": "Overview of Thyroid Diseases",
+      "representative_document_id": "medlineplus:439",
+      "judgments": {
+        "medlineplus:439": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_899c73b0473fd3f9848cc629a22ff04b671d8d4a62aef27396f783f25ca0b14b",
+      "group_id": "899c73b0473fd3f9848cc629a22ff04b671d8d4a62aef27396f783f25ca0b14b",
+      "group_documents": [
+        "medlineplus:7667"
+      ],
+      "split": "heldout",
+      "query": "Overview of Vaccine Safety",
+      "representative_document_id": "medlineplus:7667",
+      "judgments": {
+        "medlineplus:7667": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_9d94406f2052cc2958b6c87f49f767ffdff101de48d417b640448691c53977fa",
+      "group_id": "9d94406f2052cc2958b6c87f49f767ffdff101de48d417b640448691c53977fa",
+      "group_documents": [
+        "medlineplus:379"
+      ],
+      "split": "heldout",
+      "query": "Overview of Radiation Exposure",
+      "representative_document_id": "medlineplus:379",
+      "judgments": {
+        "medlineplus:379": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_6f1c5276b376cba9dd0107ae5219e002d7802111c5bac02b6b37d4246b39cf63",
+      "group_id": "6f1c5276b376cba9dd0107ae5219e002d7802111c5bac02b6b37d4246b39cf63",
+      "group_documents": [
+        "medlineplus:6342"
+      ],
+      "split": "heldout",
+      "query": "Overview of Zika Virus",
+      "representative_document_id": "medlineplus:6342",
+      "judgments": {
+        "medlineplus:6342": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_e8e11d92c2e9b5bed1cf08d4701d600de69f54a4411ff3cc7c9e85dc20d23973",
+      "group_id": "e8e11d92c2e9b5bed1cf08d4701d600de69f54a4411ff3cc7c9e85dc20d23973",
+      "group_documents": [
+        "medlineplus:7467"
+      ],
+      "split": "heldout",
+      "query": "Overview of Telehealth",
+      "representative_document_id": "medlineplus:7467",
+      "judgments": {
+        "medlineplus:7467": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_eba4880b2031e0d31cffed7e00e2c14e6bf441ace8dff561c8b4c3e31f9d772e",
+      "group_id": "eba4880b2031e0d31cffed7e00e2c14e6bf441ace8dff561c8b4c3e31f9d772e",
+      "group_documents": [
+        "medlineplus:1660"
+      ],
+      "split": "heldout",
+      "query": "Overview of Throat Disorders",
+      "representative_document_id": "medlineplus:1660",
+      "judgments": {
+        "medlineplus:1660": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_b802a62e590e26ef79e5551f41adcf006789792544e4b9177150abd847d9f04f",
+      "group_id": "b802a62e590e26ef79e5551f41adcf006789792544e4b9177150abd847d9f04f",
+      "group_documents": [
+        "medlineplus:1594"
+      ],
+      "split": "heldout",
+      "query": "Overview of Ehlers-Danlos Syndrome",
+      "representative_document_id": "medlineplus:1594",
+      "judgments": {
+        "medlineplus:1594": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_dae73d2dfa12f847060cd1bbf65fc752296dafee4ebb87da734c6859a13c5c3f",
+      "group_id": "dae73d2dfa12f847060cd1bbf65fc752296dafee4ebb87da734c6859a13c5c3f",
+      "group_documents": [
+        "medlineplus:6391"
+      ],
+      "split": "heldout",
+      "query": "Overview of Mitochondrial Diseases",
+      "representative_document_id": "medlineplus:6391",
+      "judgments": {
+        "medlineplus:6391": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_487f8dcb69672d174bb25aca1e1c491d1f8b7f5217b60612e1a5d7624218f4d9",
+      "group_id": "487f8dcb69672d174bb25aca1e1c491d1f8b7f5217b60612e1a5d7624218f4d9",
+      "group_documents": [
+        "medlineplus:41"
+      ],
+      "split": "heldout",
+      "query": "Overview of Tuberculosis",
+      "representative_document_id": "medlineplus:41",
+      "judgments": {
+        "medlineplus:41": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_9acefcecf9af2b921ecb60b76e098c0078de1c7a74eaf132e7120b5984f3e1e6",
+      "group_id": "9acefcecf9af2b921ecb60b76e098c0078de1c7a74eaf132e7120b5984f3e1e6",
+      "group_documents": [
+        "medlineplus:1411"
+      ],
+      "split": "heldout",
+      "query": "Overview of Connective Tissue Disorders",
+      "representative_document_id": "medlineplus:1411",
+      "judgments": {
+        "medlineplus:1411": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_707067d3cc64acc05fb3af6095d4e05c64e660b232cecec0b3887973c1b11038",
+      "group_id": "707067d3cc64acc05fb3af6095d4e05c64e660b232cecec0b3887973c1b11038",
+      "group_documents": [
+        "medlineplus:208"
+      ],
+      "split": "heldout",
+      "query": "Overview of Rashes",
+      "representative_document_id": "medlineplus:208",
+      "judgments": {
+        "medlineplus:208": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_c1527b5c28d4345029f2ccdd2ae74fa0522fde724318e3c05eb3e8773c79f137",
+      "group_id": "c1527b5c28d4345029f2ccdd2ae74fa0522fde724318e3c05eb3e8773c79f137",
+      "group_documents": [
+        "medlineplus:7547"
+      ],
+      "split": "heldout",
+      "query": "Overview of Caregiver Health",
+      "representative_document_id": "medlineplus:7547",
+      "judgments": {
+        "medlineplus:7547": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_8ed9e2988c2a9cffe167529f1354bf0b4686c8d130fe4621d7d80dd3726783e8",
+      "group_id": "8ed9e2988c2a9cffe167529f1354bf0b4686c8d130fe4621d7d80dd3726783e8",
+      "group_documents": [
+        "medlineplus:3162"
+      ],
+      "split": "heldout",
+      "query": "Overview of Child Mental Health",
+      "representative_document_id": "medlineplus:3162",
+      "judgments": {
+        "medlineplus:3162": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_b5edcdaa8c398f0d39e91794293331f16803024e4a8fea8b4fdb5e534d11495b",
+      "group_id": "b5edcdaa8c398f0d39e91794293331f16803024e4a8fea8b4fdb5e534d11495b",
+      "group_documents": [
+        "medlineplus:1220"
+      ],
+      "split": "heldout",
+      "query": "Overview of Hemochromatosis",
+      "representative_document_id": "medlineplus:1220",
+      "judgments": {
+        "medlineplus:1220": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_a358907f25f968d027d36283ef044c27a1bfef68880f0aa5eb42f41a94e65c7c",
+      "group_id": "a358907f25f968d027d36283ef044c27a1bfef68880f0aa5eb42f41a94e65c7c",
+      "group_documents": [
+        "medlineplus:3015"
+      ],
+      "split": "heldout",
+      "query": "Overview of Botox",
+      "representative_document_id": "medlineplus:3015",
+      "judgments": {
+        "medlineplus:3015": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_d0e0ee83401a7ee7cf963cad99eb4cbaa2db7c6b032eb2eb4e15436edcf316fe",
+      "group_id": "d0e0ee83401a7ee7cf963cad99eb4cbaa2db7c6b032eb2eb4e15436edcf316fe",
+      "group_documents": [
+        "medlineplus:4059"
+      ],
+      "split": "heldout",
+      "query": "Overview of Pain Relievers",
+      "representative_document_id": "medlineplus:4059",
+      "judgments": {
+        "medlineplus:4059": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_122cd797980408f40893e005d002729fc1cf0f788fca65f0f50635a700c02263",
+      "group_id": "122cd797980408f40893e005d002729fc1cf0f788fca65f0f50635a700c02263",
+      "group_documents": [
+        "medlineplus:1239"
+      ],
+      "split": "heldout",
+      "query": "Overview of Breast Reconstruction",
+      "representative_document_id": "medlineplus:1239",
+      "judgments": {
+        "medlineplus:1239": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_511e70028699c8624dafa8cbca3103d103f44b97ab489c2abd4bcf7bcf0e498c",
+      "group_id": "511e70028699c8624dafa8cbca3103d103f44b97ab489c2abd4bcf7bcf0e498c",
+      "group_documents": [
+        "medlineplus:217"
+      ],
+      "split": "heldout",
+      "query": "Overview of Down Syndrome",
+      "representative_document_id": "medlineplus:217",
+      "judgments": {
+        "medlineplus:217": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_aa48309beafddb4b5f4454ea1888795f4128eac8c0040144db9882a2eff2c6cf",
+      "group_id": "aa48309beafddb4b5f4454ea1888795f4128eac8c0040144db9882a2eff2c6cf",
+      "group_documents": [
+        "medlineplus:505"
+      ],
+      "split": "heldout",
+      "query": "Overview of Shoulder Injuries and Disorders",
+      "representative_document_id": "medlineplus:505",
+      "judgments": {
+        "medlineplus:505": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_a71e666fc7518b561c84aa012f028ee274f8c6e2f6cdc1d57f08b5e8dacf7073",
+      "group_id": "a71e666fc7518b561c84aa012f028ee274f8c6e2f6cdc1d57f08b5e8dacf7073",
+      "group_documents": [
+        "medlineplus:4911"
+      ],
+      "split": "heldout",
+      "query": "Overview of Impaired Driving",
+      "representative_document_id": "medlineplus:4911",
+      "judgments": {
+        "medlineplus:4911": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_6cea37b5082ead0e3eae064d6baf96cc2f4b8fe2c7e82fdf4541d70b8fe11a78",
+      "group_id": "6cea37b5082ead0e3eae064d6baf96cc2f4b8fe2c7e82fdf4541d70b8fe11a78",
+      "group_documents": [
+        "medlineplus:1255"
+      ],
+      "split": "heldout",
+      "query": "Overview of Yeast Infections",
+      "representative_document_id": "medlineplus:1255",
+      "judgments": {
+        "medlineplus:1255": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_7737b1f9c0151beaab6a3f3884ce99b3a8dc9a0ae55542c04e8c92e1a8ee7d2a",
+      "group_id": "7737b1f9c0151beaab6a3f3884ce99b3a8dc9a0ae55542c04e8c92e1a8ee7d2a",
+      "group_documents": [
+        "medlineplus:147"
+      ],
+      "split": "heldout",
+      "query": "Overview of Arrhythmia",
+      "representative_document_id": "medlineplus:147",
+      "judgments": {
+        "medlineplus:147": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_023b2a039b5ce3604d575f4edd5be91f9d9d40605c73897ed3255a95bae1b64e",
+      "group_id": "023b2a039b5ce3604d575f4edd5be91f9d9d40605c73897ed3255a95bae1b64e",
+      "group_documents": [
+        "medlineplus:1499"
+      ],
+      "split": "heldout",
+      "query": "Overview of Hormones",
+      "representative_document_id": "medlineplus:1499",
+      "judgments": {
+        "medlineplus:1499": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_236cc404c7c9d159013c29c43f179a52923594568209fd2739969e35cd11bb47",
+      "group_id": "236cc404c7c9d159013c29c43f179a52923594568209fd2739969e35cd11bb47",
+      "group_documents": [
+        "medlineplus:5717"
+      ],
+      "split": "heldout",
+      "query": "Overview of Shock",
+      "representative_document_id": "medlineplus:5717",
+      "judgments": {
+        "medlineplus:5717": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_7062833ca4015fa47024c2db584dfeee74d504bed090f627ca9086ff039faa05",
+      "group_id": "7062833ca4015fa47024c2db584dfeee74d504bed090f627ca9086ff039faa05",
+      "group_documents": [
+        "medlineplus:3195"
+      ],
+      "split": "heldout",
+      "query": "Overview of Scars",
+      "representative_document_id": "medlineplus:3195",
+      "judgments": {
+        "medlineplus:3195": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_4acd764323c383993b04412a886d32ace2cf34a25ef4655c4e5346cee3347464",
+      "group_id": "4acd764323c383993b04412a886d32ace2cf34a25ef4655c4e5346cee3347464",
+      "group_documents": [
+        "medlineplus:1385"
+      ],
+      "split": "heldout",
+      "query": "Overview of Pregnancy and Substance Use",
+      "representative_document_id": "medlineplus:1385",
+      "judgments": {
+        "medlineplus:1385": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_e4c9edcaa8c52fd659ab5f24b4ba53a5444c3a20321c94a4734d8b3f842323e7",
+      "group_id": "e4c9edcaa8c52fd659ab5f24b4ba53a5444c3a20321c94a4734d8b3f842323e7",
+      "group_documents": [
+        "medlineplus:438"
+      ],
+      "split": "heldout",
+      "query": "Overview of Thyroid Cancer",
+      "representative_document_id": "medlineplus:438",
+      "judgments": {
+        "medlineplus:438": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_2a33d6f494a3761551650d297baa9cedd393afb241672195eb066c907c5693d9",
+      "group_id": "2a33d6f494a3761551650d297baa9cedd393afb241672195eb066c907c5693d9",
+      "group_documents": [
+        "medlineplus:4823"
+      ],
+      "split": "heldout",
+      "query": "Overview of Palliative Care",
+      "representative_document_id": "medlineplus:4823",
+      "judgments": {
+        "medlineplus:4823": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_452084a38b01a96e5468bc59275252986eae6f05620828b94adea95f20f782b8",
+      "group_id": "452084a38b01a96e5468bc59275252986eae6f05620828b94adea95f20f782b8",
+      "group_documents": [
+        "medlineplus:3101"
+      ],
+      "split": "heldout",
+      "query": "Overview of Respiratory Syncytial Virus Infections",
+      "representative_document_id": "medlineplus:3101",
+      "judgments": {
+        "medlineplus:3101": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_d559f0cad6f5baf13686bd1c128a2be6d4cf1e6092c43f25d1f154314741e59b",
+      "group_id": "d559f0cad6f5baf13686bd1c128a2be6d4cf1e6092c43f25d1f154314741e59b",
+      "group_documents": [
+        "medlineplus:1508"
+      ],
+      "split": "heldout",
+      "query": "Overview of High Blood Pressure in Pregnancy",
+      "representative_document_id": "medlineplus:1508",
+      "judgments": {
+        "medlineplus:1508": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_775c96a454c790b8b6e4d12b304d6bc8c35d372791f71b3bb214d430943fd089",
+      "group_id": "775c96a454c790b8b6e4d12b304d6bc8c35d372791f71b3bb214d430943fd089",
+      "group_documents": [
+        "medlineplus:6419"
+      ],
+      "split": "heldout",
+      "query": "Overview of Blisters",
+      "representative_document_id": "medlineplus:6419",
+      "judgments": {
+        "medlineplus:6419": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_5c427bc7e2007de6d9d055f595c28f7a52428eb0a60dfcc370c05bcc41c5a990",
+      "group_id": "5c427bc7e2007de6d9d055f595c28f7a52428eb0a60dfcc370c05bcc41c5a990",
+      "group_documents": [
+        "medlineplus:4751"
+      ],
+      "split": "heldout",
+      "query": "Overview of Health Checkup",
+      "representative_document_id": "medlineplus:4751",
+      "judgments": {
+        "medlineplus:4751": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_c372945333b3263b0cd286c85ea09ff033642f60fea052cb9935d4989ffa0c99",
+      "group_id": "c372945333b3263b0cd286c85ea09ff033642f60fea052cb9935d4989ffa0c99",
+      "group_documents": [
+        "medlineplus:946"
+      ],
+      "split": "heldout",
+      "query": "Overview of Refractive Errors",
+      "representative_document_id": "medlineplus:946",
+      "judgments": {
+        "medlineplus:946": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_95bcffe60a3d80534a5346412c33dd86dfd5284527f1751e26cad8c5ccff9fa6",
+      "group_id": "95bcffe60a3d80534a5346412c33dd86dfd5284527f1751e26cad8c5ccff9fa6",
+      "group_documents": [
+        "medlineplus:5597"
+      ],
+      "split": "heldout",
+      "query": "Overview of Interstitial Lung Diseases",
+      "representative_document_id": "medlineplus:5597",
+      "judgments": {
+        "medlineplus:5597": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_967a1fbe90950716f60485910470e61c098de695445ac94db0cdbe7e4726b187",
+      "group_id": "967a1fbe90950716f60485910470e61c098de695445ac94db0cdbe7e4726b187",
+      "group_documents": [
+        "medlineplus:420"
+      ],
+      "split": "heldout",
+      "query": "Overview of Stomach Disorders",
+      "representative_document_id": "medlineplus:420",
+      "judgments": {
+        "medlineplus:420": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_6385bac4f7ce395a85e7585a043e99597f50975124642a726564b89bb2a6a17c",
+      "group_id": "6385bac4f7ce395a85e7585a043e99597f50975124642a726564b89bb2a6a17c",
+      "group_documents": [
+        "medlineplus:1686"
+      ],
+      "split": "heldout",
+      "query": "Overview of Hepatitis A",
+      "representative_document_id": "medlineplus:1686",
+      "judgments": {
+        "medlineplus:1686": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_b88110bc30939e4f671541ab44603563266ff6772ffb709ead5cac449d22e2d2",
+      "group_id": "b88110bc30939e4f671541ab44603563266ff6772ffb709ead5cac449d22e2d2",
+      "group_documents": [
+        "medlineplus:3670"
+      ],
+      "split": "heldout",
+      "query": "Overview of Carbohydrates",
+      "representative_document_id": "medlineplus:3670",
+      "judgments": {
+        "medlineplus:3670": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_a56213260ed5c4a28448a9791f5d4f27aa3eb6e7195c7010acba9fe3c266a286",
+      "group_id": "a56213260ed5c4a28448a9791f5d4f27aa3eb6e7195c7010acba9fe3c266a286",
+      "group_documents": [
+        "medlineplus:286"
+      ],
+      "split": "heldout",
+      "query": "Overview of Herpes Simplex",
+      "representative_document_id": "medlineplus:286",
+      "judgments": {
+        "medlineplus:286": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_617ca999e3f80c5887a32c2f26af4b65511c9a3d58379de77c74d8cb570b17dd",
+      "group_id": "617ca999e3f80c5887a32c2f26af4b65511c9a3d58379de77c74d8cb570b17dd",
+      "group_documents": [
+        "medlineplus:1544"
+      ],
+      "split": "heldout",
+      "query": "Overview of Choking",
+      "representative_document_id": "medlineplus:1544",
+      "judgments": {
+        "medlineplus:1544": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_065eeb72ccb327a509f2b89559e5ac19522c76797bbe07ea26827ba12eab06aa",
+      "group_id": "065eeb72ccb327a509f2b89559e5ac19522c76797bbe07ea26827ba12eab06aa",
+      "group_documents": [
+        "medlineplus:464"
+      ],
+      "split": "heldout",
+      "query": "Overview of Cancer Chemotherapy",
+      "representative_document_id": "medlineplus:464",
+      "judgments": {
+        "medlineplus:464": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_c0d18e45383fbe6a6afba25c4ac3c4f71eb4673fc300106454d44fd460148379",
+      "group_id": "c0d18e45383fbe6a6afba25c4ac3c4f71eb4673fc300106454d44fd460148379",
+      "group_documents": [
+        "medlineplus:449"
+      ],
+      "split": "heldout",
+      "query": "Overview of Uterine Cancer",
+      "representative_document_id": "medlineplus:449",
+      "judgments": {
+        "medlineplus:449": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_5bca20b64578e44a1ec575deebc8c9abbcb54bba9eae1a9bb5c17a6a6068bc80",
+      "group_id": "5bca20b64578e44a1ec575deebc8c9abbcb54bba9eae1a9bb5c17a6a6068bc80",
+      "group_documents": [
+        "medlineplus:1470"
+      ],
+      "split": "heldout",
+      "query": "Overview of HIV and Pregnancy",
+      "representative_document_id": "medlineplus:1470",
+      "judgments": {
+        "medlineplus:1470": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_c32846cdd0273cadd7e3f1122c2e8805dc212d0e4505e86fcb3ecac389130602",
+      "group_id": "c32846cdd0273cadd7e3f1122c2e8805dc212d0e4505e86fcb3ecac389130602",
+      "group_documents": [
+        "medlineplus:5624"
+      ],
+      "split": "heldout",
+      "query": "Overview of Chronic Myeloid Leukemia",
+      "representative_document_id": "medlineplus:5624",
+      "judgments": {
+        "medlineplus:5624": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_2eac7f734a04462f378057bbb0f73f4b944e00725d769b421993958d193b3c8e",
+      "group_id": "2eac7f734a04462f378057bbb0f73f4b944e00725d769b421993958d193b3c8e",
+      "group_documents": [
+        "medlineplus:321"
+      ],
+      "split": "heldout",
+      "query": "Overview of Melanoma",
+      "representative_document_id": "medlineplus:321",
+      "judgments": {
+        "medlineplus:321": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_0754c188ea1aadec8452097bc8bd94f3506ada46a5dd16fc50ef09532b0cba73",
+      "group_id": "0754c188ea1aadec8452097bc8bd94f3506ada46a5dd16fc50ef09532b0cba73",
+      "group_documents": [
+        "medlineplus:4452"
+      ],
+      "split": "heldout",
+      "query": "Overview of Jaundice",
+      "representative_document_id": "medlineplus:4452",
+      "judgments": {
+        "medlineplus:4452": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_396c7f4f3dfb1a7852ecb8bb405a982990a93bcaadb55ecb9c0a8f41596b9d01",
+      "group_id": "396c7f4f3dfb1a7852ecb8bb405a982990a93bcaadb55ecb9c0a8f41596b9d01",
+      "group_documents": [
+        "medlineplus:5912"
+      ],
+      "split": "heldout",
+      "query": "Overview of Polycystic Ovary Syndrome",
+      "representative_document_id": "medlineplus:5912",
+      "judgments": {
+        "medlineplus:5912": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_82abd1a7489c536d8e744f8bb3068492ae278f5d844cb0007d871ae9a64aa2c7",
+      "group_id": "82abd1a7489c536d8e744f8bb3068492ae278f5d844cb0007d871ae9a64aa2c7",
+      "group_documents": [
+        "medlineplus:291"
+      ],
+      "split": "heldout",
+      "query": "Overview of Hypothermia",
+      "representative_document_id": "medlineplus:291",
+      "judgments": {
+        "medlineplus:291": 1
+      },
+      "label_type": "title_target_proxy"
+    },
+    {
+      "query_id": "title_da09f16a36a47de48cb9f602ea9e6eaff402b82d3aa6152ed6d722ceeffd93f6",
+      "group_id": "da09f16a36a47de48cb9f602ea9e6eaff402b82d3aa6152ed6d722ceeffd93f6",
+      "group_documents": [
+        "medlineplus:110"
+      ],
+      "split": "heldout",
+      "query": "Overview of Pancreatic Diseases",
+      "representative_document_id": "medlineplus:110",
+      "judgments": {
+        "medlineplus:110": 1
+      },
+      "label_type": "title_target_proxy"
+    }
+  ],
+  "research_only": true,
+  "approved_for_patient_use": false,
+  "clinical_accuracy_measured": false,
+  "human_relevance_reviewed": false,
+  "limitations": [
+    "Weak title-target labels: other relevant documents are unjudged.",
+    "Exact title/content grouping does not rule out near-duplicate or thematic leakage.",
+    "Search corpus is shared by both splits; only query/target groups are disjoint.",
+    "No medical relevance, diagnosis or patient-care validation is established."
+  ]
+}

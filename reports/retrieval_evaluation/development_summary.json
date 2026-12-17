@@ -1,0 +1,511 @@
+{
+  "project": "ArogyaMitra AI",
+  "phase": "18.7",
+  "status": "development_proxy_evaluated",
+  "identity": {
+    "benchmark_sha256": "8b9487422eed1c0cac3990bb81f1c5dadb142759b045b7e6a32bff6c9aab5e55",
+    "index_manifest_sha256": "6963f21078cc00e7113b139ee8d87c5c7831b048788aaca086523559f52cfd23",
+    "retrieval_policy_sha256": "fa31a7e0ba417d402b03f1aeb7c800fdbebe8c9442e8eb8dfe1d2d86e1b0d447",
+    "evaluation_config_sha256": "e87bf9050b21da60b78fc99d08d15efb01ca925a3d3a84ace7cd3012c44d752b",
+    "index_build_id": "20261217T054650Z_62d791d3aa"
+  },
+  "split": "development",
+  "label_type": "title_target_proxy",
+  "development_queries": 60,
+  "heldout_queries_used": false,
+  "experiments": [
+    {
+      "threshold": 0.5,
+      "total_queries": 60,
+      "evaluated_queries": 60,
+      "no_known_positive_queries": 0,
+      "at_k": {
+        "1": {
+          "precision": 0.9333333333333333,
+          "recall": 0.9333333333333333,
+          "precision_returned": 0.9333333333333333,
+          "f1_returned": 0.9333333333333333,
+          "ndcg": 0.9333333333333333,
+          "hit_rate": 0.9333333333333333,
+          "returned": 1,
+          "known_relevant_retrieved": 0.9333333333333333,
+          "unjudged_returned": 0.06666666666666667,
+          "abstained": 0.0,
+          "mrr": 0.9333333333333333,
+          "map": 0.9333333333333333
+        },
+        "3": {
+          "precision": 0.3222222222222222,
+          "recall": 0.9666666666666667,
+          "precision_returned": 0.3222222222222222,
+          "f1_returned": 0.48333333333333334,
+          "ndcg": 0.9543643251190486,
+          "hit_rate": 0.9666666666666667,
+          "returned": 3,
+          "known_relevant_retrieved": 0.9666666666666667,
+          "unjudged_returned": 2.033333333333333,
+          "abstained": 0.0,
+          "mrr": 0.95,
+          "map": 0.95
+        },
+        "5": {
+          "precision": 0.2,
+          "recall": 1.0,
+          "precision_returned": 0.2,
+          "f1_returned": 0.33333333333333337,
+          "ndcg": 0.9679898145408475,
+          "hit_rate": 1.0,
+          "returned": 5,
+          "known_relevant_retrieved": 1,
+          "unjudged_returned": 4,
+          "abstained": 0.0,
+          "mrr": 0.9575,
+          "map": 0.9575
+        },
+        "10": {
+          "precision": 0.1,
+          "recall": 1.0,
+          "precision_returned": 0.1,
+          "f1_returned": 0.18181818181818182,
+          "ndcg": 0.9679898145408475,
+          "hit_rate": 1.0,
+          "returned": 10,
+          "known_relevant_retrieved": 1,
+          "unjudged_returned": 9,
+          "abstained": 0.0,
+          "mrr": 0.9575,
+          "map": 0.9575
+        }
+      }
+    },
+    {
+      "threshold": 0.55,
+      "total_queries": 60,
+      "evaluated_queries": 60,
+      "no_known_positive_queries": 0,
+      "at_k": {
+        "1": {
+          "precision": 0.9333333333333333,
+          "recall": 0.9333333333333333,
+          "precision_returned": 0.9333333333333333,
+          "f1_returned": 0.9333333333333333,
+          "ndcg": 0.9333333333333333,
+          "hit_rate": 0.9333333333333333,
+          "returned": 1,
+          "known_relevant_retrieved": 0.9333333333333333,
+          "unjudged_returned": 0.06666666666666667,
+          "abstained": 0.0,
+          "mrr": 0.9333333333333333,
+          "map": 0.9333333333333333
+        },
+        "3": {
+          "precision": 0.3222222222222222,
+          "recall": 0.9666666666666667,
+          "precision_returned": 0.3222222222222222,
+          "f1_returned": 0.48333333333333334,
+          "ndcg": 0.9543643251190486,
+          "hit_rate": 0.9666666666666667,
+          "returned": 3,
+          "known_relevant_retrieved": 0.9666666666666667,
+          "unjudged_returned": 2.033333333333333,
+          "abstained": 0.0,
+          "mrr": 0.95,
+          "map": 0.95
+        },
+        "5": {
+          "precision": 0.2,
+          "recall": 1.0,
+          "precision_returned": 0.2,
+          "f1_returned": 0.33333333333333337,
+          "ndcg": 0.9679898145408475,
+          "hit_rate": 1.0,
+          "returned": 5,
+          "known_relevant_retrieved": 1,
+          "unjudged_returned": 4,
+          "abstained": 0.0,
+          "mrr": 0.9575,
+          "map": 0.9575
+        },
+        "10": {
+          "precision": 0.1,
+          "recall": 1.0,
+          "precision_returned": 0.1,
+          "f1_returned": 0.18181818181818182,
+          "ndcg": 0.9679898145408475,
+          "hit_rate": 1.0,
+          "returned": 10,
+          "known_relevant_retrieved": 1,
+          "unjudged_returned": 9,
+          "abstained": 0.0,
+          "mrr": 0.9575,
+          "map": 0.9575
+        }
+      }
+    },
+    {
+      "threshold": 0.6,
+      "total_queries": 60,
+      "evaluated_queries": 60,
+      "no_known_positive_queries": 0,
+      "at_k": {
+        "1": {
+          "precision": 0.9333333333333333,
+          "recall": 0.9333333333333333,
+          "precision_returned": 0.9333333333333333,
+          "f1_returned": 0.9333333333333333,
+          "ndcg": 0.9333333333333333,
+          "hit_rate": 0.9333333333333333,
+          "returned": 1,
+          "known_relevant_retrieved": 0.9333333333333333,
+          "unjudged_returned": 0.06666666666666667,
+          "abstained": 0.0,
+          "mrr": 0.9333333333333333,
+          "map": 0.9333333333333333
+        },
+        "3": {
+          "precision": 0.3222222222222222,
+          "recall": 0.9666666666666667,
+          "precision_returned": 0.32499999999999996,
+          "f1_returned": 0.4861111111111111,
+          "ndcg": 0.9543643251190486,
+          "hit_rate": 0.9666666666666667,
+          "returned": 2.9833333333333334,
+          "known_relevant_retrieved": 0.9666666666666667,
+          "unjudged_returned": 2.0166666666666666,
+          "abstained": 0.0,
+          "mrr": 0.95,
+          "map": 0.95
+        },
+        "5": {
+          "precision": 0.2,
+          "recall": 1.0,
+          "precision_returned": 0.20583333333333334,
+          "f1_returned": 0.34,
+          "ndcg": 0.9679898145408475,
+          "hit_rate": 1.0,
+          "returned": 4.933333333333334,
+          "known_relevant_retrieved": 1,
+          "unjudged_returned": 3.933333333333333,
+          "abstained": 0.0,
+          "mrr": 0.9575,
+          "map": 0.9575
+        },
+        "10": {
+          "precision": 0.1,
+          "recall": 1.0,
+          "precision_returned": 0.11212301587301587,
+          "f1_returned": 0.19821308321308323,
+          "ndcg": 0.9679898145408475,
+          "hit_rate": 1.0,
+          "returned": 9.566666666666666,
+          "known_relevant_retrieved": 1,
+          "unjudged_returned": 8.566666666666666,
+          "abstained": 0.0,
+          "mrr": 0.9575,
+          "map": 0.9575
+        }
+      }
+    },
+    {
+      "threshold": 0.65,
+      "total_queries": 60,
+      "evaluated_queries": 60,
+      "no_known_positive_queries": 0,
+      "at_k": {
+        "1": {
+          "precision": 0.9333333333333333,
+          "recall": 0.9333333333333333,
+          "precision_returned": 0.9333333333333333,
+          "f1_returned": 0.9333333333333333,
+          "ndcg": 0.9333333333333333,
+          "hit_rate": 0.9333333333333333,
+          "returned": 1,
+          "known_relevant_retrieved": 0.9333333333333333,
+          "unjudged_returned": 0.06666666666666667,
+          "abstained": 0.0,
+          "mrr": 0.9333333333333333,
+          "map": 0.9333333333333333
+        },
+        "3": {
+          "precision": 0.3222222222222222,
+          "recall": 0.9666666666666667,
+          "precision_returned": 0.39999999999999997,
+          "f1_returned": 0.5444444444444444,
+          "ndcg": 0.9543643251190486,
+          "hit_rate": 0.9666666666666667,
+          "returned": 2.7333333333333334,
+          "known_relevant_retrieved": 0.9666666666666667,
+          "unjudged_returned": 1.7666666666666666,
+          "abstained": 0.0,
+          "mrr": 0.95,
+          "map": 0.95
+        },
+        "5": {
+          "precision": 0.2,
+          "recall": 1.0,
+          "precision_returned": 0.3169444444444445,
+          "f1_returned": 0.4438888888888889,
+          "ndcg": 0.9679898145408475,
+          "hit_rate": 1.0,
+          "returned": 4.116666666666666,
+          "known_relevant_retrieved": 1,
+          "unjudged_returned": 3.1166666666666667,
+          "abstained": 0.0,
+          "mrr": 0.9575,
+          "map": 0.9575
+        },
+        "10": {
+          "precision": 0.1,
+          "recall": 1.0,
+          "precision_returned": 0.2631878306878307,
+          "f1_returned": 0.3627561327561328,
+          "ndcg": 0.9679898145408475,
+          "hit_rate": 1.0,
+          "returned": 6.716666666666667,
+          "known_relevant_retrieved": 1,
+          "unjudged_returned": 5.716666666666667,
+          "abstained": 0.0,
+          "mrr": 0.9575,
+          "map": 0.9575
+        }
+      }
+    },
+    {
+      "threshold": 0.7,
+      "total_queries": 60,
+      "evaluated_queries": 60,
+      "no_known_positive_queries": 0,
+      "at_k": {
+        "1": {
+          "precision": 0.9166666666666666,
+          "recall": 0.9166666666666666,
+          "precision_returned": 0.9166666666666666,
+          "f1_returned": 0.9166666666666666,
+          "ndcg": 0.9166666666666666,
+          "hit_rate": 0.9166666666666666,
+          "returned": 0.9833333333333333,
+          "known_relevant_retrieved": 0.9166666666666666,
+          "unjudged_returned": 0.06666666666666667,
+          "abstained": 0.016666666666666666,
+          "mrr": 0.9166666666666666,
+          "map": 0.9166666666666666
+        },
+        "3": {
+          "precision": 0.31666666666666665,
+          "recall": 0.95,
+          "precision_returned": 0.6361111111111111,
+          "f1_returned": 0.7222222222222222,
+          "ndcg": 0.937697658452382,
+          "hit_rate": 0.95,
+          "returned": 1.8666666666666667,
+          "known_relevant_retrieved": 0.95,
+          "unjudged_returned": 0.9166666666666666,
+          "abstained": 0.016666666666666666,
+          "mrr": 0.9333333333333333,
+          "map": 0.9333333333333333
+        },
+        "5": {
+          "precision": 0.19333333333333336,
+          "recall": 0.9666666666666667,
+          "precision_returned": 0.6177777777777778,
+          "f1_returned": 0.7011111111111111,
+          "ndcg": 0.9441452052396243,
+          "hit_rate": 0.9666666666666667,
+          "returned": 2.2,
+          "known_relevant_retrieved": 0.9666666666666667,
+          "unjudged_returned": 1.2333333333333334,
+          "abstained": 0.016666666666666666,
+          "mrr": 0.9366666666666666,
+          "map": 0.9366666666666666
+        },
+        "10": {
+          "precision": 0.09666666666666668,
+          "recall": 0.9666666666666667,
+          "precision_returned": 0.6127777777777778,
+          "f1_returned": 0.6936796536796537,
+          "ndcg": 0.9441452052396243,
+          "hit_rate": 0.9666666666666667,
+          "returned": 2.4166666666666665,
+          "known_relevant_retrieved": 0.9666666666666667,
+          "unjudged_returned": 1.45,
+          "abstained": 0.016666666666666666,
+          "mrr": 0.9366666666666666,
+          "map": 0.9366666666666666
+        }
+      }
+    },
+    {
+      "threshold": 0.75,
+      "total_queries": 60,
+      "evaluated_queries": 60,
+      "no_known_positive_queries": 0,
+      "at_k": {
+        "1": {
+          "precision": 0.75,
+          "recall": 0.75,
+          "precision_returned": 0.75,
+          "f1_returned": 0.75,
+          "ndcg": 0.75,
+          "hit_rate": 0.75,
+          "returned": 0.7666666666666667,
+          "known_relevant_retrieved": 0.75,
+          "unjudged_returned": 0.016666666666666666,
+          "abstained": 0.23333333333333334,
+          "mrr": 0.75,
+          "map": 0.75
+        },
+        "3": {
+          "precision": 0.25555555555555554,
+          "recall": 0.7666666666666667,
+          "precision_returned": 0.7388888888888889,
+          "f1_returned": 0.7472222222222222,
+          "ndcg": 0.7605154958928576,
+          "hit_rate": 0.7666666666666667,
+          "returned": 0.8333333333333334,
+          "known_relevant_retrieved": 0.7666666666666667,
+          "unjudged_returned": 0.06666666666666667,
+          "abstained": 0.23333333333333334,
+          "mrr": 0.7583333333333333,
+          "map": 0.7583333333333333
+        },
+        "5": {
+          "precision": 0.15333333333333335,
+          "recall": 0.7666666666666667,
+          "precision_returned": 0.7375,
+          "f1_returned": 0.7455555555555555,
+          "ndcg": 0.7605154958928576,
+          "hit_rate": 0.7666666666666667,
+          "returned": 0.85,
+          "known_relevant_retrieved": 0.7666666666666667,
+          "unjudged_returned": 0.08333333333333333,
+          "abstained": 0.23333333333333334,
+          "mrr": 0.7583333333333333,
+          "map": 0.7583333333333333
+        },
+        "10": {
+          "precision": 0.07666666666666667,
+          "recall": 0.7666666666666667,
+          "precision_returned": 0.7375,
+          "f1_returned": 0.7455555555555555,
+          "ndcg": 0.7605154958928576,
+          "hit_rate": 0.7666666666666667,
+          "returned": 0.85,
+          "known_relevant_retrieved": 0.7666666666666667,
+          "unjudged_returned": 0.08333333333333333,
+          "abstained": 0.23333333333333334,
+          "mrr": 0.7583333333333333,
+          "map": 0.7583333333333333
+        }
+      }
+    },
+    {
+      "threshold": 0.8,
+      "total_queries": 60,
+      "evaluated_queries": 60,
+      "no_known_positive_queries": 0,
+      "at_k": {
+        "1": {
+          "precision": 0.26666666666666666,
+          "recall": 0.26666666666666666,
+          "precision_returned": 0.26666666666666666,
+          "f1_returned": 0.26666666666666666,
+          "ndcg": 0.26666666666666666,
+          "hit_rate": 0.26666666666666666,
+          "returned": 0.26666666666666666,
+          "known_relevant_retrieved": 0.26666666666666666,
+          "unjudged_returned": 0,
+          "abstained": 0.7333333333333333,
+          "mrr": 0.26666666666666666,
+          "map": 0.26666666666666666
+        },
+        "3": {
+          "precision": 0.08888888888888888,
+          "recall": 0.26666666666666666,
+          "precision_returned": 0.26666666666666666,
+          "f1_returned": 0.26666666666666666,
+          "ndcg": 0.26666666666666666,
+          "hit_rate": 0.26666666666666666,
+          "returned": 0.26666666666666666,
+          "known_relevant_retrieved": 0.26666666666666666,
+          "unjudged_returned": 0,
+          "abstained": 0.7333333333333333,
+          "mrr": 0.26666666666666666,
+          "map": 0.26666666666666666
+        },
+        "5": {
+          "precision": 0.05333333333333334,
+          "recall": 0.26666666666666666,
+          "precision_returned": 0.26666666666666666,
+          "f1_returned": 0.26666666666666666,
+          "ndcg": 0.26666666666666666,
+          "hit_rate": 0.26666666666666666,
+          "returned": 0.26666666666666666,
+          "known_relevant_retrieved": 0.26666666666666666,
+          "unjudged_returned": 0,
+          "abstained": 0.7333333333333333,
+          "mrr": 0.26666666666666666,
+          "map": 0.26666666666666666
+        },
+        "10": {
+          "precision": 0.02666666666666667,
+          "recall": 0.26666666666666666,
+          "precision_returned": 0.26666666666666666,
+          "f1_returned": 0.26666666666666666,
+          "ndcg": 0.26666666666666666,
+          "hit_rate": 0.26666666666666666,
+          "returned": 0.26666666666666666,
+          "known_relevant_retrieved": 0.26666666666666666,
+          "unjudged_returned": 0,
+          "abstained": 0.7333333333333333,
+          "mrr": 0.26666666666666666,
+          "map": 0.26666666666666666
+        }
+      }
+    }
+  ],
+  "selection": {
+    "selected_threshold": 0.65,
+    "hit_rate_floor": 0.98,
+    "baseline_threshold": 0.55,
+    "selection_k": 5,
+    "objective": "development macro known-target F1 using precision among returned documents",
+    "tie_break": "higher development hit rate, then higher threshold",
+    "clinical_threshold_calibrated": false,
+    "runtime_policy_modified": false
+  },
+  "latency": {
+    "samples": 60,
+    "measurements": {
+      "encoding": {
+        "mean_ms": 9.007946663768962,
+        "median_ms": 8.781099983025342,
+        "p95_ms": 10.744699975475669,
+        "max_ms": 15.811600023880601
+      },
+      "vector_search": {
+        "mean_ms": 0.6484716645597169,
+        "median_ms": 0.6263999966904521,
+        "p95_ms": 0.7454999722540379,
+        "max_ms": 0.8675999706611037
+      },
+      "ranking": {
+        "mean_ms": 114.37976000403675,
+        "median_ms": 100.89115001028404,
+        "p95_ms": 225.62469996046275,
+        "max_ms": 245.52110000513494
+      },
+      "core_total": {
+        "mean_ms": 124.03617833236542,
+        "median_ms": 110.9249500441365,
+        "p95_ms": 235.4639999102801,
+        "max_ms": 254.56400006078184
+      }
+    },
+    "scope": "Warm query encoding + all-vector search + ranking at minimum threshold; excludes startup, integrity checks and file output."
+  },
+  "startup_verification_and_model_load_ms": 24211.2511000596,
+  "research_only": true,
+  "approved_for_patient_use": false,
+  "clinical_accuracy_measured": false,
+  "limitation": "Weak title-target labels; unknown documents are unjudged, and threshold is not clinically calibrated."
+}

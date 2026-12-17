@@ -1,0 +1,4465 @@
+{
+  "identity": {
+    "benchmark_sha256": "8b9487422eed1c0cac3990bb81f1c5dadb142759b045b7e6a32bff6c9aab5e55",
+    "index_manifest_sha256": "6963f21078cc00e7113b139ee8d87c5c7831b048788aaca086523559f52cfd23",
+    "retrieval_policy_sha256": "fa31a7e0ba417d402b03f1aeb7c800fdbebe8c9442e8eb8dfe1d2d86e1b0d447",
+    "evaluation_config_sha256": "e87bf9050b21da60b78fc99d08d15efb01ca925a3d3a84ace7cd3012c44d752b",
+    "index_build_id": "20261217T054650Z_62d791d3aa"
+  },
+  "split": "development",
+  "minimum_threshold": 0.5,
+  "rows": [
+    {
+      "query_id": "title_98f9ed8002dcb16f9a69d67bae0f17f92d2f52aa2e3d3cd7ae4684aaf881e75b",
+      "judgments": {
+        "medlineplus:4883": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:4883",
+          "score": 0.7875669002532959
+        },
+        {
+          "document_id": "medlineplus:453",
+          "score": 0.7425695657730103
+        },
+        {
+          "document_id": "medlineplus:4931",
+          "score": 0.6600595116615295
+        },
+        {
+          "document_id": "medlineplus:4484",
+          "score": 0.6471152901649475
+        },
+        {
+          "document_id": "medlineplus:22",
+          "score": 0.6411246657371521
+        },
+        {
+          "document_id": "medlineplus:3698",
+          "score": 0.6343964338302612
+        },
+        {
+          "document_id": "medlineplus:1238",
+          "score": 0.6330279111862183
+        },
+        {
+          "document_id": "medlineplus:7547",
+          "score": 0.6265500783920288
+        },
+        {
+          "document_id": "medlineplus:1694",
+          "score": 0.6242484450340271
+        },
+        {
+          "document_id": "medlineplus:1659",
+          "score": 0.6232692003250122
+        },
+        {
+          "document_id": "medlineplus:275",
+          "score": 0.6199638843536377
+        },
+        {
+          "document_id": "medlineplus:1597",
+          "score": 0.6198034286499023
+        },
+        {
+          "document_id": "medlineplus:4751",
+          "score": 0.6192482709884644
+        },
+        {
+          "document_id": "medlineplus:501",
+          "score": 0.6191853880882263
+        },
+        {
+          "document_id": "medlineplus:525",
+          "score": 0.6183252334594727
+        },
+        {
+          "document_id": "medlineplus:5704",
+          "score": 0.6143254637718201
+        },
+        {
+          "document_id": "medlineplus:322",
+          "score": 0.6132256388664246
+        },
+        {
+          "document_id": "medlineplus:4959",
+          "score": 0.6101796627044678
+        }
+      ]
+    },
+    {
+      "query_id": "title_625e10319b97448f918fcb71b87ee1f59a6497a424d0b7fed98f734f19975c3b",
+      "judgments": {
+        "medlineplus:4578": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:4578",
+          "score": 0.8395135402679443
+        },
+        {
+          "document_id": "medlineplus:4565",
+          "score": 0.7534816861152649
+        },
+        {
+          "document_id": "medlineplus:275",
+          "score": 0.7353596687316895
+        },
+        {
+          "document_id": "medlineplus:3698",
+          "score": 0.6700239181518555
+        },
+        {
+          "document_id": "medlineplus:462",
+          "score": 0.649814248085022
+        },
+        {
+          "document_id": "medlineplus:4484",
+          "score": 0.6300908923149109
+        },
+        {
+          "document_id": "medlineplus:3738",
+          "score": 0.6275082230567932
+        },
+        {
+          "document_id": "medlineplus:4253",
+          "score": 0.6268926858901978
+        },
+        {
+          "document_id": "medlineplus:527",
+          "score": 0.6262722611427307
+        },
+        {
+          "document_id": "medlineplus:277",
+          "score": 0.6239383220672607
+        },
+        {
+          "document_id": "medlineplus:1598",
+          "score": 0.622261106967926
+        },
+        {
+          "document_id": "medlineplus:3536",
+          "score": 0.6187448501586914
+        },
+        {
+          "document_id": "medlineplus:22",
+          "score": 0.612065315246582
+        },
+        {
+          "document_id": "medlineplus:5704",
+          "score": 0.6105538010597229
+        },
+        {
+          "document_id": "medlineplus:5610",
+          "score": 0.6082524061203003
+        },
+        {
+          "document_id": "medlineplus:1453",
+          "score": 0.6070783734321594
+        },
+        {
+          "document_id": "medlineplus:480",
+          "score": 0.6045539975166321
+        },
+        {
+          "document_id": "medlineplus:7467",
+          "score": 0.6041277050971985
+        }
+      ]
+    },
+    {
+      "query_id": "title_936dd2265c88f655a75655b35c2f35854e1a1dfd62fc9dd9bc22f0fab58f002d",
+      "judgments": {
+        "medlineplus:3698": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:3698",
+          "score": 0.7658807635307312
+        },
+        {
+          "document_id": "medlineplus:275",
+          "score": 0.6813476085662842
+        },
+        {
+          "document_id": "medlineplus:4565",
+          "score": 0.6513126492500305
+        },
+        {
+          "document_id": "medlineplus:3738",
+          "score": 0.6510675549507141
+        },
+        {
+          "document_id": "medlineplus:7467",
+          "score": 0.65085768699646
+        },
+        {
+          "document_id": "medlineplus:521",
+          "score": 0.6449838876724243
+        },
+        {
+          "document_id": "medlineplus:453",
+          "score": 0.6427170634269714
+        },
+        {
+          "document_id": "medlineplus:4578",
+          "score": 0.6395841836929321
+        },
+        {
+          "document_id": "medlineplus:4883",
+          "score": 0.6395045518875122
+        },
+        {
+          "document_id": "medlineplus:1452",
+          "score": 0.6361218690872192
+        },
+        {
+          "document_id": "medlineplus:3536",
+          "score": 0.6341564655303955
+        },
+        {
+          "document_id": "medlineplus:347",
+          "score": 0.622991681098938
+        },
+        {
+          "document_id": "medlineplus:3644",
+          "score": 0.621971070766449
+        },
+        {
+          "document_id": "medlineplus:318",
+          "score": 0.6187863349914551
+        },
+        {
+          "document_id": "medlineplus:4751",
+          "score": 0.6180499792098999
+        },
+        {
+          "document_id": "medlineplus:6545",
+          "score": 0.6166749596595764
+        },
+        {
+          "document_id": "medlineplus:1547",
+          "score": 0.6165239214897156
+        }
+      ]
+    },
+    {
+      "query_id": "title_1c77e65049be0c51d0ccba2684ee3436fa85b096d3a3d24ed52f2cc73c541d7d",
+      "judgments": {
+        "medlineplus:6967": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:6967",
+          "score": 0.8112005591392517
+        },
+        {
+          "document_id": "medlineplus:246",
+          "score": 0.7073736190795898
+        },
+        {
+          "document_id": "medlineplus:4589",
+          "score": 0.7057642340660095
+        },
+        {
+          "document_id": "medlineplus:4370",
+          "score": 0.6464564800262451
+        },
+        {
+          "document_id": "medlineplus:245",
+          "score": 0.6458501815795898
+        },
+        {
+          "document_id": "medlineplus:6521",
+          "score": 0.6451959609985352
+        },
+        {
+          "document_id": "medlineplus:512",
+          "score": 0.6400142908096313
+        },
+        {
+          "document_id": "medlineplus:1308",
+          "score": 0.6308213472366333
+        },
+        {
+          "document_id": "medlineplus:6467",
+          "score": 0.6262601613998413
+        },
+        {
+          "document_id": "medlineplus:1617",
+          "score": 0.620448648929596
+        },
+        {
+          "document_id": "medlineplus:897",
+          "score": 0.6176995038986206
+        },
+        {
+          "document_id": "medlineplus:119",
+          "score": 0.6138874292373657
+        },
+        {
+          "document_id": "medlineplus:1277",
+          "score": 0.6116405725479126
+        },
+        {
+          "document_id": "medlineplus:1523",
+          "score": 0.6082356572151184
+        },
+        {
+          "document_id": "medlineplus:29",
+          "score": 0.6069286465644836
+        }
+      ]
+    },
+    {
+      "query_id": "title_692586dcf5b7ed3777a3fcfdf68e49c2f59e0d2e5645d89249d532cb0780e305",
+      "judgments": {
+        "medlineplus:6345": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:6345",
+          "score": 0.7938125133514404
+        },
+        {
+          "document_id": "medlineplus:6545",
+          "score": 0.6393744945526123
+        },
+        {
+          "document_id": "medlineplus:3104",
+          "score": 0.5799441337585449
+        },
+        {
+          "document_id": "medlineplus:3217",
+          "score": 0.5719550848007202
+        },
+        {
+          "document_id": "medlineplus:6164",
+          "score": 0.5681493878364563
+        },
+        {
+          "document_id": "medlineplus:3738",
+          "score": 0.5675667524337769
+        },
+        {
+          "document_id": "medlineplus:315",
+          "score": 0.5674217939376831
+        },
+        {
+          "document_id": "medlineplus:280",
+          "score": 0.566169261932373
+        },
+        {
+          "document_id": "medlineplus:1652",
+          "score": 0.5656188726425171
+        },
+        {
+          "document_id": "medlineplus:1452",
+          "score": 0.5639871954917908
+        },
+        {
+          "document_id": "medlineplus:5651",
+          "score": 0.5634364485740662
+        },
+        {
+          "document_id": "medlineplus:418",
+          "score": 0.5609464645385742
+        },
+        {
+          "document_id": "medlineplus:1231",
+          "score": 0.5586877465248108
+        },
+        {
+          "document_id": "medlineplus:1609",
+          "score": 0.5574884414672852
+        },
+        {
+          "document_id": "medlineplus:1242",
+          "score": 0.5556281805038452
+        },
+        {
+          "document_id": "medlineplus:444",
+          "score": 0.5547510385513306
+        }
+      ]
+    },
+    {
+      "query_id": "title_1a84259e22894ea36a2a605e0b70fb6c60fee5c95fb0026acdd0064a851df35f",
+      "judgments": {
+        "medlineplus:3077": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:6081",
+          "score": 0.7434751391410828
+        },
+        {
+          "document_id": "medlineplus:3077",
+          "score": 0.7269432544708252
+        },
+        {
+          "document_id": "medlineplus:6016",
+          "score": 0.7251459360122681
+        },
+        {
+          "document_id": "medlineplus:5980",
+          "score": 0.7213388085365295
+        },
+        {
+          "document_id": "medlineplus:5977",
+          "score": 0.7117045521736145
+        },
+        {
+          "document_id": "medlineplus:2784",
+          "score": 0.7027363777160645
+        },
+        {
+          "document_id": "medlineplus:3623",
+          "score": 0.6980575323104858
+        },
+        {
+          "document_id": "medlineplus:246",
+          "score": 0.6970558166503906
+        },
+        {
+          "document_id": "medlineplus:484",
+          "score": 0.6950098276138306
+        },
+        {
+          "document_id": "medlineplus:5858",
+          "score": 0.6911027431488037
+        },
+        {
+          "document_id": "medlineplus:1608",
+          "score": 0.6896307468414307
+        },
+        {
+          "document_id": "medlineplus:27",
+          "score": 0.6895546317100525
+        },
+        {
+          "document_id": "medlineplus:5448",
+          "score": 0.6881803274154663
+        },
+        {
+          "document_id": "medlineplus:5825",
+          "score": 0.6821911931037903
+        },
+        {
+          "document_id": "medlineplus:1650",
+          "score": 0.6782487034797668
+        }
+      ]
+    },
+    {
+      "query_id": "title_108d7aa34c270b410d9ba115784ff5a270b68aaaa0fb6c8ddd9f55d6a27b8456",
+      "judgments": {
+        "medlineplus:446": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:446",
+          "score": 0.7745118737220764
+        },
+        {
+          "document_id": "medlineplus:119",
+          "score": 0.6789995431900024
+        },
+        {
+          "document_id": "medlineplus:1308",
+          "score": 0.6728290319442749
+        },
+        {
+          "document_id": "medlineplus:88",
+          "score": 0.6720100045204163
+        },
+        {
+          "document_id": "medlineplus:357",
+          "score": 0.6626766324043274
+        },
+        {
+          "document_id": "medlineplus:194",
+          "score": 0.6613622307777405
+        },
+        {
+          "document_id": "medlineplus:6078",
+          "score": 0.6542787551879883
+        },
+        {
+          "document_id": "medlineplus:1010",
+          "score": 0.6517857313156128
+        },
+        {
+          "document_id": "medlineplus:214",
+          "score": 0.6508141756057739
+        },
+        {
+          "document_id": "medlineplus:5275",
+          "score": 0.6476768255233765
+        },
+        {
+          "document_id": "medlineplus:614",
+          "score": 0.641950249671936
+        },
+        {
+          "document_id": "medlineplus:3652",
+          "score": 0.6380718350410461
+        },
+        {
+          "document_id": "medlineplus:897",
+          "score": 0.6354420185089111
+        },
+        {
+          "document_id": "medlineplus:1617",
+          "score": 0.6333216428756714
+        },
+        {
+          "document_id": "medlineplus:3134",
+          "score": 0.6310601234436035
+        }
+      ]
+    },
+    {
+      "query_id": "title_c1b9157b1def6d456749e2d946fad3c54e96ad037b362e203c8c138c4a0b8cd3",
+      "judgments": {
+        "medlineplus:254": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:254",
+          "score": 0.8084222674369812
+        },
+        {
+          "document_id": "medlineplus:1241",
+          "score": 0.7424752712249756
+        },
+        {
+          "document_id": "medlineplus:1213",
+          "score": 0.7273715138435364
+        },
+        {
+          "document_id": "medlineplus:1434",
+          "score": 0.721893846988678
+        },
+        {
+          "document_id": "medlineplus:6046",
+          "score": 0.718130350112915
+        },
+        {
+          "document_id": "medlineplus:1010",
+          "score": 0.6916940212249756
+        },
+        {
+          "document_id": "medlineplus:1557",
+          "score": 0.6847044825553894
+        },
+        {
+          "document_id": "medlineplus:513",
+          "score": 0.6821003556251526
+        },
+        {
+          "document_id": "medlineplus:3738",
+          "score": 0.681932806968689
+        },
+        {
+          "document_id": "medlineplus:6103",
+          "score": 0.681875467300415
+        },
+        {
+          "document_id": "medlineplus:211",
+          "score": 0.6812791228294373
+        },
+        {
+          "document_id": "medlineplus:318",
+          "score": 0.674885630607605
+        },
+        {
+          "document_id": "medlineplus:4567",
+          "score": 0.6732415556907654
+        },
+        {
+          "document_id": "medlineplus:5709",
+          "score": 0.6719109416007996
+        },
+        {
+          "document_id": "medlineplus:3056",
+          "score": 0.6705811023712158
+        },
+        {
+          "document_id": "medlineplus:1242",
+          "score": 0.6664146780967712
+        },
+        {
+          "document_id": "medlineplus:444",
+          "score": 0.6651210784912109
+        },
+        {
+          "document_id": "medlineplus:1550",
+          "score": 0.6613190174102783
+        }
+      ]
+    },
+    {
+      "query_id": "title_02583dd9d638aca3b8ff7260ae6fb698104e2e7fa372ac5fa1b8b178d3b4c6d1",
+      "judgments": {
+        "medlineplus:1": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:1",
+          "score": 0.7397924661636353
+        },
+        {
+          "document_id": "medlineplus:1502",
+          "score": 0.7300253510475159
+        },
+        {
+          "document_id": "medlineplus:4287",
+          "score": 0.7299330234527588
+        },
+        {
+          "document_id": "medlineplus:5737",
+          "score": 0.7257168292999268
+        },
+        {
+          "document_id": "medlineplus:1470",
+          "score": 0.6851754188537598
+        },
+        {
+          "document_id": "medlineplus:295",
+          "score": 0.6843008995056152
+        },
+        {
+          "document_id": "medlineplus:1503",
+          "score": 0.6792412996292114
+        },
+        {
+          "document_id": "medlineplus:7347",
+          "score": 0.6787446737289429
+        },
+        {
+          "document_id": "medlineplus:454",
+          "score": 0.661157488822937
+        },
+        {
+          "document_id": "medlineplus:86",
+          "score": 0.6414132714271545
+        },
+        {
+          "document_id": "medlineplus:6202",
+          "score": 0.6374848484992981
+        },
+        {
+          "document_id": "medlineplus:3738",
+          "score": 0.6349000930786133
+        },
+        {
+          "document_id": "medlineplus:1609",
+          "score": 0.634444534778595
+        }
+      ]
+    },
+    {
+      "query_id": "title_4f1f8a7260d979134a1c0f6d72c034acb85e33c69f1b345505079a98b83259ad",
+      "judgments": {
+        "medlineplus:119": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:119",
+          "score": 0.812802255153656
+        },
+        {
+          "document_id": "medlineplus:446",
+          "score": 0.7062205076217651
+        },
+        {
+          "document_id": "medlineplus:614",
+          "score": 0.6927725076675415
+        },
+        {
+          "document_id": "medlineplus:1308",
+          "score": 0.6781691312789917
+        },
+        {
+          "document_id": "medlineplus:3652",
+          "score": 0.6748287677764893
+        },
+        {
+          "document_id": "medlineplus:194",
+          "score": 0.6712341904640198
+        },
+        {
+          "document_id": "medlineplus:1242",
+          "score": 0.6633701324462891
+        },
+        {
+          "document_id": "medlineplus:897",
+          "score": 0.6632362604141235
+        },
+        {
+          "document_id": "medlineplus:29",
+          "score": 0.6617175340652466
+        },
+        {
+          "document_id": "medlineplus:5459",
+          "score": 0.6610531806945801
+        },
+        {
+          "document_id": "medlineplus:5275",
+          "score": 0.6608968377113342
+        },
+        {
+          "document_id": "medlineplus:137",
+          "score": 0.6596971750259399
+        },
+        {
+          "document_id": "medlineplus:4617",
+          "score": 0.6593315601348877
+        },
+        {
+          "document_id": "medlineplus:211",
+          "score": 0.657414436340332
+        },
+        {
+          "document_id": "medlineplus:3056",
+          "score": 0.6557679772377014
+        },
+        {
+          "document_id": "medlineplus:88",
+          "score": 0.6552278995513916
+        },
+        {
+          "document_id": "medlineplus:3791",
+          "score": 0.6518747210502625
+        }
+      ]
+    },
+    {
+      "query_id": "title_74dd879a2b87dd3378af8272c94adb7a906a54747a6e47503397d133d1cb38a4",
+      "judgments": {
+        "medlineplus:4368": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:4368",
+          "score": 0.8364261388778687
+        },
+        {
+          "document_id": "medlineplus:1681",
+          "score": 0.6601279973983765
+        },
+        {
+          "document_id": "medlineplus:5404",
+          "score": 0.6566107273101807
+        },
+        {
+          "document_id": "medlineplus:1300",
+          "score": 0.6502842903137207
+        },
+        {
+          "document_id": "medlineplus:4272",
+          "score": 0.646700918674469
+        },
+        {
+          "document_id": "medlineplus:4363",
+          "score": 0.6461451053619385
+        },
+        {
+          "document_id": "medlineplus:1594",
+          "score": 0.6438403129577637
+        },
+        {
+          "document_id": "medlineplus:3795",
+          "score": 0.6434325575828552
+        },
+        {
+          "document_id": "medlineplus:6189",
+          "score": 0.6411681175231934
+        },
+        {
+          "document_id": "medlineplus:204",
+          "score": 0.6398013830184937
+        },
+        {
+          "document_id": "medlineplus:939",
+          "score": 0.6397509574890137
+        },
+        {
+          "document_id": "medlineplus:1234",
+          "score": 0.6390924453735352
+        },
+        {
+          "document_id": "medlineplus:6141",
+          "score": 0.6355050802230835
+        },
+        {
+          "document_id": "medlineplus:1243",
+          "score": 0.6352812051773071
+        },
+        {
+          "document_id": "medlineplus:1545",
+          "score": 0.634302020072937
+        },
+        {
+          "document_id": "medlineplus:3690",
+          "score": 0.6325246095657349
+        },
+        {
+          "document_id": "medlineplus:1504",
+          "score": 0.6314409375190735
+        },
+        {
+          "document_id": "medlineplus:442",
+          "score": 0.6285625100135803
+        }
+      ]
+    },
+    {
+      "query_id": "title_cfada9ae92944daed47080ad34f56a8d7d25c124288167a627911fbb7b4bb986",
+      "judgments": {
+        "medlineplus:193": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:193",
+          "score": 0.7532686591148376
+        },
+        {
+          "document_id": "medlineplus:30",
+          "score": 0.6684666872024536
+        },
+        {
+          "document_id": "medlineplus:4959",
+          "score": 0.6674866080284119
+        },
+        {
+          "document_id": "medlineplus:134",
+          "score": 0.6606357097625732
+        },
+        {
+          "document_id": "medlineplus:4157",
+          "score": 0.6427149772644043
+        },
+        {
+          "document_id": "medlineplus:285",
+          "score": 0.6418110132217407
+        },
+        {
+          "document_id": "medlineplus:317",
+          "score": 0.6319661140441895
+        },
+        {
+          "document_id": "medlineplus:1456",
+          "score": 0.6114504337310791
+        },
+        {
+          "document_id": "medlineplus:1473",
+          "score": 0.610974907875061
+        },
+        {
+          "document_id": "medlineplus:7127",
+          "score": 0.6075059771537781
+        },
+        {
+          "document_id": "medlineplus:1490",
+          "score": 0.6054627895355225
+        },
+        {
+          "document_id": "medlineplus:1385",
+          "score": 0.6043874621391296
+        },
+        {
+          "document_id": "medlineplus:1499",
+          "score": 0.5953090786933899
+        },
+        {
+          "document_id": "medlineplus:503",
+          "score": 0.5946076512336731
+        }
+      ]
+    },
+    {
+      "query_id": "title_0d9f00d6110da7ace20db7f8ec1e1b282d57fb9bff7a863c102f423cc8de9a67",
+      "judgments": {
+        "medlineplus:4948": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:4948",
+          "score": 0.7466603517532349
+        },
+        {
+          "document_id": "medlineplus:4363",
+          "score": 0.6582111716270447
+        },
+        {
+          "document_id": "medlineplus:1249",
+          "score": 0.6387999057769775
+        },
+        {
+          "document_id": "medlineplus:318",
+          "score": 0.6230676174163818
+        },
+        {
+          "document_id": "medlineplus:1447",
+          "score": 0.6197718977928162
+        },
+        {
+          "document_id": "medlineplus:6419",
+          "score": 0.6157745122909546
+        },
+        {
+          "document_id": "medlineplus:1609",
+          "score": 0.610411524772644
+        },
+        {
+          "document_id": "medlineplus:3217",
+          "score": 0.6101918816566467
+        },
+        {
+          "document_id": "medlineplus:459",
+          "score": 0.6101592183113098
+        },
+        {
+          "document_id": "medlineplus:5404",
+          "score": 0.6095160245895386
+        },
+        {
+          "document_id": "medlineplus:82",
+          "score": 0.6089290380477905
+        },
+        {
+          "document_id": "medlineplus:939",
+          "score": 0.6064170598983765
+        },
+        {
+          "document_id": "medlineplus:1084",
+          "score": 0.6061553955078125
+        },
+        {
+          "document_id": "medlineplus:334",
+          "score": 0.6051629781723022
+        },
+        {
+          "document_id": "medlineplus:90",
+          "score": 0.6017866134643555
+        },
+        {
+          "document_id": "medlineplus:208",
+          "score": 0.6013942956924438
+        },
+        {
+          "document_id": "medlineplus:1344",
+          "score": 0.5994799137115479
+        },
+        {
+          "document_id": "medlineplus:1247",
+          "score": 0.5989946126937866
+        }
+      ]
+    },
+    {
+      "query_id": "title_b6361a9d2c7bc90ad9bdf8f8a70cf8f5bd1bd4894477d609072d614371e8166e",
+      "judgments": {
+        "medlineplus:1587": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:185",
+          "score": 0.7021247744560242
+        },
+        {
+          "document_id": "medlineplus:1358",
+          "score": 0.6732663512229919
+        },
+        {
+          "document_id": "medlineplus:6931",
+          "score": 0.6651482582092285
+        },
+        {
+          "document_id": "medlineplus:1587",
+          "score": 0.6644030809402466
+        },
+        {
+          "document_id": "medlineplus:431",
+          "score": 0.6350833177566528
+        },
+        {
+          "document_id": "medlineplus:609",
+          "score": 0.6228922605514526
+        },
+        {
+          "document_id": "medlineplus:1459",
+          "score": 0.6183752417564392
+        },
+        {
+          "document_id": "medlineplus:5424",
+          "score": 0.6171994209289551
+        },
+        {
+          "document_id": "medlineplus:4959",
+          "score": 0.614942193031311
+        },
+        {
+          "document_id": "medlineplus:1313",
+          "score": 0.6068506240844727
+        },
+        {
+          "document_id": "medlineplus:184",
+          "score": 0.5992177724838257
+        },
+        {
+          "document_id": "medlineplus:6603",
+          "score": 0.594537615776062
+        },
+        {
+          "document_id": "medlineplus:5569",
+          "score": 0.5902318358421326
+        },
+        {
+          "document_id": "medlineplus:3637",
+          "score": 0.5882042646408081
+        },
+        {
+          "document_id": "medlineplus:3162",
+          "score": 0.5836857557296753
+        },
+        {
+          "document_id": "medlineplus:209",
+          "score": 0.5800554156303406
+        },
+        {
+          "document_id": "medlineplus:153",
+          "score": 0.5788061618804932
+        },
+        {
+          "document_id": "medlineplus:471",
+          "score": 0.577325165271759
+        }
+      ]
+    },
+    {
+      "query_id": "title_245f9c1e754686425f196130d8ddeaf98a91ccc6d37946d1fd1d6871cda4c98b",
+      "judgments": {
+        "medlineplus:480": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:480",
+          "score": 0.6975100636482239
+        },
+        {
+          "document_id": "medlineplus:246",
+          "score": 0.6856390237808228
+        },
+        {
+          "document_id": "medlineplus:5610",
+          "score": 0.6644690036773682
+        },
+        {
+          "document_id": "medlineplus:4924",
+          "score": 0.6585507392883301
+        },
+        {
+          "document_id": "medlineplus:5980",
+          "score": 0.6582687497138977
+        },
+        {
+          "document_id": "medlineplus:61",
+          "score": 0.6557074785232544
+        },
+        {
+          "document_id": "medlineplus:6601",
+          "score": 0.6538035869598389
+        },
+        {
+          "document_id": "medlineplus:5704",
+          "score": 0.6529476642608643
+        },
+        {
+          "document_id": "medlineplus:6661",
+          "score": 0.6524799466133118
+        },
+        {
+          "document_id": "medlineplus:257",
+          "score": 0.6414008736610413
+        },
+        {
+          "document_id": "medlineplus:6105",
+          "score": 0.6306211948394775
+        },
+        {
+          "document_id": "medlineplus:4077",
+          "score": 0.6289713978767395
+        },
+        {
+          "document_id": "medlineplus:3684",
+          "score": 0.6245770454406738
+        },
+        {
+          "document_id": "medlineplus:3048",
+          "score": 0.6237003803253174
+        },
+        {
+          "document_id": "medlineplus:1339",
+          "score": 0.6202720403671265
+        }
+      ]
+    },
+    {
+      "query_id": "title_3e0819bea420961a2ab21df27997091e7027d0cf6490d123ee6f0e682b6d6776",
+      "judgments": {
+        "medlineplus:1677": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:1677",
+          "score": 0.7755146026611328
+        },
+        {
+          "document_id": "medlineplus:3044",
+          "score": 0.7354023456573486
+        },
+        {
+          "document_id": "medlineplus:5415",
+          "score": 0.7263757586479187
+        },
+        {
+          "document_id": "medlineplus:292",
+          "score": 0.6992325782775879
+        },
+        {
+          "document_id": "medlineplus:477",
+          "score": 0.6958508491516113
+        },
+        {
+          "document_id": "medlineplus:5804",
+          "score": 0.6918950080871582
+        },
+        {
+          "document_id": "medlineplus:494",
+          "score": 0.6877824664115906
+        },
+        {
+          "document_id": "medlineplus:5870",
+          "score": 0.6792858242988586
+        },
+        {
+          "document_id": "medlineplus:451",
+          "score": 0.6730606555938721
+        },
+        {
+          "document_id": "medlineplus:449",
+          "score": 0.6710266470909119
+        },
+        {
+          "document_id": "medlineplus:4550",
+          "score": 0.6703191995620728
+        },
+        {
+          "document_id": "medlineplus:7",
+          "score": 0.6691917777061462
+        }
+      ]
+    },
+    {
+      "query_id": "title_b1b15085c42271362a0a2e2bd88a5fe8bd761fe7bf08106c2f493780aadee17c",
+      "judgments": {
+        "medlineplus:6125": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:6125",
+          "score": 0.7682363986968994
+        },
+        {
+          "document_id": "medlineplus:6661",
+          "score": 0.716886043548584
+        },
+        {
+          "document_id": "medlineplus:6121",
+          "score": 0.7125823497772217
+        },
+        {
+          "document_id": "medlineplus:1339",
+          "score": 0.7068469524383545
+        },
+        {
+          "document_id": "medlineplus:1340",
+          "score": 0.7052253484725952
+        },
+        {
+          "document_id": "medlineplus:4",
+          "score": 0.7045747637748718
+        },
+        {
+          "document_id": "medlineplus:6011",
+          "score": 0.6953718662261963
+        },
+        {
+          "document_id": "medlineplus:1559",
+          "score": 0.6949672698974609
+        },
+        {
+          "document_id": "medlineplus:4567",
+          "score": 0.6940205097198486
+        },
+        {
+          "document_id": "medlineplus:4935",
+          "score": 0.6928991079330444
+        },
+        {
+          "document_id": "medlineplus:1264",
+          "score": 0.6919329762458801
+        },
+        {
+          "document_id": "medlineplus:1341",
+          "score": 0.6876575946807861
+        },
+        {
+          "document_id": "medlineplus:3048",
+          "score": 0.6860167980194092
+        },
+        {
+          "document_id": "medlineplus:1408",
+          "score": 0.6859685182571411
+        },
+        {
+          "document_id": "medlineplus:5930",
+          "score": 0.6835441589355469
+        }
+      ]
+    },
+    {
+      "query_id": "title_ca586bd795539b729a6b54d07c31e6ab55ebc4babf126d110d420fb78fd0f3b7",
+      "judgments": {
+        "medlineplus:1354": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:1354",
+          "score": 0.7824194431304932
+        },
+        {
+          "document_id": "medlineplus:1646",
+          "score": 0.6861486434936523
+        },
+        {
+          "document_id": "medlineplus:1659",
+          "score": 0.6429785490036011
+        },
+        {
+          "document_id": "medlineplus:1452",
+          "score": 0.628983736038208
+        },
+        {
+          "document_id": "medlineplus:4823",
+          "score": 0.6277787685394287
+        },
+        {
+          "document_id": "medlineplus:1564",
+          "score": 0.6231499910354614
+        },
+        {
+          "document_id": "medlineplus:486",
+          "score": 0.6199765205383301
+        },
+        {
+          "document_id": "medlineplus:7547",
+          "score": 0.614335298538208
+        },
+        {
+          "document_id": "medlineplus:205",
+          "score": 0.614011287689209
+        },
+        {
+          "document_id": "medlineplus:1355",
+          "score": 0.6107710599899292
+        },
+        {
+          "document_id": "medlineplus:1352",
+          "score": 0.6060660481452942
+        },
+        {
+          "document_id": "medlineplus:203",
+          "score": 0.603015661239624
+        },
+        {
+          "document_id": "medlineplus:610",
+          "score": 0.6029199361801147
+        },
+        {
+          "document_id": "medlineplus:1483",
+          "score": 0.5997635126113892
+        },
+        {
+          "document_id": "medlineplus:4070",
+          "score": 0.5993860363960266
+        },
+        {
+          "document_id": "medlineplus:522",
+          "score": 0.5992857217788696
+        },
+        {
+          "document_id": "medlineplus:5914",
+          "score": 0.5986047983169556
+        }
+      ]
+    },
+    {
+      "query_id": "title_6dc9070e37bcf11946ac0f4229cdd131cbc82bf113cd3841313126172b6d1328",
+      "judgments": {
+        "medlineplus:194": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:194",
+          "score": 0.7341463565826416
+        },
+        {
+          "document_id": "medlineplus:3134",
+          "score": 0.7190381288528442
+        },
+        {
+          "document_id": "medlineplus:446",
+          "score": 0.7035861611366272
+        },
+        {
+          "document_id": "medlineplus:4916",
+          "score": 0.6958557963371277
+        },
+        {
+          "document_id": "medlineplus:1308",
+          "score": 0.693706750869751
+        },
+        {
+          "document_id": "medlineplus:88",
+          "score": 0.6851515173912048
+        },
+        {
+          "document_id": "medlineplus:119",
+          "score": 0.6824221611022949
+        },
+        {
+          "document_id": "medlineplus:214",
+          "score": 0.6751928329467773
+        },
+        {
+          "document_id": "medlineplus:614",
+          "score": 0.6705523729324341
+        },
+        {
+          "document_id": "medlineplus:5870",
+          "score": 0.6608278751373291
+        },
+        {
+          "document_id": "medlineplus:3056",
+          "score": 0.6607558131217957
+        },
+        {
+          "document_id": "medlineplus:3652",
+          "score": 0.6558732986450195
+        },
+        {
+          "document_id": "medlineplus:211",
+          "score": 0.651711642742157
+        },
+        {
+          "document_id": "medlineplus:5262",
+          "score": 0.6501820087432861
+        },
+        {
+          "document_id": "medlineplus:5459",
+          "score": 0.648411214351654
+        }
+      ]
+    },
+    {
+      "query_id": "title_c410b295f790ddf1d6ed274154445b20fc271a132f61cc1209c9aaab436376e1",
+      "judgments": {
+        "medlineplus:5328": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:5328",
+          "score": 0.8016432523727417
+        },
+        {
+          "document_id": "medlineplus:362",
+          "score": 0.7464308738708496
+        },
+        {
+          "document_id": "medlineplus:4318",
+          "score": 0.7290480136871338
+        },
+        {
+          "document_id": "medlineplus:173",
+          "score": 0.7187622785568237
+        },
+        {
+          "document_id": "medlineplus:1237",
+          "score": 0.6972769498825073
+        },
+        {
+          "document_id": "medlineplus:5211",
+          "score": 0.683363139629364
+        },
+        {
+          "document_id": "medlineplus:1240",
+          "score": 0.6824127435684204
+        },
+        {
+          "document_id": "medlineplus:4177",
+          "score": 0.6819896697998047
+        },
+        {
+          "document_id": "medlineplus:128",
+          "score": 0.6721885800361633
+        },
+        {
+          "document_id": "medlineplus:3585",
+          "score": 0.6661446690559387
+        },
+        {
+          "document_id": "medlineplus:1624",
+          "score": 0.6643194556236267
+        },
+        {
+          "document_id": "medlineplus:438",
+          "score": 0.6640651226043701
+        },
+        {
+          "document_id": "medlineplus:1277",
+          "score": 0.6605901718139648
+        },
+        {
+          "document_id": "medlineplus:469",
+          "score": 0.6570127010345459
+        },
+        {
+          "document_id": "medlineplus:1375",
+          "score": 0.6562685966491699
+        },
+        {
+          "document_id": "medlineplus:330",
+          "score": 0.6555101871490479
+        },
+        {
+          "document_id": "medlineplus:4361",
+          "score": 0.6462602615356445
+        },
+        {
+          "document_id": "medlineplus:356",
+          "score": 0.6456872224807739
+        }
+      ]
+    },
+    {
+      "query_id": "title_2e35df27d6a2eb8c3b68ba2a7415ad9342b2775c766aec6c9d25ff4d81e1454e",
+      "judgments": {
+        "medlineplus:404": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:404",
+          "score": 0.7931679487228394
+        },
+        {
+          "document_id": "medlineplus:2720",
+          "score": 0.7012953162193298
+        },
+        {
+          "document_id": "medlineplus:5714",
+          "score": 0.6779338121414185
+        },
+        {
+          "document_id": "medlineplus:1400",
+          "score": 0.6714709997177124
+        },
+        {
+          "document_id": "medlineplus:7467",
+          "score": 0.6709519624710083
+        },
+        {
+          "document_id": "medlineplus:1447",
+          "score": 0.6520273685455322
+        },
+        {
+          "document_id": "medlineplus:1609",
+          "score": 0.6470530033111572
+        },
+        {
+          "document_id": "medlineplus:6417",
+          "score": 0.6455413699150085
+        },
+        {
+          "document_id": "medlineplus:318",
+          "score": 0.6422565579414368
+        },
+        {
+          "document_id": "medlineplus:324",
+          "score": 0.6378755569458008
+        },
+        {
+          "document_id": "medlineplus:1230",
+          "score": 0.6358077526092529
+        },
+        {
+          "document_id": "medlineplus:1",
+          "score": 0.6352087259292603
+        },
+        {
+          "document_id": "medlineplus:5968",
+          "score": 0.6338275671005249
+        },
+        {
+          "document_id": "medlineplus:1515",
+          "score": 0.6336808800697327
+        },
+        {
+          "document_id": "medlineplus:421",
+          "score": 0.6334148645401001
+        },
+        {
+          "document_id": "medlineplus:1227",
+          "score": 0.6326501965522766
+        },
+        {
+          "document_id": "medlineplus:5755",
+          "score": 0.632258415222168
+        },
+        {
+          "document_id": "medlineplus:3056",
+          "score": 0.6314059495925903
+        }
+      ]
+    },
+    {
+      "query_id": "title_322ff221fed5c1cdc6c90bebf6c9d15a85ed64578c19189106c1287f35e9be43",
+      "judgments": {
+        "medlineplus:6005": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:6005",
+          "score": 0.7480958700180054
+        },
+        {
+          "document_id": "medlineplus:5719",
+          "score": 0.720189094543457
+        },
+        {
+          "document_id": "medlineplus:31",
+          "score": 0.7003305554389954
+        },
+        {
+          "document_id": "medlineplus:1507",
+          "score": 0.6948976516723633
+        },
+        {
+          "document_id": "medlineplus:3799",
+          "score": 0.689742922782898
+        },
+        {
+          "document_id": "medlineplus:4959",
+          "score": 0.6860519051551819
+        },
+        {
+          "document_id": "medlineplus:5603",
+          "score": 0.6778120398521423
+        },
+        {
+          "document_id": "medlineplus:501",
+          "score": 0.6719739437103271
+        },
+        {
+          "document_id": "medlineplus:196",
+          "score": 0.6662031412124634
+        },
+        {
+          "document_id": "medlineplus:3162",
+          "score": 0.666175365447998
+        },
+        {
+          "document_id": "medlineplus:317",
+          "score": 0.6626464128494263
+        },
+        {
+          "document_id": "medlineplus:1246",
+          "score": 0.6608180999755859
+        },
+        {
+          "document_id": "medlineplus:4059",
+          "score": 0.6601555347442627
+        },
+        {
+          "document_id": "medlineplus:275",
+          "score": 0.6562166213989258
+        },
+        {
+          "document_id": "medlineplus:1445",
+          "score": 0.6552804708480835
+        }
+      ]
+    },
+    {
+      "query_id": "title_f81aebccb2f1315c1ac199c3afe4b52fdbf21446e59705740b45e6a5ad3f7a53",
+      "judgments": {
+        "medlineplus:4293": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:4293",
+          "score": 0.7680773735046387
+        },
+        {
+          "document_id": "medlineplus:420",
+          "score": 0.7499101161956787
+        },
+        {
+          "document_id": "medlineplus:357",
+          "score": 0.7088649868965149
+        },
+        {
+          "document_id": "medlineplus:419",
+          "score": 0.7048120498657227
+        },
+        {
+          "document_id": "medlineplus:6078",
+          "score": 0.6976425051689148
+        },
+        {
+          "document_id": "medlineplus:6521",
+          "score": 0.6935508847236633
+        },
+        {
+          "document_id": "medlineplus:512",
+          "score": 0.6919105648994446
+        },
+        {
+          "document_id": "medlineplus:4291",
+          "score": 0.6897664666175842
+        },
+        {
+          "document_id": "medlineplus:6467",
+          "score": 0.6863712668418884
+        },
+        {
+          "document_id": "medlineplus:1653",
+          "score": 0.6850736141204834
+        },
+        {
+          "document_id": "medlineplus:1308",
+          "score": 0.6801901459693909
+        },
+        {
+          "document_id": "medlineplus:4370",
+          "score": 0.6790170669555664
+        },
+        {
+          "document_id": "medlineplus:246",
+          "score": 0.6785687208175659
+        },
+        {
+          "document_id": "medlineplus:29",
+          "score": 0.6783553957939148
+        },
+        {
+          "document_id": "medlineplus:211",
+          "score": 0.6775148510932922
+        }
+      ]
+    },
+    {
+      "query_id": "title_e64b2609ed6f803cf60368fa1a5d128450078c611272e9b42de301792fcb3dec",
+      "judgments": {
+        "medlineplus:273": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:273",
+          "score": 0.7637912631034851
+        },
+        {
+          "document_id": "medlineplus:3157",
+          "score": 0.7415531873703003
+        },
+        {
+          "document_id": "medlineplus:4867",
+          "score": 0.7088723182678223
+        },
+        {
+          "document_id": "medlineplus:5825",
+          "score": 0.6969542503356934
+        },
+        {
+          "document_id": "medlineplus:271",
+          "score": 0.6960611343383789
+        },
+        {
+          "document_id": "medlineplus:1452",
+          "score": 0.6906498074531555
+        },
+        {
+          "document_id": "medlineplus:4177",
+          "score": 0.6774920225143433
+        },
+        {
+          "document_id": "medlineplus:173",
+          "score": 0.6767089366912842
+        },
+        {
+          "document_id": "medlineplus:4926",
+          "score": 0.6704919338226318
+        },
+        {
+          "document_id": "medlineplus:2729",
+          "score": 0.6687302589416504
+        },
+        {
+          "document_id": "medlineplus:6263",
+          "score": 0.660041332244873
+        },
+        {
+          "document_id": "medlineplus:5324",
+          "score": 0.6595715284347534
+        },
+        {
+          "document_id": "medlineplus:8",
+          "score": 0.6568906307220459
+        },
+        {
+          "document_id": "medlineplus:84",
+          "score": 0.6541641354560852
+        },
+        {
+          "document_id": "medlineplus:5400",
+          "score": 0.6541538834571838
+        },
+        {
+          "document_id": "medlineplus:174",
+          "score": 0.6532480120658875
+        }
+      ]
+    },
+    {
+      "query_id": "title_fd373a8e956e1d4bea50c7d2a3bfdc78998e7f45cfb79625980d42c2516ea6c0",
+      "judgments": {
+        "medlineplus:4146": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:4146",
+          "score": 0.7850522398948669
+        },
+        {
+          "document_id": "medlineplus:6931",
+          "score": 0.7107048630714417
+        },
+        {
+          "document_id": "medlineplus:113",
+          "score": 0.6634587645530701
+        },
+        {
+          "document_id": "medlineplus:144",
+          "score": 0.6579353213310242
+        },
+        {
+          "document_id": "medlineplus:3140",
+          "score": 0.6556612253189087
+        },
+        {
+          "document_id": "medlineplus:601",
+          "score": 0.6514471173286438
+        },
+        {
+          "document_id": "medlineplus:1235",
+          "score": 0.6483025550842285
+        },
+        {
+          "document_id": "medlineplus:1452",
+          "score": 0.6226118803024292
+        },
+        {
+          "document_id": "medlineplus:7127",
+          "score": 0.6222039461135864
+        },
+        {
+          "document_id": "medlineplus:30",
+          "score": 0.6213048696517944
+        },
+        {
+          "document_id": "medlineplus:5324",
+          "score": 0.620103120803833
+        },
+        {
+          "document_id": "medlineplus:4270",
+          "score": 0.617698073387146
+        },
+        {
+          "document_id": "medlineplus:5825",
+          "score": 0.6166172027587891
+        },
+        {
+          "document_id": "medlineplus:32",
+          "score": 0.6161267757415771
+        },
+        {
+          "document_id": "medlineplus:3157",
+          "score": 0.6157740354537964
+        },
+        {
+          "document_id": "medlineplus:3634",
+          "score": 0.6157352328300476
+        }
+      ]
+    },
+    {
+      "query_id": "title_c739354e466669a8771798ee06c65be65154362e8d31568e7fde7589231b549b",
+      "judgments": {
+        "medlineplus:1448": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:1448",
+          "score": 0.8228994607925415
+        },
+        {
+          "document_id": "medlineplus:5858",
+          "score": 0.6829532384872437
+        },
+        {
+          "document_id": "medlineplus:1607",
+          "score": 0.6756480932235718
+        },
+        {
+          "document_id": "medlineplus:1505",
+          "score": 0.6668359637260437
+        },
+        {
+          "document_id": "medlineplus:5935",
+          "score": 0.664023220539093
+        },
+        {
+          "document_id": "medlineplus:287",
+          "score": 0.6614406108856201
+        },
+        {
+          "document_id": "medlineplus:1244",
+          "score": 0.6611120700836182
+        },
+        {
+          "document_id": "medlineplus:237",
+          "score": 0.6549222469329834
+        },
+        {
+          "document_id": "medlineplus:37",
+          "score": 0.6538745164871216
+        },
+        {
+          "document_id": "medlineplus:1574",
+          "score": 0.6499354839324951
+        },
+        {
+          "document_id": "medlineplus:3795",
+          "score": 0.6493818759918213
+        },
+        {
+          "document_id": "medlineplus:1235",
+          "score": 0.649013876914978
+        },
+        {
+          "document_id": "medlineplus:1647",
+          "score": 0.6486554145812988
+        },
+        {
+          "document_id": "medlineplus:284",
+          "score": 0.6469464302062988
+        },
+        {
+          "document_id": "medlineplus:1242",
+          "score": 0.6459543108940125
+        },
+        {
+          "document_id": "medlineplus:2737",
+          "score": 0.645867109298706
+        },
+        {
+          "document_id": "medlineplus:4239",
+          "score": 0.643042802810669
+        },
+        {
+          "document_id": "medlineplus:171",
+          "score": 0.6429541110992432
+        }
+      ]
+    },
+    {
+      "query_id": "title_05c5088cd560146da1b8a6ea1144844da517df66815ab7fd78916c3dc67a1661",
+      "judgments": {
+        "medlineplus:4308": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:4308",
+          "score": 0.7435945272445679
+        },
+        {
+          "document_id": "medlineplus:471",
+          "score": 0.646120548248291
+        },
+        {
+          "document_id": "medlineplus:4157",
+          "score": 0.6132222414016724
+        },
+        {
+          "document_id": "medlineplus:6621",
+          "score": 0.6002469062805176
+        },
+        {
+          "document_id": "medlineplus:3793",
+          "score": 0.5961097478866577
+        },
+        {
+          "document_id": "medlineplus:5676",
+          "score": 0.5958493947982788
+        },
+        {
+          "document_id": "medlineplus:360",
+          "score": 0.5903862714767456
+        },
+        {
+          "document_id": "medlineplus:4117",
+          "score": 0.589501142501831
+        },
+        {
+          "document_id": "medlineplus:237",
+          "score": 0.5884779691696167
+        },
+        {
+          "document_id": "medlineplus:144",
+          "score": 0.5872007012367249
+        },
+        {
+          "document_id": "medlineplus:601",
+          "score": 0.5843333005905151
+        },
+        {
+          "document_id": "medlineplus:120",
+          "score": 0.5840211510658264
+        },
+        {
+          "document_id": "medlineplus:30",
+          "score": 0.5839834213256836
+        },
+        {
+          "document_id": "medlineplus:4964",
+          "score": 0.5827252268791199
+        },
+        {
+          "document_id": "medlineplus:4070",
+          "score": 0.581981897354126
+        },
+        {
+          "document_id": "medlineplus:367",
+          "score": 0.5817381739616394
+        }
+      ]
+    },
+    {
+      "query_id": "title_0a6d0b374f2cbbce3c35bd76f9bc6761a1ce33fb63829691ec886503349bc922",
+      "judgments": {
+        "medlineplus:615": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:615",
+          "score": 0.7999016642570496
+        },
+        {
+          "document_id": "medlineplus:1462",
+          "score": 0.7214436531066895
+        },
+        {
+          "document_id": "medlineplus:1299",
+          "score": 0.6897761821746826
+        },
+        {
+          "document_id": "medlineplus:3634",
+          "score": 0.6700037717819214
+        },
+        {
+          "document_id": "medlineplus:311",
+          "score": 0.6698554158210754
+        },
+        {
+          "document_id": "medlineplus:312",
+          "score": 0.6650040149688721
+        },
+        {
+          "document_id": "medlineplus:278",
+          "score": 0.6642507910728455
+        },
+        {
+          "document_id": "medlineplus:1352",
+          "score": 0.6616045236587524
+        },
+        {
+          "document_id": "medlineplus:1457",
+          "score": 0.6550782322883606
+        },
+        {
+          "document_id": "medlineplus:352",
+          "score": 0.6504929661750793
+        },
+        {
+          "document_id": "medlineplus:1224",
+          "score": 0.6487915515899658
+        },
+        {
+          "document_id": "medlineplus:1211",
+          "score": 0.6436581015586853
+        },
+        {
+          "document_id": "medlineplus:1511",
+          "score": 0.6405768990516663
+        },
+        {
+          "document_id": "medlineplus:3789",
+          "score": 0.6385627388954163
+        },
+        {
+          "document_id": "medlineplus:5526",
+          "score": 0.6329628825187683
+        },
+        {
+          "document_id": "medlineplus:1286",
+          "score": 0.6305036544799805
+        },
+        {
+          "document_id": "medlineplus:199",
+          "score": 0.627110481262207
+        },
+        {
+          "document_id": "medlineplus:4151",
+          "score": 0.6246416568756104
+        },
+        {
+          "document_id": "medlineplus:1220",
+          "score": 0.6231831312179565
+        }
+      ]
+    },
+    {
+      "query_id": "title_6229d52ea608aaa03be0f0849c8c39b0c04640f03b5fe290e52aee19a493b23a",
+      "judgments": {
+        "medlineplus:5380": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:5380",
+          "score": 0.7614842653274536
+        },
+        {
+          "document_id": "medlineplus:456",
+          "score": 0.666709840297699
+        },
+        {
+          "document_id": "medlineplus:5373",
+          "score": 0.6649683713912964
+        },
+        {
+          "document_id": "medlineplus:5388",
+          "score": 0.6630323529243469
+        },
+        {
+          "document_id": "medlineplus:3538",
+          "score": 0.6608563661575317
+        },
+        {
+          "document_id": "medlineplus:1590",
+          "score": 0.6573466062545776
+        },
+        {
+          "document_id": "medlineplus:1286",
+          "score": 0.6546128392219543
+        },
+        {
+          "document_id": "medlineplus:5376",
+          "score": 0.6438190937042236
+        },
+        {
+          "document_id": "medlineplus:3756",
+          "score": 0.6416345238685608
+        },
+        {
+          "document_id": "medlineplus:1611",
+          "score": 0.6412670016288757
+        },
+        {
+          "document_id": "medlineplus:6351",
+          "score": 0.6405066251754761
+        },
+        {
+          "document_id": "medlineplus:5385",
+          "score": 0.6354353427886963
+        },
+        {
+          "document_id": "medlineplus:5984",
+          "score": 0.6337413787841797
+        },
+        {
+          "document_id": "medlineplus:5383",
+          "score": 0.6278027296066284
+        },
+        {
+          "document_id": "medlineplus:6448",
+          "score": 0.6271398663520813
+        },
+        {
+          "document_id": "medlineplus:2780",
+          "score": 0.6178052425384521
+        },
+        {
+          "document_id": "medlineplus:119",
+          "score": 0.617493748664856
+        }
+      ]
+    },
+    {
+      "query_id": "title_564bf0c69183170ef5ef6b21b3fde75479f9572c7352aaf9f73f175f1cae983d",
+      "judgments": {
+        "medlineplus:6541": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:6541",
+          "score": 0.7491878271102905
+        },
+        {
+          "document_id": "medlineplus:1419",
+          "score": 0.6533266305923462
+        },
+        {
+          "document_id": "medlineplus:321",
+          "score": 0.6501268148422241
+        },
+        {
+          "document_id": "medlineplus:3775",
+          "score": 0.6277441382408142
+        },
+        {
+          "document_id": "medlineplus:406",
+          "score": 0.6253605484962463
+        },
+        {
+          "document_id": "medlineplus:4491",
+          "score": 0.6226463317871094
+        },
+        {
+          "document_id": "medlineplus:405",
+          "score": 0.6117725372314453
+        },
+        {
+          "document_id": "medlineplus:40",
+          "score": 0.6041082143783569
+        },
+        {
+          "document_id": "medlineplus:3195",
+          "score": 0.6016443967819214
+        },
+        {
+          "document_id": "medlineplus:2724",
+          "score": 0.6000211238861084
+        },
+        {
+          "document_id": "medlineplus:257",
+          "score": 0.5972669124603271
+        },
+        {
+          "document_id": "medlineplus:5829",
+          "score": 0.5942791700363159
+        },
+        {
+          "document_id": "medlineplus:246",
+          "score": 0.5942271947860718
+        },
+        {
+          "document_id": "medlineplus:6425",
+          "score": 0.5927029252052307
+        },
+        {
+          "document_id": "medlineplus:1691",
+          "score": 0.5918487906455994
+        },
+        {
+          "document_id": "medlineplus:90",
+          "score": 0.5902263522148132
+        },
+        {
+          "document_id": "medlineplus:3",
+          "score": 0.5892911553382874
+        },
+        {
+          "document_id": "medlineplus:3538",
+          "score": 0.5889254808425903
+        }
+      ]
+    },
+    {
+      "query_id": "title_252b3ac7cc4f08a2376ef713cd554f97f15cfee4b75dc99cfbbe379f9b729278",
+      "judgments": {
+        "medlineplus:165": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:165",
+          "score": 0.7926023006439209
+        },
+        {
+          "document_id": "medlineplus:1681",
+          "score": 0.7100298404693604
+        },
+        {
+          "document_id": "medlineplus:4368",
+          "score": 0.7013323903083801
+        },
+        {
+          "document_id": "medlineplus:4400",
+          "score": 0.6976646184921265
+        },
+        {
+          "document_id": "medlineplus:6425",
+          "score": 0.6931090950965881
+        },
+        {
+          "document_id": "medlineplus:247",
+          "score": 0.6930784583091736
+        },
+        {
+          "document_id": "medlineplus:313",
+          "score": 0.6813884973526001
+        },
+        {
+          "document_id": "medlineplus:946",
+          "score": 0.6755743026733398
+        },
+        {
+          "document_id": "medlineplus:6189",
+          "score": 0.6723097562789917
+        },
+        {
+          "document_id": "medlineplus:527",
+          "score": 0.6688319444656372
+        },
+        {
+          "document_id": "medlineplus:6141",
+          "score": 0.668251097202301
+        },
+        {
+          "document_id": "medlineplus:6427",
+          "score": 0.6679063439369202
+        },
+        {
+          "document_id": "medlineplus:1340",
+          "score": 0.653092622756958
+        },
+        {
+          "document_id": "medlineplus:5825",
+          "score": 0.6523849964141846
+        }
+      ]
+    },
+    {
+      "query_id": "title_b0a82e5363d4dfdf710cb84ae5366115b915f00dd22d96345fabcbb6ea9d103b",
+      "judgments": {
+        "medlineplus:1591": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:1591",
+          "score": 0.7772672176361084
+        },
+        {
+          "document_id": "medlineplus:1258",
+          "score": 0.6472399830818176
+        },
+        {
+          "document_id": "medlineplus:482",
+          "score": 0.6365689039230347
+        },
+        {
+          "document_id": "medlineplus:3748",
+          "score": 0.6287626028060913
+        },
+        {
+          "document_id": "medlineplus:5632",
+          "score": 0.6258636713027954
+        },
+        {
+          "document_id": "medlineplus:1242",
+          "score": 0.6179230213165283
+        },
+        {
+          "document_id": "medlineplus:5628",
+          "score": 0.6132996082305908
+        },
+        {
+          "document_id": "medlineplus:3217",
+          "score": 0.6120936274528503
+        },
+        {
+          "document_id": "medlineplus:5808",
+          "score": 0.6113673448562622
+        },
+        {
+          "document_id": "medlineplus:1228",
+          "score": 0.6107686161994934
+        },
+        {
+          "document_id": "medlineplus:3660",
+          "score": 0.6102054715156555
+        },
+        {
+          "document_id": "medlineplus:203",
+          "score": 0.6089455485343933
+        },
+        {
+          "document_id": "medlineplus:3063",
+          "score": 0.6085450053215027
+        },
+        {
+          "document_id": "medlineplus:3056",
+          "score": 0.6032222509384155
+        },
+        {
+          "document_id": "medlineplus:5597",
+          "score": 0.6024261713027954
+        },
+        {
+          "document_id": "medlineplus:513",
+          "score": 0.6015110015869141
+        },
+        {
+          "document_id": "medlineplus:33",
+          "score": 0.6007571220397949
+        },
+        {
+          "document_id": "medlineplus:258",
+          "score": 0.6004862785339355
+        },
+        {
+          "document_id": "medlineplus:1249",
+          "score": 0.599772572517395
+        }
+      ]
+    },
+    {
+      "query_id": "title_ed9547e165239bd80b882aac33e0a9242e18ebfa0bf454cb93e532eeef5875aa",
+      "judgments": {
+        "medlineplus:135": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:135",
+          "score": 0.827118992805481
+        },
+        {
+          "document_id": "medlineplus:1694",
+          "score": 0.7020939588546753
+        },
+        {
+          "document_id": "medlineplus:619",
+          "score": 0.7006691694259644
+        },
+        {
+          "document_id": "medlineplus:1242",
+          "score": 0.7005857229232788
+        },
+        {
+          "document_id": "medlineplus:1518",
+          "score": 0.6886153221130371
+        },
+        {
+          "document_id": "medlineplus:335",
+          "score": 0.6809169054031372
+        },
+        {
+          "document_id": "medlineplus:6391",
+          "score": 0.671678900718689
+        },
+        {
+          "document_id": "medlineplus:1718",
+          "score": 0.6643236875534058
+        },
+        {
+          "document_id": "medlineplus:4359",
+          "score": 0.6630530953407288
+        },
+        {
+          "document_id": "medlineplus:4070",
+          "score": 0.6609371304512024
+        },
+        {
+          "document_id": "medlineplus:1252",
+          "score": 0.6542302370071411
+        },
+        {
+          "document_id": "medlineplus:174",
+          "score": 0.6515730619430542
+        },
+        {
+          "document_id": "medlineplus:1218",
+          "score": 0.647239625453949
+        },
+        {
+          "document_id": "medlineplus:3795",
+          "score": 0.6444717645645142
+        },
+        {
+          "document_id": "medlineplus:5825",
+          "score": 0.6443489789962769
+        },
+        {
+          "document_id": "medlineplus:205",
+          "score": 0.6394110918045044
+        }
+      ]
+    },
+    {
+      "query_id": "title_f0aa2626f1e68c64e554f8aade8973ed2f6a44bcdbf492b21e489f7b27f04263",
+      "judgments": {
+        "medlineplus:151": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:151",
+          "score": 0.7588887810707092
+        },
+        {
+          "document_id": "medlineplus:620",
+          "score": 0.6681573390960693
+        },
+        {
+          "document_id": "medlineplus:509",
+          "score": 0.6619663238525391
+        },
+        {
+          "document_id": "medlineplus:417",
+          "score": 0.6548404693603516
+        },
+        {
+          "document_id": "medlineplus:1702",
+          "score": 0.6489329934120178
+        },
+        {
+          "document_id": "medlineplus:257",
+          "score": 0.6449441909790039
+        },
+        {
+          "document_id": "medlineplus:4621",
+          "score": 0.6446849703788757
+        },
+        {
+          "document_id": "medlineplus:508",
+          "score": 0.6394340991973877
+        },
+        {
+          "document_id": "medlineplus:1618",
+          "score": 0.635980486869812
+        },
+        {
+          "document_id": "medlineplus:1327",
+          "score": 0.635025680065155
+        },
+        {
+          "document_id": "medlineplus:1228",
+          "score": 0.633197546005249
+        },
+        {
+          "document_id": "medlineplus:1612",
+          "score": 0.6325600743293762
+        },
+        {
+          "document_id": "medlineplus:1341",
+          "score": 0.6217461824417114
+        },
+        {
+          "document_id": "medlineplus:3858",
+          "score": 0.6212998628616333
+        },
+        {
+          "document_id": "medlineplus:3650",
+          "score": 0.6163511276245117
+        },
+        {
+          "document_id": "medlineplus:415",
+          "score": 0.6147129535675049
+        },
+        {
+          "document_id": "medlineplus:3052",
+          "score": 0.6137333512306213
+        },
+        {
+          "document_id": "medlineplus:3648",
+          "score": 0.6091901063919067
+        },
+        {
+          "document_id": "medlineplus:6603",
+          "score": 0.608340859413147
+        },
+        {
+          "document_id": "medlineplus:4329",
+          "score": 0.6071453094482422
+        }
+      ]
+    },
+    {
+      "query_id": "title_260e5cb05993f6a081359d25378015082b654376d47fde7cf7e507118dce148a",
+      "judgments": {
+        "medlineplus:1251": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:1251",
+          "score": 0.7364789247512817
+        },
+        {
+          "document_id": "medlineplus:5858",
+          "score": 0.6735566854476929
+        },
+        {
+          "document_id": "medlineplus:1594",
+          "score": 0.6405211687088013
+        },
+        {
+          "document_id": "medlineplus:3217",
+          "score": 0.6314207315444946
+        },
+        {
+          "document_id": "medlineplus:418",
+          "score": 0.6280324459075928
+        },
+        {
+          "document_id": "medlineplus:4242",
+          "score": 0.6277172565460205
+        },
+        {
+          "document_id": "medlineplus:939",
+          "score": 0.626824676990509
+        },
+        {
+          "document_id": "medlineplus:385",
+          "score": 0.6256435513496399
+        },
+        {
+          "document_id": "medlineplus:1234",
+          "score": 0.6252930164337158
+        },
+        {
+          "document_id": "medlineplus:6089",
+          "score": 0.6252743601799011
+        },
+        {
+          "document_id": "medlineplus:3634",
+          "score": 0.6252264976501465
+        },
+        {
+          "document_id": "medlineplus:382",
+          "score": 0.6232462525367737
+        },
+        {
+          "document_id": "medlineplus:4931",
+          "score": 0.6229684352874756
+        },
+        {
+          "document_id": "medlineplus:4964",
+          "score": 0.6226751208305359
+        },
+        {
+          "document_id": "medlineplus:179",
+          "score": 0.6218463182449341
+        },
+        {
+          "document_id": "medlineplus:1605",
+          "score": 0.6200473308563232
+        },
+        {
+          "document_id": "medlineplus:1224",
+          "score": 0.6196757555007935
+        },
+        {
+          "document_id": "medlineplus:6143",
+          "score": 0.619622528553009
+        },
+        {
+          "document_id": "medlineplus:6016",
+          "score": 0.61859130859375
+        }
+      ]
+    },
+    {
+      "query_id": "title_55b0d7240806c7b72c4d77a8a089030ecd8384091a3336f1558d47acb8444001",
+      "judgments": {
+        "medlineplus:1236": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:1236",
+          "score": 0.8007466793060303
+        },
+        {
+          "document_id": "medlineplus:204",
+          "score": 0.6945441961288452
+        },
+        {
+          "document_id": "medlineplus:1674",
+          "score": 0.6851793527603149
+        },
+        {
+          "document_id": "medlineplus:1624",
+          "score": 0.6759370565414429
+        },
+        {
+          "document_id": "medlineplus:1545",
+          "score": 0.670340895652771
+        },
+        {
+          "document_id": "medlineplus:1235",
+          "score": 0.6618407368659973
+        },
+        {
+          "document_id": "medlineplus:6177",
+          "score": 0.6584141850471497
+        },
+        {
+          "document_id": "medlineplus:3795",
+          "score": 0.6551127433776855
+        },
+        {
+          "document_id": "medlineplus:500",
+          "score": 0.6524304747581482
+        },
+        {
+          "document_id": "medlineplus:2729",
+          "score": 0.6518820524215698
+        },
+        {
+          "document_id": "medlineplus:442",
+          "score": 0.6508114337921143
+        },
+        {
+          "document_id": "medlineplus:1531",
+          "score": 0.6477574110031128
+        },
+        {
+          "document_id": "medlineplus:4867",
+          "score": 0.6470497846603394
+        },
+        {
+          "document_id": "medlineplus:1219",
+          "score": 0.645691990852356
+        },
+        {
+          "document_id": "medlineplus:1260",
+          "score": 0.6435272693634033
+        },
+        {
+          "document_id": "medlineplus:1228",
+          "score": 0.6427648067474365
+        }
+      ]
+    },
+    {
+      "query_id": "title_bf65bfbde87de5456e6d6cec0c681cb3eb08941be5cd6c491fd8d5992ffc2e0d",
+      "judgments": {
+        "medlineplus:1434": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:1434",
+          "score": 0.7452937960624695
+        },
+        {
+          "document_id": "medlineplus:254",
+          "score": 0.6963092088699341
+        },
+        {
+          "document_id": "medlineplus:1241",
+          "score": 0.6678382158279419
+        },
+        {
+          "document_id": "medlineplus:3660",
+          "score": 0.6662167310714722
+        },
+        {
+          "document_id": "medlineplus:5709",
+          "score": 0.6442699432373047
+        },
+        {
+          "document_id": "medlineplus:1256",
+          "score": 0.6439667344093323
+        },
+        {
+          "document_id": "medlineplus:3750",
+          "score": 0.6410343647003174
+        },
+        {
+          "document_id": "medlineplus:1010",
+          "score": 0.6401989459991455
+        },
+        {
+          "document_id": "medlineplus:3756",
+          "score": 0.6364870071411133
+        },
+        {
+          "document_id": "medlineplus:4182",
+          "score": 0.6354550123214722
+        },
+        {
+          "document_id": "medlineplus:444",
+          "score": 0.6335688829421997
+        },
+        {
+          "document_id": "medlineplus:536",
+          "score": 0.6332902908325195
+        },
+        {
+          "document_id": "medlineplus:3174",
+          "score": 0.6316555142402649
+        },
+        {
+          "document_id": "medlineplus:3670",
+          "score": 0.6310508251190186
+        },
+        {
+          "document_id": "medlineplus:6046",
+          "score": 0.6299049854278564
+        },
+        {
+          "document_id": "medlineplus:1590",
+          "score": 0.6290343999862671
+        },
+        {
+          "document_id": "medlineplus:158",
+          "score": 0.6289896965026855
+        },
+        {
+          "document_id": "medlineplus:5984",
+          "score": 0.6278983354568481
+        }
+      ]
+    },
+    {
+      "query_id": "title_51e3b0e86d7298fbf47214a94dfa19418171105d1709d79622a99a77e8fd8dcf",
+      "judgments": {
+        "medlineplus:5949": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:5949",
+          "score": 0.7442768812179565
+        },
+        {
+          "document_id": "medlineplus:5388",
+          "score": 0.6455237865447998
+        },
+        {
+          "document_id": "medlineplus:4298",
+          "score": 0.6321004629135132
+        },
+        {
+          "document_id": "medlineplus:3666",
+          "score": 0.6253616213798523
+        },
+        {
+          "document_id": "medlineplus:5542",
+          "score": 0.6141903400421143
+        },
+        {
+          "document_id": "medlineplus:119",
+          "score": 0.6120033264160156
+        },
+        {
+          "document_id": "medlineplus:6125",
+          "score": 0.6029011011123657
+        },
+        {
+          "document_id": "medlineplus:3756",
+          "score": 0.5971439480781555
+        },
+        {
+          "document_id": "medlineplus:317",
+          "score": 0.5942692756652832
+        },
+        {
+          "document_id": "medlineplus:6467",
+          "score": 0.5941286087036133
+        },
+        {
+          "document_id": "medlineplus:1436",
+          "score": 0.5937316417694092
+        },
+        {
+          "document_id": "medlineplus:3538",
+          "score": 0.5929943323135376
+        },
+        {
+          "document_id": "medlineplus:139",
+          "score": 0.5898575782775879
+        },
+        {
+          "document_id": "medlineplus:1231",
+          "score": 0.5890028476715088
+        },
+        {
+          "document_id": "medlineplus:419",
+          "score": 0.5887048244476318
+        },
+        {
+          "document_id": "medlineplus:6037",
+          "score": 0.5855827331542969
+        },
+        {
+          "document_id": "medlineplus:1452",
+          "score": 0.5844979882240295
+        },
+        {
+          "document_id": "medlineplus:481",
+          "score": 0.5838432312011719
+        }
+      ]
+    },
+    {
+      "query_id": "title_d65ca0a6ef0d67c03e0c06a0c01304f1dc28d18fa0078b4007757b3978fd6398",
+      "judgments": {
+        "medlineplus:1238": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:1238",
+          "score": 0.8233475089073181
+        },
+        {
+          "document_id": "medlineplus:113",
+          "score": 0.7128792405128479
+        },
+        {
+          "document_id": "medlineplus:4919",
+          "score": 0.7106422185897827
+        },
+        {
+          "document_id": "medlineplus:5893",
+          "score": 0.7033035159111023
+        },
+        {
+          "document_id": "medlineplus:3140",
+          "score": 0.6795206665992737
+        },
+        {
+          "document_id": "medlineplus:6234",
+          "score": 0.674867570400238
+        },
+        {
+          "document_id": "medlineplus:3793",
+          "score": 0.6652011275291443
+        },
+        {
+          "document_id": "medlineplus:5682",
+          "score": 0.6529849767684937
+        },
+        {
+          "document_id": "medlineplus:6931",
+          "score": 0.652681827545166
+        },
+        {
+          "document_id": "medlineplus:3162",
+          "score": 0.6479032039642334
+        },
+        {
+          "document_id": "medlineplus:1508",
+          "score": 0.6458677649497986
+        },
+        {
+          "document_id": "medlineplus:305",
+          "score": 0.6457490921020508
+        },
+        {
+          "document_id": "medlineplus:1105",
+          "score": 0.6405362486839294
+        }
+      ]
+    },
+    {
+      "query_id": "title_0ad7aa9e9b3e3a422991c3158813296798597cce7fa699e23df0fe4bb3acaa2a",
+      "judgments": {
+        "medlineplus:3634": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:3634",
+          "score": 0.7908281683921814
+        },
+        {
+          "document_id": "medlineplus:377",
+          "score": 0.68818199634552
+        },
+        {
+          "document_id": "medlineplus:378",
+          "score": 0.6835830211639404
+        },
+        {
+          "document_id": "medlineplus:5980",
+          "score": 0.6604173183441162
+        },
+        {
+          "document_id": "medlineplus:27",
+          "score": 0.650352954864502
+        },
+        {
+          "document_id": "medlineplus:5597",
+          "score": 0.6484845876693726
+        },
+        {
+          "document_id": "medlineplus:4931",
+          "score": 0.6473131775856018
+        },
+        {
+          "document_id": "medlineplus:1598",
+          "score": 0.6464953422546387
+        },
+        {
+          "document_id": "medlineplus:1508",
+          "score": 0.6432628631591797
+        },
+        {
+          "document_id": "medlineplus:1692",
+          "score": 0.6414628028869629
+        },
+        {
+          "document_id": "medlineplus:4964",
+          "score": 0.6388136148452759
+        },
+        {
+          "document_id": "medlineplus:6076",
+          "score": 0.6385273337364197
+        },
+        {
+          "document_id": "medlineplus:6143",
+          "score": 0.637534499168396
+        },
+        {
+          "document_id": "medlineplus:6278",
+          "score": 0.6348772048950195
+        },
+        {
+          "document_id": "medlineplus:86",
+          "score": 0.6332494616508484
+        }
+      ]
+    },
+    {
+      "query_id": "title_a1651cc4aedfebf3d011d7b1a74d809413cd144d7d43b34ffea341250177f453",
+      "judgments": {
+        "medlineplus:313": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:313",
+          "score": 0.8192527890205383
+        },
+        {
+          "document_id": "medlineplus:1681",
+          "score": 0.776380717754364
+        },
+        {
+          "document_id": "medlineplus:6425",
+          "score": 0.7069734334945679
+        },
+        {
+          "document_id": "medlineplus:165",
+          "score": 0.6960582733154297
+        },
+        {
+          "document_id": "medlineplus:6141",
+          "score": 0.6877574920654297
+        },
+        {
+          "document_id": "medlineplus:6427",
+          "score": 0.6798040866851807
+        },
+        {
+          "document_id": "medlineplus:247",
+          "score": 0.6752637624740601
+        },
+        {
+          "document_id": "medlineplus:1340",
+          "score": 0.6730715036392212
+        },
+        {
+          "document_id": "medlineplus:1242",
+          "score": 0.6620149612426758
+        },
+        {
+          "document_id": "medlineplus:4400",
+          "score": 0.6589022874832153
+        },
+        {
+          "document_id": "medlineplus:1452",
+          "score": 0.6557008028030396
+        },
+        {
+          "document_id": "medlineplus:946",
+          "score": 0.6527146100997925
+        },
+        {
+          "document_id": "medlineplus:321",
+          "score": 0.6513458490371704
+        },
+        {
+          "document_id": "medlineplus:1691",
+          "score": 0.6496161222457886
+        }
+      ]
+    },
+    {
+      "query_id": "title_2a562a3bfeaf10975a6d729dbaf2f4b0c30756bcf05d10788f882d14833f0638",
+      "judgments": {
+        "medlineplus:1567": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:1567",
+          "score": 0.788704514503479
+        },
+        {
+          "document_id": "medlineplus:3229",
+          "score": 0.6920250058174133
+        },
+        {
+          "document_id": "medlineplus:1565",
+          "score": 0.6632654666900635
+        },
+        {
+          "document_id": "medlineplus:1550",
+          "score": 0.6454119682312012
+        },
+        {
+          "document_id": "medlineplus:1656",
+          "score": 0.6111063957214355
+        },
+        {
+          "document_id": "medlineplus:294",
+          "score": 0.606429398059845
+        },
+        {
+          "document_id": "medlineplus:6342",
+          "score": 0.599370002746582
+        },
+        {
+          "document_id": "medlineplus:1652",
+          "score": 0.5976860523223877
+        },
+        {
+          "document_id": "medlineplus:6545",
+          "score": 0.5968664288520813
+        },
+        {
+          "document_id": "medlineplus:1286",
+          "score": 0.5953999161720276
+        },
+        {
+          "document_id": "medlineplus:1686",
+          "score": 0.5950167179107666
+        },
+        {
+          "document_id": "medlineplus:318",
+          "score": 0.594726026058197
+        },
+        {
+          "document_id": "medlineplus:513",
+          "score": 0.5941517353057861
+        },
+        {
+          "document_id": "medlineplus:7667",
+          "score": 0.5940440893173218
+        },
+        {
+          "document_id": "medlineplus:182",
+          "score": 0.5939663648605347
+        },
+        {
+          "document_id": "medlineplus:454",
+          "score": 0.5933445692062378
+        },
+        {
+          "document_id": "medlineplus:1687",
+          "score": 0.5924587249755859
+        },
+        {
+          "document_id": "medlineplus:295",
+          "score": 0.5913174748420715
+        }
+      ]
+    },
+    {
+      "query_id": "title_7d86e663133a07ead34a1b3398330e5b7b9e6b55e2e8cf531b17996b6db254e3",
+      "judgments": {
+        "medlineplus:272": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:272",
+          "score": 0.7769639492034912
+        },
+        {
+          "document_id": "medlineplus:6071",
+          "score": 0.6995478272438049
+        },
+        {
+          "document_id": "medlineplus:6947",
+          "score": 0.688005805015564
+        },
+        {
+          "document_id": "medlineplus:6410",
+          "score": 0.6481750011444092
+        },
+        {
+          "document_id": "medlineplus:1228",
+          "score": 0.6263717412948608
+        },
+        {
+          "document_id": "medlineplus:607",
+          "score": 0.624698281288147
+        },
+        {
+          "document_id": "medlineplus:5757",
+          "score": 0.6116194128990173
+        },
+        {
+          "document_id": "medlineplus:1215",
+          "score": 0.6051943302154541
+        },
+        {
+          "document_id": "medlineplus:318",
+          "score": 0.6051777601242065
+        },
+        {
+          "document_id": "medlineplus:4363",
+          "score": 0.6000952124595642
+        },
+        {
+          "document_id": "medlineplus:241",
+          "score": 0.5963784456253052
+        },
+        {
+          "document_id": "medlineplus:4867",
+          "score": 0.5956467986106873
+        },
+        {
+          "document_id": "medlineplus:5968",
+          "score": 0.59446120262146
+        },
+        {
+          "document_id": "medlineplus:6545",
+          "score": 0.5916056036949158
+        },
+        {
+          "document_id": "medlineplus:4070",
+          "score": 0.5893802046775818
+        }
+      ]
+    },
+    {
+      "query_id": "title_57b91f73d7caf92f8265f43c4bb49c47e2dd2a39ed4ab9ce27b4760550c57151",
+      "judgments": {
+        "medlineplus:469": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:469",
+          "score": 0.7908312082290649
+        },
+        {
+          "document_id": "medlineplus:110",
+          "score": 0.7043962478637695
+        },
+        {
+          "document_id": "medlineplus:309",
+          "score": 0.6975393295288086
+        },
+        {
+          "document_id": "medlineplus:5876",
+          "score": 0.6903436183929443
+        },
+        {
+          "document_id": "medlineplus:348",
+          "score": 0.6809593439102173
+        },
+        {
+          "document_id": "medlineplus:1240",
+          "score": 0.6801597476005554
+        },
+        {
+          "document_id": "medlineplus:4645",
+          "score": 0.6789552569389343
+        },
+        {
+          "document_id": "medlineplus:438",
+          "score": 0.6756110191345215
+        },
+        {
+          "document_id": "medlineplus:419",
+          "score": 0.6751289367675781
+        },
+        {
+          "document_id": "medlineplus:352",
+          "score": 0.6697655916213989
+        },
+        {
+          "document_id": "medlineplus:173",
+          "score": 0.6676324605941772
+        },
+        {
+          "document_id": "medlineplus:3652",
+          "score": 0.6672634482383728
+        },
+        {
+          "document_id": "medlineplus:5905",
+          "score": 0.663811981678009
+        },
+        {
+          "document_id": "medlineplus:25",
+          "score": 0.6593563556671143
+        },
+        {
+          "document_id": "medlineplus:449",
+          "score": 0.6549443006515503
+        },
+        {
+          "document_id": "medlineplus:301",
+          "score": 0.6549220085144043
+        },
+        {
+          "document_id": "medlineplus:1511",
+          "score": 0.6545069813728333
+        }
+      ]
+    },
+    {
+      "query_id": "title_79ff0f1d9a13687d80fa137794588238d0e7885b478238587bf5b4bf0d58b77a",
+      "judgments": {
+        "medlineplus:5719": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:5719",
+          "score": 0.7152743339538574
+        },
+        {
+          "document_id": "medlineplus:1706",
+          "score": 0.695885181427002
+        },
+        {
+          "document_id": "medlineplus:616",
+          "score": 0.6692596673965454
+        },
+        {
+          "document_id": "medlineplus:5603",
+          "score": 0.6690452098846436
+        },
+        {
+          "document_id": "medlineplus:5562",
+          "score": 0.6592931151390076
+        },
+        {
+          "document_id": "medlineplus:1445",
+          "score": 0.6481176018714905
+        },
+        {
+          "document_id": "medlineplus:1452",
+          "score": 0.6479579210281372
+        },
+        {
+          "document_id": "medlineplus:7127",
+          "score": 0.6399973034858704
+        },
+        {
+          "document_id": "medlineplus:6005",
+          "score": 0.6364313364028931
+        },
+        {
+          "document_id": "medlineplus:31",
+          "score": 0.6347075700759888
+        },
+        {
+          "document_id": "medlineplus:5825",
+          "score": 0.6316540241241455
+        },
+        {
+          "document_id": "medlineplus:4287",
+          "score": 0.6306716799736023
+        },
+        {
+          "document_id": "medlineplus:7467",
+          "score": 0.6298984289169312
+        },
+        {
+          "document_id": "medlineplus:724",
+          "score": 0.626709520816803
+        },
+        {
+          "document_id": "medlineplus:30",
+          "score": 0.626184344291687
+        },
+        {
+          "document_id": "medlineplus:3056",
+          "score": 0.622552752494812
+        },
+        {
+          "document_id": "medlineplus:6431",
+          "score": 0.6217970252037048
+        }
+      ]
+    },
+    {
+      "query_id": "title_fc48aa73c16037b98ae2fe2ad1df90ef0f47f6f9ce379d4c09db79ab14af56a8",
+      "judgments": {
+        "medlineplus:4208": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:4208",
+          "score": 0.7762168645858765
+        },
+        {
+          "document_id": "medlineplus:1540",
+          "score": 0.700369119644165
+        },
+        {
+          "document_id": "medlineplus:82",
+          "score": 0.6848540902137756
+        },
+        {
+          "document_id": "medlineplus:422",
+          "score": 0.680772066116333
+        },
+        {
+          "document_id": "medlineplus:22",
+          "score": 0.678913950920105
+        },
+        {
+          "document_id": "medlineplus:4883",
+          "score": 0.6766353845596313
+        },
+        {
+          "document_id": "medlineplus:7407",
+          "score": 0.674653172492981
+        },
+        {
+          "document_id": "medlineplus:89",
+          "score": 0.6734377145767212
+        },
+        {
+          "document_id": "medlineplus:527",
+          "score": 0.6697285175323486
+        },
+        {
+          "document_id": "medlineplus:5980",
+          "score": 0.6685080528259277
+        },
+        {
+          "document_id": "medlineplus:1597",
+          "score": 0.668144941329956
+        },
+        {
+          "document_id": "medlineplus:5324",
+          "score": 0.6662368774414062
+        },
+        {
+          "document_id": "medlineplus:4823",
+          "score": 0.6634020805358887
+        },
+        {
+          "document_id": "medlineplus:601",
+          "score": 0.6588925719261169
+        },
+        {
+          "document_id": "medlineplus:5704",
+          "score": 0.6585040092468262
+        },
+        {
+          "document_id": "medlineplus:3698",
+          "score": 0.6576226949691772
+        },
+        {
+          "document_id": "medlineplus:83",
+          "score": 0.6561792492866516
+        },
+        {
+          "document_id": "medlineplus:367",
+          "score": 0.6555724143981934
+        }
+      ]
+    },
+    {
+      "query_id": "title_a969a15b837c66320c77fbe0f5559acdb1db9764a3e28d9c69d99758156c91c1",
+      "judgments": {
+        "medlineplus:1246": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:1246",
+          "score": 0.7720244526863098
+        },
+        {
+          "document_id": "medlineplus:5719",
+          "score": 0.6378486156463623
+        },
+        {
+          "document_id": "medlineplus:1452",
+          "score": 0.635712742805481
+        },
+        {
+          "document_id": "medlineplus:132",
+          "score": 0.6351600885391235
+        },
+        {
+          "document_id": "medlineplus:3634",
+          "score": 0.6321539878845215
+        },
+        {
+          "document_id": "medlineplus:1507",
+          "score": 0.6207258701324463
+        },
+        {
+          "document_id": "medlineplus:1249",
+          "score": 0.6205735206604004
+        },
+        {
+          "document_id": "medlineplus:144",
+          "score": 0.6182944178581238
+        },
+        {
+          "document_id": "medlineplus:317",
+          "score": 0.6178448796272278
+        },
+        {
+          "document_id": "medlineplus:2",
+          "score": 0.6146981716156006
+        },
+        {
+          "document_id": "medlineplus:5603",
+          "score": 0.6137948036193848
+        },
+        {
+          "document_id": "medlineplus:7407",
+          "score": 0.6126322746276855
+        },
+        {
+          "document_id": "medlineplus:31",
+          "score": 0.6109347343444824
+        },
+        {
+          "document_id": "medlineplus:4287",
+          "score": 0.6108158826828003
+        },
+        {
+          "document_id": "medlineplus:205",
+          "score": 0.6102257966995239
+        },
+        {
+          "document_id": "medlineplus:113",
+          "score": 0.6094947457313538
+        }
+      ]
+    },
+    {
+      "query_id": "title_132b4590e177106e86838258a8a81e43fcc149223febbe4c3c574d5dce12a111",
+      "judgments": {
+        "medlineplus:264": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:264",
+          "score": 0.804135799407959
+        },
+        {
+          "document_id": "medlineplus:23",
+          "score": 0.6904507875442505
+        },
+        {
+          "document_id": "medlineplus:4621",
+          "score": 0.6694527864456177
+        },
+        {
+          "document_id": "medlineplus:1447",
+          "score": 0.6610627174377441
+        },
+        {
+          "document_id": "medlineplus:7",
+          "score": 0.6607348918914795
+        },
+        {
+          "document_id": "medlineplus:82",
+          "score": 0.6600033044815063
+        },
+        {
+          "document_id": "medlineplus:119",
+          "score": 0.6584206223487854
+        },
+        {
+          "document_id": "medlineplus:1232",
+          "score": 0.6557364463806152
+        },
+        {
+          "document_id": "medlineplus:6175",
+          "score": 0.655499279499054
+        },
+        {
+          "document_id": "medlineplus:1084",
+          "score": 0.6550551652908325
+        },
+        {
+          "document_id": "medlineplus:6132",
+          "score": 0.6509307622909546
+        },
+        {
+          "document_id": "medlineplus:4363",
+          "score": 0.6504580974578857
+        },
+        {
+          "document_id": "medlineplus:1250",
+          "score": 0.6492736339569092
+        },
+        {
+          "document_id": "medlineplus:301",
+          "score": 0.6492034196853638
+        },
+        {
+          "document_id": "medlineplus:3538",
+          "score": 0.6485460996627808
+        },
+        {
+          "document_id": "medlineplus:5668",
+          "score": 0.6481408476829529
+        },
+        {
+          "document_id": "medlineplus:5461",
+          "score": 0.6473865509033203
+        },
+        {
+          "document_id": "medlineplus:446",
+          "score": 0.6444730162620544
+        }
+      ]
+    },
+    {
+      "query_id": "title_a30a7d299b9ed068897aed38417779a1e26af8aaf74e6072480790273ebec2cd",
+      "judgments": {
+        "medlineplus:494": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:494",
+          "score": 0.8267106413841248
+        },
+        {
+          "document_id": "medlineplus:1701",
+          "score": 0.7462810277938843
+        },
+        {
+          "document_id": "medlineplus:111",
+          "score": 0.7409719228744507
+        },
+        {
+          "document_id": "medlineplus:6206",
+          "score": 0.7074657678604126
+        },
+        {
+          "document_id": "medlineplus:449",
+          "score": 0.697690486907959
+        },
+        {
+          "document_id": "medlineplus:348",
+          "score": 0.6859437227249146
+        },
+        {
+          "document_id": "medlineplus:6417",
+          "score": 0.6822606325149536
+        },
+        {
+          "document_id": "medlineplus:451",
+          "score": 0.6793994903564453
+        },
+        {
+          "document_id": "medlineplus:1715",
+          "score": 0.6767857074737549
+        },
+        {
+          "document_id": "medlineplus:3791",
+          "score": 0.6712960004806519
+        },
+        {
+          "document_id": "medlineplus:434",
+          "score": 0.6639066934585571
+        },
+        {
+          "document_id": "medlineplus:163",
+          "score": 0.6625991463661194
+        },
+        {
+          "document_id": "medlineplus:292",
+          "score": 0.6598120927810669
+        },
+        {
+          "document_id": "medlineplus:4550",
+          "score": 0.6569850444793701
+        }
+      ]
+    },
+    {
+      "query_id": "title_0c3c55f8535b305138ec6f90235422a7c72128c6d694f9cbe9b7c45b8d9fa223",
+      "judgments": {
+        "medlineplus:3775": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:3775",
+          "score": 0.757567286491394
+        },
+        {
+          "document_id": "medlineplus:6541",
+          "score": 0.709933876991272
+        },
+        {
+          "document_id": "medlineplus:405",
+          "score": 0.6989779472351074
+        },
+        {
+          "document_id": "medlineplus:40",
+          "score": 0.6906507015228271
+        },
+        {
+          "document_id": "medlineplus:406",
+          "score": 0.6901575326919556
+        },
+        {
+          "document_id": "medlineplus:1419",
+          "score": 0.6865259408950806
+        },
+        {
+          "document_id": "medlineplus:1306",
+          "score": 0.6859228014945984
+        },
+        {
+          "document_id": "medlineplus:2724",
+          "score": 0.6704727411270142
+        },
+        {
+          "document_id": "medlineplus:321",
+          "score": 0.6687067151069641
+        },
+        {
+          "document_id": "medlineplus:5402",
+          "score": 0.6684885025024414
+        },
+        {
+          "document_id": "medlineplus:3195",
+          "score": 0.6615623831748962
+        },
+        {
+          "document_id": "medlineplus:1247",
+          "score": 0.6610282063484192
+        },
+        {
+          "document_id": "medlineplus:4491",
+          "score": 0.6552577018737793
+        },
+        {
+          "document_id": "medlineplus:394",
+          "score": 0.6537249088287354
+        },
+        {
+          "document_id": "medlineplus:124",
+          "score": 0.6521947383880615
+        },
+        {
+          "document_id": "medlineplus:1215",
+          "score": 0.650844931602478
+        },
+        {
+          "document_id": "medlineplus:373",
+          "score": 0.6470030546188354
+        },
+        {
+          "document_id": "medlineplus:4363",
+          "score": 0.6397705674171448
+        }
+      ]
+    },
+    {
+      "query_id": "title_f791f02234f43a1f4726c9ad4f7059b650fc851c99c1c71690955ad95f701803",
+      "judgments": {
+        "medlineplus:4270": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:4270",
+          "score": 0.770664393901825
+        },
+        {
+          "document_id": "medlineplus:5825",
+          "score": 0.6995218396186829
+        },
+        {
+          "document_id": "medlineplus:3690",
+          "score": 0.6610164642333984
+        },
+        {
+          "document_id": "medlineplus:4070",
+          "score": 0.6575964689254761
+        },
+        {
+          "document_id": "medlineplus:6385",
+          "score": 0.6423084735870361
+        },
+        {
+          "document_id": "medlineplus:6387",
+          "score": 0.6397548913955688
+        },
+        {
+          "document_id": "medlineplus:209",
+          "score": 0.638924241065979
+        },
+        {
+          "document_id": "medlineplus:3162",
+          "score": 0.638428807258606
+        },
+        {
+          "document_id": "medlineplus:1260",
+          "score": 0.6373156309127808
+        },
+        {
+          "document_id": "medlineplus:3091",
+          "score": 0.6370007991790771
+        },
+        {
+          "document_id": "medlineplus:30",
+          "score": 0.6360902786254883
+        },
+        {
+          "document_id": "medlineplus:33",
+          "score": 0.6333683133125305
+        },
+        {
+          "document_id": "medlineplus:1104",
+          "score": 0.6316096782684326
+        },
+        {
+          "document_id": "medlineplus:5858",
+          "score": 0.6300559043884277
+        },
+        {
+          "document_id": "medlineplus:5953",
+          "score": 0.6298657655715942
+        },
+        {
+          "document_id": "medlineplus:153",
+          "score": 0.6293632984161377
+        },
+        {
+          "document_id": "medlineplus:5676",
+          "score": 0.628732442855835
+        }
+      ]
+    },
+    {
+      "query_id": "title_11c1c19b87e9e42c0c61c22ec23d9791663508cd2e0e923ff440ca5d24d43e51",
+      "judgments": {
+        "medlineplus:368": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:6057",
+          "score": 0.7476239204406738
+        },
+        {
+          "document_id": "medlineplus:6",
+          "score": 0.7368709444999695
+        },
+        {
+          "document_id": "medlineplus:1105",
+          "score": 0.7338768243789673
+        },
+        {
+          "document_id": "medlineplus:305",
+          "score": 0.7333924770355225
+        },
+        {
+          "document_id": "medlineplus:368",
+          "score": 0.7230984568595886
+        },
+        {
+          "document_id": "medlineplus:3091",
+          "score": 0.723044753074646
+        },
+        {
+          "document_id": "medlineplus:4455",
+          "score": 0.717192530632019
+        },
+        {
+          "document_id": "medlineplus:39",
+          "score": 0.7144739627838135
+        },
+        {
+          "document_id": "medlineplus:198",
+          "score": 0.7139329314231873
+        },
+        {
+          "document_id": "medlineplus:5682",
+          "score": 0.7111982703208923
+        },
+        {
+          "document_id": "medlineplus:1519",
+          "score": 0.709789514541626
+        },
+        {
+          "document_id": "medlineplus:5893",
+          "score": 0.7088973522186279
+        },
+        {
+          "document_id": "medlineplus:6234",
+          "score": 0.7036758661270142
+        },
+        {
+          "document_id": "medlineplus:5534",
+          "score": 0.7019206881523132
+        },
+        {
+          "document_id": "medlineplus:1508",
+          "score": 0.6999050378799438
+        },
+        {
+          "document_id": "medlineplus:1385",
+          "score": 0.6965911388397217
+        }
+      ]
+    },
+    {
+      "query_id": "title_4cdcacd41ff27563dd3fa451abae06d2c60e186f3c9ad434b75e3ad1094890ed",
+      "judgments": {
+        "medlineplus:1535": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:1535",
+          "score": 0.7544240355491638
+        },
+        {
+          "document_id": "medlineplus:501",
+          "score": 0.7002071738243103
+        },
+        {
+          "document_id": "medlineplus:5951",
+          "score": 0.6995740532875061
+        },
+        {
+          "document_id": "medlineplus:28",
+          "score": 0.6933508515357971
+        },
+        {
+          "document_id": "medlineplus:1547",
+          "score": 0.6637954115867615
+        },
+        {
+          "document_id": "medlineplus:1235",
+          "score": 0.6585118174552917
+        },
+        {
+          "document_id": "medlineplus:191",
+          "score": 0.6534396409988403
+        },
+        {
+          "document_id": "medlineplus:3162",
+          "score": 0.6465159058570862
+        },
+        {
+          "document_id": "medlineplus:5968",
+          "score": 0.6445775032043457
+        },
+        {
+          "document_id": "medlineplus:1605",
+          "score": 0.6445419788360596
+        },
+        {
+          "document_id": "medlineplus:1313",
+          "score": 0.6398710012435913
+        },
+        {
+          "document_id": "medlineplus:3083",
+          "score": 0.638181209564209
+        },
+        {
+          "document_id": "medlineplus:3612",
+          "score": 0.6360560655593872
+        },
+        {
+          "document_id": "medlineplus:115",
+          "score": 0.635817289352417
+        },
+        {
+          "document_id": "medlineplus:4041",
+          "score": 0.6337857246398926
+        },
+        {
+          "document_id": "medlineplus:3069",
+          "score": 0.6314122676849365
+        },
+        {
+          "document_id": "medlineplus:594",
+          "score": 0.6303262710571289
+        },
+        {
+          "document_id": "medlineplus:1507",
+          "score": 0.6259595155715942
+        },
+        {
+          "document_id": "medlineplus:4567",
+          "score": 0.624964714050293
+        }
+      ]
+    },
+    {
+      "query_id": "title_e8c322e862fb9fb83baf648f68a2577d8677b2eb68dd41676d4fd1b76f2fb4e5",
+      "judgments": {
+        "medlineplus:1344": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:1344",
+          "score": 0.7643122673034668
+        },
+        {
+          "document_id": "medlineplus:280",
+          "score": 0.6746256947517395
+        },
+        {
+          "document_id": "medlineplus:62",
+          "score": 0.6212019920349121
+        },
+        {
+          "document_id": "medlineplus:6051",
+          "score": 0.6194334626197815
+        },
+        {
+          "document_id": "medlineplus:144",
+          "score": 0.6177849769592285
+        },
+        {
+          "document_id": "medlineplus:1249",
+          "score": 0.6084663271903992
+        },
+        {
+          "document_id": "medlineplus:1452",
+          "score": 0.603385329246521
+        },
+        {
+          "document_id": "medlineplus:4363",
+          "score": 0.6015691757202148
+        },
+        {
+          "document_id": "medlineplus:422",
+          "score": 0.5977926254272461
+        },
+        {
+          "document_id": "medlineplus:6288",
+          "score": 0.5918151140213013
+        },
+        {
+          "document_id": "medlineplus:1400",
+          "score": 0.5874131917953491
+        },
+        {
+          "document_id": "medlineplus:5717",
+          "score": 0.5869454741477966
+        },
+        {
+          "document_id": "medlineplus:3623",
+          "score": 0.5846406817436218
+        },
+        {
+          "document_id": "medlineplus:1481",
+          "score": 0.5819610357284546
+        },
+        {
+          "document_id": "medlineplus:4318",
+          "score": 0.5816124677658081
+        },
+        {
+          "document_id": "medlineplus:415",
+          "score": 0.5813082456588745
+        },
+        {
+          "document_id": "medlineplus:490",
+          "score": 0.5803049802780151
+        },
+        {
+          "document_id": "medlineplus:4316",
+          "score": 0.5798437595367432
+        }
+      ]
+    },
+    {
+      "query_id": "title_bee510e693706156277b986ef28d61ca23416de3ccd047b2c555193d3d076e76",
+      "judgments": {
+        "medlineplus:1598": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:6011",
+          "score": 0.7828482389450073
+        },
+        {
+          "document_id": "medlineplus:1598",
+          "score": 0.7813428640365601
+        },
+        {
+          "document_id": "medlineplus:5400",
+          "score": 0.7742489576339722
+        },
+        {
+          "document_id": "medlineplus:1276",
+          "score": 0.7717050909996033
+        },
+        {
+          "document_id": "medlineplus:1605",
+          "score": 0.7483088374137878
+        },
+        {
+          "document_id": "medlineplus:277",
+          "score": 0.7466706037521362
+        },
+        {
+          "document_id": "medlineplus:199",
+          "score": 0.7419959306716919
+        },
+        {
+          "document_id": "medlineplus:4212",
+          "score": 0.7344061136245728
+        },
+        {
+          "document_id": "medlineplus:3528",
+          "score": 0.7311075925827026
+        },
+        {
+          "document_id": "medlineplus:4316",
+          "score": 0.7288029193878174
+        },
+        {
+          "document_id": "medlineplus:533",
+          "score": 0.7244665622711182
+        },
+        {
+          "document_id": "medlineplus:4931",
+          "score": 0.7119022011756897
+        },
+        {
+          "document_id": "medlineplus:4964",
+          "score": 0.7073837518692017
+        },
+        {
+          "document_id": "medlineplus:1597",
+          "score": 0.7066901922225952
+        },
+        {
+          "document_id": "medlineplus:6601",
+          "score": 0.703567624092102
+        },
+        {
+          "document_id": "medlineplus:6809",
+          "score": 0.7006162405014038
+        }
+      ]
+    },
+    {
+      "query_id": "title_b844c7c96c465dafd65e18eed27425356cdeb15299cfaa8866fa4c0a52fb61ed",
+      "judgments": {
+        "medlineplus:6105": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:6105",
+          "score": 0.786886990070343
+        },
+        {
+          "document_id": "medlineplus:1519",
+          "score": 0.7290182113647461
+        },
+        {
+          "document_id": "medlineplus:305",
+          "score": 0.6779807806015015
+        },
+        {
+          "document_id": "medlineplus:6234",
+          "score": 0.6698229312896729
+        },
+        {
+          "document_id": "medlineplus:1127",
+          "score": 0.6648390293121338
+        },
+        {
+          "document_id": "medlineplus:6385",
+          "score": 0.6588064432144165
+        },
+        {
+          "document_id": "medlineplus:4",
+          "score": 0.6581573486328125
+        },
+        {
+          "document_id": "medlineplus:5682",
+          "score": 0.6574389934539795
+        },
+        {
+          "document_id": "medlineplus:6",
+          "score": 0.6538995504379272
+        },
+        {
+          "document_id": "medlineplus:5610",
+          "score": 0.6537767648696899
+        },
+        {
+          "document_id": "medlineplus:5893",
+          "score": 0.652118980884552
+        },
+        {
+          "document_id": "medlineplus:6057",
+          "score": 0.65157151222229
+        },
+        {
+          "document_id": "medlineplus:1408",
+          "score": 0.6473121643066406
+        },
+        {
+          "document_id": "medlineplus:3091",
+          "score": 0.6467201113700867
+        },
+        {
+          "document_id": "medlineplus:1548",
+          "score": 0.6440969109535217
+        },
+        {
+          "document_id": "medlineplus:90",
+          "score": 0.642776608467102
+        },
+        {
+          "document_id": "medlineplus:1549",
+          "score": 0.6386103630065918
+        },
+        {
+          "document_id": "medlineplus:4077",
+          "score": 0.6356914043426514
+        }
+      ]
+    },
+    {
+      "query_id": "title_b14a9088b516ee1aef384c45ff5b2289469d076249593b2cb37ce5f2ce026819",
+      "judgments": {
+        "medlineplus:1256": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:1256",
+          "score": 0.8022776246070862
+        },
+        {
+          "document_id": "medlineplus:24",
+          "score": 0.7278667688369751
+        },
+        {
+          "document_id": "medlineplus:3750",
+          "score": 0.7023186087608337
+        },
+        {
+          "document_id": "medlineplus:1241",
+          "score": 0.7021133899688721
+        },
+        {
+          "document_id": "medlineplus:6257",
+          "score": 0.7001349925994873
+        },
+        {
+          "document_id": "medlineplus:6967",
+          "score": 0.6970468163490295
+        },
+        {
+          "document_id": "medlineplus:1439",
+          "score": 0.6892385482788086
+        },
+        {
+          "document_id": "medlineplus:6244",
+          "score": 0.6851040720939636
+        },
+        {
+          "document_id": "medlineplus:254",
+          "score": 0.6759562492370605
+        },
+        {
+          "document_id": "medlineplus:897",
+          "score": 0.6728525161743164
+        },
+        {
+          "document_id": "medlineplus:3157",
+          "score": 0.661418616771698
+        },
+        {
+          "document_id": "medlineplus:898",
+          "score": 0.6601835489273071
+        },
+        {
+          "document_id": "medlineplus:3670",
+          "score": 0.6582114696502686
+        },
+        {
+          "document_id": "medlineplus:1434",
+          "score": 0.6582097411155701
+        },
+        {
+          "document_id": "medlineplus:1213",
+          "score": 0.6560031771659851
+        },
+        {
+          "document_id": "medlineplus:1010",
+          "score": 0.6544157266616821
+        }
+      ]
+    },
+    {
+      "query_id": "title_6dae334a19eebae94ed06641f8bae7bc21e927bb246a5e1f39c4dd8ba522e577",
+      "judgments": {
+        "medlineplus:163": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:163",
+          "score": 0.8003509640693665
+        },
+        {
+          "document_id": "medlineplus:164",
+          "score": 0.7121269702911377
+        },
+        {
+          "document_id": "medlineplus:494",
+          "score": 0.6909722089767456
+        },
+        {
+          "document_id": "medlineplus:3075",
+          "score": 0.689612865447998
+        },
+        {
+          "document_id": "medlineplus:301",
+          "score": 0.6891931295394897
+        },
+        {
+          "document_id": "medlineplus:25",
+          "score": 0.6885498762130737
+        },
+        {
+          "document_id": "medlineplus:112",
+          "score": 0.6861016750335693
+        },
+        {
+          "document_id": "medlineplus:111",
+          "score": 0.6790617108345032
+        },
+        {
+          "document_id": "medlineplus:6429",
+          "score": 0.6774455904960632
+        },
+        {
+          "document_id": "medlineplus:6208",
+          "score": 0.6753003001213074
+        },
+        {
+          "document_id": "medlineplus:6206",
+          "score": 0.6697574853897095
+        },
+        {
+          "document_id": "medlineplus:4355",
+          "score": 0.6697174310684204
+        },
+        {
+          "document_id": "medlineplus:6196",
+          "score": 0.6691603660583496
+        },
+        {
+          "document_id": "medlineplus:4645",
+          "score": 0.6685214638710022
+        },
+        {
+          "document_id": "medlineplus:1701",
+          "score": 0.6642196178436279
+        },
+        {
+          "document_id": "medlineplus:434",
+          "score": 0.6633539199829102
+        }
+      ]
+    },
+    {
+      "query_id": "title_4622085eeaea14a4c9a074b2229b2e5d32131013fa9b7442659c568f4c100b23",
+      "judgments": {
+        "medlineplus:6387": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:6387",
+          "score": 0.7744656801223755
+        },
+        {
+          "document_id": "medlineplus:6391",
+          "score": 0.7318408489227295
+        },
+        {
+          "document_id": "medlineplus:1703",
+          "score": 0.7290856838226318
+        },
+        {
+          "document_id": "medlineplus:6385",
+          "score": 0.7253329753875732
+        },
+        {
+          "document_id": "medlineplus:6389",
+          "score": 0.7169910073280334
+        },
+        {
+          "document_id": "medlineplus:6465",
+          "score": 0.705741286277771
+        },
+        {
+          "document_id": "medlineplus:1523",
+          "score": 0.6942160129547119
+        },
+        {
+          "document_id": "medlineplus:2737",
+          "score": 0.6732246279716492
+        },
+        {
+          "document_id": "medlineplus:3528",
+          "score": 0.6722946763038635
+        },
+        {
+          "document_id": "medlineplus:6809",
+          "score": 0.6718595027923584
+        },
+        {
+          "document_id": "medlineplus:85",
+          "score": 0.6678189039230347
+        },
+        {
+          "document_id": "medlineplus:4070",
+          "score": 0.6672633290290833
+        },
+        {
+          "document_id": "medlineplus:246",
+          "score": 0.664775013923645
+        },
+        {
+          "document_id": "medlineplus:6155",
+          "score": 0.6613024473190308
+        },
+        {
+          "document_id": "medlineplus:237",
+          "score": 0.6578173637390137
+        },
+        {
+          "document_id": "medlineplus:1558",
+          "score": 0.6538811922073364
+        }
+      ]
+    },
+    {
+      "query_id": "title_cc31bd610b1cc01f0cee58fbb526776500ce3c6ca7577db7780600997a842a10",
+      "judgments": {
+        "medlineplus:481": 1
+      },
+      "documents": [
+        {
+          "document_id": "medlineplus:481",
+          "score": 0.8589613437652588
+        },
+        {
+          "document_id": "medlineplus:182",
+          "score": 0.6357340812683105
+        },
+        {
+          "document_id": "medlineplus:495",
+          "score": 0.6327552795410156
+        },
+        {
+          "document_id": "medlineplus:321",
+          "score": 0.6215646862983704
+        },
+        {
+          "document_id": "medlineplus:169",
+          "score": 0.6107066869735718
+        },
+        {
+          "document_id": "medlineplus:3075",
+          "score": 0.6098276376724243
+        },
+        {
+          "document_id": "medlineplus:4355",
+          "score": 0.6079905033111572
+        },
+        {
+          "document_id": "medlineplus:331",
+          "score": 0.5997178554534912
+        },
+        {
+          "document_id": "medlineplus:5534",
+          "score": 0.5991971492767334
+        },
+        {
+          "document_id": "medlineplus:1609",
+          "score": 0.5978958010673523
+        },
+        {
+          "document_id": "medlineplus:25",
+          "score": 0.5977659225463867
+        },
+        {
+          "document_id": "medlineplus:3980",
+          "score": 0.5953496694564819
+        },
+        {
+          "document_id": "medlineplus:3791",
+          "score": 0.5940042734146118
+        },
+        {
+          "document_id": "medlineplus:4287",
+          "score": 0.5940021276473999
+        },
+        {
+          "document_id": "medlineplus:1437",
+          "score": 0.593009352684021
+        },
+        {
+          "document_id": "medlineplus:332",
+          "score": 0.5927965641021729
+        },
+        {
+          "document_id": "medlineplus:449",
+          "score": 0.592756986618042
+        },
+        {
+          "document_id": "medlineplus:1",
+          "score": 0.592449963092804
+        }
+      ]
+    }
+  ]
+}
