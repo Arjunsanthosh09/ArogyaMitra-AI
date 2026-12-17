@@ -1,0 +1,97 @@
+{
+  "project": "ArogyaMitra AI",
+  "phase": "18.6",
+  "status": "research_retrieval_smoke_passed",
+  "timestamp_utc": "2026-12-17T14:19:24.657958+00:00",
+  "index_build_id": "20261217T054650Z_62d791d3aa",
+  "index_manifest_sha256": "6963f21078cc00e7113b139ee8d87c5c7831b048788aaca086523559f52cfd23",
+  "retrieval_policy_sha256": "fa31a7e0ba417d402b03f1aeb7c800fdbebe8c9442e8eb8dfe1d2d86e1b0d447",
+  "backend": "faiss",
+  "indexed_chunks": 2688,
+  "condition_count": 49,
+  "mode_coverage": {
+    "specific-candidates": 14,
+    "context-candidates": 31,
+    "reviewed-specific": 0,
+    "reviewed-context": 0
+  },
+  "executed_cases": 7,
+  "passed_cases": 7,
+  "checks": [
+    {
+      "mode": "general",
+      "condition": null,
+      "scoped_chunks": 2688,
+      "status": "results_found_research_only",
+      "reason": null,
+      "returned": 5,
+      "best_returned_cosine": 0.8306654691696167,
+      "passed": true
+    },
+    {
+      "mode": "specific-candidates",
+      "condition": "Anaphylaxis",
+      "scoped_chunks": 1,
+      "status": "results_found_research_only",
+      "reason": null,
+      "returned": 1,
+      "best_returned_cosine": 0.8485419750213623,
+      "passed": true
+    },
+    {
+      "mode": "specific-candidates",
+      "condition": "Acute COPD exacerbation / infection",
+      "scoped_chunks": 0,
+      "status": "insufficient_information",
+      "reason": "no_pending_candidate_mapping",
+      "returned": 0,
+      "best_returned_cosine": null,
+      "passed": true
+    },
+    {
+      "mode": "context-candidates",
+      "condition": "Acute COPD exacerbation / infection",
+      "scoped_chunks": 8,
+      "status": "results_found_research_only",
+      "reason": null,
+      "returned": 2,
+      "best_returned_cosine": 0.7032890319824219,
+      "passed": true
+    },
+    {
+      "mode": "context-candidates",
+      "condition": "Anaphylaxis",
+      "scoped_chunks": 0,
+      "status": "insufficient_information",
+      "reason": "no_pending_candidate_mapping",
+      "returned": 0,
+      "best_returned_cosine": null,
+      "passed": true
+    },
+    {
+      "mode": "reviewed-specific",
+      "condition": "Acute COPD exacerbation / infection",
+      "scoped_chunks": 0,
+      "status": "insufficient_information",
+      "reason": "no_accepted_research_mapping",
+      "returned": 0,
+      "best_returned_cosine": null,
+      "passed": true
+    },
+    {
+      "mode": "reviewed-context",
+      "condition": "Acute COPD exacerbation / infection",
+      "scoped_chunks": 0,
+      "status": "insufficient_information",
+      "reason": "no_accepted_research_mapping",
+      "returned": 0,
+      "best_returned_cosine": null,
+      "passed": true
+    }
+  ],
+  "clinical_accuracy_measured": false,
+  "relevance_benchmark_performed": false,
+  "approved_for_patient_use": false,
+  "research_only": true,
+  "limitation": "Behavioral smoke checks on public academic labels. No clinical or semantic relevance benchmark."
+}
