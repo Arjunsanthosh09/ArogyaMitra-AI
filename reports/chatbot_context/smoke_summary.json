@@ -1,0 +1,50 @@
+{
+  "project": "ArogyaMitra AI",
+  "status": "technical_smoke_passed",
+  "phase": "19.3.2",
+  "context_version": "19.3.2-v1",
+  "query_policy_version": "19.3.1-v1",
+  "condition_count": 49,
+  "supported_intents": [
+    "overview",
+    "symptoms",
+    "causes",
+    "prevention",
+    "care"
+  ],
+  "followup_forms": 79,
+  "ttl_seconds": 900,
+  "max_consecutive_followups": 8,
+  "identity": {
+    "runtime_manifest_sha256": "195f8598567343e48fad35d3a8b5a3f69bf154ac8c53446743b9a0567a59a4b0",
+    "terminology_sha256": "63afbc20f93021fe5551bfef8260e4ad5ba83f1e2627bab05b39980bdfd2682a",
+    "query_rules_sha256": "1b1fc44d654153c4db8d186a431ebae0ef270157ecf407be09fcd3b5a30d037f"
+  },
+  "research_only": true,
+  "clinical_use_permitted": false,
+  "raw_query_storage": false,
+  "canonical_topic_followup_checks": 98,
+  "fixed_conversation_turn_checks": 32,
+  "total_turn_checks_passed": 130,
+  "resolution_counts": {
+    "explicit_topic": 57,
+    "followup_resolved": 61,
+    "context_preserved": 1,
+    "topic_switched": 1,
+    "cleared_unresolved_topic": 1,
+    "no_active_context": 3,
+    "cleared_safety_or_invalid": 3,
+    "context_reset": 1,
+    "context_expired": 1,
+    "followup_limit_reached": 1
+  },
+  "offline_catalog_metadata_verified": true,
+  "cross_conversation_context_blocked": true,
+  "clinical_validation_performed": false,
+  "diagnostic_accuracy_measured": false,
+  "raw_queries_saved": false,
+  "database_history_written": false,
+  "retrieval_performed": false,
+  "model_invoked": false,
+  "network_required": false
+}
