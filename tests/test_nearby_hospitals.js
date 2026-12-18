@@ -1,0 +1,16 @@
+"use strict";
+const test=require("node:test");
+const assert=require("node:assert/strict");
+const {haversine,rankFacilities,validPosition,demoOrigin,demoFacilities}=require("../app/static/js/nearby_hospitals.js");
+test("same point distance zero",()=>assert.equal(haversine(9.5,76.5,9.5,76.5),0));
+test("one latitude degree approximately 111.195 km",()=>assert.ok(Math.abs(haversine(0,0,1,0)-111.195)<0.01));
+test("antipodes finite",()=>assert.ok(Math.abs(haversine(0,0,0,180)-20015.114)<0.01));
+test("date line crossing uses short distance",()=>assert.ok(haversine(0,179.9,0,-179.9)<23));
+test("invalid coordinates fail",()=>{for(const v of [NaN,Infinity,91,"9",null]) assert.equal(validPosition(v,76),false);assert.throws(()=>haversine(91,76,9,76));});
+test("demo radius sorting",()=>{const r=rankFacilities(demoOrigin,demoFacilities,{radius:25});assert.equal(r.length,3);assert.deepEqual(r.map(x=>x.row.key),["demo-a","demo-b","demo-c"]);});
+test("small radius",()=>assert.equal(rankFacilities(demoOrigin,demoFacilities,{radius:5}).length,2));
+test("ownership filters",()=>assert.equal(rankFacilities(demoOrigin,demoFacilities,{radius:25,ownership:"private"}).length,1));
+test("district and type filters",()=>assert.equal(rankFacilities(demoOrigin,demoFacilities,{radius:25,district:"Kottayam",type:"general_hospital"}).length,1));
+test("invalid radius fails",()=>assert.throws(()=>rankFacilities(demoOrigin,demoFacilities,{radius:10000})));
+test("tie order stable and source unchanged",()=>{const rows=[{key:"b",lat:9,lon:76},{key:"a",lat:9,lon:76}];assert.deepEqual(rankFacilities({lat:9,lon:76},rows,{radius:5}).map(x=>x.row.key),["a","b"]);assert.equal(rows[0].key,"b");});
+test("invalid facility coordinate excluded",()=>assert.equal(rankFacilities(demoOrigin,[{key:"x",lat:null,lon:76}],{radius:25}).length,0));

@@ -1,0 +1,85 @@
+{% extends "patient/base.html" %}
+{% block title %}Nearby Healthcare | ArogyaMitra AI{% endblock %}
+{% block page_title %}Nearby Healthcare{% endblock %}
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/hospital_directory.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/nearby_hospitals.css') }}">
+{% endblock %}
+{% block content %}
+<div class="hd nearby" id="nearby-app">
+    <header class="hd-header">
+        <div><h1>Find healthcare by distance</h1>
+            <p>Explore facilities with reviewed location records.</p></div>
+        <a class="hd-back" href="{{ url_for('hospital_directory.index') }}">Browse all facilities</a>
+    </header>
+    <aside class="hd-emergency" aria-label="Emergency information">
+        <div><strong>Need immediate emergency help?</strong>
+            <p>Do not wait for distance results. Call emergency services.</p></div>
+        <a href="tel:112" class="hd-emergency-button">Call 112 (India)</a>
+    </aside>
+    {% if directory_error %}
+    <section class="hd-empty" role="alert"><h2>Directory temporarily unavailable</h2>
+        <p>Try again later or contact a healthcare provider directly.</p></section>
+    {% else %}
+    <section class="nearby-stats" aria-label="Directory coverage">
+        <div><span>Directory listings</span><strong>{{ payload.directory_count }}</strong></div>
+        <div><span>Reviewed locations eligible</span><strong>{{ payload.reviewed_count }}</strong></div>
+        <div><span>Location unavailable or not reviewed</span><strong>{{ payload.unavailable_count }}</strong></div>
+    </section>
+    {% endif %}
+    <section class="hd-search nearby-panel">
+        <div class="nearby-title">
+            <div><h2>Choose a search origin</h2>
+                <p>Your device position stays in this browser. It is not submitted to Flask, saved in MySQL, or used by the chatbot.</p></div>
+        </div>
+        <div class="nearby-controls">
+            <button class="hd-primary" id="nearby-location" type="button" {% if directory_error or not payload.reviewed_count %}disabled{% endif %}>
+                <i data-lucide="locate-fixed" aria-hidden="true"></i> Use my location
+            </button>
+            <button class="nearby-secondary" id="nearby-clear" type="button" disabled>Clear location</button>
+            <button class="nearby-secondary" id="nearby-demo" type="button">Try fictional demo</button>
+        </div>
+        {% if not payload.reviewed_count and not directory_error %}
+        <p class="nearby-warning">No location records have passed manual review yet. Browse the directory by district, or try the fictional distance demonstration. Your device location is not needed for the demo.</p>
+        {% endif %}
+        <p class="nearby-status" id="nearby-status" role="status" aria-live="polite">No location requested.</p>
+        <div class="nearby-filter">
+            <div class="hd-field"><label for="nearby-radius">Search radius</label>
+                <select id="nearby-radius"><option value="5">5 km</option><option value="10">10 km</option>
+                    <option value="25" selected>25 km</option><option value="50">50 km</option><option value="100">100 km</option></select>
+            </div>
+            <div class="hd-field"><label for="nearby-district">District</label>
+                <select id="nearby-district"><option value="">All districts</option>
+                    {% for district in districts %}<option value="{{ district }}">{{ district }}</option>{% endfor %}</select>
+            </div>
+            <div class="hd-field"><label for="nearby-type">Facility type</label>
+                <select id="nearby-type"><option value="">All types</option>
+                    {% for value,label in types.items() %}<option value="{{ value }}">{{ label }}</option>{% endfor %}</select>
+            </div>
+            <div class="hd-field"><label for="nearby-ownership">Ownership</label>
+                <select id="nearby-ownership"><option value="">All ownership types</option>
+                    {% for value,label in ownerships.items() %}<option value="{{ value }}">{{ label }}</option>{% endfor %}</select>
+            </div>
+        </div>
+        <noscript><p class="nearby-warning">JavaScript is required for private device-location distance calculations. The regular directory remains available.</p></noscript>
+    </section>
+    <aside class="hd-notice">
+        <div><strong>How to interpret distances</strong>
+            <p>Distances are approximate straight-line measurements, not driving distances or journey times. Reviewed locations do not establish service availability, medical suitability or emergency capability. Check with the facility directly.</p></div>
+    </aside>
+    <section aria-label="Distance results">
+        <div class="hd-results-heading">
+            <div><h2 id="nearby-result-title">Distance results</h2>
+            <p id="nearby-result-detail">Choose your location or the fictional demo.</p></div>
+        </div>
+        <div id="nearby-results" class="hd-grid nearby-results"></div>
+        <button id="nearby-more" type="button" class="nearby-secondary" hidden>Show more results</button>
+    </section>
+    <!-- The only embedded data are public, separately reviewed facility locations.
+         The user's location never enters the page URL or a form submission. -->
+    <script type="application/json" id="nearby-data">{{ payload.facilities | tojson }}</script>
+</div>
+{% endblock %}
+{% block extra_js %}
+<script src="{{ url_for('static', filename='js/nearby_hospitals.js') }}" defer></script>
+{% endblock %}

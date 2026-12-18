@@ -7,6 +7,7 @@ from flask_login import login_required
 
 from ..utils.decorators import role_required
 from ..models.hospital_directory import DirectoryStorageError, HospitalDirectoryStore
+from ..models.hospital_coordinate import HospitalCoordinateStore
 from ..services.hospital_directory_service import (
     DISTRICTS, TYPES, OWNERSHIPS, DirectoryValidationError, search_criteria, source_url,
 )
@@ -72,3 +73,22 @@ def index():
     return render_template("emergency/hospital_directory.html",
         districts=DISTRICTS, types=TYPES, ownerships=OWNERSHIPS,
         filters=filters, result=result, error=None)
+
+
+@hospital_directory_bp.get("/nearby")
+@login_required
+@role_required("patient")
+def nearby():
+    # A read-only HTML page. No location input, tracking, session storage or
+    # REST endpoint. The browser calculates distances privately after consent.
+    try:
+        payload=HospitalCoordinateStore(current_app.extensions[EXTENSION_KEY]).reviewed_payload()
+    except DirectoryStorageError:
+        current_app.logger.warning("Could not load reviewed hospital coordinate directory.")
+        return render_template("emergency/nearby_hospitals.html",
+            payload={"facilities":[],"directory_count":0,"reviewed_count":0,"unavailable_count":0},
+            types=TYPES,ownerships=OWNERSHIPS,districts=DISTRICTS,directory_error=True),503
+    response=current_app.make_response(render_template("emergency/nearby_hospitals.html",
+        payload=payload,types=TYPES,ownerships=OWNERSHIPS,districts=DISTRICTS,directory_error=False))
+    response.headers["Permissions-Policy"]="geolocation=(self)"
+    return response

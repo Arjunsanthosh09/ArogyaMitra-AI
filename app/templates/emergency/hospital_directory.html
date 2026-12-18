@@ -12,7 +12,10 @@
             <h1>Find a healthcare facility</h1>
             <p>Search Kerala healthcare facilities by name, district, PIN code or ownership.</p>
         </div>
-        <a class="hd-back" href="{{ url_for('patient.dashboard') }}">Back to dashboard</a>
+        <div class="hd-actions">
+            <a class="hd-primary" href="{{ url_for('hospital_directory.nearby') }}"><i data-lucide="locate-fixed" aria-hidden="true"></i> Find by distance</a>
+            <a class="hd-back" href="{{ url_for('patient.dashboard') }}">Back to dashboard</a>
+        </div>
     </header>
 
     <aside class="hd-emergency" aria-label="Emergency information">

@@ -1,0 +1,22 @@
+/* Phase 20.2 additions, scoped to the hospital finder. */
+.nearby-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.nearby-stats>div{padding:16px;border:1px solid var(--hd-border);border-radius:12px;background:#fff;display:grid;gap:8px}
+.nearby-stats span{font-size:.84rem;color:var(--hd-muted)}
+.nearby-stats strong{font-size:1.8rem;color:var(--hd-teal);font-variant-numeric:tabular-nums}
+.nearby-panel{display:grid;gap:16px}
+.nearby-title p{font-size:.88rem;color:var(--hd-muted);margin-top:6px}
+.nearby-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.nearby-secondary{min-height:44px;padding:10px 15px;background:white;border:1px solid #b8d9d3;border-radius:9px;font:inherit;font-weight:650;color:var(--hd-teal);cursor:pointer}
+.nearby button:disabled{opacity:.55;cursor:not-allowed}
+.nearby [hidden]{display:none!important}
+.nearby-warning{border:1px solid #efdbab;background:#fff8e7;border-radius:9px;padding:12px;color:#805715;font-size:.87rem}
+.nearby-status{min-height:1.4em;color:var(--hd-muted);font-size:.86rem}
+.nearby-filter{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.nearby-results{margin-top:16px}
+.nearby-distance{font-size:1.2rem;font-weight:750;color:var(--hd-teal);font-variant-numeric:tabular-nums}
+.nearby-distance small{font-size:.75rem;font-weight:400;display:block;color:var(--hd-muted)}
+.nearby-demo-card{border:1px dashed #cb9d52;background:#fffaf0}
+.nearby-demo-card .nearby-distance{color:#885f24}
+#nearby-more{margin-top:14px}
+@media(max-width:900px){.nearby-filter{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){.nearby-stats{grid-template-columns:1fr}.nearby-filter{grid-template-columns:1fr}.nearby-controls>*{width:100%}}
