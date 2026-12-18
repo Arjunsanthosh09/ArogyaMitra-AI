@@ -33,6 +33,9 @@ from app.services.prediction_service import (
 from app.services.triage_service import (
     init_triage_service
 )
+from app.routes.research_chatbot import (
+    init_research_chatbot
+)
 
 from app.services.symptom_extractor import (
     init_symptom_extractor
@@ -162,23 +165,24 @@ def create_app():
     def secure_response(response):
 
         if current_user.is_authenticated:
-
-            response.headers["Cache-Control"] = (
-                "no-store, private"
+            response.headers.setdefault(
+                "Cache-Control", "no-store, private"
             )
 
-        response.headers["X-Content-Type-Options"] = (
-            "nosniff"
+        response.headers.setdefault(
+            "X-Content-Type-Options", "nosniff"
         )
 
-        response.headers["X-Frame-Options"] = "DENY"
+        response.headers.setdefault(
+            "X-Frame-Options", "DENY"
+        )
 
-        response.headers["Referrer-Policy"] = (
+        response.headers.setdefault(
+            "Referrer-Policy",
             "strict-origin-when-cross-origin"
         )
 
         return response
-
     # ==========================================
     # DATABASE CONNECTION TEST
     # ==========================================
@@ -225,8 +229,8 @@ def create_app():
     # 7. Unified AI assessment
     init_unified_assessment(app)
 
-    # ==========================================
-    # RETURN APPLICATION
-    # ==========================================
+    app.config["RESEARCH_CHATBOT_ENABLED"] = True
+
+    init_research_chatbot(app)
 
     return app

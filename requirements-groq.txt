@@ -1,0 +1,2 @@
+# Install in your existing env1. No FAISS, torch or transformers needed.
+groq>=0.25,<2

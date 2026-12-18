@@ -76,7 +76,21 @@
                 Dashboard
 
             </a>
+            {% if config.get('RESEARCH_CHATBOT_ENABLED') %}
 
+<a href="{{ url_for('research_chatbot.index') }}"
+   class="sidebar-link
+   {% if request.blueprint == 'research_chatbot' %}
+       active
+   {% endif %}">
+
+    <i data-lucide="message-circle"></i>
+
+    Medical AI Chatbot
+
+</a>
+
+{% endif %}
 
             <!-- Health History -->
 
@@ -141,9 +155,6 @@
             </div>
 
             {% set menu_items = [
-
-
-                ("message-circle", "Medical AI Chatbot"),
 
                 ("users", "Family Healthcare"),
 

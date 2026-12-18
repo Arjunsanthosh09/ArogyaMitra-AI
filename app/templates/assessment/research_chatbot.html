@@ -1,0 +1,188 @@
+{% extends "patient/base.html" %}
+{% block title %}Medical AI Chatbot | ArogyaMitra AI{% endblock %}
+{% block page_title %}Medical AI Chatbot{% endblock %}
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/research_chatbot.css') }}">
+{% endblock %}
+{% block content %}
+<div class="rc">
+    <div class="rc-header">
+        <div>
+            <h1>Medical knowledge chat</h1>
+            <p>Explore medical topics with offline education or optional Groq-generated answers.</p>
+        </div>
+        {% if page == 'conversation' %}
+        <a class="rc-button rc-outline" href="{{ url_for('research_chatbot.index') }}">
+            <i data-lucide="arrow-left" aria-hidden="true"></i> Conversations
+        </a>
+        {% endif %}
+    </div>
+    <aside class="rc-notice" role="note">
+        <i data-lucide="shield-alert" aria-hidden="true"></i>
+        <div><strong>Simulated academic use only.</strong>
+            Do not enter names, actual symptoms, medical records or personal information.
+            This chatbot provides general educational information, not diagnosis, treatment,
+            medical clearance or emergency triage. If a real emergency may be occurring,
+            seek emergency help now; do not wait for the chatbot.
+        </div>
+    </aside>
+
+    {% if page == 'error' %}
+        <section class="rc-panel" role="alert">
+            <h2>Conversation unavailable</h2>
+            <p>{{ error }}</p>
+            <a class="rc-button" href="{{ url_for('research_chatbot.index') }}">Return to conversations</a>
+        </section>
+    {% elif page == 'home' %}
+        <div class="rc-layout">
+            <section class="rc-panel">
+                <div class="rc-panel-title"><i data-lucide="message-square-plus" aria-hidden="true"></i><h2>Start a conversation</h2></div>
+                <p>Ask English educational questions. With Groq enabled, topics can extend beyond the 49 prediction conditions.</p>
+                <ul class="rc-examples">
+                    <li>What is an ACL injury?</li>
+                    <li>What is anemia?</li>
+                    <li>Prevention of pneumonia</li>
+                    <li>What are its causes?</li>
+                </ul>
+                <form method="post" action="{{ url_for('research_chatbot.create') }}" class="rc-form">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                    <label class="rc-consent"><input type="checkbox" name="simulated_consent" value="yes" required>
+                        <span>I confirm that this is for simulated educational use. Offline summaries are saved to my account. If I choose Groq on a later turn, the generated answer is also saved; it may reflect my question. There is no separate raw-message field.</span>
+                    </label>
+                    <button class="rc-button" type="submit"><i data-lucide="plus" aria-hidden="true"></i> New conversation</button>
+                </form>
+            </section>
+            <section class="rc-panel">
+                <h2>Your conversations</h2>
+                {% for row in history %}
+                <a class="rc-history-link" href="{{ url_for('research_chatbot.conversation', cid=row.conversation_id) }}">
+                    <span class="rc-history-icon"><i data-lucide="messages-square" aria-hidden="true"></i></span>
+                    <span><strong>Conversation {{ row.conversation_id[:8]|upper }}</strong>
+                        <small>{{ row.version }} / {{ max_turns }} turns · {{ row.updated_at }}</small></span>
+                    <i data-lucide="chevron-right" aria-hidden="true"></i>
+                </a>
+                {% else %}
+                <p class="rc-muted">No conversations on this page.</p>
+                {% endfor %}
+                <div class="rc-pagination">
+                    {% if page_number > 1 %}<a href="{{ url_for('research_chatbot.index', page=page_number-1) }}">Previous</a>{% endif %}
+                    <span>Page {{ page_number }}</span>
+                    {% if has_next %}<a href="{{ url_for('research_chatbot.index', page=page_number+1) }}">Next</a>{% endif %}
+                </div>
+            </section>
+        </div>
+    {% else %}
+        <section class="rc-panel rc-chat">
+            <header class="rc-chat-header">
+                <div><h2>Conversation {{ record.conversation_id[:8]|upper }}</h2>
+                    <p class="rc-muted">{{ record.version }} / {{ max_turns }} turns used</p></div>
+                <span class="rc-pill">{% if cloud_available %}Offline + optional Groq{% else %}Offline education{% endif %}</span>
+            </header>
+            {% if not record.turns %}
+                <p class="rc-empty">Start with a named condition, for example “What is anemia?”</p>
+            {% endif %}
+            <div class="rc-thread" aria-label="Saved educational conversation">
+                {% for turn in record.turns %}
+                    {% set r = turn.response %}
+                    <article class="rc-turn">
+                        <div class="rc-request">
+                            {% if r.phase == '19.3.6' %}
+                                <small>Cloud educational request</small><span>Original question not stored separately</span>
+                            {% elif r.condition %}
+                                <small>Canonical educational request</small>
+                                <strong>{{ r.condition }}</strong>
+                                <span>{% for section in r.sections %}{{ section.title }}{% if not loop.last %} · {% endif %}{% endfor %}</span>
+                            {% else %}
+                                <small>Submitted request</small><span>Original message not saved</span>
+                            {% endif %}
+                        </div>
+                        <div class="rc-response">
+                            <div class="rc-response-label"><i data-lucide="book-open" aria-hidden="true"></i> ArogyaMitra education <small>{{ turn.created_at }}</small></div>
+                            {% if r.phase == '19.3.6' %}
+                                <span class="rc-label">Groq AI · Not clinically reviewed</span>
+                                <p style="white-space: pre-wrap; overflow-wrap: anywhere;">{{ r.answer }}</p>
+                                {% if r.sources %}
+                                    <h4>Retrieved background sources</h4>
+                                    <p class="rc-muted">These links were selected from local MedlinePlus material. They do not verify every generated claim.</p>
+                                    <ul class="rc-links">
+                                    {% for source in r.sources %}
+                                        <li><a href="{{ source.url }}" target="_blank" rel="noopener noreferrer">{{ source.title }}</a>
+                                        <small>MedlinePlus, National Library of Medicine</small></li>
+                                    {% endfor %}
+                                    </ul>
+                                {% else %}
+                                    <p class="rc-muted">Model-generated explanation without matched cited passages. Verify it with reliable medical sources.</p>
+                                {% endif %}
+                                <p class="rc-muted">{{ r.limitation }}</p>
+                            {% else %}
+                            <p>{{ r.message }}</p>
+                            {% for section in r.sections %}
+                                <section class="rc-answer">
+                                    <h3>{{ section.title }}</h3>
+                                    {% if section.status == 'curated_education' %}
+                                        <span class="rc-label">{% if section.education_scope == 'broader_background' %}Related-topic background{% else %}General educational summary{% endif %}</span>
+                                    {% elif section.status == 'reference_only' %}
+                                        <span class="rc-label rc-reference">Reference links only</span>
+                                    {% else %}
+                                        <span class="rc-label rc-missing">Insufficient information</span>
+                                    {% endif %}
+                                    <p class="rc-muted">{{ section.message }}</p>
+                                    {% for paragraph in section.paragraphs %}<p>{{ paragraph }}</p>{% endfor %}
+                                    {% if section.education_sources %}
+                                        <h4>Educational summary sources</h4>
+                                        <ul class="rc-links">{% for source in section.education_sources %}
+                                            <li><a href="{{ source.url }}" target="_blank" rel="noopener noreferrer">{{ source.title }}</a> <small>{{ source.publisher }}</small></li>
+                                        {% endfor %}</ul>
+                                    {% endif %}
+                                    {% for group in section.reference_groups %}
+                                        <details class="rc-sources"><summary>{{ group.label }} ({{ group.sources|length }})</summary>
+                                            <ul class="rc-links">{% for source in group.sources %}
+                                                <li><a href="{{ source.url }}" target="_blank" rel="noopener noreferrer">{{ source.title }}</a>
+                                                    <small>{{ source.attribution }}</small>
+                                                    {% if source.headings %}<small>{{ source.headings|join(" · ") }}</small>{% endif %}
+                                                </li>
+                                            {% endfor %}</ul>
+                                        </details>
+                                    {% endfor %}
+                                </section>
+                            {% endfor %}
+                            {% endif %}
+                        </div>
+                    </article>
+                {% endfor %}
+            </div>
+
+            {% if record.version < max_turns %}
+            <form class="rc-form rc-composer" method="post" action="{{ url_for('research_chatbot.send', cid=record.conversation_id) }}" autocomplete="off">
+                <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                <input type="hidden" name="version" value="{{ record.version }}">
+                <label for="chat-question">Educational question</label>
+                <textarea id="chat-question" name="question" required maxlength="500" rows="3" placeholder="e.g. What is an ACL injury?" spellcheck="true"></textarea>
+                <p class="rc-muted">Maximum 500 characters. Follow-up context expires after inactivity or an app restart; name the topic again if needed.</p>
+                <label class="rc-consent"><input type="checkbox" name="simulated_consent" value="yes" required>
+                    <span>I confirm this question is for simulated educational use only.</span></label>
+                {% if cloud_available %}
+                <label class="rc-consent"><input type="checkbox" name="cloud_consent" value="yes">
+                    <span>Use Groq AI for this question. I consent to sending the educational question, relevant prior educational topic (if needed), and public reference passages to Groq. The generated answer is saved to my account and may reflect my question. Do not enter personal information.</span></label>
+                {% else %}
+                <p class="rc-muted">Groq is not configured or unavailable. Offline educational responses remain available.</p>
+                {% endif %}
+                <button type="submit" class="rc-button"><i data-lucide="send" aria-hidden="true"></i> Send question</button>
+            </form>
+            {% else %}
+                <p>Conversation limit reached. <a href="{{ url_for('research_chatbot.index') }}">Start a new conversation.</a></p>
+            {% endif %}
+            <details class="rc-delete">
+                <summary>Delete conversation</summary>
+                <p>Permanently remove this saved conversation and its turns from the application database. This does not erase independent database backups or data already transmitted to the external provider.</p>
+                <form method="post" action="{{ url_for('research_chatbot.delete', cid=record.conversation_id) }}" class="rc-form">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                    <input type="hidden" name="version" value="{{ record.version }}">
+                    <label class="rc-consent"><input type="checkbox" name="confirm_delete" value="yes" required><span>Confirm permanent deletion.</span></label>
+                    <button class="rc-button rc-danger" type="submit">Delete conversation</button>
+                </form>
+            </details>
+        </section>
+    {% endif %}
+</div>
+{% endblock %}
