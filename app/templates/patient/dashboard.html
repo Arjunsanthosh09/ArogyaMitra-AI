@@ -158,6 +158,25 @@ Patient Dashboard
 
         </a>
 
+        <a href="{{ url_for('family_health.index') }}"
+   class="service-card">
+
+    <span class="service-icon">
+
+        <i data-lucide="users"></i>
+
+    </span>
+
+    <h3>Family Healthcare</h3>
+
+    <p>
+        Create and manage separate healthcare
+        profiles for your family members.
+    </p>
+
+    <small>Available</small>
+
+</a>
 
         <!-- Available: Digital Medical Card -->
 
@@ -205,10 +224,6 @@ Patient Dashboard
             ("message-circle",
              "Medical AI Chatbot",
              "Access healthcare information."),
-
-            ("users",
-             "Family Healthcare",
-             "Coordinate family healthcare."),
 
             ("scan-text",
              "Prescription Analysis",

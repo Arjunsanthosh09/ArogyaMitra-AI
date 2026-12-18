@@ -50,6 +50,9 @@ from app.services.adaptive_questioning import (
 from app.services.offline_medical_catalog import (
     init_offline_medical_catalog
 )
+from app.routes.family_profiles import (
+    init_family_health
+)
 
 from app.services.unified_assessment_service import (
     init_unified_assessment
@@ -238,5 +241,6 @@ def create_app():
     init_research_chatbot(app)
     # Hospital directory
     init_hospital_directory(app)
-    
+    # Family Healthcare
+    init_family_health(app)
     return app

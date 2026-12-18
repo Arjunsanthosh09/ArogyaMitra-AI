@@ -117,6 +117,17 @@
 
             </a>
 
+            <a href="{{ url_for('family_health.index') }}"
+   class="sidebar-link
+   {% if request.blueprint == 'family_health' %}
+       active
+   {% endif %}">
+
+    <i data-lucide="users"></i>
+
+    Family Healthcare
+
+</a>
             
             <!-- Emergency Contacts -->
 
@@ -166,8 +177,6 @@
             </div>
 
             {% set menu_items = [
-
-                ("users", "Family Healthcare"),
 
                 ("scan-text", "Prescriptions"),
 
