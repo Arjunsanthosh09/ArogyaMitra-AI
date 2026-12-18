@@ -54,6 +54,7 @@
     if (typeof document === "undefined") return;
     const app = document.getElementById("nearby-app");
     if (!app) return;
+    const academicDemo = app.dataset.academicDemo === "true";
     const el = id => document.getElementById(id);
     const locationButton = el("nearby-location");
     const clearButton = el("nearby-clear");
@@ -69,11 +70,12 @@
         payload = JSON.parse(el("nearby-data").textContent);
         if (!Array.isArray(payload)) throw new Error("Invalid payload");
         payload = payload.filter(row => row && typeof row.key === "string" &&
-            typeof row.name === "string" && validPosition(row.lat, row.lon));
+            typeof row.name === "string" && validPosition(row.lat, row.lon) &&
+            (academicDemo ? row.academic_demo === true : row.academic_demo !== true));
     } catch (_) {
         payload = [];
         locationButton.disabled = true;
-        status.textContent = "Reviewed facility data could not be loaded.";
+        status.textContent = "Facility coordinate data could not be loaded.";
     }
     let origin = null, mode = null, accuracy = null, visible = 12, generation = 0, waiting = false;
     const initialDisabled = locationButton.disabled || payload.length === 0;
@@ -106,9 +108,9 @@
         a.rel = "noopener noreferrer";
         container.append(a);
     }
-    function card(item, isDemo) {
+    function card(item, isDemo, isAcademic) {
         const row = item.row;
-        const article = node("article", "hd-card" + (isDemo ? " nearby-demo-card" : ""));
+        const article = node("article", "hd-card" + ((isDemo || isAcademic) ? " nearby-demo-card" : ""));
         article.append(node("span","hd-type",row.type_label + " · " + row.ownership_label),
                        node("h3","",row.name));
         const distance = node("p","nearby-distance",item.distance.toFixed(1) + " km");
@@ -116,6 +118,11 @@
         article.append(distance);
         if (isDemo) {
             article.append(node("p","nearby-warning","Invented facility for demonstration only. No directions or contacts."));
+            return article;
+        }
+        if (isAcademic) {
+            article.append(node("p", "hd-address", [row.locality, row.district + " district, Kerala"].filter(Boolean).join(" · ")),
+                node("p", "nearby-warning", "Auto-enabled for academic demo. Source location unverified. Do not use for travel, navigation or medical care."));
             return article;
         }
         article.append(node("p","hd-address", [row.address || "Full address not listed", row.locality,
@@ -149,6 +156,7 @@
         if (reset) visible = 12;
         if (!origin || !mode) return;
         const isDemo = mode === "demo";
+        const isAcademic = !isDemo && academicDemo;
         const filters = { radius:Number(controls[0].value), district:controls[1].value,
             type:controls[2].value, ownership:controls[3].value };
         if (!isDemo && accuracy > filters.radius*1000) {
@@ -162,8 +170,9 @@
         try { items = rankFacilities(origin, isDemo ? demoFacilities : payload, filters); }
         catch (_) { status.textContent="Invalid location or search filter."; resetOrigin(); return; }
         title.textContent = isDemo ? "Fictional demo results (" + items.length + ")" :
-            items.length + " reviewed-location facilities within " + filters.radius + " km";
+            items.length + (isAcademic ? " unverified demo listings within " : " reviewed-location facilities within ") + filters.radius + " km";
         detail.textContent = isDemo ? "Synthetic origin and facilities, not a real hospital search." :
+            isAcademic ? "Academic distance calculation only. Source locations are not verified." :
             "Sorted by approximate straight-line distance. Unreviewed and expired locations are excluded.";
         results.replaceChildren();
         if (!items.length) {
@@ -172,7 +181,7 @@
                          node("p","","Try a wider radius or fewer filters. This does not mean no facilities exist nearby."));
             results.append(empty);
         } else {
-            for (const item of items.slice(0,visible)) results.append(card(item,isDemo));
+            for (const item of items.slice(0,visible)) results.append(card(item,isDemo,isAcademic));
         }
         more.hidden = visible >= items.length;
     }

@@ -69,6 +69,34 @@ class ReviewTests(unittest.TestCase):
         payload=self.store.reviewed_payload(TODAY)
         self.assertEqual(payload,{"facilities":[],"directory_count":493,"reviewed_count":0,"unavailable_count":493})
         self.assertEqual(self.sql(f"SELECT COUNT(*) FROM {model.TABLE} WHERE source_latitude IS NOT NULL"),[(359,)])
+    def test_academic_payload_auto_enables_source_candidates(self):
+        payload = self.store.academic_payload()
+        self.assertTrue(payload["academic_demo"])
+        self.assertEqual(payload["directory_count"], 493)
+        self.assertEqual(payload["demo_enabled_count"], 358)
+        self.assertEqual(payload["unavailable_count"], 135)
+        self.assertEqual(len(payload["facilities"]), 358)
+        for item in payload["facilities"]:
+            self.assertTrue(item["academic_demo"])
+            self.assertNotIn("phone", item)
+            self.assertNotIn("review_source_url", item)
+        # Demonstration reads leave actual verified status untouched.
+        self.assertEqual(self.store.reviewed_payload(TODAY)["reviewed_count"], 0)
+        self.assertEqual(self.sql(f"SELECT COUNT(*) FROM {model.TABLE} WHERE latitude IS NOT NULL"), [(0,)])
+
+    def test_academic_payload_excludes_invalid_candidates(self):
+        before = self.store.academic_payload()
+        key = before["facilities"][0]["key"]
+        self.sql(f"UPDATE {model.TABLE} SET source_latitude='999' WHERE facility_key=?", (key,))
+        self.assertEqual(self.store.academic_payload()["demo_enabled_count"], 357)
+
+    def test_academic_payload_excludes_inactive(self):
+        key = self.store.academic_payload()["facilities"][0]["key"]
+        self.sql(f"UPDATE {model.TABLE} SET is_active=0 WHERE facility_key=?", (key,))
+        result = self.store.academic_payload()
+        self.assertEqual(result["directory_count"], 492)
+        self.assertEqual(result["demo_enabled_count"], 357)
+
     def test_export_and_pending_roundtrip(self):
         path=Path(self.temp.name)/"review.csv"
         self.assertEqual(svc.write_review_csv(path,self.store.export_rows()),493)

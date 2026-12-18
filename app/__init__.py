@@ -65,7 +65,9 @@ def create_app():
     app = Flask(__name__)
 
     app.config.from_object(Config)
-
+    app.config.from_object(Config)
+    # Hospital academic demonstration mode  
+    app.config["HOSPITAL_ACADEMIC_DEMO_MODE"] = True
     if not app.config["SECRET_KEY"]:
         raise RuntimeError(
             "SECRET_KEY is missing from the .env file"

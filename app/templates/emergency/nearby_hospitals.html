@@ -6,10 +6,10 @@
 <link rel="stylesheet" href="{{ url_for('static', filename='css/nearby_hospitals.css') }}">
 {% endblock %}
 {% block content %}
-<div class="hd nearby" id="nearby-app">
+<div class="hd nearby" id="nearby-app" data-academic-demo="{{ 'true' if academic_demo else 'false' }}">
     <header class="hd-header">
         <div><h1>Find healthcare by distance</h1>
-            <p>Explore facilities with reviewed location records.</p></div>
+            <p>{% if academic_demo %}College prototype · demonstrate distance sorting with unverified source coordinates.{% else %}Explore facilities with reviewed location records.{% endif %}</p></div>
         <a class="hd-back" href="{{ url_for('hospital_directory.index') }}">Browse all facilities</a>
     </header>
     <aside class="hd-emergency" aria-label="Emergency information">
@@ -17,14 +17,25 @@
             <p>Do not wait for distance results. Call emergency services.</p></div>
         <a href="tel:112" class="hd-emergency-button">Call 112 (India)</a>
     </aside>
+    {% if academic_demo %}
+    <aside class="hd-notice" role="note">
+        <div><strong>Academic demonstration mode — not for finding real medical care</strong>
+            <p>All usable source locations are automatically enabled for the classroom demo, without manual verification. Locations may be incorrect. No navigation or contact actions are provided by these demo results.</p>
+        </div>
+    </aside>
+    {% endif %}
     {% if directory_error %}
     <section class="hd-empty" role="alert"><h2>Directory temporarily unavailable</h2>
         <p>Try again later or contact a healthcare provider directly.</p></section>
     {% else %}
     <section class="nearby-stats" aria-label="Directory coverage">
         <div><span>Directory listings</span><strong>{{ payload.directory_count }}</strong></div>
+        {% if academic_demo %}
+        <div><span>Auto-enabled for demo (unverified)</span><strong>{{ payload.demo_enabled_count }}</strong></div>
+        {% else %}
         <div><span>Reviewed locations eligible</span><strong>{{ payload.reviewed_count }}</strong></div>
-        <div><span>Location unavailable or not reviewed</span><strong>{{ payload.unavailable_count }}</strong></div>
+        {% endif %}
+        <div><span>{{ "Unavailable or suspect coordinates" if academic_demo else "Location unavailable or not reviewed" }}</span><strong>{{ payload.unavailable_count }}</strong></div>
     </section>
     {% endif %}
     <section class="hd-search nearby-panel">
@@ -33,14 +44,14 @@
                 <p>Your device position stays in this browser. It is not submitted to Flask, saved in MySQL, or used by the chatbot.</p></div>
         </div>
         <div class="nearby-controls">
-            <button class="hd-primary" id="nearby-location" type="button" {% if directory_error or not payload.reviewed_count %}disabled{% endif %}>
+            <button class="hd-primary" id="nearby-location" type="button" {% if directory_error or not payload.facilities %}disabled{% endif %}>
                 <i data-lucide="locate-fixed" aria-hidden="true"></i> Use my location
             </button>
             <button class="nearby-secondary" id="nearby-clear" type="button" disabled>Clear location</button>
             <button class="nearby-secondary" id="nearby-demo" type="button">Try fictional demo</button>
         </div>
-        {% if not payload.reviewed_count and not directory_error %}
-        <p class="nearby-warning">No location records have passed manual review yet. Browse the directory by district, or try the fictional distance demonstration. Your device location is not needed for the demo.</p>
+        {% if not payload.facilities and not directory_error %}
+        <p class="nearby-warning">{{ "No usable source coordinates are available." if academic_demo else "No location records have passed manual review yet." }} Browse the directory by district, or try the fictional distance demonstration. Your device location is not needed for the demo.</p>
         {% endif %}
         <p class="nearby-status" id="nearby-status" role="status" aria-live="polite">No location requested.</p>
         <div class="nearby-filter">
@@ -65,7 +76,9 @@
     </section>
     <aside class="hd-notice">
         <div><strong>How to interpret distances</strong>
-            <p>Distances are approximate straight-line measurements, not driving distances or journey times. Reviewed locations do not establish service availability, medical suitability or emergency capability. Check with the facility directly.</p></div>
+            <p>Distances are approximate straight-line measurements, not driving distances or journey times.
+                {% if academic_demo %}Unverified source positions are used solely to demonstrate the algorithm; do not rely on them for travel or healthcare decisions.
+                {% else %}Reviewed locations do not establish service availability, medical suitability or emergency capability. Check with the facility directly.{% endif %}</p></div>
     </aside>
     <section aria-label="Distance results">
         <div class="hd-results-heading">
@@ -75,7 +88,7 @@
         <div id="nearby-results" class="hd-grid nearby-results"></div>
         <button id="nearby-more" type="button" class="nearby-secondary" hidden>Show more results</button>
     </section>
-    <!-- The only embedded data are public, separately reviewed facility locations.
+    <!-- Embedded data are public facility coordinates, with a separate academic demo mode.
          The user's location never enters the page URL or a form submission. -->
     <script type="application/json" id="nearby-data">{{ payload.facilities | tojson }}</script>
 </div>

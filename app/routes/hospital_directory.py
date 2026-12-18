@@ -81,14 +81,16 @@ def index():
 def nearby():
     # A read-only HTML page. No location input, tracking, session storage or
     # REST endpoint. The browser calculates distances privately after consent.
+    academic_demo = current_app.config.get("HOSPITAL_ACADEMIC_DEMO_MODE", False) is True
     try:
-        payload=HospitalCoordinateStore(current_app.extensions[EXTENSION_KEY]).reviewed_payload()
+        store = HospitalCoordinateStore(current_app.extensions[EXTENSION_KEY])
+        payload = store.academic_payload() if academic_demo else store.reviewed_payload()
     except DirectoryStorageError:
         current_app.logger.warning("Could not load reviewed hospital coordinate directory.")
         return render_template("emergency/nearby_hospitals.html",
-            payload={"facilities":[],"directory_count":0,"reviewed_count":0,"unavailable_count":0},
-            types=TYPES,ownerships=OWNERSHIPS,districts=DISTRICTS,directory_error=True),503
+            payload={"facilities":[],"directory_count":0,"reviewed_count":0,"unavailable_count":0,"demo_enabled_count":0},
+            types=TYPES,ownerships=OWNERSHIPS,districts=DISTRICTS,directory_error=True,academic_demo=academic_demo),503
     response=current_app.make_response(render_template("emergency/nearby_hospitals.html",
-        payload=payload,types=TYPES,ownerships=OWNERSHIPS,districts=DISTRICTS,directory_error=False))
+        payload=payload,types=TYPES,ownerships=OWNERSHIPS,districts=DISTRICTS,directory_error=False,academic_demo=academic_demo))
     response.headers["Permissions-Policy"]="geolocation=(self)"
     return response
