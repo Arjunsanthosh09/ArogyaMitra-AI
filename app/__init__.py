@@ -36,7 +36,9 @@ from app.services.triage_service import (
 from app.routes.research_chatbot import (
     init_research_chatbot
 )
-
+from app.routes.hospital_directory import (
+    init_hospital_directory
+)
 from app.services.symptom_extractor import (
     init_symptom_extractor
 )
@@ -232,5 +234,7 @@ def create_app():
     app.config["RESEARCH_CHATBOT_ENABLED"] = True
 
     init_research_chatbot(app)
-
+    # Hospital directory
+    init_hospital_directory(app)
+    
     return app

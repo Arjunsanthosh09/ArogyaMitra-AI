@@ -1,0 +1,71 @@
+"""Authenticated server-rendered hospital directory. No REST endpoints or location tracking."""
+from __future__ import annotations
+import re
+
+from flask import Blueprint, abort, current_app, render_template, request
+from flask_login import login_required
+
+from ..utils.decorators import role_required
+from ..models.hospital_directory import DirectoryStorageError, HospitalDirectoryStore
+from ..services.hospital_directory_service import (
+    DISTRICTS, TYPES, OWNERSHIPS, DirectoryValidationError, search_criteria, source_url,
+)
+
+hospital_directory_bp = Blueprint("hospital_directory", __name__, url_prefix="/patient/hospitals")
+EXTENSION_KEY = "arogya_hospital_directory"
+
+
+def init_hospital_directory(app, *, connection_factory=None):
+    if EXTENSION_KEY in app.extensions:
+        raise RuntimeError("Hospital directory already initialized")
+    store = HospitalDirectoryStore(connection_factory)
+    app.extensions[EXTENSION_KEY] = store
+    app.register_blueprint(hospital_directory_bp)
+    return store
+
+
+def one_arg(name, default=""):
+    values = request.args.getlist(name)
+    if len(values) > 1:
+        abort(400)
+    return values[0] if values else default
+
+
+@hospital_directory_bp.after_request
+def private_headers(response):
+    response.headers["Cache-Control"] = "no-store, private"
+    response.headers["Referrer-Policy"] = "no-referrer"
+    response.headers["X-Content-Type-Options"] = "nosniff"
+    return response
+
+
+@hospital_directory_bp.get("/")
+@login_required
+@role_required("patient")
+def index():
+    try:
+        filters = search_criteria(one_arg("q"), one_arg("district"),
+                                  one_arg("facility_type"), one_arg("page", "1"))
+    except DirectoryValidationError:
+        return render_template("emergency/hospital_directory.html",
+            districts=DISTRICTS, types=TYPES, ownerships=OWNERSHIPS,
+            filters=search_criteria(), result=None, error="Invalid search or district filter."), 400
+    try:
+        result = current_app.extensions[EXTENSION_KEY].search(filters)
+    except DirectoryStorageError:
+        current_app.logger.warning("Hospital directory query failed; verify the directory table.")
+        return render_template("emergency/hospital_directory.html",
+            districts=DISTRICTS, types=TYPES, ownerships=OWNERSHIPS,
+            filters=filters, result=None, error="Hospital directory unavailable. Please try again later."), 503
+    # Do not render unsafe links even if the DB has been modified manually.
+    for row in result["rows"]:
+        try:
+            row["source_url"] = source_url(row["source_url"])
+        except DirectoryValidationError:
+            row["source_url"] = None
+        phone = row.get("directory_phone")
+        if not isinstance(phone, str) or not re.fullmatch(r"\+91[0-9]{10}", phone):
+            row["directory_phone"] = None
+    return render_template("emergency/hospital_directory.html",
+        districts=DISTRICTS, types=TYPES, ownerships=OWNERSHIPS,
+        filters=filters, result=result, error=None)

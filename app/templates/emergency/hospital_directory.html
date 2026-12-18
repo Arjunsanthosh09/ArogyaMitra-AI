@@ -1,0 +1,133 @@
+{% extends "patient/base.html" %}
+{% block title %}Hospital Directory | ArogyaMitra AI{% endblock %}
+{% block page_title %}Hospital Directory{% endblock %}
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/hospital_directory.css') }}">
+{% endblock %}
+
+{% block content %}
+<div class="hd">
+    <header class="hd-header">
+        <div>
+            <h1>Find a hospital</h1>
+            <p>Search the Kerala hospital directory by district, name or locality.</p>
+        </div>
+        <a class="hd-back" href="{{ url_for('patient.dashboard') }}">Back to dashboard</a>
+    </header>
+
+    <aside class="hd-emergency" aria-label="Emergency information">
+        <div>
+            <strong>Need immediate emergency help?</strong>
+            <p>Call emergency services. Do not wait for a directory search or AI response.</p>
+        </div>
+        <a href="tel:112" class="hd-emergency-button">
+            <i data-lucide="phone-call" aria-hidden="true"></i> Call 112 (India)
+        </a>
+    </aside>
+
+    <section class="hd-search" aria-label="Hospital search">
+        <form method="get" action="{{ url_for('hospital_directory.index') }}" class="hd-form">
+            <div class="hd-field hd-query">
+                <label for="hd-query">Search hospital or locality</label>
+                <input id="hd-query" name="q" maxlength="100" type="search" value="{{ filters.q }}"
+                       placeholder="e.g. Kottayam, General Hospital" autocomplete="off">
+            </div>
+            <div class="hd-field">
+                <label for="hd-district">District</label>
+                <select id="hd-district" name="district">
+                    <option value="">All districts</option>
+                    {% for district in districts %}
+                    <option value="{{ district }}"{% if filters.district == district %} selected{% endif %}>{{ district }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="hd-field">
+                <label for="hd-type">Facility type</label>
+                <select id="hd-type" name="facility_type">
+                    <option value="">All types</option>
+                    {% for value, label in types.items() %}
+                    <option value="{{ value }}"{% if filters.facility_type == value %} selected{% endif %}>{{ label }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <button type="submit" class="hd-primary"><i data-lucide="search" aria-hidden="true"></i> Search</button>
+            <a href="{{ url_for('hospital_directory.index') }}" class="hd-clear">Clear filters</a>
+        </form>
+        <p class="hd-note">Search public facility names and places only. Do not enter symptoms or personal information.</p>
+    </section>
+
+    {% if error %}
+    <div class="hd-empty" role="alert">
+        <h2>{{ error }}</h2>
+        <a href="{{ url_for('hospital_directory.index') }}">Reset search</a>
+    </div>
+    {% elif result %}
+    <div class="hd-results-heading">
+        <div>
+            <h2>{{ result.total }} {{ 'hospital' if result.total == 1 else 'hospitals' }} found</h2>
+            <p>Listed alphabetically by district and hospital name, not by distance or quality.</p>
+        </div>
+        <span>Page {{ result.page }}</span>
+    </div>
+    <div class="hd-notice">
+        <i data-lucide="info" aria-hidden="true"></i>
+        <p>Directory entries come from published government lists. Numbers, opening hours, departments and emergency services may change. Verify directly with the facility; this is not a live availability or emergency-routing service.</p>
+    </div>
+    {% if result.rows %}
+    <div class="hd-grid">
+        {% for hospital in result.rows %}
+        <article class="hd-card">
+            <div class="hd-card-top">
+                <span class="hd-icon"><i data-lucide="hospital" aria-hidden="true"></i></span>
+                <div>
+                    <span class="hd-type">{{ types.get(hospital.facility_type, 'Facility') }} · {{ ownerships.get(hospital.ownership, 'Not verified') }}</span>
+                    <h3>{{ hospital.name }}</h3>
+                </div>
+            </div>
+            <p class="hd-address">
+                <i data-lucide="map-pin" aria-hidden="true"></i>
+                <span>{{ hospital.address }}, Kerala, India
+                    <small>{{ hospital.locality }} · {{ hospital.district }} district</small>
+                </span>
+            </p>
+            <p class="hd-unknown">Emergency services and opening hours: not verified</p>
+            <div class="hd-actions">
+                {% if hospital.directory_phone %}
+                <a href="tel:{{ hospital.directory_phone }}" class="hd-call">
+                    <i data-lucide="phone" aria-hidden="true"></i> {{ hospital.directory_phone }}
+                </a>
+                {% else %}
+                <span class="hd-note">Directory phone unavailable</span>
+                {% endif %}
+                {% if hospital.source_url %}
+                <a href="{{ hospital.source_url }}" target="_blank" rel="noopener noreferrer" class="hd-source">
+                    Official source <i data-lucide="external-link" aria-hidden="true"></i>
+                </a>
+                {% else %}
+                <span class="hd-note">Source link unavailable</span>
+                {% endif %}
+            </div>
+            <small class="hd-provenance">Directory number, not an emergency hotline. Source list: {{ hospital.source_snapshot }}; source checked {{ hospital.source_checked_on }}.</small>
+            <small class="hd-provenance">{{ hospital.source_reference }}</small>
+        </article>
+        {% endfor %}
+    </div>
+    {% else %}
+    <div class="hd-empty">
+        <i data-lucide="search-x" aria-hidden="true"></i>
+        <h2>No matching hospitals on this page</h2>
+        <p>Try a different district or shorter place name. A missing listing does not mean no hospitals exist there.</p>
+        <a href="{{ url_for('hospital_directory.index') }}">Show all hospitals</a>
+    </div>
+    {% endif %}
+    <nav class="hd-pagination" aria-label="Directory pages">
+        {% if result.page > 1 %}
+        <a href="{{ url_for('hospital_directory.index', q=filters.q, district=filters.district, facility_type=filters.facility_type, page=result.page-1) }}">Previous</a>
+        {% endif %}
+        {% if result.page * result.page_size < result.total %}
+        <a href="{{ url_for('hospital_directory.index', q=filters.q, district=filters.district, facility_type=filters.facility_type, page=result.page+1) }}">Next page</a>
+        {% endif %}
+    </nav>
+    {% endif %}
+</div>
+{% endblock %}

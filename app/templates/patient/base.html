@@ -89,6 +89,17 @@
     Medical AI Chatbot
 
 </a>
+<a href="{{ url_for('hospital_directory.index') }}"
+   class="sidebar-link
+   {% if request.blueprint == 'hospital_directory' %}
+       active
+   {% endif %}">
+
+    <i data-lucide="map-pin"></i>
+
+    Nearby Hospitals
+
+</a>
 
 {% endif %}
 
@@ -167,8 +178,6 @@
                 ("apple", "Diet & Nutrition"),
 
                 ("bell-ring", "Health Reminders"),
-
-                ("map-pin", "Nearby Hospitals"),
 
                 ("chart-no-axes-combined", "Disease Outbreaks")
 

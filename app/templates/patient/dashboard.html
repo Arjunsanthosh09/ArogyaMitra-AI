@@ -180,6 +180,23 @@ Patient Dashboard
 
         </a>
 
+          </a>
+
+        <!-- Available: Nearby Hospitals -->
+
+        <a href="{{ url_for('hospital_directory.index') }}"
+           class="service-card">
+
+            <span class="service-icon">
+                <i data-lucide="hospital"></i>
+            </span>
+
+            <h3>Nearby Hospitals</h3>
+
+            <p>
+                Explore hospitals, search by district
+                and access hospital contact information.
+            </p>
 
         <!-- Planned Healthcare Services -->
 
@@ -212,10 +229,6 @@ Patient Dashboard
             ("bell-ring",
              "Health Reminders",
              "Manage healthcare reminders."),
-
-            ("map-pin",
-             "Nearby Hospitals",
-             "Discover healthcare facilities."),
 
             ("chart-no-axes-combined",
              "Disease Outbreaks",
