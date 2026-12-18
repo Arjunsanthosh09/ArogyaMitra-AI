@@ -45,7 +45,7 @@ def private_headers(response):
 def index():
     try:
         filters = search_criteria(one_arg("q"), one_arg("district"),
-                                  one_arg("facility_type"), one_arg("page", "1"))
+                                  one_arg("facility_type"), one_arg("page", "1"), one_arg("ownership"))
     except DirectoryValidationError:
         return render_template("emergency/hospital_directory.html",
             districts=DISTRICTS, types=TYPES, ownerships=OWNERSHIPS,
@@ -63,8 +63,11 @@ def index():
             row["source_url"] = source_url(row["source_url"])
         except DirectoryValidationError:
             row["source_url"] = None
-        phone = row.get("directory_phone")
-        if not isinstance(phone, str) or not re.fullmatch(r"\+91[0-9]{10}", phone):
+        for field in ("directory_phone", "alt_phone"):
+            phone = row.get(field)
+            if not isinstance(phone, str) or not re.fullmatch(r"\+91[1-9][0-9]{9}", phone):
+                row[field] = None
+        if row.get("phone_status") in {"malformed", "missing"}:
             row["directory_phone"] = None
     return render_template("emergency/hospital_directory.html",
         districts=DISTRICTS, types=TYPES, ownerships=OWNERSHIPS,

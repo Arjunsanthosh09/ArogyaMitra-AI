@@ -1,65 +1,79 @@
-"""Manual hospital directory bootstrap. Default = dry run (no DB write).
-
-Usage from project root:
-    python scripts/import_hospital_directory.py
-    python scripts/import_hospital_directory.py --apply
-    python scripts/import_hospital_directory.py --csv datasets/hospitals/other.csv --apply
-"""
+"""Phase 20.1.1 directory import. Default: dry run. No network or model loading."""
 from __future__ import annotations
-
 import argparse
-from collections import Counter
+import importlib.util
+import json
 from pathlib import Path
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0,str(ROOT))
 
-from app.services.hospital_directory_service import DirectoryValidationError, load_csv
-
+def load_validation_module():
+    # Dry-run validation must not import app/__init__.py or depend on Flask/ML.
+    name = "_arogya_hospital_directory_validation"
+    spec = importlib.util.spec_from_file_location(name,ROOT/"app/services/hospital_directory_service.py")
+    module = importlib.util.module_from_spec(spec)
+    sys.modules[name] = module
+    spec.loader.exec_module(module)
+    return module
 
 def main():
-    parser = argparse.ArgumentParser(description="Validate/import official hospital directory CSV.")
-    parser.add_argument("--csv", type=Path, default=ROOT/"datasets/hospitals/kerala_hospital_directory.csv")
-    parser.add_argument("--apply", action="store_true", help="Explicitly commit validated records to MySQL")
+    parser = argparse.ArgumentParser(description="Validate and optionally import the V2 hospital dataset.")
+    parser.add_argument("--csv",type=Path,default=ROOT/"datasets/hospitals/kerala_hospital_directory_v2.csv")
+    parser.add_argument("--queue",type=Path,help="Default: geocoding_queue.csv beside the dataset.")
+    parser.add_argument("--dedupe-log",type=Path,help="Default: dedupe_log.csv beside the dataset.")
+    parser.add_argument("--apply",action="store_true",help="Commit validated records to MySQL.")
     args = parser.parse_args()
+    queue = args.queue or args.csv.parent/"geocoding_queue.csv"
+    log = args.dedupe_log or args.csv.parent/"dedupe_log.csv"
+    validation = load_validation_module()
     try:
-        rows = load_csv(args.csv)
-    except DirectoryValidationError as exc:
-        print("VALIDATION FAILED:", exc)
+        rows = validation.load_csv(args.csv)
+        summary = validation.audit_summary(rows)
+        summary.update(validation.validate_review_files(rows,queue,log))
+    except validation.DirectoryValidationError as exc:
+        print("VALIDATION FAILED:",exc)
         return 1
-
-    districts = Counter(row.district for row in rows)
-    print("HOSPITAL DIRECTORY VALIDATION PASSED")
-    print("Facilities:", len(rows))
-    print("Districts:", len(districts))
-    for district, count in sorted(districts.items()):
-        print(f"  {district}: {count}")
-    print("Coordinates and emergency services are not verified/imported.")
+    print("HOSPITAL DIRECTORY V2 VALIDATION PASSED")
+    print(json.dumps(summary,indent=2))
     if not args.apply:
-        print("DRY RUN: no database changes. Use --apply after creating the directory table.")
+        print("DRY RUN: no MySQL changes. Run the manual V2 SQL upgrade before --apply.")
         return 0
 
-    # Load just the existing Flask config; do not boot ML or external AI services.
+    validated_raw = [row.raw for row in rows]
+    # Reload with the actual application package to preserve matching class identities.
     from flask import Flask
     from app.config import Config
-    from app.models.hospital_directory import HospitalDirectoryStore, DirectoryStorageError
+    from app.services import hospital_directory_service as svc
+    from app.models.hospital_directory import HospitalDirectoryStore,DirectoryStorageError
     app = Flask(__name__)
     app.config.from_object(Config)
     try:
+        rows = svc.load_csv(args.csv)
+        svc.validate_review_files(rows,queue,log)
+        if [row.raw for row in rows] != validated_raw:
+            raise svc.DirectoryValidationError("Dataset changed during import preparation.")
         with app.app_context():
             store = HospitalDirectoryStore()
             result = store.import_records(rows)
-            total = store.count()
-    except DirectoryStorageError:
-        print("IMPORT FAILED: check MySQL connection and hospital_directory_facilities table.")
+    except svc.DirectoryValidationError as exc:
+        print("IMPORT BLOCKED:",exc)
         return 1
-    print("IMPORT COMPLETED")
-    for key, count in result.items():
-        print(f"{key}: {count}")
-    print("Active directory records:", total)
+    except DirectoryStorageError:
+        print("IMPORT FAILED: check MySQL settings and the V2 table schema.")
+        return 1
+
+    print("IMPORT COMPLETED (committed)")
+    print(json.dumps(result,indent=2))
+    try:
+        with app.app_context():
+            print("Database totals:",json.dumps(store.counts()))
+    except DirectoryStorageError:
+        print("Import committed, but the separate totals query failed. Verify totals in phpMyAdmin.")
+        return 1
+    print("Candidate coordinates were not promoted; duplicate-review rows are excluded from public search.")
     return 0
 
-
-if __name__ == "__main__":
+if __name__=="__main__":
     raise SystemExit(main())

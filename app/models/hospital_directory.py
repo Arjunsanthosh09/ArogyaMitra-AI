@@ -2,16 +2,19 @@
 from __future__ import annotations
 
 from contextlib import contextmanager
+from collections import defaultdict
 
 from ..services.hospital_directory_service import (
-    FIELDS, PAGE_SIZE, FacilityInput, DirectorySearch, escape_like,
-    search_criteria, validate_row,
+    DB_FIELDS, PAGE_SIZE, DirectorySearch, escape_like,
+    search_criteria, validate_batch, DirectoryValidationError,
 )
 
 TABLE = "hospital_directory_facilities"
-PUBLIC_FIELDS = ("facility_key,name,district,locality,address,facility_type,ownership,"
-                 "directory_phone,source_url,source_reference,source_snapshot,source_checked_on")
-UPDATE_FIELDS = FIELDS[1:]
+PUBLIC_FIELDS = ("facility_key,name,district,locality,address,pincode,facility_type,ownership,"
+                 "directory_phone,alt_phone,phone_status,address_quality,source_url,source_reference,"
+                 "source_snapshot,source_checked_on")
+UPDATE_FIELDS = DB_FIELDS[1:]
+PUBLIC_PREDICATE = "is_active=1 AND dedupe_status='unique'"
 
 
 class DirectoryStorageError(RuntimeError):
@@ -26,7 +29,7 @@ class HospitalDirectoryStore:
     def _connect():
         # Same MySQL configuration already used by the assessment and chatbot.
         from flask import current_app
-        from .research_assessment import connection_settings
+        from ..models.research_assessment import connection_settings
         import mysql.connector
         settings = connection_settings(current_app.config)
         settings["autocommit"] = False
@@ -47,6 +50,8 @@ class HospitalDirectoryStore:
                     conn.rollback()
                 except Exception:
                     pass
+            if isinstance(exc, DirectoryValidationError):
+                raise
             raise DirectoryStorageError("Hospital directory operation failed.") from exc
         finally:
             if cur is not None:
@@ -63,18 +68,21 @@ class HospitalDirectoryStore:
     def search(self, filters):
         if not isinstance(filters, DirectorySearch):
             raise ValueError("Invalid directory search")
-        filters = search_criteria(filters.q, filters.district, filters.facility_type, filters.page)
-        where, args = ["is_active=1"], []
+        filters = search_criteria(filters.q, filters.district, filters.facility_type, filters.page, filters.ownership)
+        where, args = [PUBLIC_PREDICATE], []
         if filters.district:
             where.append("district=%s")
             args.append(filters.district)
         if filters.facility_type:
             where.append("facility_type=%s")
             args.append(filters.facility_type)
+        if filters.ownership:
+            where.append("ownership=%s")
+            args.append(filters.ownership)
         if filters.q:
-            where.append("(name LIKE %s ESCAPE '!' OR locality LIKE %s ESCAPE '!' OR address LIKE %s ESCAPE '!')")
+            where.append("(name LIKE %s ESCAPE '!' OR locality LIKE %s ESCAPE '!' OR address LIKE %s ESCAPE '!' OR pincode LIKE %s ESCAPE '!')")
             term = "%" + escape_like(filters.q) + "%"
-            args.extend([term] * 3)
+            args.extend([term] * 4)
         condition = " AND ".join(where)
         with self.cursor() as cur:
             cur.execute(f"SELECT COUNT(*) AS total FROM {TABLE} WHERE {condition}", tuple(args))
@@ -87,61 +95,90 @@ class HospitalDirectoryStore:
             return {"total": total, "rows": cur.fetchall(),
                     "page": filters.page, "page_size": PAGE_SIZE}
 
-    def import_records(self, records):
-        """Atomic idempotent import; no deletes or activation changes.
+    @staticmethod
+    def _equal(old, incoming, field):
+        # MySQL returns DECIMAL and DATE values; SQLite fixtures use strings.
+        if field in {"source_checked_on", "source_latitude", "source_longitude"}:
+            return str(old[field]) == str(incoming[field])
+        return old[field] == incoming[field]
 
-        Rechecks data, rejects stale source dates, skips exact repeated rows.
-        The initial importer does not accept any emergency or coordinate claims.
-        Identity/address changes invalidate previous claims.
-        """
-        records = list(records)
-        if not records or len(records) > 5000 or not all(isinstance(r, FacilityInput) for r in records):
-            raise ValueError("Invalid directory import")
-        seen, identities = set(), set()
-        for row in records:
-            data = dict(zip(FIELDS, row.values()))
-            data["directory_phone"] = data["directory_phone"] or ""
-            data["source_checked_on"] = data["source_checked_on"].isoformat()
-            identity = (row.district.casefold(), row.name.casefold(), row.locality.casefold())
-            if validate_row(data) != row or row.facility_key in seen or identity in identities:
-                raise ValueError("Invalid or duplicate directory record")
-            seen.add(row.facility_key)
+    @staticmethod
+    def _check_projected(rows):
+        """Reject exact duplicate keys/identities and unreviewed shared contacts
+        across both incoming records and existing rows. No auto-merge."""
+        identities, phones = set(), defaultdict(set)
+        flagged = {r["facility_key"] for r in rows if r["dedupe_status"] == "possible_duplicate_review"}
+        for row in rows:
+            identity = tuple(row[k].casefold() for k in ("district", "name", "locality"))
+            if identity in identities:
+                raise DirectoryValidationError("Existing/incoming directory identity collision; review keys")
             identities.add(identity)
-        stats = {"inserted": 0, "updated": 0, "unchanged": 0, "skipped_stale": 0}
+            for phone in {row["directory_phone"], row["alt_phone"]} - {None, ""}:
+                phones[phone].add(row["facility_key"])
+        if any(not keys <= flagged for keys in phones.values() if len(keys)>1):
+            raise DirectoryValidationError("Shared directory contact requires duplicate review")
+
+    def import_records(self, records):
+        """Atomic V2 import, preserving IDs, manual activation, and independent
+        verified location fields unless changed source identity/location invalidates them.
+        Candidate coordinates are never inserted into verified latitude/longitude."""
+        records = validate_batch(list(records))
+        stats = {"inserted":0,"updated":0,"unchanged":0,"skipped_stale":0}
         with self.cursor(write=True) as cur:
+            # Lock existing rows so batch validation sees a consistent directory.
+            # Intended for one local administrator, not concurrent imports.
+            cur.execute(f"SELECT {','.join(DB_FIELDS)} FROM {TABLE} FOR UPDATE")
+            existing = {row["facility_key"]:row for row in cur.fetchall()}
+            projected = dict(existing)
+            pending = []
             for record in records:
-                incoming = dict(zip(FIELDS, record.values()))
-                cur.execute(f"SELECT {','.join(FIELDS)} FROM {TABLE} WHERE facility_key=%s FOR UPDATE",
-                            (record.facility_key,))
-                old = cur.fetchone()
-                if old is None:
-                    placeholders = ",".join(["%s"] * len(FIELDS))
-                    cur.execute(f"INSERT INTO {TABLE} ({','.join(FIELDS)}) VALUES ({placeholders})", record.values())
-                    stats["inserted"] += 1
-                    continue
-                if str(old["source_checked_on"]) > record.source_checked_on.isoformat():
+                incoming = record.as_dict()
+                key = record.facility_key
+                old = existing.get(key)
+                if old is not None and str(old["source_checked_on"]) > incoming["source_checked_on"].isoformat():
                     stats["skipped_stale"] += 1
                     continue
-                equal = all((str(old[k]) == str(incoming[k]) if k == "source_checked_on"
-                             else old[k] == incoming[k]) for k in FIELDS)
-                if equal:
+                projected[key] = incoming
+                if old is not None and all(self._equal(old,incoming,k) for k in DB_FIELDS):
                     stats["unchanged"] += 1
                     continue
-                # A changed public identity/address invalidates future location
-                # and service checks. Never silently retain stale claims.
-                changed_identity = any(old[k] != incoming[k] for k in
-                                       ("name", "district", "locality", "address"))
+                pending.append((old,incoming))
+            self._check_projected(list(projected.values()))
+
+            for old,incoming in pending:
+                if old is None:
+                    placeholders = ",".join(["%s"]*len(DB_FIELDS))
+                    cur.execute(f"INSERT INTO {TABLE} ({','.join(DB_FIELDS)}) VALUES ({placeholders})",
+                                tuple(incoming[k] for k in DB_FIELDS))
+                    stats["inserted"] += 1
+                    continue
+                # A material change invalidates separately reviewed claims.
+                identity_changed = any(not self._equal(old,incoming,k) for k in
+                    ("name","district","locality","address","pincode","facility_type","ownership"))
+                coordinates_changed = any(not self._equal(old,incoming,k) for k in
+                    ("source_latitude","source_longitude","coordinate_status"))
                 assignments = ",".join(f"{k}=%s" for k in UPDATE_FIELDS)
-                if changed_identity:
+                if identity_changed or coordinates_changed:
                     assignments += (",latitude=NULL,longitude=NULL,coordinate_source_url=NULL,"
-                                    "coordinate_checked_on=NULL,emergency_status='unknown',"
-                                    "emergency_source_url=NULL,emergency_checked_on=NULL")
+                                    "coordinate_checked_on=NULL")
+                if identity_changed:
+                    assignments += (",emergency_status='unknown',emergency_source_url=NULL,"
+                                    "emergency_checked_on=NULL")
                 cur.execute(f"UPDATE {TABLE} SET {assignments} WHERE facility_key=%s",
-                            tuple(incoming[k] for k in UPDATE_FIELDS) + (record.facility_key,))
+                            tuple(incoming[k] for k in UPDATE_FIELDS)+(incoming["facility_key"],))
                 stats["updated"] += 1
         return stats
 
     def count(self):
+        """Count only public-eligible active entries."""
         with self.cursor() as cur:
-            cur.execute(f"SELECT COUNT(*) AS total FROM {TABLE} WHERE is_active=1")
+            cur.execute(f"SELECT COUNT(*) AS total FROM {TABLE} WHERE {PUBLIC_PREDICATE}")
             return int(cur.fetchone()["total"])
+
+    def counts(self):
+        with self.cursor() as cur:
+            cur.execute(f"SELECT COUNT(*) AS stored, "
+                        f"COALESCE(SUM(CASE WHEN {PUBLIC_PREDICATE} THEN 1 ELSE 0 END),0) AS searchable,"
+                        "COALESCE(SUM(CASE WHEN dedupe_status='possible_duplicate_review' THEN 1 ELSE 0 END),0) AS review_pending "
+                        f"FROM {TABLE}")
+            return {k:int(v) for k,v in cur.fetchone().items()}
