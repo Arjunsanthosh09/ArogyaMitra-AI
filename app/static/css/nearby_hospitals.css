@@ -20,3 +20,46 @@
 #nearby-more{margin-top:14px}
 @media(max-width:900px){.nearby-filter{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:580px){.nearby-stats{grid-template-columns:1fr}.nearby-filter{grid-template-columns:1fr}.nearby-controls>*{width:100%}}
+
+/* Phase 20.2.2: optional interactive map. */
+.nearby-map-panel{background:#fff;border:1px solid var(--hd-border);border-radius:14px;padding:18px;display:grid;gap:12px;min-width:0}
+.nearby-map-heading{display:flex;justify-content:space-between;align-items:start;gap:12px;flex-wrap:wrap}
+.nearby-map-heading h2{font-size:1.18rem;margin:0 0 5px}
+.nearby-map-heading p,.nearby-map-privacy{font-size:.85rem;color:var(--hd-muted);margin:0}
+.nearby-map-canvas{height:clamp(320px,48vh,500px);width:100%;border-radius:10px;border:1px solid #d3dfdc;background-color:#eaf1ee;background-image:linear-gradient(#dce7e2 1px,transparent 1px),linear-gradient(90deg,#dce7e2 1px,transparent 1px);background-size:28px 28px;isolation:isolate;z-index:0}
+.nearby-map-legend{display:flex;gap:16px;flex-wrap:wrap;font-size:.8rem;color:#435a57}
+.nearby-map-legend>span{display:flex;gap:6px;align-items:center}
+.map-dot{width:11px;height:11px;border-radius:50%;display:inline-block;background:#157eac;border:1px solid rgba(0,0,0,.22);flex-shrink:0}
+.map-facility-dot{background:#16816b}
+.map-radius-dot{background:transparent;border:2px dashed #157eac}
+.map-popup{display:grid;gap:4px;min-width:130px}
+.map-popup strong{font-size:.92rem}
+.map-popup p{margin:0!important;font-size:.8rem}
+@media(max-width:580px){.nearby-map-panel{padding:12px}.nearby-map-heading button{width:100%}.nearby-map-canvas{height:340px}}
+
+/* Phase 20.2.3 enhanced map, scoped to this feature. */
+.nearby-map-actions{display:flex;gap:8px;flex-wrap:wrap}
+.nearby-map-actions .nearby-secondary{font-size:.82rem;padding:8px 12px}
+.nearby-map-canvas{height:clamp(390px,62vh,620px)}
+.nearby-map-panel:fullscreen,.nearby-map-panel.nearby-map-expanded{
+  background:#fff;color:#243935;padding:18px;display:flex;flex-direction:column;
+  gap:10px;max-height:100%;overflow:auto
+}
+.nearby-map-panel.nearby-map-expanded{position:fixed;inset:0;z-index:2000;border-radius:0}
+.nearby-map-panel:fullscreen .nearby-map-canvas,
+.nearby-map-panel.nearby-map-expanded .nearby-map-canvas{flex:1;min-height:230px;height:auto}
+.nearby-hospital-pin{background:none;border:0}
+.nearby-hospital-pin .hospital-symbol{
+  display:grid;place-items:center;width:30px;height:30px;box-sizing:border-box;
+  border-radius:50%;border:2px solid white;background:#16816b;color:white;
+  font-family:Arial,sans-serif;font-size:23px;font-weight:700;line-height:1;
+  box-shadow:0 2px 8px #183b3b55
+}
+.nearby-hospital-pin.academic .hospital-symbol{background:#a66a18}
+.nearby-hospital-pin.demo .hospital-symbol{background:#697683}
+.nearby-hospital-pin.nearest .hospital-symbol{outline:2px solid #fff;box-shadow:0 0 0 4px #16816b99,0 3px 8px #183b3b55}
+.nearby-selected-card{outline:2px solid #16816b;outline-offset:2px}
+.nearby-map-select{justify-self:start;margin-top:8px}
+.nearby-map-select[aria-pressed="true"]{color:#fff;background:#16816b;border-color:#16816b}
+.nearby-map-actions button:focus-visible,.nearby-map-select:focus-visible{outline:3px solid #2183b3;outline-offset:2px}
+@media(max-width:580px){.nearby-map-canvas{height:420px}.nearby-map-actions{width:100%}.nearby-map-heading .nearby-map-actions button{width:auto;flex:1}.nearby-map-panel:fullscreen,.nearby-map-panel.nearby-map-expanded{padding:10px}}

@@ -2,6 +2,8 @@
 {% block title %}Nearby Healthcare | ArogyaMitra AI{% endblock %}
 {% block page_title %}Nearby Healthcare{% endblock %}
 {% block extra_css %}
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
 <link rel="stylesheet" href="{{ url_for('static', filename='css/hospital_directory.css') }}">
 <link rel="stylesheet" href="{{ url_for('static', filename='css/nearby_hospitals.css') }}">
 {% endblock %}
@@ -41,12 +43,14 @@
     <section class="hd-search nearby-panel">
         <div class="nearby-title">
             <div><h2>Choose a search origin</h2>
-                <p>Your device position stays in this browser. It is not submitted to Flask, saved in MySQL, or used by the chatbot.</p></div>
+                <p>The map button requests device location and loads OpenStreetMap imagery. The map provider receives your IP address and requested map areas, which may reveal your approximate location. Your exact GPS coordinates are not submitted to Flask or stored in MySQL. Choose Pins only to avoid street-map tile requests.</p></div>
         </div>
         <div class="nearby-controls">
             <button class="hd-primary" id="nearby-location" type="button" {% if directory_error or not payload.facilities %}disabled{% endif %}>
-                <i data-lucide="locate-fixed" aria-hidden="true"></i> Use my location
+                <i data-lucide="map-pin" aria-hidden="true"></i> Find hospitals on map
             </button>
+            <button class="nearby-secondary" id="nearby-pins" type="button" {% if directory_error or not payload.facilities %}disabled{% endif %}>Pins only (no street tiles)</button>
+            <button class="nearby-secondary" id="nearby-live" type="button" disabled aria-pressed="false">Start live location</button>
             <button class="nearby-secondary" id="nearby-clear" type="button" disabled>Clear location</button>
             <button class="nearby-secondary" id="nearby-demo" type="button">Try fictional demo</button>
         </div>
@@ -80,6 +84,28 @@
                 {% if academic_demo %}Unverified source positions are used solely to demonstrate the algorithm; do not rely on them for travel or healthcare decisions.
                 {% else %}Reviewed locations do not establish service availability, medical suitability or emergency capability. Check with the facility directly.{% endif %}</p></div>
     </aside>
+    <section class="nearby-map-panel" id="nearby-map-panel" aria-label="Facility location map" hidden>
+        <div class="nearby-map-heading">
+            <div>
+                <h2>Nearby facilities on a map</h2>
+                <p id="nearby-map-count">Search for facilities to see their positions.</p>
+            </div>
+            <div class="nearby-map-actions">
+                <button class="nearby-secondary" id="nearby-map-recenter" type="button" disabled>Recenter</button>
+                <button class="nearby-secondary" id="nearby-map-expand" type="button" disabled aria-pressed="false">Full screen</button>
+                <button class="nearby-secondary" id="nearby-map-tiles" type="button" disabled>Load street map (online)</button>
+            </div>
+        </div>
+        <p class="nearby-map-privacy">Street imagery is supplied by OpenStreetMap when enabled. Hide the street map to stop requesting tiles. Live location updates run only while enabled and this page is visible.</p>
+        <div class="nearby-map-legend" aria-label="Map legend">
+            <span><i class="map-dot map-origin-dot"></i> Search origin</span>
+            <span><i class="map-dot map-facility-dot" id="nearby-map-facility-dot"></i> <span id="nearby-map-facility-label">Facilities</span></span>
+            <span><i class="map-dot map-radius-dot"></i> Search radius</span>
+        </div>
+        <div id="nearby-map" class="nearby-map-canvas" role="region" aria-label="Interactive location plot"></div>
+        <p id="nearby-map-status" class="nearby-status" role="status" aria-live="polite"></p>
+        <p class="nearby-map-privacy">Click a marker or select Show on map on a result card. Distances are approximate straight-line distances, not routes.</p>
+    </section>
     <section aria-label="Distance results">
         <div class="hd-results-heading">
             <div><h2 id="nearby-result-title">Distance results</h2>
@@ -94,5 +120,7 @@
 </div>
 {% endblock %}
 {% block extra_js %}
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous" defer></script>
 <script src="{{ url_for('static', filename='js/nearby_hospitals.js') }}" defer></script>
 {% endblock %}
