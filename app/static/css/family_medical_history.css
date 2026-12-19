@@ -1,0 +1,23 @@
+.fmh .fmh-stats { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; }
+.fmh .fmh-stats .fh-card { gap: 6px; }
+.fmh .fmh-stats span,.fmh .fmh-meta,.fmh .fmh-heading > span:not(.fmh-status) { color: #5d7178; font-size: .88rem; }
+.fmh .fmh-stats strong { font-size: 1.85rem; line-height: 1.2; color: #176e61; }
+.fmh .fmh-stats small { font-size: .9rem; font-weight: 500; color: #63767c; }
+.fmh .fmh-filter { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; }
+.fmh .fmh-filter label { display: grid; gap: 6px; flex: 1 1 180px; font-weight: 600; font-size: .92rem; }
+.fmh .fmh-filter select,.fmh textarea { width: 100%; box-sizing: border-box; border: 1px solid #cadbdd; border-radius: 8px; padding: 11px 12px; background: #fcfefe; color: #193b43; font: inherit; min-height: 44px; }
+.fmh textarea { resize: vertical; min-height: 120px; font-weight: 400; }
+.fmh .fmh-wide { grid-column: 1 / -1; }
+.fmh .fmh-timeline { display: grid; gap: 12px; }
+.fmh .fmh-heading,.fmh .fmh-entry { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+.fmh .fmh-entry-main { display: flex; align-items: center; gap: 14px; min-width: 0; flex: 1 1 240px; }
+.fmh .fmh-marker { flex: 0 0 42px; height: 42px; display: grid; place-items: center; border-radius: 12px; background: #e1f2ec; color: #126b5b; }
+.fmh .fmh-marker svg { width: 21px; height: 21px; }
+.fmh .fmh-entry-info { min-width: 0; }
+.fmh .fmh-entry-info h3 { margin: 3px 0 8px; font-size: 1.1rem; overflow-wrap: anywhere; }
+.fmh .fmh-status { display: inline-block; border-radius: 6px; background: #edf1f2; color: #475d67; font-size: .8rem; font-weight: 600; line-height: 1.5; padding: 3px 9px; }
+.fmh .fmh-active,.fmh .fmh-ongoing { background: #fff2d8; color: #76521b; }
+.fmh .fmh-resolved { background: #dff1e9; color: #236a51; }
+.fmh .fmh-notes { white-space: pre-wrap; overflow-wrap: anywhere; margin-top: 8px; }
+.fmh textarea:focus-visible { outline: 3px solid #34a99b; outline-offset: 3px; }
+@media(max-width:700px) { .fmh .fmh-stats { grid-template-columns: 1fr; } .fmh .fmh-entry .fh-actions { width: 100%; } }

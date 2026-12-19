@@ -35,6 +35,7 @@
             <div class="fh-actions">
                 <a class="fh-button" href="{{ url_for('family_health.detail', profile_id=profile.profile_id) }}">View profile</a>
                 <a class="fh-button fh-secondary" href="{{ url_for('family_health.edit', profile_id=profile.profile_id) }}">Edit</a>
+                {% if family_history_enabled %}<a class="fh-button fh-secondary" href="{{ url_for('family_history.index', profile_id=profile.profile_id) }}">Medical history</a>{% endif %}
             </div>
         </article>
         {% endfor %}
@@ -99,7 +100,8 @@
             <div><dt>Blood group (demo)</dt><dd>{{ profile.blood_group or "Not provided" }}</dd></div>
             <div><dt>Last updated</dt><dd>{{ profile.updated_at }}</dd></div>
         </dl>
-        <a class="fh-button" href="{{ url_for('family_health.edit', profile_id=profile.profile_id) }}"><i data-lucide="pencil"></i> Edit profile</a>
+        <div class="fh-actions"><a class="fh-button" href="{{ url_for('family_health.edit', profile_id=profile.profile_id) }}"><i data-lucide="pencil"></i> Edit profile</a>
+        {% if family_history_enabled %}<a class="fh-button fh-secondary" href="{{ url_for('family_history.index', profile_id=profile.profile_id) }}"><i data-lucide="clipboard-list"></i> Medical history</a>{% endif %}</div>
     </section>
     <section class="fh-card">
         <h2>Profile access</h2>
@@ -107,11 +109,11 @@
     </section>
     <section class="fh-card fh-danger">
         <h2>Delete profile</h2>
-        <p>Permanently remove this fictional profile from the application database. Independent backups may retain copies.</p>
+        <p>Permanently remove this fictional profile and any associated family history records from the application database. Independent backups may retain copies.</p>
         <form method="post" action="{{ url_for('family_health.delete', profile_id=profile.profile_id) }}">
             <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
             <input type="hidden" name="version" value="{{ profile.version }}">
-            <label class="fh-check"><input type="checkbox" name="confirm_delete" value="yes" required> Confirm permanent deletion.</label>
+            <label class="fh-check"><input type="checkbox" name="confirm_delete" value="yes" required> Confirm permanent deletion of this profile and any associated family history records.</label>
             <button type="submit" class="fh-button fh-danger-button">Delete profile</button>
         </form>
     </section>

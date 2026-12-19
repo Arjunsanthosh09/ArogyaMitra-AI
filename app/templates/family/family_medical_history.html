@@ -1,0 +1,106 @@
+{% extends "patient/base.html" %}
+{% block title %}Family Medical History | ArogyaMitra AI{% endblock %}
+{% block page_title %}Family Medical History{% endblock %}
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/family_profiles.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/family_medical_history.css') }}">
+{% endblock %}
+{% block content %}
+<div class="fh fmh">
+    <aside class="fh-notice"><strong>Academic demonstration only.</strong> Enter fictional records, not real personal or medical details. Recorded conditions, allergies and medications are unverified examples, not clinical advice or instructions.</aside>
+    {% if page == "error" %}
+    <section class="fh-card"><h1>Unable to continue</h1><p role="alert">{{ error }}</p><a class="fh-button" href="{{ url_for('family_health.index') }}">Back to family healthcare</a></section>
+    {% else %}
+    {% if page == "index" %}
+    <a class="fh-back" href="{{ url_for('family_health.detail', profile_id=profile.profile_id) }}">← Back to profile</a>
+    {% else %}
+    <a class="fh-back" href="{{ url_for('family_history.index', profile_id=profile.profile_id) }}">← Back to medical history</a>
+    {% endif %}
+    <header class="fh-hero">
+      <div class="fh-identity">
+        <div class="fh-avatar fh-avatar-lg"><i data-lucide="clipboard-list"></i></div>
+        <div><h1>{{ profile.display_name }}</h1><p>{{ relationships[profile.relationship] }} · Fictional medical history</p></div>
+      </div>
+      {% if page == "index" and total < max_records %}
+      <a class="fh-button" href="{{ url_for('family_history.create', profile_id=profile.profile_id) }}"><i data-lucide="plus"></i> Add medical record</a>
+      {% endif %}
+    </header>
+    {% if page == "index" %}
+    <div class="fmh-stats">
+        <div class="fh-card"><span>Total records</span><strong>{{ total }} <small>/ {{ max_records }}</small></strong></div>
+        <div class="fh-card"><span>Recorded active / ongoing</span><strong>{{ counts.active }}</strong></div>
+        <div class="fh-card"><span>Recorded resolved</span><strong>{{ counts.resolved }}</strong></div>
+    </div>
+    <section class="fh-card">
+        <form class="fmh-filter" method="get">
+            <label>Category<select name="category"><option value="">All categories</option>{% for value,label in categories.items() %}<option value="{{ value }}"{% if category_filter == value %} selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
+            <label>Status<select name="status"><option value="">All statuses</option>{% for value,label in statuses.items() %}<option value="{{ value }}"{% if status_filter == value %} selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
+            <button class="fh-button" type="submit">Filter records</button>
+            <a class="fh-button fh-secondary" href="{{ url_for('family_history.index', profile_id=profile.profile_id) }}">Clear</a>
+        </form>
+    </section>
+    <section class="fmh-timeline">
+        <div class="fmh-heading"><h2>Medical records</h2><span>{{ records|length }} shown</span></div>
+        {% for item in records %}
+        <article class="fh-card fmh-entry">
+            <div class="fmh-entry-main">
+                <span class="fmh-marker"><i data-lucide="clipboard-list"></i></span>
+                <div class="fmh-entry-info">
+                    <div class="fmh-meta">{{ categories[item.category] }} · {{ item.event_date or "Date unknown" }}</div>
+                    <h3>{{ item.title }}</h3>
+                    <span class="fmh-status fmh-{{ item.status }}">{{ statuses[item.status] }}</span>
+                </div>
+            </div>
+            <div class="fh-actions">
+                <a class="fh-button" href="{{ url_for('family_history.detail', profile_id=profile.profile_id, record_id=item.record_id) }}">View</a>
+                <a class="fh-button fh-secondary" href="{{ url_for('family_history.edit', profile_id=profile.profile_id, record_id=item.record_id) }}">Edit</a>
+            </div>
+        </article>
+        {% else %}
+        <div class="fh-empty"><i data-lucide="clipboard-list"></i><h2>{{ "No matching records" if total else "No medical history yet" }}</h2><p>{{ "Change the category or status filter." if total else "Add a fictional record to start this member's history." }}</p></div>
+        {% endfor %}
+    </section>
+    {% elif page == "form" %}
+    <section class="fh-card fh-form-card">
+        <h2>{{ "Edit medical record" if editing else "Add medical record" }}</h2>
+        {% if errors.get("general") %}<p class="fh-error" role="alert">{{ errors.general }}</p>{% endif %}
+        <form method="post" action="{{ url_for('family_history.edit', profile_id=profile.profile_id, record_id=record_id) if editing else url_for('family_history.create', profile_id=profile.profile_id) }}">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+            {% if editing %}<input type="hidden" name="version" value="{{ version }}">{% endif %}
+            <div class="fh-fields">
+                <label class="fmh-wide">Record title *<input name="title" maxlength="120" minlength="2" value="{{ form_data.title }}" required autocomplete="off" placeholder="Example: Fictional allergy record">{% if errors.get('title') %}<span class="fh-error">{{ errors.title }}</span>{% endif %}</label>
+                <label>Category *<select name="category" required><option value="">Select category</option>{% for value,label in categories.items() %}<option value="{{ value }}"{% if form_data.category == value %} selected{% endif %}>{{ label }}</option>{% endfor %}</select>{% if errors.get('category') %}<span class="fh-error">{{ errors.category }}</span>{% endif %}</label>
+                <label>Recorded status *<select name="status" required>{% for value,label in statuses.items() %}<option value="{{ value }}"{% if form_data.status == value %} selected{% endif %}>{{ label }}</option>{% endfor %}</select>{% if errors.get('status') %}<span class="fh-error">{{ errors.status }}</span>{% endif %}</label>
+                <label>Diagnosis / event date<input type="date" name="event_date" min="1900-01-01" max="{{ today }}" value="{{ form_data.event_date }}">{% if errors.get('event_date') %}<span class="fh-error">{{ errors.event_date }}</span>{% endif %}</label>
+                <label class="fmh-wide">Fictional notes<textarea name="notes" rows="6" maxlength="{{ max_notes }}" placeholder="Optional example details. No real prescriptions or identifiers.">{{ form_data.notes }}</textarea>{% if errors.get('notes') %}<span class="fh-error">{{ errors.notes }}</span>{% endif %}</label>
+            </div>
+            <label class="fh-check"><input type="checkbox" name="simulated_consent" value="yes" required> I confirm these are fictional academic records.</label>
+            {% if errors.get('simulated_consent') %}<p role="alert" class="fh-error">{{ errors.simulated_consent }}</p>{% endif %}
+            <div class="fh-actions"><button class="fh-button" type="submit">{{ "Save changes" if editing else "Save record" }}</button><a class="fh-button fh-secondary" href="{{ url_for('family_history.index', profile_id=profile.profile_id) }}">Cancel</a></div>
+        </form>
+    </section>
+    {% elif page == "detail" %}
+    <section class="fh-card">
+      <div class="fmh-heading"><h2>{{ record.title }}</h2><span class="fmh-status fmh-{{ record.status }}">{{ statuses[record.status] }}</span></div>
+      <dl class="fh-details fh-profile-details">
+        <div><dt>Category</dt><dd>{{ categories[record.category] }}</dd></div>
+        <div><dt>Event date</dt><dd>{{ record.event_date or "Unknown" }}</dd></div>
+        <div><dt>Added</dt><dd>{{ record.created_at }}</dd></div>
+        <div><dt>Last updated</dt><dd>{{ record.updated_at }}</dd></div>
+      </dl>
+      <div><h2>Fictional notes</h2><p class="fmh-notes">{{ record.notes or "No notes provided." }}</p></div>
+      <a class="fh-button" href="{{ url_for('family_history.edit', profile_id=profile.profile_id, record_id=record.record_id) }}"><i data-lucide="pencil"></i> Edit record</a>
+    </section>
+    <section class="fh-card fh-danger">
+      <h2>Delete record</h2><p>Permanently remove this fictional record from the database. Backups may retain copies.</p>
+      <form method="post" action="{{ url_for('family_history.delete', profile_id=profile.profile_id, record_id=record.record_id) }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <input type="hidden" name="version" value="{{ record.version }}">
+        <label class="fh-check"><input type="checkbox" name="confirm_delete" value="yes" required> Confirm permanent deletion.</label>
+        <button class="fh-button fh-danger-button" type="submit">Delete record</button>
+      </form>
+    </section>
+    {% endif %}
+    {% endif %}
+</div>
+{% endblock %}

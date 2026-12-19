@@ -53,7 +53,9 @@ from app.services.offline_medical_catalog import (
 from app.routes.family_profiles import (
     init_family_health
 )
-
+from app.routes.family_medical_history_routes import (
+    init_family_history
+)
 from app.services.unified_assessment_service import (
     init_unified_assessment
 )
@@ -243,4 +245,8 @@ def create_app():
     init_hospital_directory(app)
     # Family Healthcare
     init_family_health(app)
+    # Phase 21.1 - Family Healthcare
+
+    # Phase 21.2 - Family Medical History
+    init_family_history(app)
     return app
