@@ -1,0 +1,156 @@
+{% extends "patient/base.html" %}
+{% block title %}Family Healthcare Reminders | ArogyaMitra AI{% endblock %}
+{% block page_title %}Healthcare Reminders{% endblock %}
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static',filename='css/family_reminders.css') }}">
+{% endblock %}
+{% block extra_js %}
+<script defer src="{{ url_for('static',filename='js/family_reminders.js') }}"></script>
+{% endblock %}
+{% macro icon(name) %}<i data-lucide="{{ name }}" aria-hidden="true"></i>{% endmacro %}
+{% macro field_error(key) %}{% if errors.get(key) %}<span class="fr-error" role="alert">{{ errors[key] }}</span>{% endif %}{% endmacro %}
+{% macro form_token() %}<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">{% endmacro %}
+{% block content %}
+<div class="fr">
+{% if page == "error" %}
+    <section class="fr-panel"><h1>Reminders unavailable</h1><p role="alert">{{ error }}</p><a class="fr-button" href="{{ url_for('family_reminder.index') }}">Back to reminders</a></section>
+{% elif page == "form" %}
+    <a class="fr-link" href="{{ url_for('family_reminder.profile',profile_id=profile.profile_id) }}">{{ icon('arrow-left') }} Back to {{ profile.display_name }}'s reminders</a>
+    <header class="fr-heading"><div><h1>New healthcare reminder</h1><p>Schedule a reminder for {{ profile.display_name }}.</p></div></header>
+    <aside class="fr-notice">Use sample information only. For medication, copy an existing prescribed schedule. The reminder does not determine dose, timing or missed-dose instructions.</aside>
+    <section class="fr-panel">
+        <form class="fr-form" method="post" action="{{ url_for('family_reminder.create',profile_id=profile.profile_id) }}">
+            {{ form_token() }}
+            {% if errors.get('general') %}<p class="fr-error" role="alert">{{ errors.general }}</p>{% endif %}
+            <div class="fr-fields">
+                <label>Category<select name="kind" required>{% for key,label in kinds.items() %}<option value="{{ key }}" {% if form_data.kind==key %}selected{% endif %}>{{ label }}</option>{% endfor %}</select>{{ field_error('kind') }}</label>
+                <label>Reminder title<input name="title" maxlength="120" required value="{{ form_data.title }}" placeholder="Sample appointment" autocomplete="off">{{ field_error('title') }}</label>
+                <label>Repeat<select name="frequency" required>{% for key,label in frequencies.items() %}<option value="{{ key }}" {% if form_data.frequency==key %}selected{% endif %}>{{ label }}</option>{% endfor %}</select>{{ field_error('frequency') }}</label>
+                <label>Time (IST)<input type="time" name="reminder_time" required value="{{ form_data.reminder_time }}">{{ field_error('reminder_time') }}</label>
+                <label>Start date<input type="date" name="start_date" required min="{{ today.isoformat() }}" value="{{ form_data.start_date }}">{{ field_error('start_date') }}</label>
+                <label>End date (recurring only)<input type="date" name="end_date" min="{{ today.isoformat() }}" value="{{ form_data.end_date }}">{{ field_error('end_date') }}</label>
+            </div>
+            <p class="fr-muted">For one-time reminders, leave the end date blank. Weekly schedules repeat on the start weekday. Monthly schedules use the start day, or the final day of shorter months. Recurring schedules can cover up to 366 days after their start date. Add separate schedules for multiple times in one day.</p>
+            <label>Optional notes<textarea name="details" maxlength="500" rows="3" placeholder="Sample information only">{{ form_data.details }}</textarea>{{ field_error('details') }}</label>
+            <label class="fr-check"><input type="checkbox" name="simulated_consent" value="yes" required> I confirm this is sample data and follows an existing schedule.</label>{{ field_error('simulated_consent') }}
+            <div class="fr-actions"><button class="fr-button" type="submit">{{ icon('calendar-plus') }} Create reminder</button><a class="fr-button fr-secondary" href="{{ url_for('family_reminder.profile',profile_id=profile.profile_id) }}">Cancel</a></div>
+        </form>
+    </section>
+{% else %}
+    <a class="fr-link" href="{{ url_for('family_health.detail',profile_id=profile.profile_id) if profile else url_for('family_health.index') }}">{{ icon('arrow-left') }} {{ 'Back to family profile' if profile else 'Back to family healthcare' }}</a>
+    <header class="fr-heading">
+        <div><h1>Healthcare reminders</h1><p>{{ profile.display_name if profile else 'All family members' }} · {{ today.strftime('%d %b %Y') }} · India Standard Time</p></div>
+        {% if profile %}
+        <div class="fr-actions"><a class="fr-button fr-secondary" href="{{ url_for('family_reminder.index') }}">{{ icon('users') }} All family</a><a class="fr-button" href="{{ url_for('family_reminder.create',profile_id=profile.profile_id) }}">{{ icon('plus') }} New reminder</a></div>
+        {% else %}<a class="fr-button" href="#fr-profiles">{{ icon('plus') }} Choose family member</a>{% endif %}
+    </header>
+    {% if not profile %}
+    <section class="fr-panel" id="fr-profiles">
+        <div class="fr-section-head"><h2>Family members</h2></div>
+        {% if profiles %}
+        <div class="fr-profile-list">
+            {% for member in profiles %}
+            <div class="fr-person"><span class="fr-avatar" aria-hidden="true">{{ member.display_name[0]|upper }}</span>
+                <div><strong>{{ member.display_name }}</strong><div class="fr-person-links"><a href="{{ url_for('family_reminder.profile',profile_id=member.profile_id) }}">View reminders</a><a href="{{ url_for('family_reminder.create',profile_id=member.profile_id) }}">Add reminder</a></div></div>
+            </div>
+            {% endfor %}
+        </div>
+        {% else %}<p>No family members yet. Add a sample family profile to schedule reminders.</p><a class="fr-button" href="{{ url_for('family_health.create') }}">Add family member</a>{% endif %}
+    </section>
+    {% endif %}
+    <div class="fr-stats">
+        {% for label,value,style,glyph,hint in [('Pending',stats.pending,'pending','clock','Later today'),('Overdue',stats.overdue,'overdue','alert-circle','Due today, not marked'),('Completed',stats.completed,'completed','circle-check','Scheduled today'),('Missed',stats.missed,'missed','calendar-x','Previous 6 days, not marked')] %}
+        <article class="fr-stat"><span class="fr-stat-icon fr-{{ style }}">{{ icon(glyph) }}</span><p>{{ label }}</p><strong data-fr-stat="{{ style }}">{{ value }}</strong><small>{{ hint }}</small></article>
+        {% endfor %}
+    </div>
+    <section class="fr-panel fr-alerts" aria-label="Reminder notifications">
+        <div><h2>{{ icon('bell-ring') }} Reminder notifications</h2>
+            <p>{{ stats.overdue }} overdue today · {{ stats.upcoming }} scheduled during the next 7 days.</p>
+            <p class="fr-muted">Browser alerts are optional and only work while today's reminder dashboard stays open. Refresh after changing schedules elsewhere. Not a guaranteed medication alarm.</p>
+        </div>
+        {% if tab == 'today' %}
+        <div class="fr-actions"><button hidden type="button" id="fr-notify" class="fr-button fr-secondary">Enable browser alerts</button><a href="{{ tab_url('today',page_num) }}" class="fr-button fr-secondary">{{ icon('refresh-cw') }} Refresh</a></div>
+        <p id="fr-notify-status" aria-live="polite" class="fr-muted"></p>
+        <script type="application/json" id="fr-notification-data" data-expires="{{ expires_epoch }}">{{ notification_slots|tojson }}</script>
+        {% else %}<a class="fr-button fr-secondary" href="{{ tab_url('today') }}">Open today's schedule</a>{% endif %}
+    </section>
+    <div class="fr-main-grid">
+        <section class="fr-panel fr-calendar">
+            <nav class="fr-tabs" aria-label="Reminder views">
+                {% for key,label in [('today','Today'),('upcoming','Next 7 days'),('history','History'),('schedules','Schedules')] %}
+                <a href="{{ tab_url(key) }}" {% if tab==key %}aria-current="page" class="fr-selected"{% endif %}>{{ label }}</a>
+                {% endfor %}
+            </nav>
+            <div class="fr-section-head"><h2>{{ {'today':"Today's reminders",'upcoming':'Upcoming reminders','history':'Reminder history','schedules':'Reminder schedules'}[tab] }}</h2><span class="fr-muted">{{ total }} {{ 'schedules' if tab=='schedules' else 'occurrences' }}</span></div>
+            {% if tab=='history' %}
+            <form class="fr-history-filter" method="get" action="{{ url_for('family_reminder.profile',profile_id=profile.profile_id) if profile else url_for('family_reminder.index') }}">
+                <input type="hidden" name="view" value="history">
+                <label>30-day period ending<input type="date" name="history_end" min="{{ min_date.isoformat() }}" max="{{ today.isoformat() }}" value="{{ hist_end.isoformat() }}" required></label>
+                <button type="submit" class="fr-button fr-secondary">Apply</button>
+            </form>
+            <p class="fr-muted">{{ hist_start.strftime('%d %b %Y') }} – {{ hist_end.strftime('%d %b %Y') }}. Shows due, completed and missed occurrences.</p>
+            {% elif tab=='schedules' %}
+            <p class="fr-muted">Stop future occurrences to change a schedule, then create its replacement. Past occurrences and completion marks remain. Up to {{ max_schedules }} saved schedules per member.</p>
+            {% endif %}
+            {% if items %}
+            <ul class="fr-items">
+                {% for item in items %}
+                <li class="fr-item"{% if tab=='today' and item.status=='pending' %} data-fr-pending="{{ item.due_epoch }}"{% endif %}>
+                    <div class="fr-row-head"><span class="fr-category-icon">{{ icon({'medication':'pill','appointment':'calendar-days','follow_up':'clipboard-check','health_check':'activity','lab_test':'flask-conical'}[item.kind]) }}</span><div class="fr-item-text"><h3>{{ item.title }}</h3><p>{{ item.display_name if tab=='schedules' else item.profile_name }} · {{ kinds[item.kind] }}</p></div><span class="fr-status fr-{{ item.state|lower if tab=='schedules' else item.status }}">{{ item.state if tab=='schedules' else statuses[item.status] }}</span></div>
+                    {% if tab=='schedules' %}
+                        <p>{{ item.start_date }} – {{ item.end_date }} · {{ item.reminder_time }} IST · {{ frequencies[item.frequency] }}</p>
+                    {% else %}
+                        <p>{{ item.day.strftime('%d %b %Y') }} · {{ item.time }} IST · {{ frequencies[item.frequency] }}</p>
+                    {% endif %}
+                    {% if item.details %}<details class="fr-details"><summary>Notes</summary><p>{{ item.details }}</p></details>{% endif %}
+                    {% if tab=='schedules' and item.state=='Scheduled' %}
+                        <form class="fr-stop" method="post" action="{{ url_for('family_reminder.stop',profile_id=item.profile_id,reminder_id=item.reminder_id) }}">
+                            {{ form_token() }}<input type="hidden" name="version" value="{{ item.version }}"><input type="hidden" name="scope" value="{{ scope }}">
+                            <label class="fr-check"><input type="checkbox" name="confirm_stop" value="yes" required> Stop future occurrences</label>
+                            <button class="fr-button fr-secondary" type="submit">Stop schedule</button>
+                        </form>
+                    {% elif tab!='schedules' %}
+                        {% if item.completed_at %}<p class="fr-muted">Marked completed: {{ item.completed_at }}</p>{% endif %}
+                        {% if item.can_complete or item.can_undo or (tab=='today' and item.status=='pending') %}
+                        <form method="post" action="{{ url_for('family_reminder.completion',profile_id=item.profile_id,reminder_id=item.reminder_id) }}">
+                            {{ form_token() }}<input type="hidden" name="occurrence_date" value="{{ item.day.isoformat() }}"><input type="hidden" name="scope" value="{{ scope }}">
+                            <button class="fr-button {{ 'fr-secondary' if item.can_undo else '' }}" name="action" value="{{ 'undo' if item.can_undo else 'complete' }}" type="submit"{% if item.status=='pending' %} disabled data-fr-wait{% endif %}>{{ icon('undo-2' if item.can_undo else 'check') }} {{ 'Undo completion' if item.can_undo else 'Mark completed' }}</button>
+                        </form>
+                        {% endif %}
+                    {% endif %}
+                </li>
+                {% endfor %}
+            </ul>
+            {% else %}
+            <div class="fr-empty">{{ icon('calendar-check') }}<h3>No {{ 'schedules' if tab=='schedules' else 'reminders' }} in this view</h3><p>New schedules will appear here when their dates are in the selected period.</p></div>
+            {% endif %}
+            {% if pages>1 %}
+            <div class="fr-pagination">
+                {% if page_num>1 %}<a class="fr-button fr-secondary" href="{{ tab_url(tab,page_num-1) }}">Previous</a>{% endif %}
+                <span>Page {{ page_num }} of {{ pages }}</span>
+                {% if page_num<pages %}<a class="fr-button fr-secondary" href="{{ tab_url(tab,page_num+1) }}">Next</a>{% endif %}
+            </div>
+            {% endif %}
+        </section>
+        <aside class="fr-panel fr-analytics">
+            <h2>{{ icon('chart-no-axes-combined') }} Medication reminder completion</h2>
+            <p class="fr-muted">Last 7 calendar days · scheduled occurrences already due</p>
+            <div class="fr-rate"><strong>{{ (analytics.rate|string + '%') if analytics.rate is not none else '—' }}</strong><p>{{ analytics.completed }} of {{ analytics.due }} due marks completed</p></div>
+            <div class="fr-chart" role="group" aria-label="Daily medication reminder completion rates">
+                {% for point in analytics.days %}
+                <div class="fr-bar-row">
+                    <span>{{ point.day }}</span>
+                    <div class="fr-bar-track" title="{{ point.date }}: {{ point.completed }} of {{ point.due }} due completed">
+                        {% if point.rate is not none %}<div class="fr-bar-fill" style="width:{{ point.rate }}%"></div>{% endif %}
+                    </div>
+                    <span>{{ (point.rate|string + '%') if point.rate is not none else '—' }}</span>
+                </div>
+                {% endfor %}
+            </div>
+            <p class="fr-muted">A completion mark is user-reported. Missing marks do not establish that a dose was missed. The app does not assess adherence clinically or suggest medication changes.</p>
+        </aside>
+    </div>
+    <aside class="fr-notice">For sample records only. A missed or overdue reminder means no completion mark was recorded; it is not a missed-dose instruction. For real medication questions, follow your clinician's or pharmacist's instructions.</aside>
+{% endif %}
+</div>
+{% endblock %}

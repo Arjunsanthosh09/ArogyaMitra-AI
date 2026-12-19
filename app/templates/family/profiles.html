@@ -19,6 +19,7 @@
         <a class="fh-button" href="{{ url_for('family_health.create') }}"><i data-lucide="user-plus"></i> Add family member</a>
         {% endif %}
     </header>
+    {% if family_reminders_enabled %}<div class="fh-card"><div><h2>Healthcare reminders</h2><p>See today's schedules and completion history for your family.</p></div><a class="fh-button" href="{{ url_for('family_reminder.index') }}"><i data-lucide="bell-ring"></i> All family reminders</a></div>{% endif %}
     <div class="fh-count"><i data-lucide="users"></i><strong>{{ profiles|length }}</strong> / {{ max_profiles }} profiles</div>
     {% if profiles %}
     <div class="fh-grid">
@@ -35,6 +36,7 @@
             <div class="fh-actions">
                 <a class="fh-button" href="{{ url_for('family_health.detail', profile_id=profile.profile_id) }}">View profile</a>
                 <a class="fh-button fh-secondary" href="{{ url_for('family_health.edit', profile_id=profile.profile_id) }}">Edit</a>
+                {% if family_reminders_enabled %}<a class="fh-button fh-secondary" href="{{ url_for('family_reminder.profile',profile_id=profile.profile_id) }}"><i data-lucide="bell-ring"></i> Reminders</a>{% endif %}
                 {% if family_card_enabled %}<a class="fh-button fh-secondary" href="{{ url_for('family_card.index',profile_id=profile.profile_id) }}"><i data-lucide="contact-round"></i> Medical card</a>{% endif %}
                 {% if family_assessment_enabled %}<a class="fh-button fh-secondary" href="{{ url_for('family_assessment.index',profile_id=profile.profile_id) }}"><i data-lucide="brain-circuit"></i> Health assessment</a>{% endif %}
                 {% if family_history_enabled %}<a class="fh-button fh-secondary" href="{{ url_for('family_history.index', profile_id=profile.profile_id) }}">Medical history</a>{% endif %}
@@ -103,7 +105,8 @@
             <div><dt>Last updated</dt><dd>{{ profile.updated_at }}</dd></div>
         </dl>
         <div class="fh-actions"><a class="fh-button" href="{{ url_for('family_health.edit', profile_id=profile.profile_id) }}"><i data-lucide="pencil"></i> Edit profile</a>
-        {% if family_card_enabled %}<a class="fh-button fh-secondary" href="{{ url_for('family_card.index',profile_id=profile.profile_id) }}"><i data-lucide="contact-round"></i> Medical card</a>{% endif %}
+        {% if family_reminders_enabled %}<a class="fh-button fh-secondary" href="{{ url_for('family_reminder.profile',profile_id=profile.profile_id) }}"><i data-lucide="bell-ring"></i> Reminders</a>{% endif %}
+                {% if family_card_enabled %}<a class="fh-button fh-secondary" href="{{ url_for('family_card.index',profile_id=profile.profile_id) }}"><i data-lucide="contact-round"></i> Medical card</a>{% endif %}
                 {% if family_assessment_enabled %}<a class="fh-button fh-secondary" href="{{ url_for('family_assessment.index',profile_id=profile.profile_id) }}"><i data-lucide="brain-circuit"></i> Health assessment</a>{% endif %}
                 {% if family_history_enabled %}<a class="fh-button fh-secondary" href="{{ url_for('family_history.index', profile_id=profile.profile_id) }}"><i data-lucide="clipboard-list"></i> Medical history</a>{% endif %}</div>
     </section>
@@ -113,11 +116,11 @@
     </section>
     <section class="fh-card fh-danger">
         <h2>Delete profile</h2>
-        <p>Permanently remove this fictional profile and any associated medical history, assessment records and medical card contact settings from the application database. Independent backups may retain copies.</p>
+        <p>Permanently remove this fictional profile and any associated medical history, assessment records, medical card contact settings and reminder history from the application database. Independent backups may retain copies.</p>
         <form method="post" action="{{ url_for('family_health.delete', profile_id=profile.profile_id) }}">
             <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
             <input type="hidden" name="version" value="{{ profile.version }}">
-            <label class="fh-check"><input type="checkbox" name="confirm_delete" value="yes" required> Confirm permanent deletion of this profile and any associated medical history, assessment records and medical card contact settings.</label>
+            <label class="fh-check"><input type="checkbox" name="confirm_delete" value="yes" required> Confirm permanent deletion of this profile and any associated medical history, assessment records, medical card contact settings and reminder history.</label>
             <button type="submit" class="fh-button fh-danger-button">Delete profile</button>
         </form>
     </section>

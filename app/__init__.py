@@ -32,6 +32,9 @@ from app.services.prediction_service import (
 from app.routes.family_medical_card_routes import (
     init_family_medical_card
 )
+from app.routes.family_reminder_routes import (
+    init_family_reminders
+)
 from app.routes.family_assessment_routes import (
     init_family_assessment
 )
@@ -260,4 +263,7 @@ def create_app():
     init_family_assessment(app)
     
     init_family_medical_card(app)
+    # Family Healthcare Reminders
+    init_family_reminders(app)
+
     return app
