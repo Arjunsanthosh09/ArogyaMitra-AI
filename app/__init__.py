@@ -29,6 +29,9 @@ from app.routes.research_assessment import (
 from app.services.prediction_service import (
     init_prediction_service
 )
+from app.routes.family_medical_card_routes import (
+    init_family_medical_card
+)
 from app.routes.family_assessment_routes import (
     init_family_assessment
 )
@@ -255,4 +258,6 @@ def create_app():
     
     # Family AI Symptom Checker
     init_family_assessment(app)
+    
+    init_family_medical_card(app)
     return app

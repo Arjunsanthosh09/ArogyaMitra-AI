@@ -1,0 +1,98 @@
+{% extends "family/family_card_print_base.html" if page == "print" else "patient/base.html" %}
+{% block title %}Family Medical Card | ArogyaMitra AI{% endblock %}
+{% block page_title %}Family Medical Card{% endblock %}
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/family_medical_card.css') }}">
+{% endblock %}
+{% macro icon(name) %}<i data-lucide="{{ name }}" aria-hidden="true"></i>{% endmacro %}
+{% macro contact_error(key) %}{% if errors.get(key) %}<span class="fc-error">{{ errors[key] }}</span>{% endif %}{% endmacro %}
+{% block content %}
+<div class="fc{% if page == 'print' %} fc-print{% endif %}">
+    {% if page == "error" %}
+    <section class="fc-panel">
+        <h1>Medical card unavailable</h1><p role="alert">{{ error }}</p>
+        <a class="fc-button" href="{{ url_for('family_health.index') }}">Back to family healthcare</a>
+    </section>
+    {% elif page == "contacts" %}
+    <a class="fc-back" href="{{ url_for('family_card.index', profile_id=profile.profile_id) }}">{{ icon('arrow-left') }} Back to medical card</a>
+    <section class="fc-panel">
+        <h1>Emergency contacts</h1>
+        <p>Manage two optional sample contacts for {{ profile.display_name }}. These contacts are separate from your personal emergency contacts. No calls or messages are sent.</p>
+        <form class="fc-form" method="post" action="{{ url_for('family_card.contacts', profile_id=profile.profile_id) }}">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+            <input type="hidden" name="version" value="{{ version }}">
+            {% if errors.get('general') %}<p class="fc-error" role="alert">{{ errors.general }}</p>{% endif %}
+            {% for slot in slots %}
+            <fieldset class="fc-fieldset">
+                <legend>{{ slot|title }} contact</legend>
+                <p>Complete all three fields, or clear them all to remove this contact.</p>
+                <div class="fc-fields">
+                    {% set key = slot ~ '_name' %}
+                    <label>Name / alias<input type="text" name="{{ key }}" value="{{ form_data[key] }}" maxlength="80" autocomplete="off" placeholder="Sample contact">{{ contact_error(key) }}</label>
+                    {% set key = slot ~ '_relationship' %}
+                    <label>Relationship<input type="text" name="{{ key }}" value="{{ form_data[key] }}" maxlength="50" autocomplete="off" placeholder="Sibling">{{ contact_error(key) }}</label>
+                    {% set key = slot ~ '_phone' %}
+                    <label>Sample phone number<input type="tel" name="{{ key }}" value="{{ form_data[key] }}" maxlength="25" autocomplete="off" placeholder="0000000000">{{ contact_error(key) }}</label>
+                </div>
+            </fieldset>
+            {% endfor %}
+            <label class="fc-check"><input type="checkbox" name="simulated_consent" value="yes" required> I confirm that these contacts contain sample data only.</label>
+            {{ contact_error('simulated_consent') }}
+            <div class="fc-actions"><button class="fc-button" type="submit">Save contacts</button><a class="fc-button fc-secondary" href="{{ url_for('family_card.index', profile_id=profile.profile_id) }}">Cancel</a></div>
+        </form>
+    </section>
+    {% else %}
+    {% if page == "print" %}
+        <div class="fc-print-toolbar"><a class="fc-back" href="{{ url_for('family_card.index', profile_id=card.profile_id) }}">Back to card</a><p>Press Ctrl+P (Windows) or Cmd+P (Mac) and choose Save as PDF. The saved copy is private information; keep it secure.</p></div>
+    {% else %}
+        <a class="fc-back" href="{{ url_for('family_health.detail', profile_id=card.profile_id) }}">{{ icon('arrow-left') }} Back to family profile</a>
+        <header class="fc-heading"><div><h1>Family medical card</h1><p>Current profile information and recorded medical history.</p></div><a class="fc-button fc-secondary" href="{{ url_for('family_card.contacts', profile_id=card.profile_id) }}">{{ icon('contact-round') }} Edit contacts</a></header>
+    {% endif %}
+    <section class="fc-identity">
+        <div class="fc-brand"><span class="fc-brand-icon">{{ icon('heart-pulse') }}</span><span>ArogyaMitra AI</span><span class="fc-brand-right">Family medical card</span></div>
+        <div class="fc-person"><div class="fc-avatar" aria-hidden="true">{{ card.name[0]|upper }}</div><div class="fc-person-text"><p>{{ card.relationship }}</p><h2>{{ card.name }}</h2><p>Profile reference {{ card.reference }}</p></div></div>
+        <dl class="fc-details">
+            <div><dt>Age</dt><dd>{{ card.age }}</dd></div>
+            <div><dt>Gender</dt><dd>{{ card.gender }}</dd></div>
+            <div><dt>Reported blood group</dt><dd>{{ card.blood_group }}</dd></div>
+        </dl>
+        <p class="fc-generated">Snapshot: {{ card.generated_at }}</p>
+    </section>
+    <aside class="fc-notice">{{ card.disclaimer }}</aside>
+    <div class="fc-panel">
+        <div class="fc-section-head"><h2>{{ icon('phone') }} Emergency contacts</h2>{% if page == 'card' %}<a class="fc-back" href="{{ url_for('family_card.contacts', profile_id=card.profile_id) }}">Manage</a>{% endif %}</div>
+        {% if card.contacts %}
+        <div class="fc-contact-grid">{% for contact in card.contacts %}
+            <div class="fc-contact"><span class="fc-kicker">{{ contact.slot }} contact</span><h3>{{ contact.name }}</h3><p>{{ contact.relationship }}</p><strong>{{ contact.phone }}</strong><small>Sample / unverified number</small></div>
+        {% endfor %}</div>
+        {% else %}<p>No emergency contacts recorded for this profile.</p>{% endif %}
+    </div>
+    <section class="fc-panel">
+        <div class="fc-section-head"><h2>{{ icon('clipboard-list') }} Recorded medical history</h2>{% if page == 'card' %}<a class="fc-back" href="{{ url_for('family_history.index', profile_id=card.profile_id) }}">Manage history</a>{% endif %}</div>
+        <p>{{ card.record_count }} entries. Missing records do not mean a condition or allergy is absent. Detailed notes and AI predictions are not included.</p>
+        <div class="fc-history">
+        {% for group in card.groups %}
+            <section class="fc-group"><h3>{{ group.category }}</h3>
+            {% if group.records %}
+                <ul class="fc-records">{% for record in group.records %}<li><div><strong>{{ record.title }}</strong><p>Event date: {{ record.date }}</p></div><span class="fc-status">{{ record.status }}</span></li>{% endfor %}</ul>
+            {% else %}<p>No entries recorded.</p>{% endif %}
+            </section>
+        {% endfor %}
+        </div>
+    </section>
+    {% if page == "card" %}
+    <section class="fc-panel fc-export">
+        <h2>{{ icon('file-down') }} Export medical card</h2>
+        <p>Download a private snapshot. It will not update or disappear automatically when you change or delete the profile. Keep downloaded files secure.</p>
+        <form method="post" action="{{ url_for('family_card.download', profile_id=card.profile_id) }}">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+            <label class="fc-check"><input type="checkbox" name="confirm_export" value="yes" required> I understand that the exported copy contains private sample profile information.</label>
+            <div class="fc-actions"><button class="fc-button" type="submit">{{ icon('download') }} Download PDF</button>
+                <a class="fc-button fc-secondary" href="{{ url_for('family_card.print_view', profile_id=card.profile_id) }}">{{ icon('printer') }} Print / Save as PDF</a></div>
+        </form>
+        <p class="fc-hint">For Malayalam or other scripts not supported by the direct PDF fonts, use the browser print view.</p>
+    </section>
+    {% endif %}
+    {% endif %}
+</div>
+{% endblock %}
