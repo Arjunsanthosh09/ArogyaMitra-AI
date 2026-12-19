@@ -29,7 +29,9 @@ from app.routes.research_assessment import (
 from app.services.prediction_service import (
     init_prediction_service
 )
-
+from app.routes.family_assessment_routes import (
+    init_family_assessment
+)
 from app.services.triage_service import (
     init_triage_service
 )
@@ -241,12 +243,16 @@ def create_app():
     app.config["RESEARCH_CHATBOT_ENABLED"] = True
 
     init_research_chatbot(app)
+    
     # Hospital directory
     init_hospital_directory(app)
+    
     # Family Healthcare
     init_family_health(app)
-    # Phase 21.1 - Family Healthcare
 
     # Phase 21.2 - Family Medical History
     init_family_history(app)
+    
+    # Family AI Symptom Checker
+    init_family_assessment(app)
     return app

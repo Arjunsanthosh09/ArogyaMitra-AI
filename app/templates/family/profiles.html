@@ -7,13 +7,13 @@
 {% block content %}
 <div class="fh">
     <aside class="fh-notice">
-        <strong>Academic demonstration only.</strong> Use fictional aliases and test data, not real family members' personal or medical information.
+        <strong>Privacy notice.</strong> Use sample profiles when testing; do not enter actual personal or medical details in the unvalidated assessment workflow.
     </aside>
     {% if page == "index" %}
     <header class="fh-hero">
         <div>
             <h1>My family</h1>
-            <p>Manage separate profiles for your fictional family members.</p>
+            <p>Manage separate profiles for your family members.</p>
         </div>
         {% if profiles|length < max_profiles %}
         <a class="fh-button" href="{{ url_for('family_health.create') }}"><i data-lucide="user-plus"></i> Add family member</a>
@@ -35,6 +35,7 @@
             <div class="fh-actions">
                 <a class="fh-button" href="{{ url_for('family_health.detail', profile_id=profile.profile_id) }}">View profile</a>
                 <a class="fh-button fh-secondary" href="{{ url_for('family_health.edit', profile_id=profile.profile_id) }}">Edit</a>
+                {% if family_assessment_enabled %}<a class="fh-button fh-secondary" href="{{ url_for('family_assessment.index',profile_id=profile.profile_id) }}"><i data-lucide="brain-circuit"></i> Health assessment</a>{% endif %}
                 {% if family_history_enabled %}<a class="fh-button fh-secondary" href="{{ url_for('family_history.index', profile_id=profile.profile_id) }}">Medical history</a>{% endif %}
             </div>
         </article>
@@ -44,7 +45,7 @@
     <div class="fh-empty">
         <i data-lucide="users"></i>
         <h2>No family profiles yet</h2>
-        <p>Add your first fictional member to begin.</p>
+        <p>Add your first family member to begin.</p>
         <a class="fh-button" href="{{ url_for('family_health.create') }}">Add family member</a>
     </div>
     {% endif %}
@@ -57,7 +58,7 @@
             <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
             {% if editing %}<input type="hidden" name="version" value="{{ version }}">{% endif %}
             <div class="fh-fields">
-                <label>Fictional name / alias *
+                <label>Name / display alias *
                     <input name="display_name" maxlength="80" minlength="2" value="{{ form_data.display_name }}" required placeholder="Demo Parent 01" autocomplete="off">
                     {% if errors.get('display_name') %}<span class="fh-error">{{ errors.display_name }}</span>{% endif %}
                 </label>
@@ -74,12 +75,12 @@
                     <select name="gender">{% for value,label in genders.items() %}<option value="{{ value }}" {% if form_data.gender == value %}selected{% endif %}>{{ label }}</option>{% endfor %}</select>
                     {% if errors.get('gender') %}<span class="fh-error">{{ errors.gender }}</span>{% endif %}
                 </label>
-                <label>Fictional blood group
+                <label>Blood group (sample)
                     <select name="blood_group"><option value="">Not provided</option>{% for group in blood_groups %}<option value="{{ group }}" {% if form_data.blood_group == group %}selected{% endif %}>{{ group }}</option>{% endfor %}</select>
                     {% if errors.get('blood_group') %}<span class="fh-error">{{ errors.blood_group }}</span>{% endif %}
                 </label>
             </div>
-            <label class="fh-check"><input type="checkbox" name="simulated_consent" value="yes" required> I confirm this profile contains fictional academic data only.</label>
+            <label class="fh-check"><input type="checkbox" name="simulated_consent" value="yes" required> I confirm this profile uses sample data for testing.</label>
             {% if errors.get('simulated_consent') %}<p class="fh-error" role="alert">{{ errors.simulated_consent }}</p>{% endif %}
             <div class="fh-actions">
                 <button class="fh-button" type="submit">{{ "Save changes" if editing else "Create profile" }}</button>
@@ -92,7 +93,7 @@
     <section class="fh-card">
         <div class="fh-identity">
             <div class="fh-avatar fh-avatar-lg">{{ profile.display_name[0]|upper }}</div>
-            <div><h1>{{ profile.display_name }}</h1><p>{{ relationships[profile.relationship] }} · Fictional profile</p></div>
+            <div><h1>{{ profile.display_name }}</h1><p>{{ relationships[profile.relationship] }} · Family profile</p></div>
         </div>
         <dl class="fh-details fh-profile-details">
             <div><dt>Age</dt><dd>{{ profile.age_years if profile.age_years is not none else "Not provided" }}</dd></div>
@@ -101,7 +102,8 @@
             <div><dt>Last updated</dt><dd>{{ profile.updated_at }}</dd></div>
         </dl>
         <div class="fh-actions"><a class="fh-button" href="{{ url_for('family_health.edit', profile_id=profile.profile_id) }}"><i data-lucide="pencil"></i> Edit profile</a>
-        {% if family_history_enabled %}<a class="fh-button fh-secondary" href="{{ url_for('family_history.index', profile_id=profile.profile_id) }}"><i data-lucide="clipboard-list"></i> Medical history</a>{% endif %}</div>
+        {% if family_assessment_enabled %}<a class="fh-button fh-secondary" href="{{ url_for('family_assessment.index',profile_id=profile.profile_id) }}"><i data-lucide="brain-circuit"></i> Health assessment</a>{% endif %}
+                {% if family_history_enabled %}<a class="fh-button fh-secondary" href="{{ url_for('family_history.index', profile_id=profile.profile_id) }}"><i data-lucide="clipboard-list"></i> Medical history</a>{% endif %}</div>
     </section>
     <section class="fh-card">
         <h2>Profile access</h2>
@@ -109,11 +111,11 @@
     </section>
     <section class="fh-card fh-danger">
         <h2>Delete profile</h2>
-        <p>Permanently remove this fictional profile and any associated family history records from the application database. Independent backups may retain copies.</p>
+        <p>Permanently remove this fictional profile and any associated medical history and assessment records from the application database. Independent backups may retain copies.</p>
         <form method="post" action="{{ url_for('family_health.delete', profile_id=profile.profile_id) }}">
             <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
             <input type="hidden" name="version" value="{{ profile.version }}">
-            <label class="fh-check"><input type="checkbox" name="confirm_delete" value="yes" required> Confirm permanent deletion of this profile and any associated family history records.</label>
+            <label class="fh-check"><input type="checkbox" name="confirm_delete" value="yes" required> Confirm permanent deletion of this profile and any associated medical history and assessment records.</label>
             <button type="submit" class="fh-button fh-danger-button">Delete profile</button>
         </form>
     </section>
