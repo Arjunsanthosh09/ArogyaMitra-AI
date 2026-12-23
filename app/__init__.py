@@ -45,6 +45,9 @@ from app.routes.family_assessment_routes import (
 from app.services.triage_service import (
     init_triage_service
 )
+from app.routes.prescription_ocr_routes import (
+    init_prescription_ocr
+)
 from app.routes.emergency_sos_routes import (
     init_emergency_sos
 )
@@ -279,4 +282,6 @@ def create_app():
     # Phase 23.1 — Prescription Upload
     init_prescription_uploads(app)
     
+    # Prescription OCR engine
+    init_prescription_ocr(app)
     return app

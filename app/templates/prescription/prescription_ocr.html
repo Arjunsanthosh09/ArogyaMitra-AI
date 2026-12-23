@@ -1,0 +1,84 @@
+{% extends "patient/base.html" %}
+{% block title %}Prescription text | ArogyaMitra AI{% endblock %}
+{% block page_title %}Prescription text extraction{% endblock %}
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static',filename='css/prescription_uploads.css') }}">
+<link rel="stylesheet" href="{{ url_for('static',filename='css/prescription_ocr.css') }}">
+{% endblock %}
+{% block content %}
+<div class="rx ocr">
+    <a class="rx-btn ocr-back" href="{{ url_for('prescription_uploads.index') }}"><i data-lucide="arrow-left"></i> All prescriptions</a>
+    {% if error %}
+    <section class="rx-card rx-error" role="alert"><h2>Unable to continue</h2><p>{{ error }}</p></section>
+    {% else %}
+    <header class="rx-hero">
+        <div class="rx-hero-copy"><h1>Extract prescription text</h1><p>{{ doc.display_label }} · {{ doc.file_type }} · {{ doc.size }} · {{ doc.page_count }} page{% if doc.page_count != 1 %}s{% endif %}</p></div>
+        <div class="rx-hero-icon"><i data-lucide="scan-text"></i></div>
+    </header>
+    {% if notice %}<p class="rx-error" role="alert">{{ notice }}</p>{% endif %}
+    <div class="ocr-columns">
+        <section class="rx-card ocr-controls">
+            <h2>Extraction settings</h2>
+            <p>Text is read locally. The original document is unchanged.</p>
+            <a class="rx-btn" href="{{ url_for('prescription_uploads.download',document_id=doc.document_id) }}"><i data-lucide="download"></i> Download original</a>
+            {% if draft and draft.active %}
+            <p class="rx-alert">Extraction is in progress. Refresh to check the result.</p>
+            <a class="rx-btn" href="{{ url_for('prescription_ocr.index',document_id=doc.document_id) }}">Refresh</a>
+            {% else %}
+            {% if draft %}<p class="rx-alert">Running again replaces the existing extracted draft. If a previous attempt stopped, you can retry after its lease expires.</p>{% endif %}
+            <form method="post" action="{{ url_for('prescription_ocr.extract',document_id=doc.document_id) }}" data-ocr-form>
+                <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                <fieldset>
+                    <legend>Method</legend>
+                    <label class="ocr-option"><input type="radio" name="mode" value="auto" checked><span><strong>Automatic</strong><small>Use embedded text for suitable digital PDFs; scan photos and image-based pages.</small></span></label>
+                    <label class="ocr-option"><input type="radio" name="mode" value="scan"><span><strong>Scan every page</strong><small>Rasterize PDFs and run OCR on every page. Useful for mixed layouts.</small></span></label>
+                </fieldset>
+                <label class="rx-check"><input type="checkbox" name="consent" value="yes" required> I have permission to extract this document and save or replace its draft text.</label>
+                <button class="rx-btn rx-primary" type="submit"><i data-lucide="scan-text"></i> {{ 'Extract again' if draft else 'Extract text' }}</button>
+                <p hidden data-ocr-progress role="status">Extracting on the server. Keep this page open; large documents may take up to two minutes.</p>
+            </form>
+            {% endif %}
+            <div class="rx-privacy"><i data-lucide="lock-keyhole"></i><div><strong>Local extraction</strong><p>No external OCR or AI request. Drafts are saved in your private account database.</p></div></div>
+        </section>
+        <section class="rx-card ocr-results">
+            <div class="ocr-result-header"><h2>Extracted text</h2>
+                {% if draft %}<span class="ocr-status ocr-{{ draft.status }}">{{ {'draft':'Draft ready','partial':'Partial extraction','running':'Processing','no_text':'No text found','failed':'Extraction failed'}[draft.status] }}</span>{% endif %}
+            </div>
+            <p class="ocr-warning"><i data-lucide="alert-circle"></i> Compare every line with the original. OCR can misread handwritten names, doses, decimal points and instructions. Never change medication or dosage based on extracted text.</p>
+            {% if not draft %}
+            <div class="rx-empty"><div class="rx-empty-icon"><i data-lucide="file-search"></i></div><h3>No text extracted yet</h3><p>Choose an extraction method to read the document.</p></div>
+            {% elif draft.status == 'running' %}
+            <p>{{ 'Processing the document.' if draft.active else 'The previous attempt expired. You may run extraction again.' }}</p>
+            {% else %}
+            <p class="rx-small">Processed {{ draft.finished_at }}. Recognition scores describe OCR output only, not the medical correctness of the document.</p>
+            {% set messages = {'engine_unavailable':'Tesseract not found. Check the installation path.', 'engine_error':'Tesseract could not read this page. Check the installed language data.', 'timeout':'Extraction timed out for this page.', 'page_error':'The page could not be processed.', 'worker_error':'The local OCR worker failed. Check the Python dependencies.', 'invalid_document':'The document could not be decoded.'} %}
+            {% for p in draft.pages %}
+            <article class="ocr-page">
+                <div class="ocr-page-head"><h3>Page {{ p.page }}</h3><span>{{ {'pdf_text':'Embedded PDF text','tesseract':'Image OCR','none':'Not extracted'}[p.method] }}</span></div>
+                {% if p.status == 'failed' %}<p role="alert">{{ messages[p.error] }}</p>
+                {% elif p.status == 'empty' %}<p>No readable text. Try a clear scan with good lighting.</p>
+                {% else %}
+                {% if p.mean_word_confidence is not none %}<div class="ocr-metrics"><span>Mean word score <strong>{{ p.mean_word_confidence }} / 100</strong></span><span>Low-score words <strong>{{ p.low_confidence_words }} / {{ p.word_count }}</strong></span></div>{% endif %}
+                {% if p.truncated %}<p class="rx-alert">This page exceeds the text limit. The displayed draft is incomplete.</p>{% endif %}
+                <pre class="ocr-text">{{ p.text }}</pre>
+                {% endif %}
+            </article>
+            {% endfor %}
+            {% endif %}
+            {% if draft %}
+            <details class="ocr-delete"><summary>Delete extracted text</summary>
+                <form method="post" action="{{ url_for('prescription_ocr.delete',document_id=doc.document_id) }}">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                    <label class="rx-check"><input type="checkbox" name="confirm_delete" value="yes" required> Remove the OCR draft from the application database. The original stays saved.</label>
+                    <button class="rx-btn rx-danger" type="submit">Delete draft</button>
+                </form>
+            </details>
+            {% endif %}
+        </section>
+    </div>
+    {% endif %}
+</div>
+{% endblock %}
+{% block extra_js %}
+<script src="{{ url_for('static',filename='js/prescription_ocr.js') }}" defer></script>
+{% endblock %}

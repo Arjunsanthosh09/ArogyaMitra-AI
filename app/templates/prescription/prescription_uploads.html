@@ -26,7 +26,7 @@
             <span><i data-lucide="hard-drive"></i> Storage used</span><strong>{{ used }}</strong>
             <progress value="{{ used_pct }}" max="100" aria-label="Prescription storage used">{{ used_pct }}%</progress><small>of {{ max_account }}</small>
         </article>
-        <article class="rx-card rx-stat"><span><i data-lucide="scan-text"></i> Processing status</span><strong class="rx-stat-text">Storage only</strong><small>Text extraction is not enabled yet.</small></article>
+        <article class="rx-card rx-stat"><span><i data-lucide="scan-text"></i> Processing status</span><strong class="rx-stat-text">{{ "Local OCR ready" if prescription_ocr_enabled else "Storage only" }}</strong><small>{{ "Extract draft text from saved documents." if prescription_ocr_enabled else "Text extraction is not enabled yet." }}</small></article>
     </section>
     <div class="rx-layout">
         <section class="rx-card rx-upload">
@@ -55,7 +55,7 @@
             {% endif %}
             <div class="rx-privacy">
                 <i data-lucide="lock-keyhole"></i>
-                <div><strong>Private document storage</strong><p>Files are stored in your account's database. They are not sent to an AI or OCR provider in this phase. Use sample or de-identified documents when testing.</p></div>
+                <div><strong>Private document storage</strong><p>Files are stored in your account's database. Text extraction runs locally when requested. Documents are not sent to an external AI provider. Use sample or de-identified documents when testing.</p></div>
             </div>
         </section>
         <section class="rx-card rx-library">
@@ -71,12 +71,13 @@
                     </div>
                     <div class="rx-document-meta"><span>Uploaded {{ doc.uploaded }}</span><span>Ref {{ doc.reference }}</span></div>
                     <div class="rx-document-actions">
+                        {% if prescription_ocr_enabled %}<a href="{{ url_for('prescription_ocr.index',document_id=doc.document_id) }}" class="rx-btn rx-primary"><i data-lucide="scan-text"></i> Extract / review text</a>{% endif %}
                         <a href="{{ url_for('prescription_uploads.download',document_id=doc.document_id) }}" class="rx-btn"><i data-lucide="download"></i> Download file</a>
                         <details class="rx-delete">
                             <summary><i data-lucide="trash-2"></i> Delete</summary>
                             <form method="post" action="{{ url_for('prescription_uploads.delete',document_id=doc.document_id) }}" class="rx-delete-form">
                                 <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
-                                <label class="rx-check"><input type="checkbox" name="confirm_delete" value="yes" required> Permanently remove this document from the application database.</label>
+                                <label class="rx-check"><input type="checkbox" name="confirm_delete" value="yes" required> Permanently remove this document and any extracted draft text from the application database.</label>
                                 <button type="submit" class="rx-btn rx-danger">Confirm deletion</button>
                             </form>
                         </details>

@@ -1,0 +1,30 @@
+.ocr-back{margin-bottom:1rem;display:inline-flex}
+.ocr-columns{display:grid;grid-template-columns:minmax(260px, .85fr) minmax(0,1.6fr);gap:1.2rem;align-items:start;margin-top:1.2rem}
+.ocr-controls,.ocr-results{padding:clamp(1rem,2vw,1.6rem);min-width:0}
+.ocr-controls h2,.ocr-results h2{margin:0 0 .65rem;font-size:1.18rem;color:#173b42}
+.ocr-controls>p{margin-bottom:1rem;line-height:1.5}
+.ocr-controls fieldset{border:0;padding:0;margin:1.2rem 0}
+.ocr-controls legend{font-weight:700;font-size:.9rem;margin-bottom:.5rem}
+.ocr-option{display:flex;gap:.8rem;align-items:flex-start;border:1px solid #dce9e8;border-radius:12px;padding:.85rem;margin:.5rem 0;cursor:pointer}
+.ocr-option:has(input:checked){background:#eef8f6;border-color:#539c8d}
+.ocr-option input{margin-top:.2rem;accent-color:#16766b}
+.ocr-option small{display:block;font-size:.83rem;color:#50666a;line-height:1.45;margin-top:.25rem}
+.ocr-controls .rx-check{margin:1rem 0}
+.ocr-result-header,.ocr-page-head{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.ocr-status{font-size:.8rem;font-weight:650;border-radius:30px;padding:.4rem .7rem;background:#e7f3f1;color:#1b665b}
+.ocr-partial,.ocr-running,.ocr-no_text{background:#fff1d8;color:#805111}
+.ocr-failed{background:#fde9e7;color:#943d36}
+.ocr-warning{display:flex;align-items:flex-start;gap:.6rem;background:#fff8e8;color:#6e4d1b;border:1px solid #f0dfbc;padding:1rem;border-radius:10px;line-height:1.5;font-size:.88rem;margin:1rem 0}
+.ocr-warning svg{flex-shrink:0;width:19px;height:19px}
+.ocr-page{border:1px solid #dce8e6;padding:1rem;border-radius:12px;margin:1rem 0}
+.ocr-page-head h3{font-size:1rem;margin:0;color:#173b42}
+.ocr-page-head span{font-size:.8rem;color:#557074}
+.ocr-metrics{display:flex;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#456166;margin:.8rem 0}
+.ocr-metrics strong{display:block;color:#173b42}
+.ocr-text{background:#f5f9f8;border:1px solid #e0e9e7;border-radius:8px;padding:1rem;white-space:pre-wrap;overflow-wrap:anywhere;max-height:480px;overflow-y:auto;font: .9rem/1.65 Consolas,monospace;color:#213f43;unicode-bidi:plaintext;tab-size:2}
+.ocr-delete{border-top:1px solid #e0e9e7;padding-top:1rem;margin-top:1.2rem}
+.ocr-delete summary{cursor:pointer;color:#923c35;font-size:.9rem;font-weight:650}
+.ocr-delete form{margin-top:.7rem}
+[data-ocr-progress]{margin-top:.65rem;color:#2f6764;font-size:.85rem}
+.ocr button:disabled{opacity:.6;cursor:wait}
+@media(max-width:900px){.ocr-columns{grid-template-columns:1fr}.ocr-controls,.ocr-results{padding:1rem}}
