@@ -1,0 +1,98 @@
+{% extends "patient/base.html" %}
+{% block title %}Prescriptions | ArogyaMitra AI{% endblock %}
+{% block page_title %}Prescriptions{% endblock %}
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/prescription_uploads.css') }}">
+{% endblock %}
+{% block content %}
+<div class="rx" id="rx-vault">
+    <header class="rx-hero">
+        <div class="rx-hero-copy">
+            <span class="rx-kicker"><i data-lucide="file-heart"></i> PERSONAL HEALTH DOCUMENTS</span>
+            <h1>My prescriptions</h1>
+            <p>Keep a private collection of your prescription documents. Upload an image or PDF, then access it whenever you need it.</p>
+        </div>
+        <div class="rx-hero-icon" aria-hidden="true"><i data-lucide="files"></i></div>
+    </header>
+    {% if error %}
+    <section class="rx-card rx-error" role="alert">
+        <h2>Unable to continue</h2><p>{{ error }}</p>
+        <a href="{{ url_for('prescription_uploads.index') }}" class="rx-btn rx-primary">Return to prescriptions</a>
+    </section>
+    {% else %}
+    <section class="rx-stats" aria-label="Storage summary">
+        <article class="rx-card rx-stat"><span><i data-lucide="files"></i> Saved documents</span><strong>{{ count }} <small>/ {{ max_documents }}</small></strong></article>
+        <article class="rx-card rx-stat">
+            <span><i data-lucide="hard-drive"></i> Storage used</span><strong>{{ used }}</strong>
+            <progress value="{{ used_pct }}" max="100" aria-label="Prescription storage used">{{ used_pct }}%</progress><small>of {{ max_account }}</small>
+        </article>
+        <article class="rx-card rx-stat"><span><i data-lucide="scan-text"></i> Processing status</span><strong class="rx-stat-text">Storage only</strong><small>Text extraction is not enabled yet.</small></article>
+    </section>
+    <div class="rx-layout">
+        <section class="rx-card rx-upload">
+            <div class="rx-heading"><div class="rx-icon"><i data-lucide="upload-cloud"></i></div><div><h2>Upload prescription</h2><p>One document at a time, up to 5 MiB.</p></div></div>
+            {% if form_error %}<p class="rx-error" role="alert">{{ form_error }}</p>{% endif %}
+            {% if full %}<p class="rx-alert">Your storage limit is reached. Delete a document before uploading another.</p>{% else %}
+            <form method="post" action="{{ url_for('prescription_uploads.upload') }}" enctype="multipart/form-data" id="rx-upload-form">
+                <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                <label class="rx-label" for="rx-label">Document label <span>(optional)</span></label>
+                <input type="text" id="rx-label" name="label" maxlength="80" placeholder="e.g. Follow-up visit" autocomplete="off">
+                <label class="rx-file-zone" for="rx-file">
+                    <span class="rx-file-icon"><i data-lucide="file-up"></i></span>
+                    <strong>Select a prescription</strong>
+                    <span>JPG, JPEG, PNG or PDF · max 5 MiB</span>
+                    <input id="rx-file" type="file" name="document" accept=".jpg,.jpeg,.png,.pdf" required data-max-size="{{ max_size }}" aria-describedby="rx-file-status">
+                </label>
+                <div id="rx-file-summary" class="rx-file-summary" hidden>
+                    <i data-lucide="file-check"></i>
+                    <div><strong id="rx-file-name"></strong><span id="rx-file-size"></span></div>
+                    <button type="button" class="rx-btn rx-quiet" id="rx-clear-file">Remove</button>
+                </div>
+                <p id="rx-file-status" class="rx-small" aria-live="polite">PDFs: 1–10 pages, no password protection or interactive features. Images: single frame, up to 16 MP.</p>
+                <label class="rx-check"><input type="checkbox" name="consent" value="yes" required> I have permission to store this document in my account.</label>
+                <button type="submit" class="rx-btn rx-primary rx-submit" id="rx-submit"><i data-lucide="upload"></i> Upload &amp; store</button>
+            </form>
+            {% endif %}
+            <div class="rx-privacy">
+                <i data-lucide="lock-keyhole"></i>
+                <div><strong>Private document storage</strong><p>Files are stored in your account's database. They are not sent to an AI or OCR provider in this phase. Use sample or de-identified documents when testing.</p></div>
+            </div>
+        </section>
+        <section class="rx-card rx-library">
+            <div class="rx-heading"><div class="rx-icon"><i data-lucide="folder-open"></i></div><div><h2>Prescription history</h2><p>Most recently uploaded first.</p></div></div>
+            {% if documents %}
+            <div class="rx-document-list">
+                {% for doc in documents %}
+                <article class="rx-document">
+                    <div class="rx-document-top">
+                        <div class="rx-doc-icon"><i data-lucide="{{ 'file-text' if doc.file_type == 'PDF' else 'image' }}"></i></div>
+                        <div class="rx-doc-title"><h3>{{ doc.display_label }}</h3><p>{{ doc.file_type }} · {{ doc.size }} · {{ doc.page_count }} {{ 'page' if doc.page_count == 1 else 'pages' }}</p></div>
+                        <span class="rx-state">Stored</span>
+                    </div>
+                    <div class="rx-document-meta"><span>Uploaded {{ doc.uploaded }}</span><span>Ref {{ doc.reference }}</span></div>
+                    <div class="rx-document-actions">
+                        <a href="{{ url_for('prescription_uploads.download',document_id=doc.document_id) }}" class="rx-btn"><i data-lucide="download"></i> Download file</a>
+                        <details class="rx-delete">
+                            <summary><i data-lucide="trash-2"></i> Delete</summary>
+                            <form method="post" action="{{ url_for('prescription_uploads.delete',document_id=doc.document_id) }}" class="rx-delete-form">
+                                <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                                <label class="rx-check"><input type="checkbox" name="confirm_delete" value="yes" required> Permanently remove this document from the application database.</label>
+                                <button type="submit" class="rx-btn rx-danger">Confirm deletion</button>
+                            </form>
+                        </details>
+                    </div>
+                </article>
+                {% endfor %}
+            </div>
+            {% else %}
+            <div class="rx-empty"><div class="rx-empty-icon"><i data-lucide="file-text"></i></div><h3>No prescriptions stored yet</h3><p>Select a document to start building your prescription history.</p></div>
+            {% endif %}
+            <p class="rx-small">Uploaded files are not verified medical records. Downloaded originals may contain private metadata or unsafe content; only open files you trust. Deleting here does not remove downloaded copies or independent backups.</p>
+        </section>
+    </div>
+    {% endif %}
+</div>
+{% endblock %}
+{% block extra_js %}
+<script src="{{ url_for('static', filename='js/prescription_uploads.js') }}" defer></script>
+{% endblock %}

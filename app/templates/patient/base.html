@@ -128,6 +128,33 @@
     Family Healthcare
 
 </a>
+{% if prescription_uploads_enabled %}
+<a href="{{ url_for('prescription_uploads.index') }}"
+   class="sidebar-link
+   {% if request.blueprint == 'prescription_uploads' %}
+       active
+   {% endif %}">
+
+    <i data-lucide="scan-text"></i>
+
+    Prescriptions
+
+</a>
+{% endif %}
+
+{% if emergency_sos_enabled %}
+<a href="{{ url_for('emergency_sos.index') }}"
+   class="sidebar-link
+   {% if request.blueprint == 'emergency_sos' %}
+       active
+   {% endif %}">
+
+    <i data-lucide="shield-alert"></i>
+
+    Emergency SOS
+
+</a>
+{% endif %}
             
             <!-- Emergency Contacts -->
 

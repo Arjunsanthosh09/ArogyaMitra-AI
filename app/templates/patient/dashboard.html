@@ -157,7 +157,27 @@ Patient Dashboard
             <small>Available</small>
 
         </a>
+{% if prescription_uploads_enabled %}
+<a href="{{ url_for('prescription_uploads.index') }}"
+   class="service-card">
 
+    <span class="service-icon">
+
+        <i data-lucide="scan-text"></i>
+
+    </span>
+
+    <h3>Prescription Manager</h3>
+
+    <p>
+        Upload and organize your
+        prescription documents.
+    </p>
+
+    <small>Available</small>
+
+</a>
+{% endif %}
         <a href="{{ url_for('family_health.index') }}"
    class="service-card">
 
@@ -217,6 +237,26 @@ Patient Dashboard
                 and access hospital contact information.
             </p>
 
+        {% if emergency_sos_enabled %}
+<a href="{{ url_for('emergency_sos.index') }}"
+   class="service-card">
+
+    <span class="service-icon">
+        <i data-lucide="shield-alert"></i>
+    </span>
+
+    <h3>Emergency SOS</h3>
+
+    <p>
+        Access emergency assistance,
+        trusted contacts, location sharing
+        and nearby hospitals.
+    </p>
+
+    <small>Available</small>
+
+</a>
+{% endif %}
         <!-- Planned Healthcare Services -->
 
         {% set services = [

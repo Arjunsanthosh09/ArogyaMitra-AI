@@ -32,6 +32,10 @@ from app.services.prediction_service import (
 from app.routes.family_medical_card_routes import (
     init_family_medical_card
 )
+from app.routes.prescription_upload_routes import (
+    configure_prescription_upload_limits,
+    init_prescription_uploads
+)
 from app.routes.family_reminder_routes import (
     init_family_reminders
 )
@@ -40,6 +44,9 @@ from app.routes.family_assessment_routes import (
 )
 from app.services.triage_service import (
     init_triage_service
+)
+from app.routes.emergency_sos_routes import (
+    init_emergency_sos
 )
 from app.routes.research_chatbot import (
     init_research_chatbot
@@ -79,6 +86,7 @@ def create_app():
 
     app.config.from_object(Config)
     app.config.from_object(Config)
+    configure_prescription_upload_limits(app)
     # Hospital academic demonstration mode  
     app.config["HOSPITAL_ACADEMIC_DEMO_MODE"] = True
     if not app.config["SECRET_KEY"]:
@@ -266,4 +274,9 @@ def create_app():
     # Family Healthcare Reminders
     init_family_reminders(app)
 
+    # Phase 22 — Emergency SOS
+    init_emergency_sos(app)
+    # Phase 23.1 — Prescription Upload
+    init_prescription_uploads(app)
+    
     return app

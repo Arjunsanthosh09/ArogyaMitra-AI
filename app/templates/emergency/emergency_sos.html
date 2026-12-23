@@ -1,0 +1,159 @@
+{% extends "patient/base.html" %}
+{% block title %}Emergency Assistance | ArogyaMitra AI{% endblock %}
+{% block page_title %}Emergency SOS{% endblock %}
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/emergency_sos.css') }}">
+{% endblock %}
+{% block content %}
+<div class="es" id="emergency-sos">
+    <section class="es-emergency" aria-label="Emergency assistance">
+        <div class="es-emergency-copy">
+            <span class="es-kicker"><i data-lucide="shield-alert"></i> EMERGENCY ASSISTANCE</span>
+            <h1>Get help when it matters.</h1>
+            <p>If there is a real emergency in India, call 112 now. Do not wait for this website, a location fix, or a disease prediction.</p>
+            <p class="es-small">This button opens your device's phone handler. ArogyaMitra does not place or confirm the call. Do not call emergency services to test this feature.</p>
+        </div>
+        <div class="es-emergency-action">
+            <a class="es-call" href="tel:112"><i data-lucide="phone-call"></i> Call 112 <span>(India)</span></a>
+            <a href="https://112.gov.in/" target="_blank" rel="noopener noreferrer" class="es-source">Official emergency service <i data-lucide="external-link"></i></a>
+            <span class="es-small">Outside India, use your local emergency number.</span>
+        </div>
+    </section>
+
+    {% if error %}
+    <section class="es-card" role="alert">
+        <h2>Unable to load saved information</h2><p>{{ error }}</p>
+        <a class="es-btn" href="{{ url_for('emergency_sos.index') }}">Return to SOS dashboard</a>
+    </section>
+    {% else %}
+    <section class="es-card es-scope">
+        <div>
+            <h2>Assistance workspace</h2>
+            <p>{% if profile %}Managing sample information for <strong>{{ profile.display_name }}</strong>.{% else %}Managing your own assistance workspace.{% endif %}</p>
+            <p class="es-small">Selecting a family profile does not locate that person or authorize sharing their medical records.</p>
+        </div>
+        <form method="get" action="{{ url_for('emergency_sos.index') }}" class="es-scope-form">
+            <label for="es-profile">Person</label>
+            <select id="es-profile" name="profile">
+                <option value="self" {% if scope == 'self' %}selected{% endif %}>Myself</option>
+                {% for p in profiles %}
+                <option value="{{ p.profile_id }}" {% if scope == p.profile_id %}selected{% endif %}>{{ p.display_name }}</option>
+                {% endfor %}
+            </select>
+            <button class="es-btn es-primary" type="submit">Open workspace</button>
+        </form>
+    </section>
+    <div class="es-grid">
+        <section class="es-card es-message" aria-labelledby="es-message-title" data-family="{{ 'yes' if profile else 'no' }}">
+            <div class="es-heading"><div class="es-icon"><i data-lucide="message-circle"></i></div><div><h2 id="es-message-title">Assistance message</h2><p>Prepare a message to a trusted person.</p></div></div>
+            <fieldset class="es-mode">
+                <legend>Message mode</legend>
+                <label><input type="radio" name="es-mode" value="practice" checked> Practice</label>
+                <label><input type="radio" name="es-mode" value="help"> Real assistance</label>
+            </fieldset>
+            <p class="es-note" id="es-mode-note">Practice messages contain no real location or medical information. Do not send them to emergency services.</p>
+            <div class="es-location">
+                <div class="es-heading"><i data-lucide="map-pin"></i><h3>Device location (optional)</h3></div>
+                <p>Your browser can request your device's current location. It may be imprecise, and is not necessarily the patient's location. Coordinates stay on this page unless you choose to share or open a map.</p>
+                <label class="es-check"><input type="checkbox" id="es-location-consent" disabled> Allow a one-time location request on this device.</label>
+                <div class="es-actions">
+                    <button type="button" class="es-btn" id="es-locate" disabled><i data-lucide="locate-fixed"></i> Get location</button>
+                    <button type="button" class="es-btn" id="es-clear" disabled>Clear</button>
+                </div>
+                <p id="es-location-status" role="status" aria-live="polite">Select real assistance mode to enable location sharing.</p>
+                <div id="es-location-result" hidden>
+                    <dl class="es-location-values"><div><dt>Latitude, longitude</dt><dd id="es-coordinate"></dd></div><div><dt>Reported accuracy</dt><dd id="es-accuracy"></dd></div></dl>
+                    <p class="es-small">Location expires after five minutes. Recheck before sharing.</p>
+                    <label class="es-check"><input type="checkbox" id="es-include-location"> Include this device location in the message.</label>
+                    <a id="es-open-map" class="es-btn" target="_blank" rel="noopener noreferrer" hidden>Open location on OpenStreetMap</a>
+                    <p class="es-small">Opening the map shares the coordinates with OpenStreetMap. A pin is not a route or dispatch request.</p>
+                </div>
+            </div>
+            <label for="es-preview" class="es-label">Message preview</label>
+            <textarea id="es-preview" readonly rows="5" spellcheck="false">PRACTICE MESSAGE — no assistance requested. This is a test of the ArogyaMitra sharing workflow.</textarea>
+            <label class="es-check"><input type="checkbox" id="es-share-consent" disabled> I will check the message and select the intended recipient myself. Sharing may disclose the content to another app.</label>
+            <div class="es-actions">
+                <button type="button" id="es-copy" class="es-btn" disabled><i data-lucide="copy"></i> Copy message</button>
+                <button type="button" id="es-share" class="es-btn es-primary" disabled><i data-lucide="share-2"></i> Share message</button>
+            </div>
+            <p id="es-share-status" role="status" aria-live="polite">Use your device's share menu, or paste the copied message into SMS or WhatsApp. No automatic sending.</p>
+            <noscript><p class="es-note">Enable JavaScript for location and message preparation. Emergency calling and navigation links still work.</p></noscript>
+        </section>
+        <div class="es-side">
+            <section class="es-card">
+                <div class="es-heading"><div class="es-icon"><i data-lucide="contact-round"></i></div><div><h2>Trusted contacts</h2><p>Access your saved contact information.</p></div></div>
+                {% if profile %}
+                    {% if contact_error %}<p role="alert">Saved contacts could not be loaded.</p>
+                    {% elif contacts %}
+                    <ul class="es-contacts">
+                        {% for c in contacts %}
+                        <li><div><strong>{{ c.name }}</strong><span>{{ c.slot }} · {{ c.relationship }}</span></div><span>{{ c.masked_phone }}</span></li>
+                        {% endfor %}
+                    </ul>
+                    {% else %}<p>No sample contact saved for this profile.</p>{% endif %}
+                    <p class="es-note">These are unverified sample contacts. Do not call or message these numbers.</p>
+                {% else %}
+                    <p>Check your existing emergency contact list. Independently verify the recipient before contacting anyone; saved numbers may be outdated or sample data.</p>
+                {% endif %}
+                {% if links.contacts %}<a class="es-btn es-wide" href="{{ links.contacts }}">Open contact settings <i data-lucide="arrow-right"></i></a>
+                {% else %}<p class="es-small">The contact module is not registered in this installation.</p>{% endif %}
+            </section>
+            <section class="es-card">
+                <div class="es-heading"><div class="es-icon"><i data-lucide="credit-card"></i></div><div><h2>Digital medical card</h2><p>View your selected health card.</p></div></div>
+                <p>Review the card privately. Owner-entered information is unverified; the card is not automatically attached to any message.</p>
+                {% if links.card %}<a class="es-btn es-wide" href="{{ links.card }}">View medical card <i data-lucide="arrow-right"></i></a>
+                {% else %}<p class="es-small">Medical card module unavailable.</p>{% endif %}
+            </section>
+            <section class="es-card">
+                <div class="es-heading"><div class="es-icon"><i data-lucide="hospital"></i></div><div><h2>Hospitals &amp; map</h2><p>Open the existing facility directory.</p></div></div>
+                <p>Facility locations, opening status and emergency capability may be unverified. Confirm independently; the nearest pin is not necessarily the appropriate hospital.</p>
+                <div class="es-actions">
+                    {% if links.nearby %}<a class="es-btn es-primary" href="{{ links.nearby }}">Nearby hospitals</a>{% endif %}
+                    {% if links.directory %}<a class="es-btn" href="{{ links.directory }}">All hospitals</a>{% endif %}
+                    {% if not links.nearby and not links.directory %}<p class="es-small">Hospital directory module unavailable.</p>{% endif %}
+                </div>
+            </section>
+        </div>
+    </div>
+    <section class="es-card es-history" id="practice-history">
+        <div class="es-heading"><div class="es-icon"><i data-lucide="history"></i></div><div><h2>SOS practice activity</h2><p>Manual workflow records for the selected workspace. No delivery or dispatch is confirmed.</p></div></div>
+        {% if history_error %}<p role="alert" class="es-note">Practice history is unavailable. Check the MySQL table. Emergency calling and message tools are independent of the history.</p>{% else %}
+        <form method="post" action="{{ url_for('emergency_sos.record_practice') }}" class="es-record">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+            <input type="hidden" name="scope" value="{{ scope }}">
+            <label>Workflow practiced<select name="action" required>
+                {% for key, title in actions.items() %}<option value="{{ key }}">{{ title }}</option>{% endfor %}
+            </select></label>
+            <label class="es-check"><input type="checkbox" name="confirm_practice" value="yes" required> Record this as a practice action only.</label>
+            <button type="submit" class="es-btn es-primary">Save practice entry</button>
+        </form>
+        <div class="es-history-head"><h3>Recent activity</h3><span>{{ total }} entries in this workspace · {{ max_events }} per account maximum</span></div>
+        {% if entries %}
+        <div class="es-table-wrap"><table>
+            <thead><tr><th>Workflow</th><th>Recorded (IST)</th><th>Result</th><th>Manage</th></tr></thead>
+            <tbody>{% for item in entries %}
+            <tr><td>{{ item.action }}</td><td>{{ item.time }}</td><td><span class="es-tag">Practice only</span></td><td>
+                <form method="post" action="{{ url_for('emergency_sos.delete_practice', event_id=item.event_id) }}" class="es-delete">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                    <input type="hidden" name="scope" value="{{ scope }}">
+                    <label class="es-check"><input type="checkbox" name="confirm_delete" value="yes" required> Confirm</label>
+                    <button class="es-btn es-danger" type="submit" aria-label="Delete {{ item.action }} practice entry">Delete</button>
+                </form>
+            </td></tr>
+            {% endfor %}</tbody>
+        </table></div>
+        {% else %}<div class="es-empty"><i data-lucide="clipboard-list"></i><p>No practice activity recorded yet.</p></div>{% endif %}
+        {% if pages > 1 %}<nav class="es-pagination" aria-label="Activity pages">
+            {% if page > 1 %}<a class="es-btn" href="{{ url_for('emergency_sos.index',profile=scope,page=page-1) }}#practice-history">Previous</a>{% endif %}
+            <span>Page {{ page }} of {{ pages }}</span>
+            {% if page < pages %}<a class="es-btn" href="{{ url_for('emergency_sos.index',profile=scope,page=page+1) }}#practice-history">Next</a>{% endif %}
+        </nav>{% endif %}
+        <p class="es-small">Only the workflow type, account/profile reference and timestamp are saved. Deleting an entry removes it from the application database, not its independent backups or content shared outside this app.</p>
+        {% endif %}
+    </section>
+    {% endif %}
+</div>
+{% endblock %}
+{% block extra_js %}
+<script src="{{ url_for('static', filename='js/emergency_sos.js') }}" defer></script>
+{% endblock %}
