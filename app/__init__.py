@@ -32,6 +32,9 @@ from app.services.prediction_service import (
 from app.routes.family_medical_card_routes import (
     init_family_medical_card
 )
+from app.routes.prescription_vision_routes import (
+    init_prescription_vision
+)
 from app.routes.prescription_analysis_routes import (
     init_prescription_analysis
 )
@@ -290,5 +293,7 @@ def create_app():
     
     # AI prescription analysis module — NEW
     init_prescription_analysis(app)
+    
+    init_prescription_vision(app)
     
     return app

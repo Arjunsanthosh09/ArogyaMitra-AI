@@ -1,0 +1,103 @@
+{% extends "patient/base.html" %}
+{% block title %}Visual prescription review | ArogyaMitra AI{% endblock %}
+{% block page_title %}Prescription handwriting review{% endblock %}
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static',filename='css/prescription_uploads.css') }}">
+<link rel="stylesheet" href="{{ url_for('static',filename='css/prescription_vision.css') }}">
+{% endblock %}
+{% block content %}
+<div class="rx vision">
+    <a class="rx-btn" href="{{ url_for('prescription_uploads.index') }}"><i data-lucide="arrow-left"></i> All prescriptions</a>
+    {% if error %}
+    <section class="rx-card" role="alert"><h2>Unable to continue</h2><p>{{ error }}</p></section>
+    {% else %}
+    <header class="rx-hero">
+        <div class="rx-hero-copy"><h1>Handwriting &amp; image review</h1><p>{{ doc.display_label }} · {{ doc.file_type }} · Page {{ page }} of {{ doc.page_count }}</p></div>
+        <div class="rx-hero-icon"><i data-lucide="scan-line"></i></div>
+    </header>
+    <div class="vision-nav">
+        <nav aria-label="Prescription pages">
+            {% for n in range(1, doc.page_count+1) %}
+            <a class="rx-btn{% if n == page %} rx-primary{% endif %}" href="{{ url_for('prescription_vision.index', document_id=doc.document_id,page=n) }}" {% if n == page %}aria-current="page"{% endif %}>{{ n }}</a>
+            {% endfor %}
+        </nav>
+        <a class="rx-btn" href="{{ url_for('prescription_ocr.index', document_id=doc.document_id) }}">Local OCR</a>
+        <a class="rx-btn" href="{{ url_for('prescription_uploads.download', document_id=doc.document_id) }}">Original file</a>
+    </div>
+    <p class="vision-warning"><i data-lucide="alert-circle"></i> Both extraction methods can misread handwriting, names and doses. Compare against the original and clarify unclear instructions with a pharmacist or prescriber. Do not change treatment based on either draft.</p>
+    {% if notice %}<p class="vision-warning" role="alert">{{ notice }}</p>{% endif %}
+    <div class="vision-grid">
+        <section class="rx-card">
+            <h2>Page image</h2>
+            <p>Review the exact processed page before sharing it. The image may contain personal medical information, including visible names.</p>
+            {% if token %}
+            <a href="{{ url_for('prescription_vision.preview',document_id=doc.document_id,page=page,digest=token) }}" target="_blank" rel="noopener noreferrer" aria-label="Open full-size processed page">
+                <img class="vision-preview" src="{{ url_for('prescription_vision.preview',document_id=doc.document_id,page=page,digest=token) }}" alt="Processed prescription page {{ page }}">
+            </a>
+            {% else %}
+            <p role="alert">Page preview unavailable. No image can be submitted.</p>
+            {% endif %}
+            <h3>Optional visual transcription</h3>
+            {% if suggested %}<p class="vision-info">Local OCR is missing, incomplete or contains low-score words. Consider a visual comparison.</p>{% endif %}
+            {% if not ready %}<p class="vision-info">Visual AI is currently unavailable. Local OCR remains available.</p>
+            {% elif result and result.active %}
+            <p role="status">A request is processing. Refresh to check its status.</p>
+            <a class="rx-btn" href="{{ url_for('prescription_vision.index',document_id=doc.document_id,page=page) }}">Refresh</a>
+            {% elif token %}
+            <p class="rx-small">Provider: GroqCloud · {{ model }}. Only this processed page image is sent, not the original file, OCR transcript or account ID. Data may be processed outside India or retained under the provider's policies. <a href="https://console.groq.com/docs/your-data" target="_blank" rel="noopener noreferrer">Data controls</a>.</p>
+            {% if result %}<p class="rx-small">A retry replaces this page's previous visual draft, even if the new request fails.</p>{% endif %}
+            <form method="post" action="{{ url_for('prescription_vision.transcribe',document_id=doc.document_id,page=page) }}">
+                <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                <input type="hidden" name="preview_digest" value="{{ token }}">
+                <label class="rx-check"><input type="checkbox" name="permission" value="yes" required> I reviewed the image and confirm it is fictional or properly de-identified and I have permission to share it.</label>
+                <label class="rx-check"><input type="checkbox" name="external_consent" value="yes" required> I authorize sending this exact image to Groq and saving the draft. Local deletion cannot retract a cloud request.</label>
+                <button type="submit" class="rx-btn rx-primary"><i data-lucide="scan-line"></i> {{ 'Transcribe again' if result else 'Transcribe image' }}</button>
+            </form>
+            {% endif %}
+        </section>
+        <section class="rx-card">
+            <h2>Read &amp; compare</h2>
+            <div class="vision-transcripts">
+                <article>
+                    <h3>Local OCR</h3>
+                    {% if local_text is not none %}<pre>{{ local_text }}</pre>
+                    {% if local.truncated %}<p class="vision-warning">Local text is truncated.</p>{% endif %}
+                    {% if local.mean_word_confidence is not none %}<p class="rx-small">Mean OCR word score: {{ local.mean_word_confidence }}/100 · {{ local.low_confidence_words }} low-score words</p>{% endif %}
+                    {% else %}<p>No local text available. You can run local OCR without a cloud request.</p>{% endif %}
+                </article>
+                <article>
+                    <h3>Visual AI draft</h3>
+                    {% if not result %}<p>No visual draft yet.</p>
+                    {% elif result.status == 'draft' %}
+                    <pre>{{ result.transcript or 'No readable text returned.' }}</pre>
+                    <p class="rx-small">{{ result.finished_at }} · {{ result.model }}</p>
+                    {% elif result.status == 'failed' %}
+                    <p class="vision-warning" role="alert">{{ {'invalid_response':'The provider response was incomplete or invalid.','provider_timeout':'The request timed out.','rate_limited':'The provider rate limit was reached.','provider_unavailable':'The provider is unavailable. Check model and API configuration.'}[result.error] }}</p>
+                    {% else %}<p>{{ 'Processing' if result.active else 'Previous request expired. Retry when ready.' }}</p>{% endif %}
+                </article>
+            </div>
+            {% if diff %}
+            <h3>Line comparison</h3>
+            <p>{{ diff.matching_lines }} matching lines · {{ diff.changed_blocks }} difference blocks. Agreement is not proof of accuracy.</p>
+            {% for block in diff.blocks %}
+            <div class="vision-diff {{ 'vision-equal' if block.kind == 'equal' else 'vision-changed' }}">
+                <strong>{{ {'equal':'Exact match','replace':'Different text','insert':'Visual only','delete':'Local only'}[block.kind] }}</strong>
+                {% if block.kind == 'equal' %}<pre>{{ block.local }}</pre>
+                {% else %}<div class="vision-transcripts"><div><small>Local · line {{ block.local_start }}</small><pre>{{ block.local or '—' }}</pre></div><div><small>Visual · line {{ block.visual_start }}</small><pre>{{ block.visual or '—' }}</pre></div></div>{% endif %}
+            </div>
+            {% endfor %}
+            {% endif %}
+            {% if result %}
+            <details class="vision-delete"><summary>Delete visual draft</summary>
+                <form method="post" action="{{ url_for('prescription_vision.delete',document_id=doc.document_id,page=page) }}">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                    <label class="rx-check"><input type="checkbox" name="confirm_delete" value="yes" required> Remove this page's visual draft. The original, local OCR and existing analysis stay saved.</label>
+                    <button type="submit" class="rx-btn rx-danger">Delete visual draft</button>
+                </form>
+            </details>
+            {% endif %}
+        </section>
+    </div>
+    {% endif %}
+</div>
+{% endblock %}

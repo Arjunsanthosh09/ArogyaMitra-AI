@@ -42,6 +42,10 @@
             <div class="rx-privacy"><i data-lucide="brain-circuit"></i><div><strong>Prescription AI analysis</strong><p>Organize extracted details and medicines after reviewing the exact text to be shared.</p>
             <a class="rx-btn rx-primary" href="{{ url_for('prescription_analysis.index',document_id=doc.document_id) }}">Review &amp; analyze</a></div></div>
             {% endif %}
+            {% if prescription_vision_enabled %}
+            <div class="rx-privacy"><i data-lucide="scan-line"></i><div><strong>Visual handwriting review</strong><p>Compare an optional image-based AI transcription with local OCR.</p>
+            <a class="rx-btn" href="{{ url_for('prescription_vision.index',document_id=doc.document_id,page=1) }}">Review page image</a></div></div>
+            {% endif %}
             <div class="rx-privacy"><i data-lucide="lock-keyhole"></i><div><strong>Local extraction</strong><p>No external OCR or AI request. Drafts are saved in your private account database.</p></div></div>
         </section>
         <section class="rx-card ocr-results">
