@@ -55,7 +55,7 @@
             {% endif %}
             <div class="rx-privacy">
                 <i data-lucide="lock-keyhole"></i>
-                <div><strong>Private document storage</strong><p>Files are stored in your account's database. Text extraction runs locally when requested. Documents are not sent to an external AI provider. Use sample or de-identified documents when testing.</p></div>
+                <div><strong>Private document storage</strong><p>Files are stored in your account's database. Text extraction runs locally when requested. Original files are not sent to an external AI provider. Optional AI analysis sends previewed text only after explicit consent. Use sample or de-identified documents.</p></div>
             </div>
         </section>
         <section class="rx-card rx-library">
@@ -72,12 +72,13 @@
                     <div class="rx-document-meta"><span>Uploaded {{ doc.uploaded }}</span><span>Ref {{ doc.reference }}</span></div>
                     <div class="rx-document-actions">
                         {% if prescription_ocr_enabled %}<a href="{{ url_for('prescription_ocr.index',document_id=doc.document_id) }}" class="rx-btn rx-primary"><i data-lucide="scan-text"></i> Extract / review text</a>{% endif %}
+                        {% if prescription_analysis_enabled %}<a href="{{ url_for('prescription_analysis.index',document_id=doc.document_id) }}" class="rx-btn"><i data-lucide="brain-circuit"></i> AI analysis</a>{% endif %}
                         <a href="{{ url_for('prescription_uploads.download',document_id=doc.document_id) }}" class="rx-btn"><i data-lucide="download"></i> Download file</a>
                         <details class="rx-delete">
                             <summary><i data-lucide="trash-2"></i> Delete</summary>
                             <form method="post" action="{{ url_for('prescription_uploads.delete',document_id=doc.document_id) }}" class="rx-delete-form">
                                 <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
-                                <label class="rx-check"><input type="checkbox" name="confirm_delete" value="yes" required> Permanently remove this document and any extracted draft text from the application database.</label>
+                                <label class="rx-check"><input type="checkbox" name="confirm_delete" value="yes" required> Permanently remove this document, its extracted draft text and any AI analysis from the application database.</label>
                                 <button type="submit" class="rx-btn rx-danger">Confirm deletion</button>
                             </form>
                         </details>

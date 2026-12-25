@@ -1,0 +1,131 @@
+{% extends "patient/base.html" %}
+{% block title %}Prescription analysis | ArogyaMitra AI{% endblock %}
+{% block page_title %}Prescription analysis{% endblock %}
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static',filename='css/prescription_uploads.css') }}">
+<link rel="stylesheet" href="{{ url_for('static',filename='css/prescription_ocr.css') }}">
+<link rel="stylesheet" href="{{ url_for('static',filename='css/prescription_analysis.css') }}">
+{% endblock %}
+{% macro sourced(field) %}
+  {% if field is not none %}<strong class="pa-value">{{ field.value }}</strong>
+  <details class="pa-source"><summary>Page {{ field.page }} · source text</summary><pre>{{ field.quote }}</pre></details>
+  {% else %}<span class="pa-missing">Not extracted / unclear</span>{% endif %}
+{% endmacro %}
+{% block content %}
+<div class="rx pa">
+  <a class="rx-btn ocr-back" href="{{ url_for('prescription_uploads.index') }}"><i data-lucide="arrow-left"></i> All prescriptions</a>
+  {% if error %}
+   <section class="rx-card rx-error" role="alert"><h2>Unable to continue</h2><p>{{ error }}</p></section>
+  {% else %}
+  {% set a = view.analysis %}
+  <header class="rx-hero">
+    <div class="rx-hero-copy"><h1>Prescription analysis</h1><p>{{ doc.display_label }} · {{ doc.file_type }} · {{ doc.page_count }} page{% if doc.page_count != 1 %}s{% endif %}</p></div>
+    <a class="rx-btn" href="{{ url_for('prescription_ocr.index',document_id=doc.document_id) }}"><i data-lucide="scan-text"></i> OCR text</a>
+  </header>
+  {% if notice %}<p class="rx-error" role="alert">{{ notice }}</p>{% endif %}
+  <div class="pa-warning" role="note"><i data-lucide="alert-circle"></i><div><strong>Review required</strong><p>AI organizes the OCR text; it cannot confirm medicine identity, correct dosage or reading order. Compare each entry with the original and ask a pharmacist or prescriber about unclear instructions. Do not use this draft to change treatment.</p></div></div>
+  <div class="pa-layout">
+    <aside class="rx-card pa-control">
+      <h2>Source and consent</h2>
+      <a class="rx-btn" href="{{ url_for('prescription_uploads.download',document_id=doc.document_id) }}"><i data-lucide="download"></i> Download original</a>
+      {% if view.issue %}
+        <p class="rx-alert">{{ {'ocr_required':'Extract readable text first.','no_text':'No usable text was found.','too_long':'The OCR text exceeds the analysis limit. Use a shorter, de-identified document.'}[view.issue] }}</p>
+      {% else %}
+        <p>Only the following page numbers, line numbers and text will be sent to Groq. No original file or account ID is sent. The text may still contain identifying or medical information.</p>
+        <div class="pa-preview">
+        {% for p in view.preview %}
+          <details {% if loop.first %}open{% endif %}><summary>Page {{ p.page }}</summary><ol class="pa-lines">{% for line in p.text.split('\n') %}<li><span>{{ line }}</span></li>{% endfor %}</ol></details>
+        {% endfor %}
+        </div>
+        {% if not model %}
+          <p class="rx-alert">Groq analysis is disabled or not configured. Your local OCR remains available.</p>
+        {% elif a and a.active %}
+          <p class="rx-alert">Analysis in progress. A stopped request may need up to three minutes before retrying.</p>
+          <a class="rx-btn" href="{{ url_for('prescription_analysis.index',document_id=doc.document_id) }}">Refresh</a>
+        {% else %}
+          <p class="pa-small">External processing: GroqCloud · {{ model }}. Data may be processed outside India and may be retained under the provider’s policies. <a href="https://console.groq.com/docs/your-data" target="_blank" rel="noopener noreferrer">Data controls</a>.</p>
+          {% if a %}<p class="rx-alert">Running again replaces the previous analysis, including if the new request fails.</p>{% endif %}
+          <form method="post" action="{{ url_for('prescription_analysis.analyze',document_id=doc.document_id) }}" data-analysis-form>
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+            <input type="hidden" name="source_digest" value="{{ view.digest }}">
+            <label class="rx-check"><input type="checkbox" name="safe_sample" value="yes" required> I checked the preview and confirm it contains only fictional or properly de-identified information, and I have permission to share it.</label>
+            <label class="rx-check"><input type="checkbox" name="cloud_consent" value="yes" required> I authorize sending this exact text to Groq and storing the resulting draft. I understand local deletion cannot retract an external request.</label>
+            <button class="rx-btn rx-primary" type="submit"><i data-lucide="brain-circuit"></i> {{ 'Analyze again' if a else 'Analyze prescription' }}</button>
+            <p data-analysis-progress role="status" hidden>Sending consented text and validating the response…</p>
+          </form>
+        {% endif %}
+      {% endif %}
+    </aside>
+    <section class="rx-card pa-results">
+      <div class="pa-heading"><h2>Structured prescription</h2>
+        {% if a %}<span class="pa-state">{{ {'draft':'Unverified draft','running':'Processing','failed':'Needs retry'}[a.status] }}</span>{% endif %}
+      </div>
+      {% if not a %}
+       <div class="rx-empty"><div class="rx-empty-icon"><i data-lucide="clipboard-list"></i></div><h3>No analysis yet</h3><p>Review the source text to begin.</p></div>
+      {% elif a.status == 'running' %}
+       <p>{{ 'Waiting for Groq and server validation.' if a.active else 'This request expired. You may start a new analysis after reviewing consent.' }}</p>
+      {% elif a.status == 'failed' %}
+       <p class="rx-alert" role="alert">{{ {'provider_unavailable':'Provider unavailable. Check the API configuration or try again later.','rate_limited':'Groq request limit reached. Wait before retrying.','provider_timeout':'Groq timed out. Try again later.','invalid_response':'The response could not be matched safely to the OCR text. No medicine draft was saved.'}[a.error] }}</p>
+      {% else %}
+       {% set s = a.summary %}
+       {% set r = a.display_result|default(a.result) %}
+       <div class="pa-stats">
+          <div><span>Identified entries</span><strong>{{ s.medicine_count }}</strong></div>
+          <div><span>Unfilled medicine fields</span><strong>{{ s.missing_fields }}</strong></div>
+          <div><span>Unmatched labeled lines</span><strong>{{ s.unmatched_labels|length if s.coverage_available else '—' }}</strong></div>
+       </div>
+       <section class="pa-summary"><h3>Extraction summary</h3><p>{{ s.medicine_count }} medicine entr{{ 'y was' if s.medicine_count == 1 else 'ies were' }} identified in the available OCR text. {{ s.missing_fields }} optional medicine fields and {{ s.missing_details }} document details were not extracted. This is not a complete or verified medication list.</p>
+       {% if s.coverage_available %}
+         <p>Explicit medicine-label check: {{ s.explicit_label_count }} labeled source lines, {{ s.unmatched_labels|length }} unmatched. Unlabeled entries and OCR errors may also be missed.</p>
+         {% if s.unmatched_labels %}
+         <div class="pa-coverage" role="note"><strong>Review unmatched source lines</strong>
+           <ul>{% for item in s.unmatched_labels %}<li>Page {{ item.page }}, line {{ item.line }}</li>{% endfor %}</ul>
+           <p>Compare the numbered OCR preview with the original before relying on the draft.</p>
+         </div>
+         {% endif %}
+       {% else %}<p>This earlier draft does not have field-level source references. Analyze again to use the updated extraction.</p>{% endif %}
+       {% if s.incomplete_source %}<p class="rx-alert">The OCR source is incomplete. Some pages or lines may be missing.</p>{% endif %}
+       <p>Low-score OCR words: {{ s.low_score_words }}. Native PDF text has no recognition-confidence score.</p></section>
+       <h3>Document details</h3>
+       <div class="pa-details">{% for k,label in [('doctor','Doctor'),('hospital','Hospital / clinic'),('date','Prescription date')] %}
+          <div><span>{{ label }}</span>{{ sourced(r.details[k]) }}</div>
+       {% endfor %}</div>
+       <h3>Medicine entries</h3>
+       {% if not r.medicines %}<p>No identifiable medicine names were extracted. This does not mean no medicine was prescribed.</p>{% endif %}
+       {% for m in r.medicines %}
+       <article class="pa-med">
+          <div class="pa-heading"><h4>{{ m.name }}</h4><span class="pa-state">Page {{ m.page }}{% if m.start_line is defined %} · lines {{ m.start_line }}–{{ m.end_line }}{% endif %}</span></div>
+          {% if m.sources is defined %}<details class="pa-source"><summary>Medicine name · line {{ m.sources.name.start_line }}{% if m.sources.name.end_line != m.sources.name.start_line %}–{{ m.sources.name.end_line }}{% endif %}</summary><pre>{{ m.sources.name.quote }}</pre></details>{% endif %}
+          <dl class="pa-fields">{% for k,label in [('strength','Strength'),('dosage','Dose as written'),('frequency','Frequency as written'),('duration','Duration'),('food','Food instructions'),('instructions','Other instructions')] %}
+            <div><dt>{{ label }}</dt><dd>{% if m[k] is none %}<span class="pa-missing">Not extracted / unclear</span>{% else %}{{ m[k] }}
+            {% if m.sources is defined and k in m.sources %}
+            <details class="pa-source pa-field-source"><summary>Source · line {{ m.sources[k].start_line }}{% if m.sources[k].end_line != m.sources[k].start_line %}–{{ m.sources[k].end_line }}{% endif %}</summary><pre>{{ m.sources[k].quote }}</pre></details>
+            {% endif %}{% endif %}</dd></div>
+          {% endfor %}</dl>
+          <details class="pa-source"><summary>Compare all fields with source · Page {{ m.page }}</summary><pre>{{ m.quote }}</pre></details>
+       </article>
+       {% endfor %}
+       <h3>Additional notes</h3>
+       {% if r.notes %}<ul class="pa-notes">{% for n in r.notes %}<li>{{ sourced(n) }}</li>{% endfor %}</ul>{% else %}<p>None extracted.</p>{% endif %}
+       <h3>Follow-up as written</h3>
+       {{ sourced(r.follow_up) }}
+       <p class="pa-small">Analyzed {{ a.finished_at }} · {{ a.model }}. Source matches are not medical verification.</p>
+      {% endif %}
+      {% if a %}
+        <details class="ocr-delete"><summary>Delete analysis</summary>
+          <form action="{{ url_for('prescription_analysis.delete',document_id=doc.document_id) }}" method="post">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+            <input type="hidden" name="analysis_token" value="{{ a.token }}">
+            <label class="rx-check"><input type="checkbox" name="confirm_delete" value="yes" required> Delete this local analysis. The original and OCR text remain saved. An already-sent cloud request cannot be retracted.</label>
+            <button type="submit" class="rx-btn rx-danger">Delete analysis</button>
+          </form>
+        </details>
+      {% endif %}
+    </section>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}
+{% block extra_js %}
+<script src="{{ url_for('static',filename='js/prescription_analysis.js') }}" defer></script>
+{% endblock %}

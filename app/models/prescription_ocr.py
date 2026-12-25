@@ -81,14 +81,13 @@ class PrescriptionOCRStore(PrescriptionUploadStore):
             row=self._row(cur,key,True)
             if row is not None and self._active(row,stamp):
                 raise OCRConflict("Extraction already running.")
-            if row is None:
-                cur.execute("INSERT INTO prescription_ocr_results "
-                            "(document_id,source_sha256,job_token,mode,status,started_at_utc,finished_at_utc,result_json) "
-                            "VALUES (%s,%s,%s,%s,%s,%s,NULL,NULL)",(key,source_hash,token,mode,"running",stamp))
-            else:
-                cur.execute("UPDATE prescription_ocr_results SET source_sha256=%s,job_token=%s,mode=%s,"
-                            "status=%s,started_at_utc=%s,finished_at_utc=NULL,result_json=NULL WHERE document_id=%s",
-                            (source_hash,token,mode,"running",stamp,key))
+            if row is not None:
+                # Phase 23.3: OCR generations are replaced atomically. Removing the
+                # old row cascades to its analysis, preventing stale medical drafts.
+                cur.execute("DELETE FROM prescription_ocr_results WHERE document_id=%s",(key,))
+            cur.execute("INSERT INTO prescription_ocr_results "
+                        "(document_id,source_sha256,job_token,mode,status,started_at_utc,finished_at_utc,result_json) "
+                        "VALUES (%s,%s,%s,%s,%s,%s,NULL,NULL)",(key,source_hash,token,mode,"running",stamp))
         return token
 
     def finish(self,owner,document_id,token,pages,*,now=None):

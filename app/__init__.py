@@ -32,6 +32,9 @@ from app.services.prediction_service import (
 from app.routes.family_medical_card_routes import (
     init_family_medical_card
 )
+from app.routes.prescription_analysis_routes import (
+    init_prescription_analysis
+)
 from app.routes.prescription_upload_routes import (
     configure_prescription_upload_limits,
     init_prescription_uploads
@@ -284,4 +287,8 @@ def create_app():
     
     # Prescription OCR engine
     init_prescription_ocr(app)
+    
+    # AI prescription analysis module — NEW
+    init_prescription_analysis(app)
+    
     return app

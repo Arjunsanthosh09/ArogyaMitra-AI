@@ -28,7 +28,7 @@ def configure_prescription_upload_limits(app):
         raise RuntimeError("Flask 3.1+ is required for per-request upload limits.")
     @app.before_request
     def restrict_prescription_body():
-        if request.blueprint not in {"prescription_uploads","prescription_ocr"} or request.method != "POST":
+        if request.blueprint not in {"prescription_uploads","prescription_ocr","prescription_analysis"} or request.method != "POST":
             return
         upload=request.endpoint == "prescription_uploads.upload"
         bound=MAX_UPLOAD_BODY_BYTES if upload else 8192
@@ -47,6 +47,7 @@ def configure_prescription_upload_limits(app):
             abort(415)
     app.extensions[LIMIT_KEY]=True
     app.extensions["arogya_prescription_ocr_post_limits"]=True
+    app.extensions["arogya_prescription_analysis_post_limits"]=True
 
 
 def init_prescription_uploads(app, *, connection_factory=None):

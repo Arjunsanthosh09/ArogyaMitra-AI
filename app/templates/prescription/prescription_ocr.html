@@ -25,7 +25,7 @@
             <p class="rx-alert">Extraction is in progress. Refresh to check the result.</p>
             <a class="rx-btn" href="{{ url_for('prescription_ocr.index',document_id=doc.document_id) }}">Refresh</a>
             {% else %}
-            {% if draft %}<p class="rx-alert">Running again replaces the existing extracted draft. If a previous attempt stopped, you can retry after its lease expires.</p>{% endif %}
+            {% if draft %}<p class="rx-alert">Running again replaces the existing extracted draft and any AI analysis based on it. If a previous attempt stopped, you can retry after its lease expires.</p>{% endif %}
             <form method="post" action="{{ url_for('prescription_ocr.extract',document_id=doc.document_id) }}" data-ocr-form>
                 <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
                 <fieldset>
@@ -37,6 +37,10 @@
                 <button class="rx-btn rx-primary" type="submit"><i data-lucide="scan-text"></i> {{ 'Extract again' if draft else 'Extract text' }}</button>
                 <p hidden data-ocr-progress role="status">Extracting on the server. Keep this page open; large documents may take up to two minutes.</p>
             </form>
+            {% endif %}
+            {% if prescription_analysis_enabled and draft and draft.status in ('draft','partial') %}
+            <div class="rx-privacy"><i data-lucide="brain-circuit"></i><div><strong>Prescription AI analysis</strong><p>Organize extracted details and medicines after reviewing the exact text to be shared.</p>
+            <a class="rx-btn rx-primary" href="{{ url_for('prescription_analysis.index',document_id=doc.document_id) }}">Review &amp; analyze</a></div></div>
             {% endif %}
             <div class="rx-privacy"><i data-lucide="lock-keyhole"></i><div><strong>Local extraction</strong><p>No external OCR or AI request. Drafts are saved in your private account database.</p></div></div>
         </section>
@@ -69,7 +73,7 @@
             <details class="ocr-delete"><summary>Delete extracted text</summary>
                 <form method="post" action="{{ url_for('prescription_ocr.delete',document_id=doc.document_id) }}">
                     <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
-                    <label class="rx-check"><input type="checkbox" name="confirm_delete" value="yes" required> Remove the OCR draft from the application database. The original stays saved.</label>
+                    <label class="rx-check"><input type="checkbox" name="confirm_delete" value="yes" required> Remove the OCR draft and any associated AI analysis from the application database. The original stays saved.</label>
                     <button class="rx-btn rx-danger" type="submit">Delete draft</button>
                 </form>
             </details>
