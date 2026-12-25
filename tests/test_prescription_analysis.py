@@ -182,6 +182,38 @@ class NumberedExtractionTests(unittest.TestCase):
         x["medicines"][1]["fields"]["strength"]=field(11,"unreadable")
         with self.assertRaises(svc.AnalysisError): svc.validate_analysis(x,multi_pages())
 
+    def test_engine_normalizes_only_source_matched_missing_values(self):
+        x=numbered_result()
+        x["medicines"][1]["fields"]["strength"]=field(11,"unreadable")
+        client=Mock()
+        client.chat.completions.create.return_value=types.SimpleNamespace(choices=[
+          types.SimpleNamespace(finish_reason="stop",message=types.SimpleNamespace(content=json.dumps(x),tool_calls=None))])
+        results=svc.PrescriptionAnalysisEngine(client).analyze(multi_pages())
+        self.assertIsNone(results["medicines"][1]["fields"]["strength"])
+        self.assertEqual(results["medicines"][0]["fields"]["strength"]["value"],"0.5 demo-units")
+        self.assertEqual(x["medicines"][1]["fields"]["strength"]["value"],"unreadable")
+        self.assertEqual(svc.summary_for(results,multi_pages())["medicine_count"],2)
+
+    def test_missing_markers_do_not_bypass_wrong_label_or_source(self):
+        for field_key, lo, value in [("dosage",11,"unreadable"),
+                                     ("strength",4,"unreadable"),
+                                     ("strength",11,"unknown"),
+                                     ("name",11,"unreadable")]:
+            x=numbered_result()
+            x["medicines"][1]["fields"][field_key]=field(lo,value)
+            with self.subTest(field_key=field_key,line=lo,value=value),self.assertRaises(svc.AnalysisError):
+                svc.validate_analysis(svc.normalize_explicit_missing_fields(x,multi_pages()),multi_pages())
+
+    def test_not_specified_is_null_only_when_exact(self):
+        ps=[worker.result(1,"pdf_text","Medicine: TestName\nDosage: not specified\nFrequency: not specified")]
+        fs=dict.fromkeys(svc.MED_FIELDS)
+        fs.update(name=field(1,"TestName"),dosage=field(2,"not specified"),frequency=field(3,"not specified"))
+        obj=dict(empty_result(),schema_version=2,medicines=[dict(page=1,start_line=1,end_line=3,fields=fs)])
+        r=svc.validate_analysis(svc.normalize_explicit_missing_fields(obj,ps),ps)
+        self.assertIsNone(r["medicines"][0]["fields"]["dosage"])
+        self.assertIsNone(r["medicines"][0]["fields"]["frequency"])
+        self.assertEqual(svc.summary_for(r,ps)["explicit_label_count"],1)
+
     def test_fresh_engine_rejects_legacy_output(self):
         client=Mock()
         client.chat.completions.create.return_value=types.SimpleNamespace(choices=[
