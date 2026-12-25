@@ -27,3 +27,24 @@
 .mr-small{color:#52676b;font-size:.82rem;overflow-wrap:anywhere}
 @media(max-width:950px){.mr-layout,.mr-reference-grid{grid-template-columns:1fr}}
 @media(max-width:550px){.mr-facts{grid-template-columns:1fr}}
+
+/* Automatically extracted medication cards */
+.mr-auto-list,.mr-consent,.mr-correction{margin:18px 0}
+.mr-medicine-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;margin:14px 0}
+.mr-auto-med{margin:0;border:1px solid #d3e5e0;background:#fff;box-shadow:0 4px 14px rgba(21,59,66,.045);display:flex;flex-direction:column;gap:8px}
+.mr-med-head{display:flex;align-items:flex-start;gap:12px}
+.mr-med-head>div{min-width:0}
+.mr-pill-icon{display:grid;place-items:center;flex:0 0 46px;height:46px;background:#e5f4ef;color:#16746a;border-radius:12px}
+.mr-pill-icon svg{width:23px;height:23px}
+.mr-name-button{border:0;background:none;color:#16746a;cursor:pointer;text-align:left;font:inherit;font-weight:700;padding:0;overflow-wrap:anywhere;line-height:1.35}
+.mr-name-button svg{width:15px;height:15px;vertical-align:middle}
+.mr-name-button:hover{text-decoration:underline}
+.mr-name-button:focus-visible{outline:2px solid var(--mr-accent);outline-offset:4px;border-radius:4px}
+.mr-auto-med h3{overflow-wrap:anywhere}
+.mr-count{background:#e5f4ef;color:#176b64;font-weight:600;font-size:.9rem;padding:7px 12px;border-radius:999px}
+.mr-auto-med .mr-facts{margin:7px 0;flex:1}
+.mr-auto-med .rx-btn{justify-content:center}
+.mr-consent{display:grid;gap:10px}
+.mr-correction{scroll-margin-top:90px}
+.mr-auto-med{scroll-margin-top:90px}
+.mr-reference{scroll-margin-top:90px}

@@ -28,6 +28,8 @@ SECTION_NAMES = [
     ("boxed_warning","Boxed warning"), ("warnings_and_cautions","Warnings and precautions"),
     ("warnings","Warnings"), ("contraindications","Contraindications"),
     ("indications_and_usage","Labelled indications"), ("purpose","Labelled purpose"),
+    ("mechanism_of_action","How it works — mechanism of action"),
+    ("clinical_pharmacology","Clinical pharmacology"), ("pharmacodynamics","Pharmacodynamics"),
     ("description","Description"), ("dosage_forms_and_strengths","Formulations and strengths"),
     ("active_ingredient","Active ingredient"), ("adverse_reactions","Adverse reactions"),
     ("drug_interactions","Drug interactions"), ("pregnancy","Pregnancy"),

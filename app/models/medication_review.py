@@ -8,6 +8,7 @@ from .family_profile import FamilyStorageError
 from ..services.family_profile_service import owner_id, valid_profile_id
 from ..services.prescription_ocr_service import utc_now, db_datetime
 from ..services.medication_reference_service import FIELDS, MAX_ENTRIES, validate_entry
+from ..services.medication_automation_service import draft_cards, DRAFT_ID, import_plan
 
 
 class MedicationConflict(FamilyStorageError):
@@ -72,6 +73,50 @@ class MedicationReviewStore(PrescriptionAnalysisStore):
             if revision is not None and row["revision"]!=revision:
                 raise MedicationConflict("Entry changed. Review it again.")
             return self._project(row,doc["page_count"])
+
+    def get_reference_entry(self,owner,document_id,entry_id,*,revision=None):
+        """Resolve a saved entry or a read-only draft occurrence, never another owner."""
+        match=DRAFT_ID.fullmatch(entry_id) if isinstance(entry_id,str) else None
+        if not match:
+            return self.get_entry(owner,document_id,entry_id,revision=revision)
+        view=self.get_view(owner,document_id)
+        cards=draft_cards(view["analysis"])
+        index=int(match.group(1))-1
+        if index>=len(cards):
+            if revision is not None:
+                raise MedicationConflict("Draft changed.")
+            raise PrescriptionNotFound("Draft entry not found.")
+        card=cards[index]
+        if revision is not None and card["revision"]!=revision:
+            raise MedicationConflict("Draft changed.")
+        return card
+
+    def import_draft(self,owner,document_id,revision,*,reviewed,now=None):
+        """Explicitly reviewed bulk save. Parent lock serializes with OCR/analysis
+        replacement and manual saves. Repeated submissions do not add exact copies.
+        """
+        uid,key=owner_id(owner),self._document_id(document_id)
+        if reviewed is not True or not valid_profile_id(revision):
+            raise MedicationConflict("Current source comparison required.")
+        stamp=utc_now(now)
+        with self._cursor(write=True) as cur:
+            doc=self._parent(cur,uid,key,True)
+            view=self._view_locked(cur,uid,key,stamp)
+            cards=draft_cards(view["analysis"])
+            if not cards or cards[0]["revision"]!=revision:
+                raise MedicationConflict("Draft changed.")
+            cur.execute("SELECT "+COLUMNS+" FROM prescription_medication_reviews WHERE document_id=%s "
+                        "ORDER BY created_at_utc,entry_id LIMIT %s",(key,MAX_ENTRIES+1))
+            saved=[self._project(row,doc["page_count"]) for row in cur.fetchall()]
+            pending,duplicates,invalid=import_plan(cards,saved,doc["page_count"])
+            if len(saved)+len(pending)>MAX_ENTRIES:
+                raise MedicationLimit("Medication entry limit reached.")
+            for data in pending:
+                cur.execute("INSERT INTO prescription_medication_reviews ("+COLUMNS+") "
+                            "VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)",
+                            (key,uuid.uuid4().hex,uuid.uuid4().hex,data["page"],
+                             *(data[k] for k in FIELDS),stamp,stamp))
+        return {"saved":len(pending),"duplicates":duplicates,"requires_correction":invalid}
 
     def save_entry(self,owner,document_id,data,*,reviewed,entry_id=None,revision=None,now=None):
         uid,key=owner_id(owner),self._document_id(document_id)

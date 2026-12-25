@@ -22,7 +22,7 @@
     <div class="rx-hero-copy"><h1>Prescription analysis</h1><p>{{ doc.display_label }} · {{ doc.file_type }} · {{ doc.page_count }} page{% if doc.page_count != 1 %}s{% endif %}</p></div>
     <a class="rx-btn" href="{{ url_for('prescription_ocr.index',document_id=doc.document_id) }}"><i data-lucide="scan-text"></i> OCR text</a>
   </header>
-  {% if medication_review_enabled %}<div class="mr-link" style="margin:0 0 16px"><a class="rx-btn rx-primary" href="{{ url_for('medication_review.index',document_id=doc.document_id) }}"><i data-lucide="pill"></i> Review medication entries &amp; reference information</a></div>{% endif %}
+  {% if medication_review_enabled %}<div class="mr-link" style="margin:0 0 16px"><a class="rx-btn rx-primary" href="{{ url_for('medication_review.index',document_id=doc.document_id) }}"><i data-lucide="pill"></i> View extracted medicines &amp; information</a></div>{% endif %}
   {% if notice %}<p class="rx-error" role="alert">{{ notice }}</p>{% endif %}
   <div class="pa-warning" role="note"><i data-lucide="alert-circle"></i><div><strong>Review required</strong><p>AI organizes the OCR text; it cannot confirm medicine identity, correct dosage or reading order. Compare each entry with the original and ask a pharmacist or prescriber about unclear instructions. Do not use this draft to change treatment.</p></div></div>
   <div class="pa-layout">
@@ -95,7 +95,7 @@
        {% if not r.medicines %}<p>No identifiable medicine names were extracted. This does not mean no medicine was prescribed.</p>{% endif %}
        {% for m in r.medicines %}
        <article class="pa-med">
-          <div class="pa-heading"><h4>{{ m.name }}</h4><span class="pa-state">Page {{ m.page }}{% if m.start_line is defined %} · lines {{ m.start_line }}–{{ m.end_line }}{% endif %}</span></div>
+          <div class="pa-heading"><h4>{% if medication_review_enabled %}<a href="{{ url_for('medication_review.index',document_id=doc.document_id) }}#medicine-draft-{{ loop.index }}" style="color:#16746a;text-decoration:underline">{{ m.name }} <i data-lucide="arrow-up-right"></i></a>{% else %}{{ m.name }}{% endif %}</h4><span class="pa-state">Page {{ m.page }}{% if m.start_line is defined %} · lines {{ m.start_line }}–{{ m.end_line }}{% endif %}</span></div>
           {% if m.sources is defined %}<details class="pa-source"><summary>Medicine name · line {{ m.sources.name.start_line }}{% if m.sources.name.end_line != m.sources.name.start_line %}–{{ m.sources.name.end_line }}{% endif %}</summary><pre>{{ m.sources.name.quote }}</pre></details>{% endif %}
           <dl class="pa-fields">{% for k,label in [('strength','Strength'),('dosage','Dose as written'),('frequency','Frequency as written'),('duration','Duration'),('food','Food instructions'),('instructions','Other instructions')] %}
             <div><dt>{{ label }}</dt><dd>{% if m[k] is none %}<span class="pa-missing">Not extracted / unclear</span>{% else %}{{ m[k] }}

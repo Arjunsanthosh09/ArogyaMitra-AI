@@ -14,6 +14,7 @@ from ..services.medication_reference_service import (
     FIELDS, MAX_ENTRIES, ReferenceError, PublicReferenceClient, query_name, validate_entry,
 )
 from ..services.prescription_upload_service import display_record
+from ..services.medication_automation_service import draft_cards, reference_name, automatic_reference
 from .prescription_upload_routes import owner, private
 from .prescription_ocr_routes import form_is
 from .prescription_analysis_routes import EXTENSION_KEY as ANALYSIS_KEY
@@ -71,9 +72,16 @@ def page(document_id, *, notice=None,status=200,entry=None,prefill=None,referenc
     doc=display_record(store().get_metadata(uid,document_id))
     entries=store().list_entries(uid,document_id)
     analysis=store().get_view(uid,document_id)["analysis"]
-    suggestions=[]
-    if analysis and analysis["status"]=="draft":
-        suggestions=(analysis["display_result"] or {}).get("medicines",[])
+    suggestions=draft_cards(analysis)
+    for med in suggestions+entries:
+        med["lookup_name"]=reference_name(med)
+        med["auto_ticket"]=_ticket("auto",uid,document_id,med) if med["lookup_name"] else None
+    if reference is not None and not any(
+            m["entry_id"]==reference["entry"]["entry_id"] and m["revision"]==reference["entry"]["revision"]
+            for m in suggestions+entries):
+        reference=None
+        notice="The medicine changed. Start a new lookup."
+        status=409
     if candidate_index is not None:
         if not 1<=candidate_index<=len(suggestions):
             abort(404)
@@ -84,7 +92,9 @@ def page(document_id, *, notice=None,status=200,entry=None,prefill=None,referenc
     return render_template("prescription/medication_review.html",doc=doc,entries=entries,
                            suggestions=suggestions,entry=entry,prefill=prefill,fields=FIELDS,
                            max_entries=MAX_ENTRIES,lookup_ready=runtime()["client"] is not None,
-                           notice=notice,reference=reference),status
+                           notice=notice,reference=reference,correction_open=entry is not None or candidate_index is not None or (status==400 and prefill is not None),
+                           draft_revision=suggestions[0]["revision"] if suggestions else None,
+                           analysis_status=analysis["status"] if analysis else None),status
 
 
 @medication_review_bp.errorhandler(PrescriptionNotFound)
@@ -184,6 +194,69 @@ def delete(document_id,entry_id):
     return redirect(url_for("medication_review.index",document_id=document_id),code=303)
 
 
+@medication_review_bp.post("/<document_id>/medications/import-draft")
+@login_required
+@role_required("patient")
+def import_draft(document_id):
+    current_app.extensions["csrf"].protect()
+    if not form_is({"csrf_token","revision","reviewed"}) or request.form["reviewed"]!="yes":
+        abort(400)
+    try:
+        result=store().import_draft(owner(),document_id,request.form["revision"],reviewed=True)
+    except MedicationConflict:
+        return page(document_id,notice="The extracted draft changed. Review the current cards before saving.",status=409)
+    except MedicationLimit:
+        return page(document_id,notice="The complete import would exceed the entry limit. Nothing was saved.",status=409)
+    flash(f'{result["saved"]} transcription(s) saved; {result["duplicates"]} exact copies skipped; '
+          f'{result["requires_correction"]} require individual correction.','success')
+    return redirect(url_for("medication_review.index",document_id=document_id),code=303)
+
+
+def _reference_result(doc,row,raw,*,automatic=False):
+    uid=owner()
+    result={**raw,"entry":row}
+    if raw["stage"]=="concepts":
+        result["concepts"]=[{**c,"ticket":_ticket("auto-concept" if automatic else "concept",uid,doc,row,concept=c)}
+                            for c in raw["concepts"]]
+        result["automatic"]=automatic
+    elif raw["stage"]=="labels":
+        result["labels"]=[{**label,"ticket":_ticket("label",uid,doc,row,concept=raw["concept"],
+                             set_id=label["set_id"],version=label["version"])} for label in raw["labels"]]
+    return result
+
+
+@medication_review_bp.post("/<document_id>/medications/auto-reference")
+@login_required
+@role_required("patient")
+def auto_reference(document_id):
+    current_app.extensions["csrf"].protect()
+    if not form_is({"csrf_token","ticket","consent"}) or request.form["consent"]!="yes":
+        abort(400)
+    uid=owner()
+    # Check document ownership before decoding or processing selection.
+    store().get_metadata(uid,document_id)
+    try:
+        value=_serializer().loads(request.form["ticket"],max_age=900)
+        if not isinstance(value,dict) or value.get("uid")!=uid or value.get("document")!=document_id or value.get("kind")!="auto":
+            raise BadData("Wrong scope")
+        row=store().get_reference_entry(uid,document_id,value.get("entry"),revision=value.get("revision"))
+        _verify("auto",uid,document_id,row)
+    except (BadData,ValueError,TypeError,MedicationConflict,PrescriptionNotFound):
+        return page(document_id,notice="The medicine selection changed or expired. Refresh and select it again.",status=409)
+    name=reference_name(row)
+    if not name:
+        return page(document_id,notice="This extracted name is not suitable for exact search. Compare and correct it first.",status=400)
+    return _reference(document_id,row["entry_id"],"auto",selected=row)
+
+
+@medication_review_bp.post("/<document_id>/medications/<entry_id>/auto-concept")
+@login_required
+@role_required("patient")
+def auto_concept(document_id,entry_id):
+    current_app.extensions["csrf"].protect()
+    return _reference(document_id,entry_id,"auto-concept")
+
+
 def _serializer():
     return URLSafeTimedSerializer(current_app.secret_key,salt="arogya-medication-reference-v1")
 
@@ -206,10 +279,11 @@ def _verify(kind,uid,document_id,row):
         raise MedicationConflict("Reference selection expired or changed.") from None
 
 
-def _reference(document_id,entry_id,stage):
+def _reference(document_id,entry_id,stage,*,selected=None):
     uid=owner()
-    row=store().get_entry(uid,document_id,entry_id)
-    fields=({"csrf_token","revision","medicine","consent"} if stage=="search" else {"csrf_token","ticket"})
+    row=selected if selected is not None else store().get_reference_entry(uid,document_id,entry_id)
+    fields=({"csrf_token","revision","medicine","consent"} if stage=="search" else
+            {"csrf_token","ticket","consent"} if stage=="auto" else {"csrf_token","ticket"})
     if not form_is(fields):
         abort(400)
     client=runtime()["client"]
@@ -219,7 +293,16 @@ def _reference(document_id,entry_id,stage):
     if not slot.acquire(blocking=False):
         return page(document_id,notice="Reference lookup is busy. Retry shortly.",status=409)
     try:
-        if stage=="search":
+        store().get_reference_entry(uid,document_id,entry_id,revision=row["revision"])
+        if stage in {"auto","auto-concept"}:
+            if stage=="auto":
+                _verify("auto",uid,document_id,row)
+                raw=automatic_reference(client,reference_name(row))
+            else:
+                value=_verify("auto-concept",uid,document_id,row)
+                raw=automatic_reference(client,None,concept=value["concept"])
+            result=_reference_result(document_id,row,raw,automatic=True)
+        elif stage=="search":
             if request.form["consent"]!="yes":
                 abort(400)
             if row["revision"]!=request.form["revision"]:
@@ -243,7 +326,7 @@ def _reference(document_id,entry_id,stage):
             result={"stage":"detail","entry":row,"concept":value["concept"],
                     "label":client.detail(value["concept"],value["set_id"],value["version"])}
         # If the entry was edited/deleted while the network request ran, do not present stale results.
-        store().get_entry(uid,document_id,entry_id,revision=row["revision"])
+        store().get_reference_entry(uid,document_id,entry_id,revision=row["revision"])
         return page(document_id,reference=result)
     except MedicationConflict:
         return page(document_id,notice="The entry or reference selection changed. Start a fresh lookup.",status=409)

@@ -58,40 +58,43 @@ class PrescriptionAnalysisStore(PrescriptionOCRStore):
         # Lock in the same order as claim, finish and the OCR module.
         # Short transaction only; no cloud call in the repository.
         with self._cursor(write=True) as cur:
-            source=self._source(cur,uid,key,True)
-            row=self._analysis_row(cur,key,True)
-            view={"preview":source["preview"],"issue":source["issue"],
-                  "digest":source["digest"],"analysis":None}
-            if row is None:
-                return view
-            if not self._matches(row,source):
-                # Never display a stale result, even if an older OCR writer was used.
-                # The next explicit analysis replaces it; normal OCR replacement cascades.
-                return view
-            if (row["model_name"] not in MODELS or not valid_profile_id(row["job_token"])
-                    or row["status"] not in {"running","draft","failed"}):
-                raise FamilyStorageError("Invalid stored analysis.")
-            started=db_datetime(row["consented_at_utc"])
-            state=row["status"]
-            finished=db_datetime(row["finished_at_utc"]) if row["finished_at_utc"] is not None else None
-            if (state=="running") != (finished is None) or (finished is not None and finished<started):
-                raise FamilyStorageError("Invalid stored analysis timestamps.")
-            if state=="draft":
-                if row["error_code"] is not None:
-                    raise FamilyStorageError("Invalid stored analysis.")
-                result=validate_analysis(parse_json(row["result_json"]),source["pages"])
-                summary=summary_for(result,source["pages"])
-                display_result=presentation_for(result,source["pages"])
-            else:
-                if row["result_json"] is not None or (state=="running" and row["error_code"] is not None) or (
-                        state=="failed" and row["error_code"] not in ERROR_CODES):
-                    raise FamilyStorageError("Invalid stored analysis.")
-                result=summary=display_result=None
-            view["analysis"]={"token":row["job_token"],"status":state,
-                              "model":row["model_name"],"active":self._active_analysis(row,stamp),
-                              "finished_at":finished.isoformat(sep=" ",timespec="seconds")+" UTC" if finished else None,
-                              "error":row["error_code"],"result":result,"display_result":display_result,"summary":summary}
+            return self._view_locked(cur,uid,key,stamp)
+
+    def _view_locked(self,cur,uid,key,stamp):
+        source=self._source(cur,uid,key,True)
+        row=self._analysis_row(cur,key,True)
+        view={"preview":source["preview"],"issue":source["issue"],
+              "digest":source["digest"],"analysis":None}
+        if row is None:
             return view
+        if not self._matches(row,source):
+            # Never display a stale result, even if an older OCR writer was used.
+            # The next explicit analysis replaces it; normal OCR replacement cascades.
+            return view
+        if (row["model_name"] not in MODELS or not valid_profile_id(row["job_token"])
+                or row["status"] not in {"running","draft","failed"}):
+            raise FamilyStorageError("Invalid stored analysis.")
+        started=db_datetime(row["consented_at_utc"])
+        state=row["status"]
+        finished=db_datetime(row["finished_at_utc"]) if row["finished_at_utc"] is not None else None
+        if (state=="running") != (finished is None) or (finished is not None and finished<started):
+            raise FamilyStorageError("Invalid stored analysis timestamps.")
+        if state=="draft":
+            if row["error_code"] is not None:
+                raise FamilyStorageError("Invalid stored analysis.")
+            result=validate_analysis(parse_json(row["result_json"]),source["pages"])
+            summary=summary_for(result,source["pages"])
+            display_result=presentation_for(result,source["pages"])
+        else:
+            if row["result_json"] is not None or (state=="running" and row["error_code"] is not None) or (
+                    state=="failed" and row["error_code"] not in ERROR_CODES):
+                raise FamilyStorageError("Invalid stored analysis.")
+            result=summary=display_result=None
+        view["analysis"]={"token":row["job_token"],"status":state,
+                          "model":row["model_name"],"active":self._active_analysis(row,stamp),
+                          "finished_at":finished.isoformat(sep=" ",timespec="seconds")+" UTC" if finished else None,
+                          "error":row["error_code"],"result":result,"display_result":display_result,"summary":summary}
+        return view
 
     def claim(self,owner,document_id,digest,model,*,consent,now=None):
         uid,key=owner_id(owner),self._document_id(document_id)

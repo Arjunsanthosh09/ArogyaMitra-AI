@@ -32,6 +32,9 @@ from app.services.prediction_service import (
 from app.routes.medication_review_routes import (
     init_medication_review
 )
+from app.routes.medication_review_routes import (
+    init_medication_review
+)
 from app.routes.family_medical_card_routes import (
     init_family_medical_card
 )
@@ -300,5 +303,6 @@ def create_app():
     init_prescription_vision(app)
     
     init_medication_review(app)
+    
     
     return app
