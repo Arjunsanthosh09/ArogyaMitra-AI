@@ -24,6 +24,7 @@
         <a class="rx-btn" href="{{ url_for('prescription_ocr.index', document_id=doc.document_id) }}">Local OCR</a>
         <a class="rx-btn" href="{{ url_for('prescription_uploads.download', document_id=doc.document_id) }}">Original file</a>
     </div>
+    {% if medication_review_enabled %}<a class="rx-btn rx-primary" style="margin-bottom:12px" href="{{ url_for('medication_review.index',document_id=doc.document_id) }}"><i data-lucide="pill"></i> Review medication entries</a>{% endif %}
     <p class="vision-warning"><i data-lucide="alert-circle"></i> Both extraction methods can misread handwriting, names and doses. Compare against the original and clarify unclear instructions with a pharmacist or prescriber. Do not change treatment based on either draft.</p>
     {% if notice %}<p class="vision-warning" role="alert">{{ notice }}</p>{% endif %}
     <div class="vision-grid">

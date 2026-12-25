@@ -22,6 +22,7 @@
     <div class="rx-hero-copy"><h1>Prescription analysis</h1><p>{{ doc.display_label }} · {{ doc.file_type }} · {{ doc.page_count }} page{% if doc.page_count != 1 %}s{% endif %}</p></div>
     <a class="rx-btn" href="{{ url_for('prescription_ocr.index',document_id=doc.document_id) }}"><i data-lucide="scan-text"></i> OCR text</a>
   </header>
+  {% if medication_review_enabled %}<div class="mr-link" style="margin:0 0 16px"><a class="rx-btn rx-primary" href="{{ url_for('medication_review.index',document_id=doc.document_id) }}"><i data-lucide="pill"></i> Review medication entries &amp; reference information</a></div>{% endif %}
   {% if notice %}<p class="rx-error" role="alert">{{ notice }}</p>{% endif %}
   <div class="pa-warning" role="note"><i data-lucide="alert-circle"></i><div><strong>Review required</strong><p>AI organizes the OCR text; it cannot confirm medicine identity, correct dosage or reading order. Compare each entry with the original and ask a pharmacist or prescriber about unclear instructions. Do not use this draft to change treatment.</p></div></div>
   <div class="pa-layout">

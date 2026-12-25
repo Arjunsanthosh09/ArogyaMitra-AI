@@ -1,0 +1,141 @@
+{% extends "patient/base.html" %}
+{% block title %}Medication review | ArogyaMitra AI{% endblock %}
+{% block page_title %}Medication information{% endblock %}
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static',filename='css/prescription_uploads.css') }}">
+<link rel="stylesheet" href="{{ url_for('static',filename='css/medication_review.css') }}">
+{% endblock %}
+{% set labels={'name':'Medicine name','strength':'Strength','dosage':'Dose as written','frequency':'Frequency as written','duration':'Duration','food':'Food instructions','instructions':'Other instructions'} %}
+{% macro product_meta(label) %}
+<dl class="mr-facts">
+{% for key,caption in [('brand','Brand'),('generic','Generic name'),('manufacturer','Manufacturer'),('route','Route'),('product_type','Product type')] %}
+<div><dt>{{ caption }}</dt><dd>{{ label[key]|join(', ') or 'Not supplied' }}</dd></div>
+{% endfor %}
+<div><dt>Label effective date</dt><dd>{{ label.date or 'Not supplied' }} · Version {{ label.version or '—' }}</dd></div>
+</dl>
+{% endmacro %}
+{% block content %}
+<div class="rx mr">
+<a class="rx-btn" href="{{ url_for('prescription_uploads.index') }}"><i data-lucide="arrow-left"></i> All prescriptions</a>
+{% if error %}
+<section class="rx-card rx-error" role="alert"><h2>Unable to continue</h2><p>{{ error }}</p></section>
+{% else %}
+<header class="rx-hero"><div class="rx-hero-copy"><h1>Medication review &amp; reference</h1><p>{{ doc.display_label }} · {{ doc.page_count }} page{% if doc.page_count != 1 %}s{% endif %}</p></div></header>
+<div class="mr-nav">
+<a class="rx-btn" href="{{ url_for('prescription_uploads.download',document_id=doc.document_id) }}">Original document</a>
+<a class="rx-btn" href="{{ url_for('prescription_analysis.index',document_id=doc.document_id) }}">Structured draft</a>
+<a class="rx-btn" href="{{ url_for('prescription_ocr.index',document_id=doc.document_id) }}">Local OCR</a>
+{% if prescription_vision_enabled %}<a class="rx-btn" href="{{ url_for('prescription_vision.index',document_id=doc.document_id,page=1) }}">Handwriting review</a>{% endif %}
+</div>
+<p class="mr-warning"><i data-lucide="alert-circle"></i> Transcribe only what appears in the original. Leave uncertain fields blank and ask a pharmacist or prescriber about unclear instructions. A saved transcription or database match does not verify a medicine or regimen.</p>
+{% if notice %}<p class="mr-warning" role="alert">{{ notice }}</p>{% endif %}
+{% if reference %}
+<section class="rx-card mr-reference" id="reference">
+<div class="mr-heading"><div><h2>Public medicine reference</h2><p>For your saved entry: <strong>{{ reference.entry.name }}</strong></p></div>
+<a class="rx-btn" href="{{ url_for('medication_review.index',document_id=doc.document_id) }}">Close reference</a></div>
+<p class="mr-info">US reference data from NLM RxNorm and openFDA. Indian brands and formulations may differ or be missing. Compare the exact active ingredients, strength, formulation and packaging with a pharmacist. No match is a valid outcome.</p>
+{% if reference.stage=='concepts' %}
+<h3>Exact name results: {{ reference.query }}</h3>
+{% if not reference.concepts %}<p>No supported exact RxNorm concept was found. Check the spelling against the original; do not substitute another medicine.</p>{% endif %}
+<div class="mr-reference-grid">
+{% for concept in reference.concepts %}
+<article class="mr-concept"><h3>{{ concept.name }}</h3><p>{{ concept.type_label }} · RxCUI {{ concept.rxcui }}</p>
+{% if concept.synonym %}<p>Reference synonym: {{ concept.synonym }}</p>{% endif %}
+<form method="post" action="{{ url_for('medication_review.labels',document_id=doc.document_id,entry_id=reference.entry.entry_id) }}#reference">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="ticket" value="{{ concept.ticket }}">
+<button class="rx-btn rx-primary">Find reference labels</button>
+</form></article>
+{% endfor %}
+</div>
+{% elif reference.stage=='labels' %}
+<h3>Label candidates: {{ reference.concept.name }}</h3>
+<p>Up to five matching label records are requested. Select a specific reference product to read its information. Ingredient or brand matches can include different strengths and formulations.</p>
+{% if not reference.labels %}<p>No supported product labels found for this concept. This does not indicate whether the medicine is available or appropriate.</p>{% endif %}
+<div class="mr-reference-grid">
+{% for label in reference.labels %}
+<article class="mr-concept"><h3>{{ label.brand|join(', ') or label.generic|join(', ') or 'Product label' }}</h3>
+{{ product_meta(label) }}
+<form method="post" action="{{ url_for('medication_review.label',document_id=doc.document_id,entry_id=reference.entry.entry_id) }}#reference">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="ticket" value="{{ label.ticket }}">
+<button class="rx-btn rx-primary">Read this label</button></form></article>
+{% endfor %}
+</div>
+{% else %}
+{% set label=reference.label %}
+<h3>{{ label.brand|join(', ') or label.generic|join(', ') or 'Selected product label' }}</h3>
+{{ product_meta(label) }}
+<p class="mr-info">Source text reproduced from the selected US label, without AI rewriting. Sections may be missing, incomplete or truncated. This is general label information, not advice for the patient or a substitute for the full local product leaflet.</p>
+<div class="mr-nav">
+<a class="rx-btn rx-primary" href="{{ label.source_url }}" target="_blank" rel="noopener noreferrer">Full label on DailyMed</a>
+<a class="rx-btn" href="{{ label.api_url }}" target="_blank" rel="noopener noreferrer">openFDA source record</a></div>
+{% if not label.sections %}<p>No supported text sections were returned. Read the complete source label.</p>{% endif %}
+{% for section in label.sections %}
+<details class="mr-section {{ 'mr-boxed' if section.key=='boxed_warning' else '' }}" {% if section.key in ('boxed_warning','warnings_and_cautions','warnings','contraindications','indications_and_usage','purpose') %}open{% endif %}>
+<summary>{{ section.title }}</summary>
+<pre>{{ section.text }}</pre>
+{% if section.truncated %}<p class="mr-warning">Excerpt shortened. Read the full label for the complete section.</p>{% endif %}
+</details>
+{% endfor %}
+<p class="mr-small">Label set ID: {{ label.set_id }} · Retrieved {{ label.retrieved_at }} · The complete reference is not stored with your prescription.</p>
+{% endif %}
+</section>
+{% endif %}
+<div class="mr-layout">
+<aside class="rx-card">
+<h2>{{ 'Edit transcription' if entry else 'Add medication entry' }}</h2>
+<p>These fields record the text as written, not a recommended schedule.</p>
+{% if suggestions and not entry %}
+<details class="mr-suggestions"><summary>Use a structured draft entry</summary>
+{% for m in suggestions %}
+<article><strong>{{ m.name }}</strong><p>Page {{ m.page }}{% if m.strength %} · {{ m.strength }}{% endif %}</p>
+<details><summary>Source text</summary><pre>{{ m.quote }}</pre></details>
+<a class="rx-btn" href="{{ url_for('medication_review.from_draft',document_id=doc.document_id,candidate=loop.index) }}">Copy into form</a>
+</article>
+{% endfor %}</details>
+{% endif %}
+<form method="post" action="{{ url_for('medication_review.update',document_id=doc.document_id,entry_id=entry.entry_id) if entry else url_for('medication_review.add',document_id=doc.document_id) }}">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+{% if entry %}<input type="hidden" name="revision" value="{{ entry.revision }}">{% endif %}
+<label>Source page<select name="page" required>{% for p in range(1,doc.page_count+1) %}<option value="{{ p }}" {% if prefill.page==p %}selected{% endif %}>Page {{ p }}</option>{% endfor %}</select></label>
+{% for field,maximum in fields.items() %}
+<label>{{ labels[field] }}
+{% if field=='instructions' %}<textarea name="{{ field }}" maxlength="{{ maximum }}" rows="3">{{ prefill[field] }}</textarea>
+{% else %}<input name="{{ field }}" value="{{ prefill[field] }}" maxlength="{{ maximum }}" {% if field=='name' %}required{% endif %} autocomplete="off">{% endif %}</label>
+{% endfor %}
+<label class="rx-check"><input type="checkbox" name="reviewed" value="yes" required> I compared these entries with the original. I have not filled uncertain fields by guessing.</label>
+<button class="rx-btn rx-primary" type="submit">{{ 'Save changes' if entry else 'Save transcription' }}</button>
+{% if entry %}<a class="rx-btn" href="{{ url_for('medication_review.index',document_id=doc.document_id) }}">Cancel edit</a>{% endif %}
+</form>
+</aside>
+<section class="rx-card">
+<div class="mr-heading"><h2>Medication entries</h2><span>{{ entries|length }} / {{ max_entries }}</span></div>
+{% if not entries %}<p>No entries yet. Create a transcription manually or copy an existing structured draft and compare it with the original.</p>{% endif %}
+{% for med in entries %}
+<article class="mr-med">
+<div class="mr-heading"><div><h3>{{ med.name }}</h3><p>Page {{ med.page }} · Personal transcription</p></div>
+<a class="rx-btn" href="{{ url_for('medication_review.edit',document_id=doc.document_id,entry_id=med.entry_id) }}">Edit</a></div>
+<dl class="mr-facts">{% for k in fields if k!='name' %}<div><dt>{{ labels[k] }}</dt><dd>{{ med[k] or 'Not recorded / unclear' }}</dd></div>{% endfor %}</dl>
+{% if prescription_vision_enabled %}<a class="rx-btn" href="{{ url_for('prescription_vision.index',document_id=doc.document_id,page=med.page) }}">Compare handwriting</a>{% endif %}
+<details class="mr-lookup"><summary>Look up medicine information</summary>
+{% if lookup_ready %}
+<form method="post" action="{{ url_for('medication_review.lookup',document_id=doc.document_id,entry_id=med.entry_id) }}#reference">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="revision" value="{{ med.revision }}">
+<label>Exact medicine or product name<input name="medicine" value="{{ med.name }}" maxlength="120" required autocomplete="off"></label>
+<p class="mr-small">Only this name goes to RxNorm. If you select a result, reference identifiers or the public concept name are sent to openFDA. No original, dosage instructions, identity or medical history is transmitted.</p>
+<label class="rx-check"><input type="checkbox" name="consent" value="yes" required> I checked the query contains only a medicine/product name, no personal information, and authorize these public-reference requests.</label>
+<button class="rx-btn rx-primary">Search reference</button>
+</form>
+{% else %}<p>Public reference lookup is disabled. Editing remains available.</p>{% endif %}
+</details>
+<details class="mr-delete"><summary>Delete transcription</summary><form method="post" action="{{ url_for('medication_review.delete',document_id=doc.document_id,entry_id=med.entry_id) }}">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="revision" value="{{ med.revision }}">
+<label class="rx-check"><input type="checkbox" name="confirm_delete" value="yes" required> Delete only this manual entry.</label>
+<button class="rx-btn rx-danger" type="submit">Delete entry</button>
+</form></details>
+</article>
+{% endfor %}
+</section>
+</div>
+{% endif %}
+</div>
+{% endblock %}
