@@ -1,0 +1,29 @@
+/* Phase 24.1: inherits ArogyaMitra's existing teal document workspace. */
+.lab{--lab-ink:#173b42;--lab-muted:#577075;--lab-border:#dce9e6;--lab-accent:#167c70}
+.lab-back{justify-self:start}
+.lab .lab-extraction form{display:grid;gap:12px;margin-top:4px}
+.lab-extraction fieldset{border:0;margin:0;padding:0;min-width:0}
+.lab-methods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.lab-methods .ocr-option{margin:5px 0}
+.lab-extraction .rx-btn{justify-self:start}
+.lab-counts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.lab-counts>div{display:grid;align-content:start;gap:9px;padding:14px;background:#f4f9f8;border:1px solid var(--lab-border);border-radius:10px;min-width:0}
+.lab-counts span{font-size:.79rem;line-height:1.35;color:var(--lab-muted)}
+.lab-counts strong{font-size:1.55rem;font-variant-numeric:tabular-nums;color:var(--lab-ink)}
+.lab-table-wrap{overflow-x:auto;border:1px solid var(--lab-border);border-radius:12px}
+.lab-table{width:100%;border-collapse:collapse;min-width:690px;color:var(--lab-ink);font-size:.86rem;text-align:left}
+.lab-table th,.lab-table td{padding:13px 11px;vertical-align:top;border-bottom:1px solid var(--lab-border);overflow-wrap:anywhere}
+.lab-table thead th{background:#edf6f3;color:#345e60;font-weight:650;font-size:.78rem}
+.lab-table tbody tr:last-child>*{border-bottom:0}
+.lab-table tbody th{font-weight:650;max-width:220px}
+.lab-table .lab-value{font-weight:750;font-variant-numeric:tabular-nums}
+.lab-status{display:inline-block;padding:5px 8px;border-radius:7px;line-height:1.35;font-size:.75rem;font-weight:650;background:#eff3f3;color:#52676b}
+.lab-within{color:#1f6d63;background:#e7f3f1}
+.lab-above,.lab-below{color:#86571b;background:#fff1db}
+.lab-source{white-space:pre-wrap;overflow-wrap:anywhere;max-width:260px;font-size:.77rem;padding:8px;background:#f6faf9;border-radius:7px;margin-top:8px}
+.lab-table details summary,.lab-raw summary{cursor:pointer;color:var(--lab-accent);font-weight:600}
+.lab-raw .ocr-page{margin:0}
+.lab-raw .ocr-text{margin:10px 0 0}
+.lab :focus-visible{outline:2px solid var(--lab-accent);outline-offset:3px}
+@media(max-width:950px){.lab-counts{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.lab-counts{grid-template-columns:repeat(2,minmax(0,1fr))}.lab-methods{grid-template-columns:1fr}.lab-hero{align-items:flex-start}}

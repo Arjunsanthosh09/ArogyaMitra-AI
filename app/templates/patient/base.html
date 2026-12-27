@@ -142,6 +142,22 @@
 </a>
 {% endif %}
 
+{% if lab_reports_enabled %}
+
+<a href="{{ url_for('lab_reports.index') }}"
+   class="sidebar-link
+   {% if request.blueprint == 'lab_reports' %}
+       active
+   {% endif %}">
+
+    <i data-lucide="flask-conical"></i>
+
+    Lab Reports
+
+</a>
+
+{% endif %}
+
 {% if emergency_sos_enabled %}
 <a href="{{ url_for('emergency_sos.index') }}"
    class="sidebar-link

@@ -1,0 +1,73 @@
+{% extends "patient/base.html" %}
+{% block title %}Lab reports | ArogyaMitra AI{% endblock %}
+{% block page_title %}Lab Report Analysis{% endblock %}
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static',filename='css/prescription_uploads.css') }}">
+<link rel="stylesheet" href="{{ url_for('static',filename='css/lab_reports.css') }}">
+{% endblock %}
+{% block content %}
+<div class="rx lab">
+  <header class="rx-hero">
+    <div class="rx-hero-copy"><h1>Lab report analysis</h1><p>Organize your laboratory reports, extract result values and compare them with the reference intervals printed in your document.</p></div>
+    <div class="rx-hero-icon" aria-hidden="true"><i data-lucide="flask-conical"></i></div>
+  </header>
+  {% if error %}
+  <section class="rx-card rx-error" role="alert"><h2>Unable to continue</h2><p>{{ error }}</p><a class="rx-btn" href="{{ url_for('lab_reports.index') }}">Return to lab reports</a></section>
+  {% else %}
+  <section class="rx-stats" aria-label="Storage summary">
+    <article class="rx-card rx-stat"><span><i data-lucide="files"></i> Saved reports</span><strong>{{ count }} <small>/ {{ max_documents }}</small></strong></article>
+    <article class="rx-card rx-stat"><span><i data-lucide="hard-drive"></i> Storage used</span><strong>{{ used }}</strong><progress value="{{ used_pct }}" max="100" aria-label="Report storage used">{{ used_pct }}%</progress><small>of {{ max_account }}</small></article>
+    <article class="rx-card rx-stat"><span><i data-lucide="scan-text"></i> Extraction</span><strong class="rx-stat-text">Local OCR</strong><small>PDF text and scanned images</small></article>
+  </section>
+  <div class="rx-layout">
+    <section class="rx-card rx-upload">
+      <div class="rx-heading"><div class="rx-icon"><i data-lucide="upload-cloud"></i></div><div><h2>Upload lab report</h2><p>PDF or image, up to 5 MiB</p></div></div>
+      {% if form_error %}<p class="rx-error" role="alert">{{ form_error }}</p>{% endif %}
+      {% if full %}<p class="rx-alert">Storage limit reached. Delete an old report before uploading another.</p>
+      {% else %}
+      <form method="post" action="{{ url_for('lab_reports.upload') }}" enctype="multipart/form-data">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <label class="rx-label" for="lab-label">Report label <span>(optional)</span></label>
+        <input type="text" id="lab-label" name="label" maxlength="80" placeholder="e.g. Blood test – December" autocomplete="off">
+        <label class="rx-file-zone" for="lab-file">
+          <span class="rx-file-icon"><i data-lucide="file-up"></i></span><strong>Select a lab report</strong>
+          <span>JPG, JPEG, PNG or PDF</span><input type="file" id="lab-file" name="document" accept=".jpg,.jpeg,.png,.pdf" required>
+        </label>
+        <p class="rx-small">PDFs: 1–10 pages, no encryption or interactive features. Images: one frame, up to 16 MP.</p>
+        <label class="rx-check"><input type="checkbox" name="consent" value="yes" required> I have permission to store this report in my account.</label>
+        <button class="rx-btn rx-primary rx-submit" type="submit"><i data-lucide="upload"></i> Upload report</button>
+      </form>
+      {% endif %}
+      <div class="rx-privacy"><i data-lucide="lock-keyhole"></i><div><strong>Private report storage</strong><p>Report files and extracted text stay on your application server. This feature does not send reports to Groq or another external provider.</p></div></div>
+    </section>
+    <section class="rx-card rx-library">
+      <div class="rx-heading"><div class="rx-icon"><i data-lucide="history"></i></div><div><h2>Report history</h2><p>Most recently uploaded first</p></div></div>
+      {% if documents %}
+      <div class="rx-document-list">
+        {% for doc in documents %}
+        <article class="rx-document">
+          <div class="rx-document-top"><div class="rx-doc-icon"><i data-lucide="file-text"></i></div><div class="rx-doc-title"><h3>{{ doc.display_label }}</h3><p>{{ doc.file_type }} · {{ doc.size }} · {{ doc.page_count }} {{ 'page' if doc.page_count==1 else 'pages' }}</p></div><span class="rx-state">{{ doc.status_label }}</span></div>
+          <div class="rx-document-meta"><span>Uploaded {{ doc.uploaded }}</span><span>Ref {{ doc.reference }}</span></div>
+          <div class="rx-document-actions">
+            <a class="rx-btn rx-primary" href="{{ url_for('lab_reports.detail',document_id=doc.document_id) }}"><i data-lucide="scan-text"></i> Extract / view results</a>
+            <a class="rx-btn" href="{{ url_for('lab_reports.download',document_id=doc.document_id) }}"><i data-lucide="download"></i> Download</a>
+            <details class="rx-delete"><summary><i data-lucide="trash-2"></i> Delete</summary>
+              <form class="rx-delete-form" method="post" action="{{ url_for('lab_reports.delete',document_id=doc.document_id) }}">
+                <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                <label class="rx-check"><input type="checkbox" name="confirm_delete" value="yes" required> Remove this report and its extracted draft from the application database.</label>
+                <button type="submit" class="rx-btn rx-danger">Confirm deletion</button>
+              </form>
+            </details>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+      {% else %}
+      <div class="rx-empty"><div class="rx-empty-icon"><i data-lucide="flask-conical"></i></div><h3>No lab reports yet</h3><p>Upload a report to begin.</p></div>
+      {% endif %}
+      <p class="rx-small">Downloaded files may contain private information. Deleting here does not remove downloaded copies or independent backups.</p>
+    </section>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}

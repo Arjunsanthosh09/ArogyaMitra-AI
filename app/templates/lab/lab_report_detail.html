@@ -1,0 +1,91 @@
+{% extends "patient/base.html" %}
+{% block title %}Lab report results | ArogyaMitra AI{% endblock %}
+{% block page_title %}Lab Report Analysis{% endblock %}
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static',filename='css/prescription_uploads.css') }}">
+<link rel="stylesheet" href="{{ url_for('static',filename='css/prescription_ocr.css') }}">
+<link rel="stylesheet" href="{{ url_for('static',filename='css/lab_reports.css') }}">
+{% endblock %}
+{% block content %}
+<div class="rx lab">
+  <a class="rx-btn lab-back" href="{{ url_for('lab_reports.index') }}"><i data-lucide="arrow-left"></i> All reports</a>
+  <header class="rx-hero">
+    <div class="rx-hero-copy"><h1>{{ doc.display_label }}</h1><p>{{ doc.file_type }} · {{ doc.size }} · {{ doc.page_count }} {{ 'page' if doc.page_count==1 else 'pages' }}</p></div>
+    <a class="rx-btn" href="{{ url_for('lab_reports.download',document_id=doc.document_id) }}"><i data-lucide="download"></i> Original report</a>
+  </header>
+  {% if notice %}<p class="rx-error" role="alert">{{ notice }}</p>{% endif %}
+  <section class="rx-card lab-extraction">
+    <div class="ocr-result-header"><h2>Local extraction</h2><span class="ocr-status{% if draft %} ocr-{{ draft.status }}{% endif %}">{{ status_label }}</span></div>
+    {% if draft and draft.active %}
+    <p>Extraction is processing. Refresh to check the results.</p><a class="rx-btn" href="{{ url_for('lab_reports.detail',document_id=doc.document_id) }}">Refresh report</a>
+    {% else %}
+    {% if draft %}<p class="rx-small">Running again replaces the existing extracted draft and its calculated comparisons.</p>{% endif %}
+    <form method="post" action="{{ url_for('lab_reports.extract',document_id=doc.document_id) }}">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      <fieldset><legend class="rx-label">Extraction method</legend><div class="lab-methods">
+        <label class="ocr-option"><input type="radio" name="mode" value="auto" checked><span><strong>Automatic</strong><small>Use embedded PDF text when available; scan images.</small></span></label>
+        <label class="ocr-option"><input type="radio" name="mode" value="scan"><span><strong>Scan every page</strong><small>Try image OCR for the whole report.</small></span></label>
+      </div></fieldset>
+      <label class="rx-check"><input type="checkbox" name="consent" value="yes" required> I have permission to extract and store this report's text.</label>
+      <button type="submit" class="rx-btn rx-primary"><i data-lucide="scan-text"></i> {{ "Extract again" if draft else "Extract and organize results" }}</button>
+      <p class="rx-small">Keep the page open. Extraction may take up to two minutes.</p>
+    </form>
+    {% endif %}
+  </section>
+  {% if analysis %}
+  <section class="rx-card lab-results">
+    <div class="ocr-result-header"><h2>Extracted laboratory values</h2><span class="ocr-status">Unverified draft</span></div>
+    <p class="ocr-warning"><i data-lucide="alert-circle"></i> Compare every value, decimal, unit and reference interval with the original report. These are arithmetic comparisons with printed intervals, not a health assessment or diagnosis. A value within an interval does not prove normal health.</p>
+    {% if analysis.incomplete or analysis.low_score_pages or analysis.limited or analysis.skipped %}
+    <div class="rx-alert" role="note">{% if analysis.incomplete %}Some pages are missing or truncated. {% endif %}{% if analysis.low_score_pages %}{{ analysis.low_score_pages }} page(s) contain low-score OCR words. {% endif %}{% if analysis.skipped %}A table row or layout was unsupported; subsequent rows may also be missed. {% endif %}{% if analysis.limited %}The row display limit was reached. {% endif %}Review the original and all available extracted text.</div>
+    {% endif %}
+    <div class="lab-counts" aria-label="Extracted row counts">
+      <div><span>Detected rows</span><strong>{{ analysis.rows|length }}</strong></div>
+      <div><span>Below printed interval</span><strong>{{ analysis.counts.below }}</strong></div>
+      <div><span>Within printed interval</span><strong>{{ analysis.counts.within }}</strong></div>
+      <div><span>Above printed interval</span><strong>{{ analysis.counts.above }}</strong></div>
+      <div><span>Not compared</span><strong>{{ analysis.counts.uncompared }}</strong></div>
+    </div>
+    {% if analysis.rows %}
+    <div class="lab-table-wrap" tabindex="0" role="region" aria-label="Extracted laboratory result table">
+      <table class="lab-table"><thead><tr><th scope="col">Test name</th><th scope="col">Printed value</th><th scope="col">Unit</th><th scope="col">Printed interval</th><th scope="col">Comparison</th><th scope="col">Source</th></tr></thead>
+        <tbody>{% for item in analysis.rows %}<tr>
+          <th scope="row">{{ item.name }}</th><td class="lab-value">{{ item.value }}</td><td>{{ item.unit }}</td><td>{{ item.interval }}</td>
+          <td><span class="lab-status lab-{{ item.category }}">{{ item.category_label }}</span></td>
+          <td><details><summary>Page {{ item.page }}, line {{ item.line }}</summary><pre class="lab-source">{{ item.source }}</pre></details></td>
+        </tr>{% endfor %}</tbody>
+      </table>
+    </div>
+    <p class="rx-small">Reference intervals are transcribed from the report only. No population ranges, conversions or personalized interpretations are added. Unqualified, same-row numeric intervals are required for comparison.</p>
+    {% else %}
+    <div class="rx-empty"><div class="rx-empty-icon"><i data-lucide="file-search"></i></div><h3>No supported table rows detected</h3><p>This does not mean the report has no test results. The local parser supports clear tables with columns in the order Test, Result, Unit, Reference interval. Try scan mode or inspect the extracted text.</p></div>
+    {% endif %}
+  </section>
+  <section class="rx-card lab-raw">
+    <div class="ocr-result-header"><h2>Extracted source text</h2><span class="rx-small">{{ draft.finished_at }}</span></div>
+    {% set messages={'engine_unavailable':'Tesseract not found. Check its installation path.','engine_error':'Tesseract could not read this page.','timeout':'Extraction timed out.','page_error':'The page could not be processed.','worker_error':'Local extraction worker failed.','invalid_document':'The document could not be decoded.'} %}
+    {% for p in draft.pages %}
+    <details class="ocr-page" {% if not analysis.rows and loop.first %}open{% endif %}><summary>Page {{ p.page }} · {{ {'pdf_text':'Embedded PDF text','tesseract':'Image OCR','none':'Not extracted'}[p.method] }}</summary>
+      {% if p.status=="failed" %}<p role="alert">{{ messages[p.error] }}</p>
+      {% elif p.status=="empty" %}<p>No readable text was extracted.</p>
+      {% else %}
+      {% if p.mean_word_confidence is not none %}<p class="rx-small">Mean OCR word score {{ p.mean_word_confidence }} / 100 · Low-score words {{ p.low_confidence_words }} / {{ p.word_count }}</p>{% endif %}
+      {% if p.truncated %}<p class="rx-alert">Extracted text is incomplete.</p>{% endif %}
+      <pre class="ocr-text">{{ p.text }}</pre>
+      {% endif %}
+    </details>
+    {% endfor %}
+  </section>
+  {% elif not draft %}
+  <section class="rx-card"><div class="rx-empty"><div class="rx-empty-icon"><i data-lucide="scan-text"></i></div><h3>No extracted results yet</h3><p>Choose an extraction method above to view the draft.</p></div></section>
+  {% endif %}
+  {% if draft %}
+  <section class="rx-card"><details class="ocr-delete"><summary>Delete extracted draft</summary>
+    <form method="post" action="{{ url_for('lab_reports.delete_extraction',document_id=doc.document_id) }}">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><label class="rx-check"><input type="checkbox" name="confirm_delete" value="yes" required> Delete the extracted text; retain the original report.</label>
+      <button class="rx-btn rx-danger" type="submit">Delete draft</button>
+    </form>
+  </details></section>
+  {% endif %}
+</div>
+{% endblock %}

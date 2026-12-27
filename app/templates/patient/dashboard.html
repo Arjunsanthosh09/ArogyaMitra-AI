@@ -157,6 +157,29 @@ Patient Dashboard
             <small>Available</small>
 
         </a>
+
+        {% if lab_reports_enabled %}
+
+<a href="{{ url_for('lab_reports.index') }}"
+   class="service-card">
+
+    <span class="service-icon">
+        <i data-lucide="flask-conical"></i>
+    </span>
+
+    <h3>Lab Report Analysis</h3>
+
+    <p>
+        Extract laboratory results and view
+        printed reference interval comparisons.
+    </p>
+
+    <small>Available</small>
+
+</a>
+
+{% endif %}
+
 {% if prescription_uploads_enabled %}
 <a href="{{ url_for('prescription_uploads.index') }}"
    class="service-card">

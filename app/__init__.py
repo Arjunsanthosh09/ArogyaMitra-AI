@@ -29,6 +29,10 @@ from app.routes.research_assessment import (
 from app.services.prediction_service import (
     init_prediction_service
 )
+from app.routes.lab_report_routes import (
+    configure_lab_report_limits,
+    init_lab_reports
+)
 from app.routes.medication_review_routes import (
     init_medication_review
 )
@@ -132,6 +136,7 @@ def create_app():
         app.config["SESSION_COOKIE_SECURE"]
     )
 
+    configure_lab_report_limits(app)
     # ==========================================
     # INITIALIZE FLASK EXTENSIONS
     # ==========================================
@@ -304,5 +309,5 @@ def create_app():
     
     init_medication_review(app)
     
-    
+    init_lab_reports(app)
     return app
